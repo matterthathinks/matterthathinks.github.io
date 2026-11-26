@@ -1,0 +1,138 @@
+{
+  "places": {
+    "tulub": {
+      "village": "Tulub",
+      "block": "Jamankira",
+      "district": "Sambalpur",
+      "state": "Odisha",
+      "lat": 21.5642,
+      "lng": 84.3315
+    },
+    "kudapara": {
+      "village": "Kudapara",
+      "block": "Kuchinda",
+      "district": "Sambalpur",
+      "state": "Odisha",
+      "lat": 21.7281,
+      "lng": 84.3484
+    },
+    "pandripathar": {
+      "village": "Pandripathar",
+      "block": "Kuchinda",
+      "district": "Sambalpur",
+      "state": "Odisha",
+      "lat": 21.741,
+      "lng": 84.362
+    }
+  },
+  "people": [
+    {
+      "id": "ghanashyam",
+      "name": "Ghanashyam Nayak",
+      "generation": -3,
+      "originPlaceId": "tulub",
+      "currentPlaceId": "tulub",
+      "parents": [],
+      "partners": []
+    },
+    {
+      "id": "dhananjaya",
+      "name": "Dhananjaya Nayak",
+      "generation": -2,
+      "originPlaceId": "tulub",
+      "currentPlaceId": "tulub",
+      "parents": ["ghanashyam"],
+      "partners": ["shantilata"]
+    },
+    {
+      "id": "shantilata",
+      "name": "Shantilata Nayak",
+      "generation": -2,
+      "originPlaceId": "tulub",
+      "currentPlaceId": "tulub",
+      "parents": [],
+      "partners": ["dhananjaya"]
+    },
+    {
+      "id": "duryodhan",
+      "name": "Duryodhan Nayak",
+      "generation": -2,
+      "originPlaceId": "kudapara",
+      "currentPlaceId": "kudapara",
+      "parents": [],
+      "partners": ["premalata"]
+    },
+    {
+      "id": "premalata",
+      "name": "Premalata Nayak",
+      "generation": -2,
+      "originPlaceId": "kudapara",
+      "currentPlaceId": "kudapara",
+      "parents": [],
+      "partners": ["duryodhan"]
+    },
+    {
+      "id": "sudeepta",
+      "name": "Sudeepta Kumar Nayak",
+      "generation": -1,
+      "originPlaceId": "tulub",
+      "currentPlaceId": "tulub",
+      "parents": ["dhananjaya", "shantilata"],
+      "partners": ["beena"]
+    },
+    {
+      "id": "beena",
+      "name": "Beena Nayak",
+      "generation": -1,
+      "originPlaceId": "kudapara",
+      "currentPlaceId": "tulub",
+      "parents": ["duryodhan", "premalata"],
+      "partners": ["sudeepta"]
+    },
+    {
+      "id": "sitesh",
+      "name": "Sitesh Nayak",
+      "generation": -1,
+      "originPlaceId": "kudapara",
+      "currentPlaceId": "kudapara",
+      "parents": ["duryodhan", "premalata"],
+      "partners": []
+    },
+    {
+      "id": "sushrita",
+      "name": "Sushrita Nayak",
+      "generation": 0,
+      "originPlaceId": "tulub",
+      "currentPlaceId": "tulub",
+      "parents": ["sudeepta", "beena"],
+      "partners": []
+    },
+    {
+      "id": "ankita",
+      "name": "Ankita Nayak",
+      "generation": 0,
+      "originPlaceId": "tulub",
+      "currentPlaceId": "tulub",
+      "parents": ["sudeepta", "beena"],
+      "partners": ["sudeepta_pandripathar"]
+    },
+    {
+      "id": "ashutosh",
+      "name": "Ashutosh Nayak",
+      "generation": 0,
+      "originPlaceId": "tulub",
+      "currentPlaceId": "tulub",
+      "parents": ["sudeepta", "beena"],
+      "partners": []
+    },
+    {
+      "id": "sudeepta_pandripathar",
+      "name": "Sudeepta Kumar Nayak",
+      "generation": 0,
+      "originPlaceId": "pandripathar",
+      "currentPlaceId": "pandripathar",
+      "parents": [],
+      "partners": ["ankita"]
+    }
+  ]
+}
