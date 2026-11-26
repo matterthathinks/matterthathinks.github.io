@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Family Lineage &amp; Village Atlas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar no-print">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="12" cy="5" r="2.5" />
+          <circle cx="6" cy="18" r="2.5" />
+          <circle cx="18" cy="18" r="2.5" />
+          <path d="M12 7.5v4.5M12 12l-5 4M12 12l5 4" />
+        </svg>
+      </div>
+      <div>
+        <h1 class="brand-title">Family Lineage &amp; Village Atlas</h1>
+        <p class="brand-sub" id="datasetSummary">Loading family graph...</p>
+      </div>
+    </div>
+
+    <div class="controls-bar">
+      <label class="control-group" for="perspectiveSelect">
+        <span class="control-label">View Relations As</span>
+        <select id="perspectiveSelect" class="select-input"></select>
+      </label>
+
+      <div class="segmented" role="tablist" aria-label="Primary View">
+        <button type="button" class="seg-btn active" data-view="tree">Lineage Tree</button>
+        <button type="button" class="seg-btn" data-view="clusters">Villages</button>
+        <button type="button" class="seg-btn" data-view="map">Map</button>
+      </div>
+
+      <button type="button" class="btn btn-secondary" id="addPersonBtn">+ Add Member</button>
+      <button type="button" class="btn btn-secondary" id="addPlaceBtn">+ Add Village</button>
+      <button type="button" class="btn btn-secondary" id="printModalBtn">Print / PDF</button>
+      <button type="button" class="btn btn-secondary" id="githubModalBtn">GitHub Sync</button>
+      <button type="button" class="btn icon-btn" id="themeToggleBtn" title="Toggle Dark / Light Mode" aria-label="Toggle Dark / Light Mode">
+        <span id="themeIcon">Light</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <!-- VIEW 1: LINEAGE TREE -->
+    <section id="view-tree" class="view-panel active">
+      <div class="canvas-toolbar no-print">
+        <div class="legend">
+          <span class="legend-item"><span class="swatch swatch-union"></span> Marriage Link</span>
+          <span class="legend-item"><span class="swatch swatch-parent"></span> Parent &rarr; Child</span>
+          <span class="legend-item"><span class="swatch swatch-focus"></span> Selected Perspective</span>
+        </div>
+        <div class="zoom-controls">
+          <button type="button" class="btn btn-ghost" id="zoomOutBtn" title="Zoom Out">-</button>
+          <span class="zoom-readout" id="zoomReadout">100%</span>
+          <button type="button" class="btn btn-ghost" id="zoomInBtn" title="Zoom In">+</button>
+          <button type="button" class="btn btn-ghost" id="zoomResetBtn">Reset</button>
+        </div>
+      </div>
+
+      <div id="treeViewport" class="tree-viewport">
+        <div id="treeStage" class="tree-stage">
+          <svg id="treeEdges" class="tree-edges"></svg>
+          <div id="treeNodes" class="tree-nodes"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 2: LOCATION CLUSTERS -->
+    <section id="view-clusters" class="view-panel">
+      <div class="sub-toolbar no-print">
+        <div class="segmented-sm" role="group" aria-label="Village Location Basis">
+          <button type="button" class="seg-sm-btn active" data-loc-mode="both">Both (Origin &amp; Current)</button>
+          <button type="button" class="seg-sm-btn" data-loc-mode="current">Current Village Only</button>
+          <button type="button" class="seg-sm-btn" data-loc-mode="origin">Origin Village Only</button>
+        </div>
+        <span class="hint-text">Women and family members can appear in both origin and current villages so neither root is lost.</span>
+      </div>
+      <div id="clustersGrid" class="clusters-grid"></div>
+    </section>
+
+    <!-- VIEW 3: GEOGRAPHIC MAP -->
+    <section id="view-map" class="view-panel">
+      <div class="map-layout">
+        <div id="familyMap" class="map-canvas"></div>
+        <aside class="map-sidebar no-print">
+          <div class="sidebar-header">
+            <h2>Villages &amp; Bases</h2>
+            <span class="badge" id="villageCountBadge">0</span>
+          </div>
+          <div class="segmented-sm full-width" role="group" aria-label="Map Pin Basis">
+            <button type="button" class="seg-sm-btn active" data-map-mode="both">Both</button>
+            <button type="button" class="seg-sm-btn" data-map-mode="current">Current</button>
+            <button type="button" class="seg-sm-btn" data-map-mode="origin">Origin</button>
+          </div>
+          <div id="villageList" class="village-list"></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- PRINTABLE REPORT CONTAINER (SHOWN ON PRINT) -->
+    <section id="printReport" class="print-report" aria-hidden="true"></section>
+  </main>
+
+  <!-- PERSON DETAIL & EDIT DRAWER -->
+  <aside id="personDrawer" class="drawer no-print" aria-hidden="true">
+    <div class="drawer-inner" id="personDrawerContent"></div>
+  </aside>
+
+  <!-- MODAL: ADD / EDIT PERSON -->
+  <div id="personModal" class="modal-backdrop no-print" aria-hidden="true">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="personModalTitle">Add Family Member</h2>
+        <button type="button" class="btn btn-ghost close-modal" data-close="personModal">&times;</button>
+      </div>
+      <form id="personForm" class="form-grid">
+        <input type="hidden" id="editPersonId" />
+        <label class="field">
+          <span>Full Name</span>
+          <input type="text" id="personName" required placeholder="e.g., Sudeepta Kumar Nayak" />
+        </label>
+        <label class="field">
+          <span>Generation Tier</span>
+          <select id="personGen">
+            <option value="-3">Gen -3 (Great-Grandparents)</option>
+            <option value="-2">Gen -2 (Grandparents)</option>
+            <option value="-1">Gen -1 (Parents / Uncles / Aunts)</option>
+            <option value="0" selected>Gen 0 (Current Generation)</option>
+            <option value="1">Gen 1 (Next Generation)</option>
+            <option value="2">Gen 2 (Following Generation)</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>Origin Village (Standardized)</span>
+          <select id="personOriginPlace"></select>
+        </label>
+        <label class="field">
+          <span>Current Village (Standardized)</span>
+          <select id="personCurrentPlace"></select>
+        </label>
+        <label class="field field-span">
+          <span>Parents (hold Ctrl/Cmd for multiple)</span>
+          <select id="personParents" multiple size="4"></select>
+        </label>
+        <label class="field field-span">
+          <span>Spouse / Partner (hold Ctrl/Cmd if multiple)</span>
+          <select id="personPartners" multiple size="3"></select>
+        </label>
+        <div class="modal-footer field-span">
+          <button type="button" class="btn btn-danger" id="deletePersonBtn" style="display:none;">Delete</button>
+          <div class="footer-right">
+            <button type="button" class="btn btn-ghost close-modal" data-close="personModal">Cancel</button>
+            <button type="submit" class="btn btn-primary">Save Member</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL: ADD VILLAGE (SEARCH, CLICK MAP, OR GOOGLE MAPS URL) -->
+  <div id="placeModal" class="modal-backdrop no-print" aria-hidden="true">
+    <div class="modal-card modal-wide">
+      <div class="modal-header">
+        <h2>Add Standardized Village</h2>
+        <button type="button" class="btn btn-ghost close-modal" data-close="placeModal">&times;</button>
+      </div>
+
+      <div class="place-tools">
+        <div class="tool-box">
+          <label class="field">
+            <span>Search Internet (OpenStreetMap)</span>
+            <div class="inline-row">
+              <input type="text" id="placeSearchInput" placeholder="e.g., Pandripathar, Kuchinda, Sambalpur" />
+              <button type="button" class="btn btn-secondary" id="placeSearchBtn">Search</button>
+            </div>
+          </label>
+          <div id="placeSearchResults" class="search-results"></div>
+        </div>
+
+        <div class="tool-box">
+          <label class="field">
+            <span>Paste Google Maps Link or Lat,Lng</span>
+            <div class="inline-row">
+              <input type="text" id="gmapsUrlInput" placeholder="https://maps.google.com/?q=21.741,84.362 or 21.741, 84.362" />
+              <button type="button" class="btn btn-secondary" id="parseCoordsBtn">Extract</button>
+            </div>
+          </label>
+          <p class="hint-text">Or click anywhere on the mini-map below to drop a pin.</p>
+        </div>
+      </div>
+
+      <div id="pickerMap" class="picker-map"></div>
+
+      <form id="placeForm" class="form-grid compact-top">
+        <label class="field">
+          <span>Village / Ward</span>
+          <input type="text" id="placeVillage" required placeholder="e.g., Pandripathar" />
+        </label>
+        <label class="field">
+          <span>Block / NAC</span>
+          <input type="text" id="placeBlock" required placeholder="e.g., Kuchinda" />
+        </label>
+        <label class="field">
+          <span>District</span>
+          <input type="text" id="placeDistrict" required placeholder="e.g., Sambalpur" />
+        </label>
+        <label class="field">
+          <span>State</span>
+          <input type="text" id="placeState" required value="Odisha" />
+        </label>
+        <label class="field">
+          <span>Latitude</span>
+          <input type="number" step="any" id="placeLat" required />
+        </label>
+        <label class="field">
+          <span>Longitude</span>
+          <input type="number" step="any" id="placeLng" required />
+        </label>
+        <div class="modal-footer field-span">
+          <div class="footer-right">
+            <button type="button" class="btn btn-ghost close-modal" data-close="placeModal">Cancel</button>
+            <button type="submit" class="btn btn-primary">Save Village</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL: PRINT / PDF OPTIONS -->
+  <div id="printModal" class="modal-backdrop no-print" aria-hidden="true">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2>Print / Save as PDF (Ink-Saver Light Mode)</h2>
+        <button type="button" class="btn btn-ghost close-modal" data-close="printModal">&times;</button>
+      </div>
+      <p class="hint-text">Prints automatically in crisp black-and-white / light ink-saving mode with no dark backgrounds.</p>
+      <div class="checklist">
+        <label><input type="checkbox" id="optPrintDirectory" checked /> Full Family Directory (Names, Origins &amp; Current Villages)</label>
+        <label><input type="checkbox" id="optPrintGenerations" checked /> Generation-Wise Roster</label>
+        <label><input type="checkbox" id="optPrintVillages" checked /> Village-Wise Roster (Origin &amp; Current)</label>
+      </div>
+      <div class="modal-footer">
+        <div class="footer-right">
+          <button type="button" class="btn btn-ghost close-modal" data-close="printModal">Cancel</button>
+          <button type="button" class="btn btn-primary" id="executePrintBtn">Print / Save PDF</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: GITHUB DIRECT SYNC -->
+  <div id="githubModal" class="modal-backdrop no-print" aria-hidden="true">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2>Sync Changes Directly to GitHub (<code>data.json</code>)</h2>
+        <button type="button" class="btn btn-ghost close-modal" data-close="githubModal">&times;</button>
+      </div>
+      <p class="hint-text">Updates <code>data.json</code> straight in your GitHub repository via the GitHub Contents API. Your token stays only in this browser.</p>
+      <form id="githubForm" class="form-grid">
+        <label class="field field-span">
+          <span>Repository Owner / Username</span>
+          <input type="text" id="ghOwner" placeholder="e.g., nayakashutosh" required />
+        </label>
+        <label class="field field-span">
+          <span>Repository Name</span>
+          <input type="text" id="ghRepo" placeholder="e.g., family-tree" required />
+        </label>
+        <label class="field">
+          <span>Branch</span>
+          <input type="text" id="ghBranch" value="main" required />
+        </label>
+        <label class="field">
+          <span>File Path</span>
+          <input type="text" id="ghPath" value="data.json" required />
+        </label>
+        <label class="field field-span">
+          <span>Fine-Grained Personal Access Token (Contents: Read &amp; Write)</span>
+          <input type="password" id="ghToken" placeholder="github_pat_..." required />
+        </label>
+        <div class="modal-footer field-span">
+          <button type="button" class="btn btn-secondary" id="downloadJsonBtn">Download data.json</button>
+          <div class="footer-right">
+            <button type="button" class="btn btn-primary" id="pushGithubBtn">Commit &amp; Push to GitHub</button>
+          </div>
+        </div>
+      </form>
+      <p id="ghStatus" class="status-msg"></p>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
