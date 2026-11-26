@@ -35,14 +35,18 @@
 
       <div class="segmented" role="tablist" aria-label="Primary View">
         <button type="button" class="seg-btn active" data-view="tree">Lineage Tree</button>
+        <button type="button" class="seg-btn" data-view="directory">Directory Table</button>
         <button type="button" class="seg-btn" data-view="clusters">Villages</button>
         <button type="button" class="seg-btn" data-view="map">Map</button>
       </div>
 
-      <button type="button" class="btn btn-secondary" id="addPersonBtn">+ Add Member</button>
-      <button type="button" class="btn btn-secondary" id="addPlaceBtn">+ Add Village</button>
+      <!-- ADMIN-ONLY CONTROLS -->
+      <button type="button" class="btn btn-secondary admin-only" id="addPersonBtn">+ Add Member</button>
+      <button type="button" class="btn btn-secondary admin-only" id="addPlaceBtn">+ Add Village</button>
+      <button type="button" class="btn btn-secondary admin-only" id="githubModalBtn">GitHub Sync</button>
+
       <button type="button" class="btn btn-secondary" id="printModalBtn">Print / PDF</button>
-      <button type="button" class="btn btn-secondary" id="githubModalBtn">GitHub Sync</button>
+      <button type="button" class="btn btn-secondary" id="adminToggleBtn">Admin Lock</button>
       <button type="button" class="btn icon-btn" id="themeToggleBtn" title="Toggle Dark / Light Mode" aria-label="Toggle Dark / Light Mode">
         <span id="themeIcon">Light</span>
       </button>
@@ -54,8 +58,8 @@
     <section id="view-tree" class="view-panel active">
       <div class="canvas-toolbar no-print">
         <div class="legend">
-          <span class="legend-item"><span class="swatch swatch-union"></span> Marriage Link</span>
-          <span class="legend-item"><span class="swatch swatch-parent"></span> Parent &rarr; Child</span>
+          <span class="legend-item"><span class="swatch swatch-union"></span> Marriage Union</span>
+          <span class="legend-item"><span class="swatch swatch-parent"></span> Union &rarr; Children</span>
           <span class="legend-item"><span class="swatch swatch-focus"></span> Selected Perspective</span>
         </div>
         <div class="zoom-controls">
@@ -74,7 +78,36 @@
       </div>
     </section>
 
-    <!-- VIEW 2: LOCATION CLUSTERS -->
+    <!-- VIEW 2: DIRECTORY TABLE -->
+    <section id="view-directory" class="view-panel">
+      <div class="sub-toolbar no-print">
+        <div class="inline-row" style="flex:1; max-width:560px;">
+          <input type="text" id="dirSearchInput" class="text-input" placeholder="Search by name, relation, or village..." />
+          <select id="dirVillageFilter" class="select-box">
+            <option value="all">All Villages</option>
+          </select>
+        </div>
+        <span class="hint-text" id="dirCountLabel">Showing all members</span>
+      </div>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Gender</th>
+              <th>Relation (From Selected)</th>
+              <th>Gen</th>
+              <th>Origin Village</th>
+              <th>Current Village</th>
+              <th>Spouse / Parents</th>
+            </tr>
+          </thead>
+          <tbody id="directoryTableBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- VIEW 3: LOCATION CLUSTERS -->
     <section id="view-clusters" class="view-panel">
       <div class="sub-toolbar no-print">
         <div class="segmented-sm" role="group" aria-label="Village Location Basis">
@@ -82,12 +115,12 @@
           <button type="button" class="seg-sm-btn" data-loc-mode="current">Current Village Only</button>
           <button type="button" class="seg-sm-btn" data-loc-mode="origin">Origin Village Only</button>
         </div>
-        <span class="hint-text">Women and family members can appear in both origin and current villages so neither root is lost.</span>
+        <span class="hint-text">Members appear in both origin and current villages so neither root is lost.</span>
       </div>
       <div id="clustersGrid" class="clusters-grid"></div>
     </section>
 
-    <!-- VIEW 3: GEOGRAPHIC MAP -->
+    <!-- VIEW 4: GEOGRAPHIC MAP -->
     <section id="view-map" class="view-panel">
       <div class="map-layout">
         <div id="familyMap" class="map-canvas"></div>
@@ -110,10 +143,34 @@
     <section id="printReport" class="print-report" aria-hidden="true"></section>
   </main>
 
-  <!-- PERSON DETAIL & EDIT DRAWER -->
+  <!-- PERSON DETAIL DRAWER -->
   <aside id="personDrawer" class="drawer no-print" aria-hidden="true">
     <div class="drawer-inner" id="personDrawerContent"></div>
   </aside>
+
+  <!-- MODAL: ADMIN LOGIN -->
+  <div id="adminModal" class="modal-backdrop no-print" aria-hidden="true">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2>Admin Access</h2>
+        <button type="button" class="btn btn-ghost close-modal" data-close="adminModal">&times;</button>
+      </div>
+      <p class="hint-text" id="adminModalDesc">Enter your admin password to unlock member/village editing and GitHub sync.</p>
+      <form id="adminLoginForm" class="form-grid" style="margin-top:12px;">
+        <label class="field field-span">
+          <span id="adminPassLabel">Admin Password</span>
+          <input type="password" id="adminPasswordInput" required placeholder="Enter password" />
+        </label>
+        <div class="modal-footer field-span">
+          <div class="footer-right">
+            <button type="button" class="btn btn-ghost close-modal" data-close="adminModal">Cancel</button>
+            <button type="submit" class="btn btn-primary" id="adminSubmitBtn">Unlock</button>
+          </div>
+        </div>
+      </form>
+      <p id="adminStatusMsg" class="status-msg"></p>
+    </div>
+  </div>
 
   <!-- MODAL: ADD / EDIT PERSON -->
   <div id="personModal" class="modal-backdrop no-print" aria-hidden="true">
@@ -127,6 +184,13 @@
         <label class="field">
           <span>Full Name</span>
           <input type="text" id="personName" required placeholder="e.g., Sudeepta Kumar Nayak" />
+        </label>
+        <label class="field">
+          <span>Gender</span>
+          <select id="personGender" required>
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+          </select>
         </label>
         <label class="field">
           <span>Generation Tier</span>
@@ -143,7 +207,7 @@
           <span>Origin Village (Standardized)</span>
           <select id="personOriginPlace"></select>
         </label>
-        <label class="field">
+        <label class="field field-span">
           <span>Current Village (Standardized)</span>
           <select id="personCurrentPlace"></select>
         </label>
@@ -166,7 +230,7 @@
     </div>
   </div>
 
-  <!-- MODAL: ADD VILLAGE (SEARCH, CLICK MAP, OR GOOGLE MAPS URL) -->
+  <!-- MODAL: ADD VILLAGE -->
   <div id="placeModal" class="modal-backdrop no-print" aria-hidden="true">
     <div class="modal-card modal-wide">
       <div class="modal-header">
@@ -179,7 +243,7 @@
           <label class="field">
             <span>Search Internet (OpenStreetMap)</span>
             <div class="inline-row">
-              <input type="text" id="placeSearchInput" placeholder="e.g., Pandripathar, Kuchinda, Sambalpur" />
+              <input type="text" id="placeSearchInput" placeholder="e.g., Kuchinda, Sambalpur" />
               <button type="button" class="btn btn-secondary" id="placeSearchBtn">Search</button>
             </div>
           </label>
@@ -188,13 +252,13 @@
 
         <div class="tool-box">
           <label class="field">
-            <span>Paste Google Maps Link or Lat,Lng</span>
+            <span>Paste Full Google Maps URL or Lat,Lng</span>
             <div class="inline-row">
-              <input type="text" id="gmapsUrlInput" placeholder="https://maps.google.com/?q=21.741,84.362 or 21.741, 84.362" />
+              <input type="text" id="gmapsUrlInput" placeholder="Paste full maps URL or 21.741, 84.362" />
               <button type="button" class="btn btn-secondary" id="parseCoordsBtn">Extract</button>
             </div>
           </label>
-          <p class="hint-text">Or click anywhere on the mini-map below to drop a pin.</p>
+          <p class="hint-text" id="coordParseHint">Tip: For short links (maps.app.goo.gl), open in browser first and copy the full address-bar URL, or click the map below.</p>
         </div>
       </div>
 
@@ -203,7 +267,7 @@
       <form id="placeForm" class="form-grid compact-top">
         <label class="field">
           <span>Village / Ward</span>
-          <input type="text" id="placeVillage" required placeholder="e.g., Pandripathar" />
+          <input type="text" id="placeVillage" required placeholder="e.g., Khamarbahal" />
         </label>
         <label class="field">
           <span>Block / NAC</span>
@@ -244,7 +308,7 @@
       </div>
       <p class="hint-text">Prints automatically in crisp black-and-white / light ink-saving mode with no dark backgrounds.</p>
       <div class="checklist">
-        <label><input type="checkbox" id="optPrintDirectory" checked /> Full Family Directory (Names, Origins &amp; Current Villages)</label>
+        <label><input type="checkbox" id="optPrintDirectory" checked /> Full Family Directory (Names, Gender, Origins &amp; Current Villages)</label>
         <label><input type="checkbox" id="optPrintGenerations" checked /> Generation-Wise Roster</label>
         <label><input type="checkbox" id="optPrintVillages" checked /> Village-Wise Roster (Origin &amp; Current)</label>
       </div>
@@ -261,18 +325,18 @@
   <div id="githubModal" class="modal-backdrop no-print" aria-hidden="true">
     <div class="modal-card">
       <div class="modal-header">
-        <h2>Sync Changes Directly to GitHub (<code>data.json</code>)</h2>
+        <h2>Sync Changes Directly to GitHub (<code>family-tree/data.json</code>)</h2>
         <button type="button" class="btn btn-ghost close-modal" data-close="githubModal">&times;</button>
       </div>
-      <p class="hint-text">Updates <code>data.json</code> straight in your GitHub repository via the GitHub Contents API. Your token stays only in this browser.</p>
+      <p class="hint-text">Updates <code>data.json</code> straight in your GitHub repository. Your token stays only in this browser.</p>
       <form id="githubForm" class="form-grid">
         <label class="field field-span">
           <span>Repository Owner / Username</span>
-          <input type="text" id="ghOwner" placeholder="e.g., nayakashutosh" required />
+          <input type="text" id="ghOwner" value="matterthathinks" required />
         </label>
         <label class="field field-span">
           <span>Repository Name</span>
-          <input type="text" id="ghRepo" placeholder="e.g., family-tree" required />
+          <input type="text" id="ghRepo" value="matterthathinks.github.io" required />
         </label>
         <label class="field">
           <span>Branch</span>
@@ -280,7 +344,7 @@
         </label>
         <label class="field">
           <span>File Path</span>
-          <input type="text" id="ghPath" value="data.json" required />
+          <input type="text" id="ghPath" value="family-tree/data.json" required />
         </label>
         <label class="field field-span">
           <span>Fine-Grained Personal Access Token (Contents: Read &amp; Write)</span>
