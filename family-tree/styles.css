@@ -13,6 +13,8 @@
   --union-line: #f59e0b;
   --parent-line: #64748b;
   --focus-ring: #38bdf8;
+  --male-badge: #38bdf8;
+  --female-badge: #f472b6;
   --danger: #ef4444;
   --shadow-card: 0 10px 28px rgba(0, 0, 0, 0.35);
   --font-display: "Fraunces", Georgia, serif;
@@ -23,7 +25,7 @@ html[data-theme="light"] {
   --bg-app: #f7f6f2;
   --bg-surface: #ffffff;
   --bg-elevated: #fcfbf8;
-  --bg-subtle: #efeCe4;
+  --bg-subtle: #efece4;
   --text-primary: #14181f;
   --text-secondary: #4b5563;
   --text-muted: #6b7280;
@@ -34,6 +36,8 @@ html[data-theme="light"] {
   --union-line: #b45309;
   --parent-line: #64748b;
   --focus-ring: #0369a1;
+  --male-badge: #0369a1;
+  --female-badge: #be185d;
   --danger: #b91c1c;
   --shadow-card: 0 6px 20px rgba(15, 23, 42, 0.06);
 }
@@ -61,6 +65,11 @@ body {
   display: flex;
   flex-direction: column;
   overflow: hidden;
+}
+
+/* ADMIN VISIBILITY GATING */
+body:not(.is-admin) .admin-only {
+  display: none !important;
 }
 
 /* TOPBAR */
@@ -144,6 +153,17 @@ body {
 .select-input option {
   background: var(--bg-surface);
   color: var(--text-primary);
+}
+
+.text-input,
+.select-box {
+  background: var(--bg-elevated);
+  color: var(--text-primary);
+  border: 1px solid var(--border-strong);
+  border-radius: 8px;
+  padding: 6px 10px;
+  font-family: inherit;
+  font-size: 0.82rem;
 }
 
 /* SEGMENTED CONTROLS & BUTTONS */
@@ -239,6 +259,11 @@ body {
   padding: 6px 10px;
   background: var(--bg-elevated);
   color: var(--text-primary);
+}
+
+.admin-active-pill {
+  border-color: var(--accent);
+  color: var(--accent);
 }
 
 /* MAIN WORKSPACE */
@@ -359,7 +384,7 @@ body {
 
 .person-node {
   position: absolute;
-  width: 210px;
+  width: 215px;
   padding: 11px 13px;
   border-radius: 12px;
   background: var(--bg-surface);
@@ -380,6 +405,13 @@ body {
   box-shadow: 0 0 0 3px var(--accent-soft);
 }
 
+.person-node-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 6px;
+}
+
 .person-name {
   margin: 0;
   font-family: var(--font-display);
@@ -388,16 +420,33 @@ body {
   line-height: 1.25;
 }
 
+.gender-pill {
+  font-size: 0.65rem;
+  font-weight: 700;
+  padding: 1px 6px;
+  border-radius: 999px;
+  border: 1px solid currentColor;
+  flex-shrink: 0;
+}
+
+.gender-male {
+  color: var(--male-badge);
+}
+
+.gender-female {
+  color: var(--female-badge);
+}
+
 .person-kin {
-  margin-top: 2px;
-  font-size: 0.72rem;
+  margin-top: 3px;
+  font-size: 0.74rem;
   font-weight: 600;
   color: var(--accent);
 }
 
 .person-places {
   margin-top: 6px;
-  font-size: 0.72rem;
+  font-size: 0.71rem;
   color: var(--text-secondary);
   line-height: 1.35;
 }
@@ -407,6 +456,48 @@ body {
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
+}
+
+/* DIRECTORY TABLE VIEW */
+.table-wrap {
+  flex: 1;
+  overflow: auto;
+  padding: 16px 20px;
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.data-table th,
+.data-table td {
+  padding: 10px 12px;
+  text-align: left;
+  border-bottom: 1px solid var(--border-subtle);
+  font-size: 0.82rem;
+}
+
+.data-table th {
+  background: var(--bg-elevated);
+  color: var(--text-secondary);
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  position: sticky;
+  top: 0;
+}
+
+.data-table tbody tr {
+  cursor: pointer;
+}
+
+.data-table tbody tr:hover {
+  background: var(--bg-elevated);
 }
 
 /* VILLAGE CLUSTERS VIEW */
