@@ -1,0 +1,1018 @@
+const STORAGE_DRAFT_KEY = "nayak_family_atlas_draft_v2";
+const STORAGE_THEME_KEY = "nayak_family_atlas_theme_v2";
+const STORAGE_GH_KEY = "nayak_family_atlas_gh_v2";
+
+const state = {
+  data: { places: {}, people: [] },
+  perspectiveId: "ashutosh",
+  activeView: "tree",
+  locMode: "both",
+  mapMode: "both",
+  zoom: 1,
+  pan: { x: 40, y: 30 },
+  mainMap: null,
+  mainMapLayer: null,
+  pickerMap: null,
+  pickerMarker: null,
+  editingPersonId: null
+};
+
+function formatPlace(placeId) {
+  const p = state.data.places?.[placeId];
+  if (!p) return "Unspecified Location";
+  return `${p.village}, ${p.block}, ${p.district}, ${p.state}`;
+}
+
+function slugifyId(text) {
+  const base = (text || "person")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "_")
+    .replace(/^_|_$/g, "");
+  return `${base}_${Math.random().toString(36).slice(2, 6)}`;
+}
+
+function getPerson(id) {
+  return state.data.people.find((p) => p.id === id) || null;
+}
+
+function computeRelationLabel(fromId, toId) {
+  if (!fromId || !toId) return "";
+  if (fromId === toId) return "Self";
+
+  const fromPerson = getPerson(fromId);
+  const toPerson = getPerson(toId);
+  if (!fromPerson || !toPerson) return "";
+
+  if ((fromPerson.partners || []).includes(toId)) return "Spouse";
+  if ((fromPerson.parents || []).includes(toId)) return "Parent";
+  if ((toPerson.parents || []).includes(fromId)) return "Child";
+
+  const sharedParents = (fromPerson.parents || []).filter((pid) =>
+    (toPerson.parents || []).includes(pid)
+  );
+  if (sharedParents.length > 0) return "Sibling";
+
+  // BFS up to 4 hops for grandparents, aunts/uncles, nieces/nephews, cousins
+  const queue = [{ id: fromId, path: [] }];
+  const visited = new Set([fromId]);
+
+  while (queue.length > 0) {
+    const curr = queue.shift();
+    if (curr.path.length >= 4) continue;
+    const person = getPerson(curr.id);
+    if (!person) continue;
+
+    for (const parId of person.parents || []) {
+      if (!visited.has(parId)) {
+        visited.add(parId);
+        const nextPath = [...curr.path, "P"];
+        if (parId === toId) return describePath(nextPath);
+        queue.push({ id: parId, path: nextPath });
+      }
+    }
+
+    for (const other of state.data.people) {
+      if ((other.parents || []).includes(curr.id) && !visited.has(other.id)) {
+        visited.add(other.id);
+        const nextPath = [...curr.path, "C"];
+        if (other.id === toId) return describePath(nextPath);
+        queue.push({ id: other.id, path: nextPath });
+      }
+    }
+  }
+
+  for (const partnerId of toPerson.partners || []) {
+    const baseRel = computeRelationLabel(fromId, partnerId);
+    if (baseRel && baseRel !== "Self") return `${baseRel}'s Spouse`;
+  }
+
+  return "Extended Kin";
+}
+
+function describePath(path) {
+  const key = path.join("-");
+  const map = {
+    "P-P": "Grandparent",
+    "C-C": "Grandchild",
+    "P-P-P": "Great-Grandparent",
+    "C-C-C": "Great-Grandchild",
+    "P-C": "Aunt / Uncle",
+    "C-P": "Niece / Nephew",
+    "P-C-C": "Cousin",
+    "P-P-C": "Aunt / Uncle",
+    "C-P-C": "Cousin"
+  };
+  return map[key] || "Relative";
+}
+
+async function initApp() {
+  initTheme();
+  bindEvents();
+
+  const savedDraft = localStorage.getItem(STORAGE_DRAFT_KEY);
+  if (savedDraft) {
+    try {
+      state.data = JSON.parse(savedDraft);
+    } catch {
+      await loadDefaultData();
+    }
+  } else {
+    await loadDefaultData();
+  }
+
+  if (!getPerson(state.perspectiveId) && state.data.people.length > 0) {
+    state.perspectiveId = state.data.people[0].id;
+  }
+
+  renderAll();
+}
+
+async function loadDefaultData() {
+  try {
+    const res = await fetch("data.json", { cache: "no-store" });
+    state.data = await res.json();
+  } catch {
+    state.data = { places: {}, people: [] };
+  }
+}
+
+function persistDraft() {
+  localStorage.setItem(STORAGE_DRAFT_KEY, JSON.stringify(state.data));
+}
+
+function initTheme() {
+  const savedTheme = localStorage.getItem(STORAGE_THEME_KEY) || "dark";
+  document.documentElement.setAttribute("data-theme", savedTheme);
+  updateThemeButton(savedTheme);
+}
+
+function updateThemeButton(theme) {
+  const icon = document.getElementById("themeIcon");
+  if (icon) icon.textContent = theme === "dark" ? "Light" : "Dark";
+}
+
+function renderAll() {
+  populatePerspectiveSelect();
+  updateSummaryHeader();
+  renderTree();
+  renderClusters();
+  renderMapSidebar();
+  if (state.activeView === "map") {
+    ensureMainMap();
+    renderMapMarkers();
+  }
+}
+
+function populatePerspectiveSelect() {
+  const sel = document.getElementById("perspectiveSelect");
+  sel.innerHTML = "";
+  state.data.people.forEach((p) => {
+    const opt = document.createElement("option");
+    opt.value = p.id;
+    opt.textContent = p.name;
+    if (p.id === state.perspectiveId) opt.selected = true;
+    sel.appendChild(opt);
+  });
+}
+
+function updateSummaryHeader() {
+  const peopleCount = state.data.people.length;
+  const placeCount = Object.keys(state.data.places || {}).length;
+  document.getElementById("datasetSummary").textContent =
+    `${peopleCount} family members across ${placeCount} standardized villages`;
+}
+
+/* ---------------- TREE RENDERER ---------------- */
+function renderTree() {
+  const stage = document.getElementById("treeStage");
+  const nodesLayer = document.getElementById("treeNodes");
+  const edgesSvg = document.getElementById("treeEdges");
+
+  nodesLayer.innerHTML = "";
+  edgesSvg.innerHTML = "";
+
+  const people = state.data.people;
+  if (!people.length) return;
+
+  const gens = [...new Set(people.map((p) => Number(p.generation ?? 0)))].sort(
+    (a, b) => a - b
+  );
+
+  const cardW = 210;
+  const cardH = 92;
+  const gapX = 36;
+  const gapY = 135;
+  const positions = new Map();
+
+  let maxRowWidth = 600;
+
+  gens.forEach((gen, rowIdx) => {
+    const rowPeople = people.filter((p) => Number(p.generation ?? 0) === gen);
+    const rowWidth = rowPeople.length * cardW + Math.max(0, rowPeople.length - 1) * gapX;
+    if (rowWidth > maxRowWidth) maxRowWidth = rowWidth;
+
+    const startX = 60;
+    const y = 50 + rowIdx * gapY;
+
+    rowPeople.forEach((person, colIdx) => {
+      const x = startX + colIdx * (cardW + gapX);
+      positions.set(person.id, { x, y, cx: x + cardW / 2, cy: y + cardH / 2 });
+
+      const el = document.createElement("div");
+      el.className = "person-node";
+      if (person.id === state.perspectiveId) el.classList.add("is-perspective");
+      el.style.left = `${x}px`;
+      el.style.top = `${y}px`;
+
+      const rel = computeRelationLabel(state.perspectiveId, person.id);
+      const originLabel = formatPlace(person.originPlaceId);
+      const currentLabel = formatPlace(person.currentPlaceId);
+
+      el.innerHTML = `
+        <p class="person-name">${escapeHtml(person.name)}</p>
+        <div class="person-kin">${escapeHtml(rel)}</div>
+        <div class="person-places">
+          <span title="Origin: ${escapeHtml(originLabel)}">Origin: ${escapeHtml(originLabel)}</span>
+          <span title="Current: ${escapeHtml(currentLabel)}">Base: ${escapeHtml(currentLabel)}</span>
+        </div>
+      `;
+      el.addEventListener("click", (e) => {
+        e.stopPropagation();
+        openPersonDrawer(person.id);
+      });
+      nodesLayer.appendChild(el);
+    });
+  });
+
+  const totalW = maxRowWidth + 140;
+  const totalH = gens.length * gapY + 140;
+  stage.style.width = `${totalW}px`;
+  stage.style.height = `${totalH}px`;
+  edgesSvg.setAttribute("viewBox", `0 0 ${totalW} ${totalH}`);
+
+  // Marriage links
+  const drawnPairs = new Set();
+  people.forEach((person) => {
+    (person.partners || []).forEach((partnerId) => {
+      const pairKey = [person.id, partnerId].sort().join("::");
+      if (drawnPairs.has(pairKey)) return;
+      drawnPairs.add(pairKey);
+
+      const a = positions.get(person.id);
+      const b = positions.get(partnerId);
+      if (!a || !b) return;
+
+      const line = document.createElementNS("http://www.w3.org/2000/svg", "line");
+      line.setAttribute("x1", a.cx);
+      line.setAttribute("y1", a.cy);
+      line.setAttribute("x2", b.cx);
+      line.setAttribute("y2", b.cy);
+      line.setAttribute("stroke", "var(--union-line)");
+      line.setAttribute("stroke-width", "2.5");
+      line.setAttribute("stroke-dasharray", "5,4");
+      edgesSvg.appendChild(line);
+    });
+  });
+
+  // Parent -> Child links
+  people.forEach((child) => {
+    (child.parents || []).forEach((parentId) => {
+      const pPos = positions.get(parentId);
+      const cPos = positions.get(child.id);
+      if (!pPos || !cPos) return;
+
+      const startX = pPos.cx;
+      const startY = pPos.y + cardH;
+      const endX = cPos.cx;
+      const endY = cPos.y;
+      const midY = (startY + endY) / 2;
+
+      const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
+      path.setAttribute(
+        "d",
+        `M ${startX} ${startY} C ${startX} ${midY}, ${endX} ${midY}, ${endX} ${endY}`
+      );
+      path.setAttribute("fill", "none");
+      path.setAttribute("stroke", "var(--parent-line)");
+      path.setAttribute("stroke-width", "1.75");
+      edgesSvg.appendChild(path);
+    });
+  });
+
+  applyTreeTransform();
+}
+
+function applyTreeTransform() {
+  const stage = document.getElementById("treeStage");
+  stage.style.transform = `translate(${state.pan.x}px, ${state.pan.y}px) scale(${state.zoom})`;
+  document.getElementById("zoomReadout").textContent = `${Math.round(state.zoom * 100)}%`;
+}
+
+/* ---------------- VILLAGE CLUSTERS ---------------- */
+function getPeopleForPlace(placeId, mode) {
+  const matches = [];
+  state.data.people.forEach((p) => {
+    const isOrigin = p.originPlaceId === placeId;
+    const isCurrent = p.currentPlaceId === placeId;
+
+    if (mode === "origin" && isOrigin) {
+      matches.push({ person: p, roleTag: "Origin" });
+    } else if (mode === "current" && isCurrent) {
+      matches.push({ person: p, roleTag: "Current" });
+    } else if (mode === "both" && (isOrigin || isCurrent)) {
+      const roleTag =
+        isOrigin && isCurrent ? "Origin & Current" : isCurrent ? "Current Base" : "Origin Root";
+      matches.push({ person: p, roleTag });
+    }
+  });
+  return matches;
+}
+
+function renderClusters() {
+  const grid = document.getElementById("clustersGrid");
+  grid.innerHTML = "";
+
+  const entries = Object.entries(state.data.places || {});
+  entries.forEach(([placeId, place]) => {
+    const members = getPeopleForPlace(placeId, state.locMode);
+    const card = document.createElement("article");
+    card.className = "cluster-card";
+
+    const listHtml = members.length
+      ? members
+          .map(({ person, roleTag }) => {
+            const rel = computeRelationLabel(state.perspectiveId, person.id);
+            return `
+              <div class="cluster-member" data-open-person="${person.id}">
+                <div>
+                  <strong>${escapeHtml(person.name)}</strong>
+                  <div class="village-item-sub">${escapeHtml(rel)}</div>
+                </div>
+                <span class="tag">${escapeHtml(roleTag)}</span>
+              </div>
+            `;
+          })
+          .join("")
+      : `<p class="hint-text">No members matched for this filter.</p>`;
+
+    card.innerHTML = `
+      <h3 class="cluster-title">${escapeHtml(place.village)}</h3>
+      <p class="cluster-meta">${escapeHtml(`${place.block}, ${place.district}, ${place.state}`)} &middot; ${members.length} linked</p>
+      ${listHtml}
+    `;
+
+    card.querySelectorAll("[data-open-person]").forEach((row) => {
+      row.addEventListener("click", () => openPersonDrawer(row.dataset.openPerson));
+    });
+
+    grid.appendChild(card);
+  });
+}
+
+/* ---------------- LEAFLET MAP & VILLAGE PICKER ---------------- */
+function ensureMainMap() {
+  if (state.mainMap) {
+    state.mainMap.invalidateSize();
+    return;
+  }
+  state.mainMap = L.map("familyMap").setView([21.62, 84.34], 10);
+  L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+    attribution: "&copy; OpenStreetMap contributors",
+    maxZoom: 19
+  }).addTo(state.mainMap);
+  state.mainMapLayer = L.layerGroup().addTo(state.mainMap);
+}
+
+function renderMapMarkers() {
+  if (!state.mainMapLayer) return;
+  state.mainMapLayer.clearLayers();
+
+  const bounds = [];
+  Object.entries(state.data.places || {}).forEach(([placeId, place]) => {
+    if (typeof place.lat !== "number" || typeof place.lng !== "number") return;
+    const members = getPeopleForPlace(placeId, state.mapMode);
+    bounds.push([place.lat, place.lng]);
+
+    const names = members.map((m) => `${m.person.name} (${m.roleTag})`).join("<br/>") || "No members";
+    const marker = L.circleMarker([place.lat, place.lng], {
+      radius: 9,
+      color: "#ffffff",
+      weight: 2,
+      fillColor: "#38bdf8",
+      fillOpacity: 0.9
+    }).bindPopup(
+      `<strong>${escapeHtml(formatPlace(placeId))}</strong><br/><br/>${names}`
+    );
+    marker.addTo(state.mainMapLayer);
+  });
+
+  if (bounds.length > 0) {
+    state.mainMap.fitBounds(bounds, { padding: [40, 40], maxZoom: 12 });
+  }
+}
+
+function renderMapSidebar() {
+  const list = document.getElementById("villageList");
+  const badge = document.getElementById("villageCountBadge");
+  const entries = Object.entries(state.data.places || {});
+  badge.textContent = String(entries.length);
+  list.innerHTML = "";
+
+  entries.forEach(([placeId, place]) => {
+    const count = getPeopleForPlace(placeId, state.mapMode).length;
+    const item = document.createElement("div");
+    item.className = "village-item";
+    item.innerHTML = `
+      <div class="village-item-name">${escapeHtml(place.village)} (${count})</div>
+      <div class="village-item-sub">${escapeHtml(`${place.block}, ${place.district}, ${place.state}`)}</div>
+    `;
+    item.addEventListener("click", () => {
+      ensureMainMap();
+      renderMapMarkers();
+      if (typeof place.lat === "number" && typeof place.lng === "number") {
+        state.mainMap.setView([place.lat, place.lng], 13);
+      }
+    });
+    list.appendChild(item);
+  });
+}
+
+function initPickerMap() {
+  if (state.pickerMap) {
+    setTimeout(() => state.pickerMap.invalidateSize(), 60);
+    return;
+  }
+  state.pickerMap = L.map("pickerMap").setView([21.62, 84.34], 10);
+  L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+    attribution: "&copy; OpenStreetMap contributors",
+    maxZoom: 19
+  }).addTo(state.pickerMap);
+
+  state.pickerMap.on("click", (e) => {
+    setPickerCoords(e.latlng.lat.toFixed(5), e.latlng.lng.toFixed(5));
+  });
+}
+
+function setPickerCoords(lat, lng) {
+  document.getElementById("placeLat").value = lat;
+  document.getElementById("placeLng").value = lng;
+  const numLat = Number(lat);
+  const numLng = Number(lng);
+  if (!Number.isNaN(numLat) && !Number.isNaN(numLng) && state.pickerMap) {
+    if (state.pickerMarker) {
+      state.pickerMarker.setLatLng([numLat, numLng]);
+    } else {
+      state.pickerMarker = L.marker([numLat, numLng]).addTo(state.pickerMap);
+    }
+    state.pickerMap.setView([numLat, numLng], 13);
+  }
+}
+
+function parseGoogleMapsCoords(raw) {
+  const qMatch = raw.match(/[?&]q=(-?\d+\.\d+),(-?\d+\.\d+)/i);
+  if (qMatch) return [qMatch[1], qMatch[2]];
+
+  const atMatch = raw.match(/@(-?\d+\.\d+),(-?\d+\.\d+)/);
+  if (atMatch) return [atMatch[1], atMatch[2]];
+
+  const pairMatch = raw.match(/^\s*(-?\d+\.\d+)\s*,\s*(-?\d+\.\d+)\s*$/);
+  if (pairMatch) return [pairMatch[1], pairMatch[2]];
+
+  return null;
+}
+
+/* ---------------- DRAWER & MODALS ---------------- */
+function openPersonDrawer(personId) {
+  const person = getPerson(personId);
+  if (!person) return;
+
+  const drawer = document.getElementById("personDrawer");
+  const content = document.getElementById("personDrawerContent");
+
+  const parents = (person.parents || []).map(getPerson).filter(Boolean);
+  const partners = (person.partners || []).map(getPerson).filter(Boolean);
+  const children = state.data.people.filter((p) => (p.parents || []).includes(personId));
+
+  const renderChips = (arr, emptyText) =>
+    arr.length
+      ? arr
+          .map(
+            (m) =>
+              `<button type="button" class="link-chip" data-drawer-person="${m.id}">${escapeHtml(m.name)}</button>`
+          )
+          .join("")
+      : `<span class="hint-text">${emptyText}</span>`;
+
+  content.innerHTML = `
+    <div class="drawer-top">
+      <div>
+        <h2 class="drawer-title">${escapeHtml(person.name)}</h2>
+        <div class="person-kin">${escapeHtml(computeRelationLabel(state.perspectiveId, person.id))} &middot; Gen ${person.generation}</div>
+      </div>
+      <button type="button" class="btn btn-ghost" id="closeDrawerBtn">&times;</button>
+    </div>
+
+    <div class="drawer-section">
+      <h3>Locations</h3>
+      <div><strong>Origin:</strong> ${escapeHtml(formatPlace(person.originPlaceId))}</div>
+      <div><strong>Current Base:</strong> ${escapeHtml(formatPlace(person.currentPlaceId))}</div>
+    </div>
+
+    <div class="drawer-section">
+      <h3>Spouse / Partner</h3>
+      ${renderChips(partners, "None recorded")}
+    </div>
+
+    <div class="drawer-section">
+      <h3>Parents</h3>
+      ${renderChips(parents, "None recorded")}
+    </div>
+
+    <div class="drawer-section">
+      <h3>Children</h3>
+      ${renderChips(children, "None recorded")}
+    </div>
+
+    <button type="button" class="btn btn-secondary" id="editPersonTriggerBtn">Edit Member Details</button>
+  `;
+
+  content.querySelectorAll("[data-drawer-person]").forEach((btn) => {
+    btn.addEventListener("click", () => openPersonDrawer(btn.dataset.drawerPerson));
+  });
+  document.getElementById("closeDrawerBtn").addEventListener("click", closePersonDrawer);
+  document.getElementById("editPersonTriggerBtn").addEventListener("click", () => {
+    closePersonDrawer();
+    openPersonModal(person);
+  });
+
+  drawer.classList.add("open");
+}
+
+function closePersonDrawer() {
+  document.getElementById("personDrawer").classList.remove("open");
+}
+
+function openPersonModal(existingPerson = null) {
+  state.editingPersonId = existingPerson ? existingPerson.id : null;
+  document.getElementById("personModalTitle").textContent = existingPerson
+    ? "Edit Family Member"
+    : "Add Family Member";
+  document.getElementById("editPersonId").value = existingPerson ? existingPerson.id : "";
+  document.getElementById("personName").value = existingPerson ? existingPerson.name : "";
+  document.getElementById("personGen").value = existingPerson ? String(existingPerson.generation ?? 0) : "0";
+  document.getElementById("deletePersonBtn").style.display = existingPerson ? "inline-flex" : "none";
+
+  const placeEntries = Object.entries(state.data.places || {});
+  const originSel = document.getElementById("personOriginPlace");
+  const currentSel = document.getElementById("personCurrentPlace");
+  originSel.innerHTML = "";
+  currentSel.innerHTML = "";
+
+  placeEntries.forEach(([id, p]) => {
+    const label = `${p.village}, ${p.block}, ${p.district}, ${p.state}`;
+    const o1 = new Option(label, id);
+    const o2 = new Option(label, id);
+    if (existingPerson?.originPlaceId === id) o1.selected = true;
+    if (existingPerson?.currentPlaceId === id) o2.selected = true;
+    originSel.appendChild(o1);
+    currentSel.appendChild(o2);
+  });
+
+  const parentSel = document.getElementById("personParents");
+  const partnerSel = document.getElementById("personPartners");
+  parentSel.innerHTML = "";
+  partnerSel.innerHTML = "";
+
+  state.data.people.forEach((p) => {
+    if (existingPerson && p.id === existingPerson.id) return;
+    const pOpt = new Option(p.name, p.id);
+    const spOpt = new Option(p.name, p.id);
+    if (existingPerson?.parents?.includes(p.id)) pOpt.selected = true;
+    if (existingPerson?.partners?.includes(p.id)) spOpt.selected = true;
+    parentSel.appendChild(pOpt);
+    partnerSel.appendChild(spOpt);
+  });
+
+  openModal("personModal");
+}
+
+function openModal(id) {
+  document.getElementById(id).classList.add("open");
+}
+
+function closeModal(id) {
+  document.getElementById(id).classList.remove("open");
+}
+
+/* ---------------- INK-SAVER PRINT REPORT ---------------- */
+function buildPrintReport() {
+  const container = document.getElementById("printReport");
+  const incDir = document.getElementById("optPrintDirectory").checked;
+  const incGen = document.getElementById("optPrintGenerations").checked;
+  const incVil = document.getElementById("optPrintVillages").checked;
+
+  let html = `<h1>Family Lineage &amp; Village Directory</h1>`;
+
+  if (incDir) {
+    const rows = state.data.people
+      .map(
+        (p) => `
+        <tr>
+          <td>${escapeHtml(p.name)}</td>
+          <td>Gen ${p.generation}</td>
+          <td>${escapeHtml(formatPlace(p.originPlaceId))}</td>
+          <td>${escapeHtml(formatPlace(p.currentPlaceId))}</td>
+        </tr>`
+      )
+      .join("");
+    html += `
+      <div class="print-block">
+        <h2>Full Family Directory</h2>
+        <table class="print-table">
+          <thead><tr><th>Name</th><th>Tier</th><th>Origin Village</th><th>Current Village</th></tr></thead>
+          <tbody>${rows}</tbody>
+        </table>
+      </div>`;
+  }
+
+  if (incGen) {
+    const gens = [...new Set(state.data.people.map((p) => Number(p.generation ?? 0)))].sort(
+      (a, b) => a - b
+    );
+    const genRows = gens
+      .map((g) => {
+        const names = state.data.people
+          .filter((p) => Number(p.generation ?? 0) === g)
+          .map((p) => p.name)
+          .join(", ");
+        return `<tr><td>Generation ${g}</td><td>${escapeHtml(names)}</td></tr>`;
+      })
+      .join("");
+    html += `
+      <div class="print-block">
+        <h2>Generation-Wise Roster</h2>
+        <table class="print-table">
+          <thead><tr><th>Generation</th><th>Members</th></tr></thead>
+          <tbody>${genRows}</tbody>
+        </table>
+      </div>`;
+  }
+
+  if (incVil) {
+    const vilRows = Object.entries(state.data.places || {})
+      .map(([placeId, place]) => {
+        const members = getPeopleForPlace(placeId, "both")
+          .map((m) => `${m.person.name} [${m.roleTag}]`)
+          .join(", ");
+        return `<tr><td>${escapeHtml(formatPlace(placeId))}</td><td>${escapeHtml(members || "None")}</td></tr>`;
+      })
+      .join("");
+    html += `
+      <div class="print-block">
+        <h2>Village-Wise Roster (Origin &amp; Current)</h2>
+        <table class="print-table">
+          <thead><tr><th>Standardized Village</th><th>Linked Family Members</th></tr></thead>
+          <tbody>${vilRows}</tbody>
+        </table>
+      </div>`;
+  }
+
+  container.innerHTML = html;
+}
+
+/* ---------------- GITHUB DIRECT SYNC ---------------- */
+function loadGithubConfig() {
+  try {
+    const cfg = JSON.parse(localStorage.getItem(STORAGE_GH_KEY) || "{}");
+    if (cfg.owner) document.getElementById("ghOwner").value = cfg.owner;
+    if (cfg.repo) document.getElementById("ghRepo").value = cfg.repo;
+    if (cfg.branch) document.getElementById("ghBranch").value = cfg.branch;
+    if (cfg.path) document.getElementById("ghPath").value = cfg.path;
+    if (cfg.token) document.getElementById("ghToken").value = cfg.token;
+  } catch {
+    // ignore storage parse error
+  }
+}
+
+async function pushDataToGithub() {
+  const statusEl = document.getElementById("ghStatus");
+  const owner = document.getElementById("ghOwner").value.trim();
+  const repo = document.getElementById("ghRepo").value.trim();
+  const branch = document.getElementById("ghBranch").value.trim() || "main";
+  const path = document.getElementById("ghPath").value.trim() || "data.json";
+  const token = document.getElementById("ghToken").value.trim();
+
+  if (!owner || !repo || !token) {
+    statusEl.textContent = "Please fill owner, repository, and token.";
+    return;
+  }
+
+  localStorage.setItem(
+    STORAGE_GH_KEY,
+    JSON.stringify({ owner, repo, branch, path, token })
+  );
+
+  statusEl.textContent = "Checking current file SHA on GitHub...";
+  const apiUrl = `https://api.github.com/repos/${owner}/${repo}/contents/${encodeURIComponent(path)}?ref=${encodeURIComponent(branch)}`;
+  const headers = {
+    Authorization: `Bearer ${token}`,
+    Accept: "application/vnd.github+json"
+  };
+
+  try {
+    let sha = undefined;
+    const getRes = await fetch(apiUrl, { headers });
+    if (getRes.ok) {
+      const existing = await getRes.json();
+      sha = existing.sha;
+    }
+
+    const prettyJson = JSON.stringify(state.data, null, 2) + "\n";
+    const base64Content = btoa(unescape(encodeURIComponent(prettyJson)));
+
+    statusEl.textContent = "Committing updated data.json...";
+    const putRes = await fetch(
+      `https://api.github.com/repos/${owner}/${repo}/contents/${encodeURIComponent(path)}`,
+      {
+        method: "PUT",
+        headers: { ...headers, "Content-Type": "application/json" },
+        body: JSON.stringify({
+          message: "Update family lineage and village records via Family Atlas",
+          content: base64Content,
+          branch,
+          ...(sha ? { sha } : {})
+        })
+      }
+    );
+
+    if (!putRes.ok) {
+      const errData = await putRes.json().catch(() => ({}));
+      throw new Error(errData.message || `GitHub API error ${putRes.status}`);
+    }
+
+    statusEl.textContent = "Committed directly to GitHub! GitHub Pages will reflect shortly.";
+  } catch (err) {
+    statusEl.textContent = `Sync failed: ${err.message}`;
+  }
+}
+
+function downloadJsonFile() {
+  const blob = new Blob([JSON.stringify(state.data, null, 2)], {
+    type: "application/json"
+  });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = "data.json";
+  a.click();
+  URL.revokeObjectURL(url);
+}
+
+/* ---------------- EVENT BINDINGS ---------------- */
+function bindEvents() {
+  document.getElementById("perspectiveSelect").addEventListener("change", (e) => {
+    state.perspectiveId = e.target.value;
+    renderTree();
+    renderClusters();
+  });
+
+  document.querySelectorAll(".seg-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll(".seg-btn").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      state.activeView = btn.dataset.view;
+
+      document.querySelectorAll(".view-panel").forEach((p) => p.classList.remove("active"));
+      document.getElementById(`view-${state.activeView}`).classList.add("active");
+
+      if (state.activeView === "map") {
+        ensureMainMap();
+        renderMapMarkers();
+      }
+    });
+  });
+
+  document.querySelectorAll("[data-loc-mode]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll("[data-loc-mode]").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      state.locMode = btn.dataset.locMode;
+      renderClusters();
+    });
+  });
+
+  document.querySelectorAll("[data-map-mode]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll("[data-map-mode]").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      state.mapMode = btn.dataset.mapMode;
+      renderMapSidebar();
+      renderMapMarkers();
+    });
+  });
+
+  document.getElementById("themeToggleBtn").addEventListener("click", () => {
+    const curr = document.documentElement.getAttribute("data-theme");
+    const next = curr === "dark" ? "light" : "dark";
+    document.documentElement.setAttribute("data-theme", next);
+    localStorage.setItem(STORAGE_THEME_KEY, next);
+    updateThemeButton(next);
+  });
+
+  // Tree Pan & Zoom
+  const viewport = document.getElementById("treeViewport");
+  let dragging = false;
+  let startX = 0;
+  let startY = 0;
+
+  viewport.addEventListener("mousedown", (e) => {
+    if (e.target.closest(".person-node")) return;
+    dragging = true;
+    startX = e.clientX - state.pan.x;
+    startY = e.clientY - state.pan.y;
+  });
+
+  window.addEventListener("mousemove", (e) => {
+    if (!dragging) return;
+    state.pan.x = e.clientX - startX;
+    state.pan.y = e.clientY - startY;
+    applyTreeTransform();
+  });
+
+  window.addEventListener("mouseup", () => {
+    dragging = false;
+  });
+
+  document.getElementById("zoomInBtn").addEventListener("click", () => {
+    state.zoom = Math.min(2, Number((state.zoom + 0.15).toFixed(2)));
+    applyTreeTransform();
+  });
+  document.getElementById("zoomOutBtn").addEventListener("click", () => {
+    state.zoom = Math.max(0.45, Number((state.zoom - 0.15).toFixed(2)));
+    applyTreeTransform();
+  });
+  document.getElementById("zoomResetBtn").addEventListener("click", () => {
+    state.zoom = 1;
+    state.pan = { x: 40, y: 30 };
+    applyTreeTransform();
+  });
+
+  // Person Modal
+  document.getElementById("addPersonBtn").addEventListener("click", () => openPersonModal(null));
+  document.getElementById("personForm").addEventListener("submit", (e) => {
+    e.preventDefault();
+    const name = document.getElementById("personName").value.trim();
+    if (!name) return;
+
+    const generation = Number(document.getElementById("personGen").value);
+    const originPlaceId = document.getElementById("personOriginPlace").value;
+    const currentPlaceId = document.getElementById("personCurrentPlace").value;
+    const parents = [...document.getElementById("personParents").selectedOptions].map((o) => o.value);
+    const partners = [...document.getElementById("personPartners").selectedOptions].map((o) => o.value);
+
+    if (state.editingPersonId) {
+      const target = getPerson(state.editingPersonId);
+      if (target) {
+        target.name = name;
+        target.generation = generation;
+        target.originPlaceId = originPlaceId;
+        target.currentPlaceId = currentPlaceId;
+        target.parents = parents;
+        target.partners = partners;
+      }
+    } else {
+      state.data.people.push({
+        id: slugifyId(name),
+        name,
+        generation,
+        originPlaceId,
+        currentPlaceId,
+        parents,
+        partners
+      });
+    }
+
+    persistDraft();
+    renderAll();
+    closeModal("personModal");
+  });
+
+  document.getElementById("deletePersonBtn").addEventListener("click", () => {
+    if (!state.editingPersonId) return;
+    state.data.people = state.data.people.filter((p) => p.id !== state.editingPersonId);
+    state.data.people.forEach((p) => {
+      p.parents = (p.parents || []).filter((id) => id !== state.editingPersonId);
+      p.partners = (p.partners || []).filter((id) => id !== state.editingPersonId);
+    });
+    persistDraft();
+    renderAll();
+    closeModal("personModal");
+  });
+
+  // Place Modal + Search + Google Maps Parser
+  document.getElementById("addPlaceBtn").addEventListener("click", () => {
+    openModal("placeModal");
+    initPickerMap();
+  });
+
+  document.getElementById("placeSearchBtn").addEventListener("click", async () => {
+    const q = document.getElementById("placeSearchInput").value.trim();
+    const resBox = document.getElementById("placeSearchResults");
+    if (!q) return;
+    resBox.innerHTML = `<span class="hint-text">Searching OpenStreetMap...</span>`;
+    try {
+      const url = `https://nominatim.openstreetmap.org/search?format=json&addressdetails=1&limit=5&q=${encodeURIComponent(q)}`;
+      const resp = await fetch(url);
+      const hits = await resp.json();
+      resBox.innerHTML = "";
+      if (!hits.length) {
+        resBox.innerHTML = `<span class="hint-text">No matches found. Try clicking the map or pasting coordinates.</span>`;
+        return;
+      }
+      hits.forEach((h) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "search-hit";
+        btn.textContent = h.display_name;
+        btn.addEventListener("click", () => {
+          const addr = h.address || {};
+          document.getElementById("placeVillage").value =
+            addr.village || addr.town || addr.suburb || h.display_name.split(",")[0] || "";
+          document.getElementById("placeBlock").value =
+            addr.county || addr.state_district || "";
+          document.getElementById("placeDistrict").value =
+            addr.state_district || addr.city || "";
+          document.getElementById("placeState").value = addr.state || "Odisha";
+          setPickerCoords(Number(h.lat).toFixed(5), Number(h.lon).toFixed(5));
+        });
+        resBox.appendChild(btn);
+      });
+    } catch {
+      resBox.innerHTML = `<span class="hint-text">Search unavailable right now.</span>`;
+    }
+  });
+
+  document.getElementById("parseCoordsBtn").addEventListener("click", () => {
+    const raw = document.getElementById("gmapsUrlInput").value.trim();
+    const coords = parseGoogleMapsCoords(raw);
+    if (coords) {
+      setPickerCoords(coords[0], coords[1]);
+    }
+  });
+
+  document.getElementById("placeForm").addEventListener("submit", (e) => {
+    e.preventDefault();
+    const village = document.getElementById("placeVillage").value.trim();
+    const block = document.getElementById("placeBlock").value.trim();
+    const district = document.getElementById("placeDistrict").value.trim();
+    const placeState = document.getElementById("placeState").value.trim();
+    const lat = Number(document.getElementById("placeLat").value);
+    const lng = Number(document.getElementById("placeLng").value);
+
+    if (!village || !block || !district || !placeState || Number.isNaN(lat) || Number.isNaN(lng)) {
+      return;
+    }
+
+    const key = slugifyId(`${village}_${block}`);
+    state.data.places[key] = { village, block, district, state: placeState, lat, lng };
+    persistDraft();
+    renderAll();
+    closeModal("placeModal");
+  });
+
+  // Print Modal
+  document.getElementById("printModalBtn").addEventListener("click", () => openModal("printModal"));
+  document.getElementById("executePrintBtn").addEventListener("click", () => {
+    buildPrintReport();
+    closeModal("printModal");
+    window.print();
+  });
+
+  // GitHub Modal
+  document.getElementById("githubModalBtn").addEventListener("click", () => {
+    loadGithubConfig();
+    openModal("githubModal");
+  });
+  document.getElementById("pushGithubBtn").addEventListener("click", pushDataToGithub);
+  document.getElementById("downloadJsonBtn").addEventListener("click", downloadJsonFile);
+
+  // Close Modals
+  document.querySelectorAll(".close-modal").forEach((btn) => {
+    btn.addEventListener("click", () => closeModal(btn.dataset.close));
+  });
+  document.querySelectorAll(".modal-backdrop").forEach((backdrop) => {
+    backdrop.addEventListener("click", (e) => {
+      if (e.target === backdrop) closeModal(backdrop.id);
+    });
+  });
+}
+
+function escapeHtml(str) {
+  return String(str ?? "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+document.addEventListener("DOMContentLoaded", initApp);
