@@ -29,6 +29,7 @@
     {
       "id": "ghanashyam",
       "name": "Ghanashyam Nayak",
+      "gender": "male",
       "generation": -3,
       "originPlaceId": "tulub",
       "currentPlaceId": "tulub",
@@ -38,6 +39,7 @@
     {
       "id": "dhananjaya",
       "name": "Dhananjaya Nayak",
+      "gender": "male",
       "generation": -2,
       "originPlaceId": "tulub",
       "currentPlaceId": "tulub",
@@ -47,6 +49,7 @@
     {
       "id": "shantilata",
       "name": "Shantilata Nayak",
+      "gender": "female",
       "generation": -2,
       "originPlaceId": "tulub",
       "currentPlaceId": "tulub",
@@ -56,6 +59,7 @@
     {
       "id": "duryodhan",
       "name": "Duryodhan Nayak",
+      "gender": "male",
       "generation": -2,
       "originPlaceId": "kudapara",
       "currentPlaceId": "kudapara",
@@ -65,6 +69,7 @@
     {
       "id": "premalata",
       "name": "Premalata Nayak",
+      "gender": "female",
       "generation": -2,
       "originPlaceId": "kudapara",
       "currentPlaceId": "kudapara",
@@ -74,6 +79,7 @@
     {
       "id": "sudeepta",
       "name": "Sudeepta Kumar Nayak",
+      "gender": "male",
       "generation": -1,
       "originPlaceId": "tulub",
       "currentPlaceId": "tulub",
@@ -83,6 +89,7 @@
     {
       "id": "beena",
       "name": "Beena Nayak",
+      "gender": "female",
       "generation": -1,
       "originPlaceId": "kudapara",
       "currentPlaceId": "tulub",
@@ -92,6 +99,7 @@
     {
       "id": "sitesh",
       "name": "Sitesh Nayak",
+      "gender": "male",
       "generation": -1,
       "originPlaceId": "kudapara",
       "currentPlaceId": "kudapara",
@@ -101,6 +109,7 @@
     {
       "id": "sushrita",
       "name": "Sushrita Nayak",
+      "gender": "female",
       "generation": 0,
       "originPlaceId": "tulub",
       "currentPlaceId": "tulub",
@@ -110,15 +119,17 @@
     {
       "id": "ankita",
       "name": "Ankita Nayak",
+      "gender": "female",
       "generation": 0,
       "originPlaceId": "tulub",
       "currentPlaceId": "tulub",
       "parents": ["sudeepta", "beena"],
-      "partners": ["sudeepta_pandripathar"]
+      "partners": ["sudipta_pandripathar"]
     },
     {
       "id": "ashutosh",
       "name": "Ashutosh Nayak",
+      "gender": "male",
       "generation": 0,
       "originPlaceId": "tulub",
       "currentPlaceId": "tulub",
@@ -126,8 +137,9 @@
       "partners": []
     },
     {
-      "id": "sudeepta_pandripathar",
-      "name": "Sudeepta Kumar Nayak",
+      "id": "sudipta_pandripathar",
+      "name": "Sudipta Kumar Nayak",
+      "gender": "male",
       "generation": 0,
       "originPlaceId": "pandripathar",
       "currentPlaceId": "pandripathar",
