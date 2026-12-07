@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>The Number Ledger — Tables, Squares, Cubes & Fractions Drill</title>
-<meta name="description" content="Reference and daily practice for multiplication tables, squares, cubes and fraction-to-percentage recall.">
+<meta name="description" content="Reference and daily active-recall practice for multiplication tables, squares/roots, cubes/roots and fraction-to-percentage conversion.">
 <meta name="robots" content="noindex, nofollow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -20,11 +20,11 @@
     <span class="brand-mark">§</span>
     <div class="brand-text">
       <h1>The Number Ledger</h1>
-      <p class="tagline">tables · squares · cubes · fractions — kept, and drilled daily</p>
+      <p class="tagline">tables · squares &amp; roots · cubes &amp; roots · fractions — kept, and drilled daily</p>
     </div>
   </div>
   <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode" title="Toggle light / dark">
-    <span class="theme-icon" aria-hidden="true">☾</span>
+    <span class="theme-icon" aria-hidden="true">☀</span>
   </button>
 </header>
 
@@ -42,17 +42,43 @@
   <section id="tables" class="panel is-active" role="tabpanel">
     <div class="panel-head">
       <h2>Multiplication tables, 1–30 (×1 to ×10)</h2>
-      <p class="panel-note">16–19, 21–24 and 26–29 are the stretch that actually earns you speed — 20, 25 and 30 are already easy, so they're not the drill's focus.</p>
+      <p class="panel-note">Tap any number chip to jump straight to its table. All non-trivial tables (13–19, 21–24, 26–29) are weighted heavier in Practice automatically.</p>
     </div>
     <div class="chip-row" id="tablesChips"></div>
     <div id="tablesGrid" class="tables-grid"></div>
+
+    <div class="tricks">
+      <h3>Mental split rules for prime &amp; teen tables</h3>
+      <div class="trick-cards">
+        <div class="trick-card">
+          <h4>Table of 19: 20n − n</h4>
+          <p>Never multiply by 19 directly. Multiply by 20 and subtract the multiplier.</p>
+          <p class="mono">19 × 7 = 140 − 7 = <strong>133</strong>. 19 × 8 = 160 − 8 = <strong>152</strong>.</p>
+        </div>
+        <div class="trick-card">
+          <h4>Table of 13 &amp; 17: 10n + unit×n</h4>
+          <p>Split into tens and units so you only add two clean chunks.</p>
+          <p class="mono">17 × 7 = 70 + 49 = <strong>119</strong>. 13 × 8 = 80 + 24 = <strong>104</strong>.</p>
+        </div>
+        <div class="trick-card">
+          <h4>Table of 23 &amp; 29: Round anchor ± n</h4>
+          <p>Use 25n − 2n for 23, and 30n − n for 29.</p>
+          <p class="mono">29 × 6 = 180 − 6 = <strong>174</strong>. 23 × 7 = 175 − 14 = <strong>161</strong>.</p>
+        </div>
+        <div class="trick-card">
+          <h4>Double &amp; half rule</h4>
+          <p>Halve an even factor and double the other to turn awkward products into instant ones.</p>
+          <p class="mono">18 × 15 → 9 × 30 = <strong>270</strong>. 16 × 25 → 4 × 100 = <strong>400</strong>.</p>
+        </div>
+      </div>
+    </div>
   </section>
 
   <!-- SQUARES -->
   <section id="squares" class="panel" role="tabpanel">
     <div class="panel-head">
-      <h2>Squares, 1–25 — and how to get to 100 without memorising them</h2>
-      <p class="panel-note">Memorise 1–25 cold. Past that, you don't recall — you compute, in about two seconds, from an anchor.</p>
+      <h2>Squares, 1–25 — and how to get to 125 without memorising them</h2>
+      <p class="panel-note">Lock in 1–25 cold. Past 25, use the 50-Base and 100-Base two-part split rules to derive any square up to 125 in under three seconds.</p>
     </div>
 
     <div class="ref-table-wrap">
@@ -60,39 +86,39 @@
     </div>
 
     <div class="tricks">
-      <h3>The anchor method</h3>
-      <p>Every square from 25 to 100 is one algebra identity away from a number you already know: <span class="mono">(a ± k)² = a² ± 2ak + k²</span>. Pick the nearest multiple of 25 as your anchor <span class="mono">a</span>, let <span class="mono">k</span> be the small distance to it, and you're doing single-digit arithmetic.</p>
+      <h3>Base-50 &amp; Base-100 two-part rules (26 → 125)</h3>
+      <p>Write the two-digit tail <span class="mono">d²</span> on the right (carry the hundreds digit left whenever <span class="mono">d² ≥ 100</span>).</p>
 
       <div class="trick-cards">
         <div class="trick-card">
-          <h4>Ending in 5</h4>
-          <p>For any n5², take n, multiply by (n+1), append "25".</p>
-          <p class="mono">35² → 3×4=12 → <strong>1225</strong>. 65² → 6×7=42 → <strong>4225</strong>.</p>
+          <h4>50-Base Rule (26 to 75)</h4>
+          <p class="mono">(50 ± d)² = (25 ± d) | d²</p>
+          <p class="mono">47² (d=3) → 25−3 | 09 = <strong>2209</strong>.<br>64² (d=14) → 25+14 | 196 → 39+1 | 96 = <strong>4096</strong>.</p>
         </div>
         <div class="trick-card">
-          <h4>Anchor at 25 (26–49)</h4>
-          <p class="mono">(25+k)² = 625 + 50k + k²</p>
-          <p class="mono">27² → 625+50(2)+4 = <strong>729</strong></p>
+          <h4>100-Base Rule (76 to 125)</h4>
+          <p class="mono">(N ± d)² = (N ± d) | d²</p>
+          <p class="mono">94² (d=6) → 94−6 | 36 = <strong>8836</strong>.<br>88² (d=12) → 88−12 | 144 → 76+1 | 44 = <strong>7744</strong>.</p>
         </div>
         <div class="trick-card">
-          <h4>Anchor at 50 (33–66)</h4>
-          <p class="mono">(50±k)² = 2500 ± 100k + k²</p>
-          <p class="mono">47² → 2500−100(3)+9 = <strong>2209</strong></p>
+          <h4>Ending in 5 (any size)</h4>
+          <p>Multiply the front digit(s) <span class="mono">a</span> by <span class="mono">(a + 1)</span> and append <span class="mono">25</span>.</p>
+          <p class="mono">75² → 7×8=56 → <strong>5625</strong>. 85² → 8×9=72 → <strong>7225</strong>.</p>
         </div>
         <div class="trick-card">
-          <h4>Anchor at 75 (63–87)</h4>
-          <p class="mono">(75±k)² = 5625 ± 150k + k²</p>
-          <p class="mono">78² → 5625+150(3)+9 = <strong>6084</strong></p>
+          <h4>Mirror symmetry around 25 &amp; 50</h4>
+          <p>Numbers equidistant from 25 share the same last two digits: 24²=5<strong>76</strong> &amp; 26²=6<strong>76</strong>; 23²=5<strong>29</strong> &amp; 27²=7<strong>29</strong>.</p>
+          <p class="mono">32² = 2¹⁰ = <strong>1024</strong>. 33² = <strong>1089</strong> (reverse of 99² = 9801).</p>
         </div>
         <div class="trick-card">
-          <h4>Anchor at 100 (76–100+)</h4>
-          <p class="mono">(100−k)² = 10000 − 200k + k²</p>
-          <p class="mono">97² → 10000−200(3)+9 = <strong>9409</strong></p>
+          <h4>Step-up / step-down identity</h4>
+          <p class="mono">(n ± 1)² = n² ± (2n ± 1)</p>
+          <p class="mono">29² = 900 − (30+29) = <strong>841</strong>. 31² = 900 + (30+31) = <strong>961</strong>.</p>
         </div>
         <div class="trick-card">
-          <h4>Difference of squares</h4>
-          <p>a² − b² = (a−b)(a+b). Handy when a number is 1 or 2 away from something square-friendly.</p>
-          <p class="mono">29² = 30²−(30+29) = 900−59 = <strong>841</strong></p>
+          <h4>Fast square root check (√N)</h4>
+          <p>Match the last digit (<span class="mono">1→1/9, 4→2/8, 5→5, 6→4/6, 9→3/7</span>), drop the last two digits, and bracket the remaining prefix between consecutive squares.</p>
+          <p class="mono">√784: prefix 7 is between 2² and 3² → 22 or 28; since 7 &gt; 2×3, pick <strong>28</strong>.</p>
         </div>
       </div>
 
@@ -106,8 +132,8 @@
   <!-- CUBES -->
   <section id="cubes" class="panel" role="tabpanel">
     <div class="panel-head">
-      <h2>Cubes, 1–20</h2>
-      <p class="panel-note">There's no shortcut as clean as the squares one — so this list is worth rote-learning in full. A few things make it easier.</p>
+      <h2>Cubes &amp; cube roots, 1–20</h2>
+      <p class="panel-note">Lock in 1–20 using last-digit pairs and digit-sum anchors so both <span class="mono">n³</span> and <span class="mono">∛N</span> are instant.</p>
     </div>
 
     <div class="ref-table-wrap">
@@ -115,24 +141,27 @@
     </div>
 
     <div class="tricks">
-      <h3>What actually helps</h3>
+      <h3>Memory hooks &amp; instant cube roots</h3>
       <div class="trick-cards">
         <div class="trick-card">
-          <h4>Last-digit pairs</h4>
-          <p>Cubes preserve a predictable last digit, and it pairs numbers up: 1↔1, 2↔8, 3↔7, 4↔4, 5↔5, 6↔6, 7↔3, 8↔2, 9↔9, 0↔0. Useful for a sanity check on any answer.</p>
+          <h4>Unique last-digit map (instant ∛N)</h4>
+          <p>Every cube from 0–9 ends in a unique digit: <span class="mono">2↔8</span> and <span class="mono">3↔7</span> swap, all others (<span class="mono">0,1,4,5,6,9</span>) stay identical.</p>
+          <p class="mono">∛4913: ends in 3 → unit digit is <strong>7</strong>; prefix 4 is between 1³ and 2³ → <strong>17</strong>.</p>
+        </div>
+        <div class="trick-card">
+          <h4>Landmarks for 13³ – 19³</h4>
+          <p class="mono">13³ = <strong>2197</strong> · 14³ = <strong>2744</strong> · 15³ = <strong>3375</strong> (.375 = 3/8)</p>
+          <p class="mono">16³ = <strong>4096</strong> (2¹²) · 17³ = <strong>4913</strong> (7²=49, then 13) · 18³ = <strong>5832</strong> (5+8+3+2=18) · 19³ = <strong>6859</strong></p>
         </div>
         <div class="trick-card">
           <h4>Binomial expansion</h4>
           <p class="mono">(a+b)³ = a³ + 3a²b + 3ab² + b³</p>
-          <p class="mono">13³ = 10³+3(100)(3)+3(10)(9)+27 = 1000+900+270+27 = <strong>2197</strong></p>
+          <p class="mono">13³ = 1000 + 900 + 270 + 27 = <strong>2197</strong></p>
         </div>
         <div class="trick-card">
           <h4>Sum-of-cubes identity</h4>
-          <p>1³+2³+…+n³ = (n(n+1)/2)². Won't give a single cube, but it's a free check when a question asks for a running sum.</p>
-        </div>
-        <div class="trick-card">
-          <h4>Anchor at 10 and 20</h4>
-          <p>Cubes near 10 or 20 are cheapest via the binomial rule above — the a³ and 3a² terms only need computing once per anchor.</p>
+          <p class="mono">1³ + 2³ + … + n³ = [n(n+1)/2]²</p>
+          <p class="mono">1³ + … + 10³ = 55² = <strong>3025</strong></p>
         </div>
       </div>
     </div>
@@ -142,7 +171,7 @@
   <section id="fractions" class="panel" role="tabpanel">
     <div class="panel-head">
       <h2>Fractions → percentages, 1/x to 5/x for x up to 30</h2>
-      <p class="panel-note">This table is the one that actually shows up under time pressure — DI sets, CAGR sanity checks, quick margin math. Reading down a column is reading off n/x for a fixed x.</p>
+      <p class="panel-note">Essential for DI sets, CAGR sanity checks, and quick margin math. Reading down a column gives <span class="mono">n/x</span> for a fixed denominator <span class="mono">x</span>.</p>
     </div>
 
     <div class="ref-table-wrap">
@@ -150,35 +179,36 @@
     </div>
 
     <div class="tricks">
-      <h3>How to get there without memorising all 100+ cells</h3>
+      <h3>How to derive any cell without rote-memorising all 100+ values</h3>
       <div class="trick-cards">
         <div class="trick-card">
-          <h4>Halving chain</h4>
-          <p>1/x for a doubled denominator is just half the previous percentage. Learn 1/2 → 1/4 → 1/8 → 1/16 as one chain, and 1/3 → 1/6 → 1/12 → 1/24 as another.</p>
-          <p class="mono">1/8=12.5% → <strong>1/16=6.25%</strong>. 1/6=16.67% → <strong>1/12=8.33%</strong> → <strong>1/24=4.17%</strong>.</p>
+          <h4>Halving chain (4 base fractions)</h4>
+          <p>Memorise only <span class="mono">1/3, 1/4, 1/5, 1/7</span> and halve repeatedly: <span class="mono">1/3=33.33% → 1/6=16.67% → 1/12=8.33% → 1/24=4.17%</span>.</p>
+          <p class="mono">1/8 = 12.5% → <strong>1/16 = 6.25%</strong>. 1/7 = 14.28% → <strong>1/14 = 7.14%</strong>.</p>
         </div>
         <div class="trick-card">
-          <h4>The 1/7 doubling trick</h4>
-          <p>1/7 = 14.28...%. To get there: 7×2=14, 14×2=28 — that's your first four digits, "14.28", straight from doubling 7 twice.</p>
+          <h4>The 9–11 mirror swap</h4>
+          <p><span class="mono">1/9</span> repeats <span class="mono">11</span> (<span class="mono">11.11%</span>) and <span class="mono">1/11</span> repeats <span class="mono">09</span> (<span class="mono">9.09%</span>) — they point straight at each other.</p>
+          <p class="mono">4/9 = <strong>44.44%</strong> · 5/11 = <strong>45.45%</strong>.</p>
         </div>
         <div class="trick-card">
-          <h4>Divide 1/7 by n</h4>
-          <p>Every 1/(7n) is 1/7 divided by n — cheaper than computing fresh.</p>
-          <p class="mono">1/14 = 14.28/2 = <strong>7.14%</strong>. 1/21 = 14.28/3 = <strong>4.76%</strong>. 1/28 = 14.28/4 = <strong>3.57%</strong>.</p>
+          <h4>The 1/7 doubling &amp; divisor chain</h4>
+          <p>Double 7 twice for the first four digits: <span class="mono">7×2=14, 14×2=28 → 14.28%</span>. Divide by 2, 3, or 4 for 14, 21, 28.</p>
+          <p class="mono">1/21 = 14.28/3 = <strong>4.76%</strong> · 1/28 = 14.28/4 = <strong>3.57%</strong>.</p>
         </div>
         <div class="trick-card">
-          <h4>The 3-4-5 anchor</h4>
-          <p>1/23 ≈ 4.35% and 1/29 ≈ 3.45% — the digits 4-3-5 and 3-4-5 are a Pythagorean triplet, which is purely a mnemonic, not a derivation, but it sticks.</p>
+          <h4>13–15 pair &amp; 3-4-5 triplet</h4>
+          <p><span class="mono">1/13 = 7.69%</span> (13×7=91) and <span class="mono">1/15 = 6.67%</span> (one-third of 20%). For primes 23 and 29: <span class="mono">1/23 = 4.35%</span> &amp; <span class="mono">1/29 = 3.45%</span>.</p>
         </div>
         <div class="trick-card">
-          <h4>n/x from 1/x</h4>
-          <p>Don't memorise 2/19, 3/19, 4/19 separately — get 1/19 = 5.26% once, then just multiply by n.</p>
-          <p class="mono">1/19=5.26% → <strong>3/19=15.79%</strong> (×3)</p>
+          <h4>Percentage-swap &amp; zero-shift</h4>
+          <p><span class="mono">A% of B = B% of A</span>, and doubling one side while halving the other keeps the product unchanged.</p>
+          <p class="mono">44% of 750 → 22% of 1500 = <strong>330</strong>. 66% of 350 → 33% of 700 = <strong>231</strong>.</p>
         </div>
         <div class="trick-card">
           <h4>Increase ↔ equivalent decrease</h4>
-          <p>If a quantity goes up by n/x, reversing it back down isn't the same percentage — it's n/(x+n). Constant-product situations (Time×Speed, Quantity×Price) use this directly.</p>
-          <p class="mono">+50% (1/2) reverses with −33.33% (1/3), not −50%.</p>
+          <p>An increase of <span class="mono">n/x</span> is reversed by a decrease of <span class="mono">n/(x+n)</span> (for constant Price×Qty or Speed×Time).</p>
+          <p class="mono">+25% (1/4) reverses with −20% (1/5). +16.67% (1/6) reverses with −14.28% (1/7).</p>
         </div>
       </div>
     </div>
@@ -188,16 +218,16 @@
   <section id="practice" class="panel" role="tabpanel">
     <div class="panel-head">
       <h2>Practice</h2>
-      <p class="panel-note">Multiple choice, timed. Answer, see the full working, hit Next when you're ready. Get faster and cleaner, and the clock tightens on its own.</p>
+      <p class="panel-note">Direct numerical input for Tables, Squares/Roots, and Cubes/Roots (no unit-digit elimination shortcuts) + rapid 4-option recall for Fractions. Auto-submits the instant you type the exact value.</p>
     </div>
 
     <div id="quizSetup" class="quiz-setup">
       <div class="mode-row">
-        <button class="mode-btn is-active" data-mode="tables">Tables <span class="mode-sub">×1–10, weighted to 16–19 / 21–24 / 26–29</span></button>
-        <button class="mode-btn" data-mode="squares">Squares <span class="mode-sub">1–25</span></button>
-        <button class="mode-btn" data-mode="cubes">Cubes <span class="mode-sub">1–20</span></button>
-        <button class="mode-btn" data-mode="fractions">Fractions <span class="mode-sub">n/x → %, x up to 30</span></button>
-        <button class="mode-btn" data-mode="mixed">Mixed <span class="mode-sub">all four</span></button>
+        <button class="mode-btn is-active" data-mode="tables">Tables <span class="mode-sub">type answer · ×1–10 (weighted 13–29)</span></button>
+        <button class="mode-btn" data-mode="squares">Squares &amp; √ <span class="mode-sub">type answer · n² (1–35) &amp; √N</span></button>
+        <button class="mode-btn" data-mode="cubes">Cubes &amp; ∛ <span class="mode-sub">type answer · n³ (1–20) &amp; ∛N</span></button>
+        <button class="mode-btn" data-mode="fractions">Fractions <span class="mode-sub">4 options · n/x → % (x ≤ 30)</span></button>
+        <button class="mode-btn" data-mode="mixed">Mixed <span class="mode-sub">all four modes combined</span></button>
       </div>
       <div class="stats-row" id="modeStats"></div>
       <button id="startQuiz" class="primary-btn">Start</button>
@@ -212,9 +242,23 @@
       </div>
 
       <div class="question-card">
+        <p class="question-sub" id="questionSub"></p>
         <p class="question-text" id="questionText">—</p>
-        <div class="options-grid" id="optionsGrid"></div>
+
+        <!-- Direct numeric input (used for Tables, Squares & Roots, Cubes & Roots) -->
+        <div id="inputArea" class="input-area" hidden>
+          <div class="input-row">
+            <input type="text" inputmode="numeric" pattern="[0-9]*" id="answerInput" class="answer-input" placeholder="?" autocomplete="off" autocorrect="off" spellcheck="false" aria-label="Type your numeric answer">
+            <button id="submitAnswerBtn" class="primary-btn submit-btn" type="button">Check ↵</button>
+          </div>
+          <p class="input-hint" id="inputHint">Auto-submits when exact digits match · Press Enter to submit early</p>
+        </div>
+
+        <!-- Multiple choice (used for Fractions) -->
+        <div class="options-grid" id="optionsGrid" hidden></div>
+
         <p class="feedback" id="feedbackText" aria-live="polite"></p>
+        <p class="trick-tip" id="trickTip" hidden></p>
         <button id="nextQuestionBtn" class="primary-btn next-btn" hidden>Next question →</button>
       </div>
 

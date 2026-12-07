@@ -1,47 +1,16 @@
 # The Number Ledger
 
-A single-page reference + practice tool for multiplication tables (1–30), squares
-(1–25, with the anchor-method trick for 26–100), and cubes (1–20). No build step,
-no dependencies beyond two Google Fonts — three files, pure HTML/CSS/JS.
+A single-page reference + active-recall practice tool for multiplication tables (1–30), squares & square roots, cubes & cube roots (1–20), and fraction-to-percentage recall (1/x to 5/x for x up to 30).
 
 ## Files
-- `index.html` — structure and content for all five sections (Tables, Squares, Cubes, Fractions, Practice)
-- `style.css` — theme tokens, light/dark mode, layout, mobile pass
-- `app.js` — reference-table rendering + the adaptive quiz engine
+- `index.html` — structure, reference tabs, and mental shortcut cards
+- `style.css` — theme tokens, dark-mode default (with light toggle), numeric input & MCQ layouts
+- `app.js` — reference-table rendering, auto-submit numeric input engine, and adaptive timer
 
-## What changed since the first version
-- Tables quiz now only asks ×1 through ×10 (no more 19×17-style questions)
-- Focus zone corrected to 16–19, 21–24, 26–29 — 20, 25, 30 are excluded since they're already easy
-- New **Fractions** tab: reference grid of n/x → % for n=1–5, x=2–30, plus the halving-chain, 1/7-doubling, and 3-4-5 mnemonic tricks from your Career Launcher sheet, and a matching Practice mode
-- After answering, the full working (e.g. `16 × 6 = 96`) stays on screen and a **Next question** button appears — no more auto-advance
-
-## Publishing on GitHub Pages
-
-Since `matterthathinks.github.io` is already your Pages root, this becomes a
-sub-path automatically — no extra Pages setup needed.
-
-1. Go to `github.com/matterthathinks/matterthathinks.github.io`
-2. Click **Add file → Create new file**
-3. In the filename box type `numbers-practice/index.html` — GitHub creates the
-   folder for you as soon as you type the `/`. Paste in the contents of `index.html`, commit.
-4. Repeat for `numbers-practice/style.css` and `numbers-practice/app.js`.
-5. Wait 30–60 seconds, then visit `https://matterthathinks.github.io/numbers-practice/`
-   (note the trailing slash — without it, the browser won't find `style.css`/`app.js`
-   via their relative paths).
-
-That's it. No `numbers-practice.` — your original URL in the ask had a stray dot
-after the repo name; the real address is `matterthathinks.github.io/numbers-practice/`.
-
-## How the adaptive timer works
-Each mode (Tables / Squares / Cubes / Mixed) has its own countdown, starting at
-10s, that steps down through `10 → 8 → 6 → 4 → 3` as you string together five
-correct, comfortably-fast answers in a row. A wrong answer or a timeout knocks
-it back one step. All of this — plus per-fact "you keep missing this one so it
-shows up more often" weighting — lives in `localStorage`, so it's private to
-your browser and persists across days without any backend.
-
-## Nothing to be afraid of
-This is genuinely simple to build and maintain: three static files, no npm,
-no server. If you ever want to add a mode (say, cube roots, or percentages),
-it's a matter of adding one more `pick*Fact()` / `*Distractors()` pair in
-`app.js` and one button in `index.html`.
+## What Changed in v2
+- **Direct Numeric Input (No MCQ Elimination):** Tables, Squares & Roots, and Cubes & Roots now require typing the exact number—eliminating last-digit option guessing. Typing the exact digits auto-submits immediately (zero `Enter`-key delay), or press `Enter` / `Check` to submit early.
+- **Reverse Root Drills:** Squares mode now mixes `n²` (up to `35²`) and `√N` (~45% roots), and Cubes mode mixes `n³` (up to `20³`) and `∛N` (~45% cube roots).
+- **Fractions Kept as 4-Option MCQ:** `n/x → %` stays multiple-choice so you drill fast recognition (`1/11 → 9.09%`, `1/23 → 4.35%`) without decimal-rounding friction.
+- **Removed "Focus Zone" Badges:** Stripped all explicit `— focus zone` labels and green highlight borders from the Tables tab while keeping non-trivial tables (`13–19, 21–24, 26–29`) weighted higher in the Practice algorithm.
+- **Expanded Mental Shortcuts & Live Feedback Tips:** Added the 50-Base & 100-Base two-part square rules (`(50 ± d)² = (25 ± d) | d²` and `(N ± d)² = (N ± d) | d²`), instant last-digit root checks, split-addition rules for `13, 17, 19, 23, 29`, the 9–11 mirror swap, and contextual shortcut hints after questions.
+- **Dark Mode Default:** Opens in dark mode by default while keeping the light-mode toggle intact.

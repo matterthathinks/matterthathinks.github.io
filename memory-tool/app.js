@@ -1,22 +1,23 @@
 /* ===================== CONFIG ===================== */
 const TABLES_MAX_N = 30;
-const TABLES_MAX_M = 10;                         // "just need multiples till 10"
-const FOCUS_SET = new Set([16,17,18,19, 21,22,23,24, 26,27,28,29]); // 20/25/30 excluded — already easy
-const SQUARES_MAX = 25;
+const TABLES_MAX_M = 10;
+const HARD_TABLES = new Set([13, 14, 16, 17, 18, 19, 21, 22, 23, 24, 26, 27, 28, 29]); // weighted higher quietly
+const SQUARES_MEM_MAX = 25;
+const SQUARES_PRACTICE_MAX = 35;               // includes 26-35 so anchor/step-up tricks get drilled too
 const SQUARES_REF_MAX = 100;
 const CUBES_MAX = 20;
 const FRACTIONS_MAX_X = 30;
 const FRACTIONS_MAX_N = 5;
-const FRACTIONS_HARD_LO = 11, FRACTIONS_HARD_HI = 29; // denominators worth over-weighting
-const TIME_STEPS = [10, 8, 6, 4, 3];              // adaptive countdown, seconds
-const STREAK_TO_STEP_DOWN = 5;                    // this many "fast & correct" in a row tightens the clock
-const STORAGE_KEY = 'numberLedgerState_v2';
+const FRACTIONS_HARD_LO = 11, FRACTIONS_HARD_HI = 29;
+const TIME_STEPS = [12, 10, 8, 6, 4];          // slightly generous start for typed answers
+const STREAK_TO_STEP_DOWN = 5;
+const STORAGE_KEY = 'numberLedgerState_v3';
 
 /* ===================== STATE ===================== */
 function defaultState() {
   return {
-    theme: null, // null = follow system, else 'light' | 'dark'
-    timeLimits: { tables: 10, squares: 10, cubes: 10, fractions: 10, mixed: 10 },
+    theme: 'dark', // dark by default, toggleable to light
+    timeLimits: { tables: 12, squares: 12, cubes: 12, fractions: 10, mixed: 12 },
     streaks:    { tables: 0,  squares: 0,  cubes: 0,  fractions: 0,  mixed: 0 },
     totals: {
       tables:   { seen: 0, correct: 0 },
@@ -25,7 +26,7 @@ function defaultState() {
       fractions:{ seen: 0, correct: 0 },
       mixed:    { seen: 0, correct: 0 },
     },
-    facts: { tables: {}, squares: {}, cubes: {}, fractions: {} }, // per-fact weakness tracking
+    facts: { tables: {}, squares: {}, cubes: {}, fractions: {} },
   };
 }
 let state = loadState();
@@ -49,8 +50,7 @@ function saveState() { localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
 
 /* ===================== THEME ===================== */
 function applyTheme() {
-  const sysDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-  const mode = state.theme || (sysDark ? 'dark' : 'light');
+  const mode = state.theme || 'dark';
   document.documentElement.setAttribute('data-theme', mode);
   document.querySelector('.theme-icon').textContent = mode === 'dark' ? '☀' : '☾';
 }
@@ -75,14 +75,12 @@ document.querySelectorAll('.tab-btn').forEach(btn => {
 });
 
 /* ===================== REFERENCE: TABLES ===================== */
-function isFocusN(n) { return FOCUS_SET.has(n); }
-
 function renderTablesChips() {
   const wrap = document.getElementById('tablesChips');
   wrap.innerHTML = '';
   for (let n = 1; n <= TABLES_MAX_N; n++) {
     const chip = document.createElement('button');
-    chip.className = 'chip' + (isFocusN(n) ? ' is-focus-zone' : '');
+    chip.className = 'chip';
     chip.textContent = n;
     chip.addEventListener('click', () => {
       const el = document.getElementById('table-item-' + n);
@@ -98,11 +96,11 @@ function renderTablesGrid() {
   grid.innerHTML = '';
   for (let n = 1; n <= TABLES_MAX_N; n++) {
     const details = document.createElement('details');
-    details.className = 'table-item' + (isFocusN(n) ? ' is-focus-zone' : '');
+    details.className = 'table-item';
     details.id = 'table-item-' + n;
 
     const summary = document.createElement('summary');
-    summary.innerHTML = `<span class="n">${n}×</span><span>table of ${n}</span><span class="hint">${isFocusN(n) ? '— focus zone' : ''}</span>`;
+    summary.innerHTML = `<span class="n">${n}×</span><span>table of ${n}</span>`;
     details.appendChild(summary);
 
     const body = document.createElement('div');
@@ -122,12 +120,12 @@ function renderTablesGrid() {
 function renderSquares() {
   const t = document.getElementById('squaresTable');
   let rows = '<tr><th>n</th><th>n²</th></tr>';
-  for (let n = 1; n <= SQUARES_MAX; n++) rows += `<tr><td>${n}</td><td>${n * n}</td></tr>`;
+  for (let n = 1; n <= SQUARES_MEM_MAX; n++) rows += `<tr><td>${n}</td><td>${n * n}</td></tr>`;
   t.innerHTML = rows;
 
   const big = document.getElementById('bigSquaresTable');
   let bigRows = '<tr><th>n</th><th>n²</th></tr>';
-  for (let n = SQUARES_MAX + 1; n <= SQUARES_REF_MAX; n++) bigRows += `<tr><td>${n}</td><td>${n * n}</td></tr>`;
+  for (let n = SQUARES_MEM_MAX + 1; n <= SQUARES_REF_MAX; n++) bigRows += `<tr><td>${n}</td><td>${n * n}</td></tr>`;
   big.innerHTML = bigRows;
 }
 document.getElementById('revealBig').addEventListener('click', (e) => {
@@ -145,7 +143,7 @@ function renderCubes() {
 }
 
 /* ===================== REFERENCE: FRACTIONS ===================== */
-function pctOf(n, x) { return Math.round((n / x) * 10000) / 100; } // 2 dp
+function pctOf(n, x) { return Math.round((n / x) * 10000) / 100; }
 
 function renderFractions() {
   const t = document.getElementById('fractionsTable');
@@ -192,7 +190,7 @@ function recordFactResult(category, key, correct, slow) {
   bank[key].seen++;
   bank[key].slow = !!slow;
   if (!correct) bank[key].wrong++;
-  else bank[key].wrong = Math.max(0, bank[key].wrong - 0.5); // eases off once it's learned
+  else bank[key].wrong = Math.max(0, bank[key].wrong - 0.5);
 }
 function pickThree(candidateSet, correct) {
   const pool = [...candidateSet].filter(v => v > 0 && Math.abs(v - correct) > 0.001);
@@ -210,64 +208,120 @@ function formatValue(category, val) {
   return category === 'fractions' ? val.toFixed(2) + '%' : String(val);
 }
 
+/* ===================== QUIZ: TRICK HINTS FOR FEEDBACK ===================== */
+function getSquareHint(n) {
+  if (n % 10 === 5) {
+    const a = Math.floor(n / 10);
+    return `Ending in 5: ${a} × ${a + 1} = ${a * (a + 1)}, append 25 → ${n * n}`;
+  }
+  if (n > 25 && n <= 35) {
+    const d = 50 - n;
+    return `50-base (d=${d}): (25−${d}) | ${d}² → ${25 - d} | ${d * d} = ${n * n}`;
+  }
+  if (n === 24 || n === 26) return `Mirror around 25: 24² = 576, 26² = 676 (both end in 76)`;
+  if (n === 23 || n === 27) return `Mirror around 25: 23² = 529, 27² = 729 (both end in 29)`;
+  return '';
+}
+
+function getTableHint(n, m) {
+  if (n === 19) return `Split 19: (20 × ${m}) − ${m} = ${20 * m} − ${m} = ${19 * m}`;
+  if (n === 29) return `Split 29: (30 × ${m}) − ${m} = ${30 * m} − ${m} = ${29 * m}`;
+  if (n === 17) return `Split 17: (10 × ${m}) + (7 × ${m}) = ${10 * m} + ${7 * m} = ${17 * m}`;
+  if (n === 13) return `Split 13: (10 × ${m}) + (3 × ${m}) = ${10 * m} + ${3 * m} = ${13 * m}`;
+  if (n === 23) return `Split 23: (20 × ${m}) + (3 × ${m}) = ${20 * m} + ${3 * m} = ${23 * m}`;
+  return '';
+}
+
 /* ===================== QUIZ: FACT POOLS ===================== */
 function pickTablesFact() {
   const items = [];
   for (let n = 1; n <= TABLES_MAX_N; n++) {
-    const boost = isFocusN(n) ? 4 : 1;
-    for (let m = 1; m <= TABLES_MAX_M; m++) {
+    const boost = HARD_TABLES.has(n) ? 3.5 : 1;
+    for (let m = 2; m <= TABLES_MAX_M; m++) { // skip trivial ×1
       const key = `${n}x${m}`;
       items.push({ n, m, key, weight: factWeight('tables', key, boost) });
     }
   }
   const p = weightedPick(items);
   return {
-    category: 'tables', key: p.key, text: `${p.n} × ${p.m}`, equation: `${p.n} × ${p.m}`, answer: p.n * p.m,
-    distract: () => {
-      const correct = p.n * p.m;
-      const cand = new Set([
-        correct + p.n, correct - p.n, correct + p.m, correct - p.m,
-        p.n * (p.m + 1), p.n * (p.m - 1), correct + 2, correct - 2,
-        (p.n + 1) * p.m, (p.n - 1) * p.m,
-      ]);
-      return pickThree(cand, correct);
-    },
+    category: 'tables',
+    inputType: 'number',
+    subLabel: 'Multiplication',
+    key: p.key,
+    text: `${p.n} × ${p.m}`,
+    equation: `${p.n} × ${p.m}`,
+    answer: p.n * p.m,
+    tip: getTableHint(p.n, p.m),
   };
 }
+
 function pickSquaresFact() {
   const items = [];
-  for (let n = 1; n <= SQUARES_MAX; n++) items.push({ n, key: String(n), weight: factWeight('squares', String(n), 1) });
+  for (let n = 2; n <= SQUARES_PRACTICE_MAX; n++) {
+    items.push({ n, key: `sq_${n}`, weight: factWeight('squares', `sq_${n}`, n > 12 ? 1.5 : 1) });
+  }
   const p = weightedPick(items);
+  const sq = p.n * p.n;
+  const isRoot = Math.random() < 0.45; // 45% square root, 55% square
+
+  if (isRoot) {
+    return {
+      category: 'squares',
+      inputType: 'number',
+      subLabel: 'Square Root',
+      key: p.key,
+      text: `√${sq}`,
+      equation: `√${sq}`,
+      answer: p.n,
+      tip: getSquareHint(p.n),
+    };
+  }
   return {
-    category: 'squares', key: p.key, text: `${p.n}²`, equation: `${p.n}²`, answer: p.n * p.n,
-    distract: () => {
-      const correct = p.n * p.n;
-      const cand = new Set([
-        (p.n - 1) * (p.n - 1), (p.n + 1) * (p.n + 1),
-        correct + p.n, correct - p.n, correct + 2 * p.n - 1, correct - (2 * p.n + 1),
-        correct + 2, correct - 2,
-      ]);
-      return pickThree(cand, correct);
-    },
+    category: 'squares',
+    inputType: 'number',
+    subLabel: 'Square',
+    key: p.key,
+    text: `${p.n}²`,
+    equation: `${p.n}²`,
+    answer: sq,
+    tip: getSquareHint(p.n),
   };
 }
+
 function pickCubesFact() {
   const items = [];
-  for (let n = 1; n <= CUBES_MAX; n++) items.push({ n, key: String(n), weight: factWeight('cubes', String(n), 1) });
+  for (let n = 2; n <= CUBES_MAX; n++) {
+    items.push({ n, key: `cb_${n}`, weight: factWeight('cubes', `cb_${n}`, n >= 11 ? 1.8 : 1) });
+  }
   const p = weightedPick(items);
+  const cb = p.n * p.n * p.n;
+  const isRoot = Math.random() < 0.45; // 45% cube root, 55% cube
+
+  if (isRoot) {
+    const unit = cb % 10;
+    return {
+      category: 'cubes',
+      inputType: 'number',
+      subLabel: 'Cube Root',
+      key: p.key,
+      text: `∛${cb}`,
+      equation: `∛${cb}`,
+      answer: p.n,
+      tip: `Last digit ${unit} → ends in ${p.n % 10}; ${p.n}³ = ${cb}`,
+    };
+  }
   return {
-    category: 'cubes', key: p.key, text: `${p.n}³`, equation: `${p.n}³`, answer: p.n * p.n * p.n,
-    distract: () => {
-      const correct = p.n * p.n * p.n;
-      const cand = new Set([
-        (p.n - 1) ** 3, (p.n + 1) ** 3,
-        p.n * p.n * (p.n - 1), p.n * p.n * (p.n + 1),
-        correct + p.n, correct - p.n, correct + 3 * p.n * p.n,
-      ]);
-      return pickThree(cand, correct);
-    },
+    category: 'cubes',
+    inputType: 'number',
+    subLabel: 'Cube',
+    key: p.key,
+    text: `${p.n}³`,
+    equation: `${p.n}³`,
+    answer: cb,
+    tip: p.n === 18 ? `Digit sum hook: 5 + 8 + 3 + 2 = 18` : (p.n === 17 ? `Hook: 7² = 49 followed by 13 → 4913` : ''),
   };
 }
+
 function pickFractionFact() {
   const items = [];
   for (let x = 2; x <= FRACTIONS_MAX_X; x++) {
@@ -281,7 +335,14 @@ function pickFractionFact() {
   const p = weightedPick(items);
   const correct = pctOf(p.n, p.x);
   return {
-    category: 'fractions', key: p.key, text: `${p.n}/${p.x}`, equation: `${p.n}/${p.x}`, answer: correct,
+    category: 'fractions',
+    inputType: 'mcq',
+    subLabel: 'Fraction → Percentage',
+    key: p.key,
+    text: `${p.n}/${p.x}`,
+    equation: `${p.n}/${p.x}`,
+    answer: correct,
+    tip: p.n > 1 ? `Base 1/${p.x} = ${pctOf(1, p.x).toFixed(2)}% × ${p.n} = ${correct.toFixed(2)}%` : '',
     distract: () => {
       const cand = new Set([
         pctOf(p.n, p.x - 1), pctOf(p.n, p.x + 1),
@@ -299,11 +360,10 @@ function nextFact(mode) {
   if (mode === 'squares') return pickSquaresFact();
   if (mode === 'cubes') return pickCubesFact();
   if (mode === 'fractions') return pickFractionFact();
-  // mixed: tables weighted heaviest since that's the bulk of the ask
   const r = Math.random();
-  if (r < 0.4) return pickTablesFact();
-  if (r < 0.6) return pickSquaresFact();
-  if (r < 0.8) return pickCubesFact();
+  if (r < 0.35) return pickTablesFact();
+  if (r < 0.60) return pickSquaresFact();
+  if (r < 0.80) return pickCubesFact();
   return pickFractionFact();
 }
 
@@ -338,7 +398,7 @@ document.getElementById('resetProgress').addEventListener('click', () => {
 });
 
 /* ===================== QUIZ: LIVE SESSION ===================== */
-let session = null; // { mode, total, correct }
+let session = null;
 let question = null;
 let rafId = null;
 
@@ -347,11 +407,47 @@ const liveEl = document.getElementById('quizLive');
 const summaryEl = document.getElementById('quizSummary');
 const marginRule = document.getElementById('marginRule');
 const nextBtn = document.getElementById('nextQuestionBtn');
+const inputArea = document.getElementById('inputArea');
+const answerInput = document.getElementById('answerInput');
+const submitAnswerBtn = document.getElementById('submitAnswerBtn');
+const optionsGrid = document.getElementById('optionsGrid');
+const trickTipEl = document.getElementById('trickTip');
 
 document.getElementById('startQuiz').addEventListener('click', () => startSession(currentMode));
 document.getElementById('stopQuiz').addEventListener('click', () => endLiveQuiz(true));
 document.getElementById('againQuiz').addEventListener('click', () => startSession(currentMode));
 nextBtn.addEventListener('click', () => { if (session) askQuestion(); });
+
+submitAnswerBtn.addEventListener('click', () => {
+  if (!question || question.answered || question.inputType !== 'number') return;
+  const val = parseFloat(answerInput.value.trim());
+  if (!Number.isNaN(val)) handleAnswer(val, false, null);
+});
+
+answerInput.addEventListener('input', () => {
+  if (!question || question.answered || question.inputType !== 'number') return;
+  const cleaned = answerInput.value.replace(/[^0-9]/g, '');
+  if (cleaned !== answerInput.value) answerInput.value = cleaned;
+  if (!cleaned) return;
+  const typed = parseInt(cleaned, 10);
+  // Auto-submit immediately when exact integer matches so there is zero Enter-key latency!
+  if (typed === question.answer) {
+    handleAnswer(typed, false, null);
+  }
+});
+
+answerInput.addEventListener('keydown', (e) => {
+  if (e.key === 'Enter') {
+    e.preventDefault();
+    if (!question) return;
+    if (question.answered) {
+      if (session) askQuestion();
+      return;
+    }
+    const val = parseInt(answerInput.value.trim(), 10);
+    if (!Number.isNaN(val)) handleAnswer(val, false, null);
+  }
+});
 
 function startSession(mode) {
   session = { mode, total: 0, correct: 0 };
@@ -380,40 +476,58 @@ function endLiveQuiz(showSummary) {
 
 function askQuestion() {
   const fact = nextFact(session.mode);
-  const options = shuffle([fact.answer, ...fact.distract()]);
   const timeLimit = state.timeLimits[session.mode];
-  question = { ...fact, options, startTs: performance.now(), timeLimit, answered: false };
+  question = { ...fact, startTs: performance.now(), timeLimit, answered: false };
 
+  document.getElementById('questionSub').textContent = fact.subLabel || '';
   document.getElementById('questionText').textContent = fact.text + ' = ?';
   document.getElementById('quizTimeLimitLabel').textContent = timeLimit + 's';
   document.getElementById('quizScore').textContent = `${session.correct}/${session.total}`;
   document.getElementById('feedbackText').textContent = '';
   document.getElementById('feedbackText').className = 'feedback';
+  trickTipEl.hidden = true;
+  trickTipEl.textContent = '';
   nextBtn.hidden = true;
 
-  const grid = document.getElementById('optionsGrid');
-  grid.innerHTML = '';
-  options.forEach((val, i) => {
-    const b = document.createElement('button');
-    b.className = 'option-btn';
-    b.dataset.val = val;
-    b.innerHTML = `${formatValue(fact.category, val)}<span class="key-hint">${i + 1}</span>`;
-    b.addEventListener('click', () => selectOption(val, b));
-    grid.appendChild(b);
-  });
+  if (fact.inputType === 'number') {
+    optionsGrid.hidden = true;
+    inputArea.hidden = false;
+    answerInput.value = '';
+    answerInput.disabled = false;
+    answerInput.className = 'answer-input';
+    submitAnswerBtn.disabled = false;
+    setTimeout(() => answerInput.focus(), 10);
+  } else {
+    inputArea.hidden = true;
+    optionsGrid.hidden = false;
+    const options = shuffle([fact.answer, ...fact.distract()]);
+    question.options = options;
+    optionsGrid.innerHTML = '';
+    options.forEach((val, i) => {
+      const b = document.createElement('button');
+      b.className = 'option-btn';
+      b.dataset.val = val;
+      b.innerHTML = `${formatValue(fact.category, val)}<span class="key-hint">${i + 1}</span>`;
+      b.addEventListener('click', () => selectOption(val, b));
+      optionsGrid.appendChild(b);
+    });
+
+    const onKey = (e) => {
+      if (!question || question.answered || question.inputType !== 'mcq') {
+        document.removeEventListener('keydown', onKey);
+        return;
+      }
+      const idx = parseInt(e.key, 10) - 1;
+      if (idx >= 0 && idx < options.length) {
+        selectOption(options[idx], optionsGrid.children[idx]);
+        document.removeEventListener('keydown', onKey);
+      }
+    };
+    document.addEventListener('keydown', onKey);
+  }
 
   marginRule.style.transform = 'scaleY(1)';
   runTimer();
-
-  const onKey = (e) => {
-    if (!question || question.answered) { document.removeEventListener('keydown', onKey); return; }
-    const idx = parseInt(e.key, 10) - 1;
-    if (idx >= 0 && idx < options.length) {
-      selectOption(options[idx], grid.children[idx]);
-      document.removeEventListener('keydown', onKey);
-    }
-  };
-  document.addEventListener('keydown', onKey);
 }
 
 function runTimer() {
@@ -423,7 +537,7 @@ function runTimer() {
     const elapsed = (performance.now() - question.startTs) / 1000;
     const frac = Math.max(0, 1 - elapsed / question.timeLimit);
     marginRule.style.transform = `scaleY(${frac})`;
-    if (frac <= 0) { handleAnswer(null, true); return; }
+    if (frac <= 0) { handleAnswer(null, true, null); return; }
     rafId = requestAnimationFrame(tick);
   };
   rafId = requestAnimationFrame(tick);
@@ -438,21 +552,45 @@ function handleAnswer(val, timedOut, btnEl) {
   question.answered = true;
   cancelAnimationFrame(rafId);
   const elapsed = (performance.now() - question.startTs) / 1000;
-  const correct = !timedOut && Math.abs(val - question.answer) < 0.001;
-  const slow = elapsed > question.timeLimit * 0.65;
+  const correct = !timedOut && val !== null && Math.abs(val - question.answer) < 0.001;
+  const slow = elapsed > question.timeLimit * 0.7;
 
-  document.querySelectorAll('.option-btn').forEach(b => {
-    b.disabled = true;
-    const v = parseFloat(b.dataset.val);
-    if (Math.abs(v - question.answer) < 0.001) b.classList.add('is-correct');
-    else if (b === btnEl) b.classList.add('is-wrong');
-  });
+  if (question.inputType === 'number') {
+    answerInput.disabled = true;
+    submitAnswerBtn.disabled = true;
+    if (correct) {
+      answerInput.classList.add('is-correct');
+    } else {
+      answerInput.classList.add('is-wrong');
+      if (!timedOut && val !== null) answerInput.value = `${val} → ${question.answer}`;
+      else answerInput.value = String(question.answer);
+    }
+  } else {
+    document.querySelectorAll('.option-btn').forEach(b => {
+      b.disabled = true;
+      const v = parseFloat(b.dataset.val);
+      if (Math.abs(v - question.answer) < 0.001) b.classList.add('is-correct');
+      else if (b === btnEl) b.classList.add('is-wrong');
+    });
+  }
 
   const answerDisplay = formatValue(question.category, question.answer);
   const fb = document.getElementById('feedbackText');
-  if (timedOut) { fb.textContent = `Time's up — ${question.equation} = ${answerDisplay}`; fb.className = 'feedback is-timeout'; }
-  else if (correct) { fb.textContent = `Right, in ${elapsed.toFixed(1)}s — ${question.equation} = ${answerDisplay}`; fb.className = 'feedback is-correct'; }
-  else { fb.textContent = `Not quite — ${question.equation} = ${answerDisplay}`; fb.className = 'feedback is-wrong'; }
+  if (timedOut) {
+    fb.textContent = `Time's up — ${question.equation} = ${answerDisplay}`;
+    fb.className = 'feedback is-timeout';
+  } else if (correct) {
+    fb.textContent = `Right, in ${elapsed.toFixed(1)}s — ${question.equation} = ${answerDisplay}`;
+    fb.className = 'feedback is-correct';
+  } else {
+    fb.textContent = `Not quite — ${question.equation} = ${answerDisplay}`;
+    fb.className = 'feedback is-wrong';
+  }
+
+  if (question.tip) {
+    trickTipEl.textContent = `Shortcut: ${question.tip}`;
+    trickTipEl.hidden = false;
+  }
 
   recordFactResult(question.category, question.key, correct, slow);
   session.total++; if (correct) session.correct++;
