@@ -2,33 +2,25 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Word Trainer</title>
-  <meta name="claude:search" content="A vocabulary course built around word roots, with guided sessions, spaced review and a reader for your own book file. Light and dark modes.">
-  <link rel="stylesheet" href="css/theme.css">
-  <link rel="stylesheet" href="css/layout.css">
-  <link rel="stylesheet" href="css/book.css">
+  <meta name="claude:search" content="A vocabulary course built around word roots. Read guided sessions, practise, and review missed words. Light and dark modes.">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <main>
-    <header><h1>Word Trainer</h1><button id="theme" type="button">Dark mode</button></header>
-    <nav id="nav"></nav>
-    <div id="view"></div>
-  </main>
-  <script src="js/theme.js"></script>
-  <script src="data/words.js"></script>
-  <script src="data/roots.js"></script>
-  <script src="data/course.js"></script>
-  <script src="data/session-01.js"></script>
-  <script src="data/session-02.js"></script>
-  <script src="data/session-03.js"></script>
-  <script src="data/letter-repairs.js"></script>
-  <script src="js/store.js"></script>
-  <script src="js/cards.js"></script>
-  <script src="js/views.js"></script>
-  <script src="js/review.js"></script>
-  <script src="js/course.js"></script>
-  <script src="js/book.js"></script>
+  <header class="top">
+    <button id="back" class="icon" type="button" aria-label="Back"></button>
+    <a class="brand" href="#home">Word Trainer</a>
+    <button id="theme" class="icon" type="button"></button>
+  </header>
+  <main id="view"></main>
+  <nav id="tabs"></nav>
+
+  <script src="data/sessions.js"></script>
   <script src="js/app.js"></script>
+  <script src="js/course.js"></script>
+  <script src="js/review.js"></script>
+  <script>start();</script>
 </body>
 </html>

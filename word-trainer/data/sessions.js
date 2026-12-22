@@ -1,0 +1,6 @@
+/*
+ * The list of sessions on the site.
+ * To add Session 4: upload data/session-04.js, then add 4 to this list.
+ * That is the only other change you need.
+ */
+const SESSION_LIST = [1, 2, 3];

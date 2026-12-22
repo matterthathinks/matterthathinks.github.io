@@ -1,164 +1,169 @@
-/* Guided sessions */
-/* guided sessions */
-let open_ = 0,
-  R = null;
-const cs = (s) =>
-  (S.course || (S.course = {}))[s] || (S.course[s] = { step: 0, done: false, best: 0, right: {} });
-const byName = (n) => words().find((w) => w.w == n);
-const steps = (s) => [
-  ...COURSE[s].pages.map((_, i) => ['page', i]),
-  ['match'],
-  ['yn'],
-  ['recall'],
-  ['write'],
-  ['done'],
-];
-function course() {
-  if (!open_) {
-    $('view').innerHTML = Object.entries(COURSE)
-      .map(([s, c]) => {
-        const p = cs(s),
-          n = steps(s).length;
-        return `<div class="card"><div class="m">Session ${s} ${p.done ? '&middot; completed, best ' + p.best + '%' : p.step ? '&middot; in progress' : ''}</div><h2>${c.t}</h2><p class="m">${c.pages.flatMap((x) => x.words).join(', ')}</p><span class="bar" style="display:block"><i style="width:${p.done ? 100 : (p.step / (n - 1)) * 100}%"></i></span><div class="row"><button class="go" data-ses="${s}">${p.done ? 'Study again' : p.step ? 'Continue' : 'Start'}</button></div></div>`;
-      })
-      .join('');
+/*
+ * Guided sessions. Each session is a row of small steps:
+ * story → one word at a time → check → ... → match → yes/no → recall → your sentences → done
+ */
+let current = 0; // session on screen
+let R = {};      // temporary state of the step on screen
+
+function steps(n) {
+  const list = [];
+  SESSIONS[n].lessons.forEach((lesson) => {
+    list.push({ kind: 'story', lesson });
+    lesson.words.forEach((word) => list.push({ kind: 'word', word }));
+    list.push({ kind: 'check', lesson });
+  });
+  return list.concat([{ kind: 'match' }, { kind: 'yesno' }, { kind: 'recall' }, { kind: 'sentences' }, { kind: 'done' }]);
+}
+function progressOf(n) {
+  const c = S.course[n];
+  // progress saved by an older layout starts that session again, keeping the best score
+  if (!c || c.v !== 3) S.course[n] = { v: 3, step: 0, done: !!c?.done, best: c?.best || 0, score: {} };
+  return S.course[n];
+}
+
+function showSessionList() {
+  $('view').innerHTML = '<h1>Sessions</h1>' + Object.keys(SESSIONS).map((n) => {
+    const s = SESSIONS[n], p = progressOf(n), total = steps(n).length - 1;
+    const status = p.step ? `In progress, step ${p.step + 1}` : p.done ? `Completed, best ${p.best}%` : 'Not started';
+    return `<div class="card"><p class="eyebrow">Session ${n} · ${status}</p><h2>${esc(s.title)}</h2>
+      <p class="small">${s.words.map((w) => esc(w.word)).join(', ')}</p>
+      <span class="bar"><i style="width:${p.step ? (p.step / total) * 100 : p.done ? 100 : 0}%"></i></span>
+      <a class="btn primary" href="#session-${n}">${p.step ? 'Continue' : p.done ? 'Study again' : 'Start'}</a>
+      ${p.step ? `<button data-restart="${n}">Start over</button>` : ''}</div>`;
+  }).join('');
+}
+
+function wordCard(w) {
+  const roots = allRoots();
+  return `<div class="card">
+    <div class="wordline"><h1 class="word">${esc(w.word)}</h1>
+      <button class="icon" data-say="${esc(w.word)}" aria-label="Hear ${esc(w.word)}">${ICON.sound}</button></div>
+    <p class="small">${esc(w.say)}</p>
+    <div class="chips">${w.roots.filter((r) => roots[r]).map((r) => `<span class="chip">${esc(r)} = ${esc(roots[r][0])}</span>`).join('')}</div>
+    <p>${esc(w.meaning)}</p><blockquote>${example(w)}</blockquote>
+    <label for="own">Your sentence</label>
+    <textarea id="own" data-own="${esc(w.word)}" placeholder="Use it about someone or something you know">${esc(S.own[w.word])}</textarea>
+  </div>`;
+}
+
+function showSession(n) {
+  current = n;
+  S.last = n;
+  const s = SESSIONS[n], p = progressOf(n), all = steps(n);
+  p.step = Math.min(p.step, all.length - 1);
+  save();
+  const step = all[p.step];
+  const words = s.words;
+  let html = '';
+
+  if (step.kind === 'story') {
+    html = `${p.step ? '' : `<p>${esc(s.intro)}</p>`}<div class="card"><h2>${esc(step.lesson.heading)}</h2>
+      ${step.lesson.text.map((t) => `<p>${esc(t)}</p>`).join('')}</div>`;
+  } else if (step.kind === 'word') {
+    html = wordCard(findWord(step.word));
+  } else if (step.kind === 'check') {
+    R = { options: shuffle(step.lesson.options) };
+    html = `<div class="card"><h2>Quick check</h2><p>${esc(step.lesson.question)}</p>
+      ${R.options.map((o, i) => `<button class="option" data-check="${i}">${esc(o)}</button>`).join('')}
+      <p id="fb" role="status"></p></div>`;
+  } else if (step.kind === 'match') {
+    const set = shuffle(words).slice(0, 6), choices = shuffle(set);
+    R = { set, left: set.length, slips: 0 };
+    html = `<h2>Match them up</h2>` + set.map((w, i) => `<div class="card"><p>${esc(w.meaning)}</p>
+      <select data-match="${i}" aria-label="Word for this meaning"><option value="">Choose a word</option>${choices.map((c) => `<option>${esc(c.word)}</option>`).join('')}</select>
+      <p id="m${i}" role="status"></p></div>`).join('');
+  } else if (step.kind === 'yesno') {
+    R = { i: 0, right: 0 };
+    html = '<h2>Think it through</h2><div id="stage"></div>';
+  } else if (step.kind === 'recall') {
+    R = { list: shuffle(words), i: 0, right: 0, missed: [] };
+    html = '<h2>From memory</h2><div id="stage"></div>';
+  } else if (step.kind === 'sentences') {
+    html = '<h2>Your sentences</h2><p class="small">Fill any gaps and fix what sounds odd.</p>' + words.map((w) => `<div class="card">
+      <label>${esc(w.word)}</label><p class="small">${esc(w.meaning)}</p><textarea data-own="${esc(w.word)}">${esc(S.own[w.word])}</textarea></div>`).join('');
+  } else {
+    const scores = Object.values(p.score);
+    const percent = scores.length ? Math.round((scores.reduce((a, b) => a + b, 0) / scores.length) * 100) : 0;
+    p.done = true;
+    p.best = Math.max(p.best, percent);
+    p.step = 0; // next visit starts fresh
+    save();
+    $('view').innerHTML = `<div class="card"><p class="eyebrow">Session ${n}</p><h1>Done.</h1><p>Practice score: ${percent}%</p>
+      <div class="row"><a class="btn primary" href="#review">Review</a><a class="btn" href="#sessions">All sessions</a></div></div>`;
     return;
   }
-  const s = open_,
-    c = COURSE[s],
-    p = cs(s),
-    all = steps(s),
-    [kind, i] = all[p.step];
-  let h = '';
-  const head = `<div class="m">Session ${s} &middot; step ${p.step + 1} of ${all.length}</div><span class="bar" style="display:block;margin-bottom:12px"><i style="width:${((p.step + 1) / all.length) * 100}%"></i></span>`;
-  if (kind == 'page') {
-    const g = c.pages[i];
-    R = { opts: shuffle(g.opts) };
-    h =
-      (p.step ? '' : `<p>${c.intro}</p>`) +
-      `<h2>${g.h}</h2>${g.text.map((t) => `<p class="read">${t}</p>`).join('')}${g.words.map(byName).map(card).join('')}<div class="card"><b>Check yourself</b><p>${g.q}</p>${R.opts.map((o, k) => `<button class="opt" data-ck="${k}">${o}</button>`).join('')}<p id="fb" role="status"></p></div>`;
-  }
-  const list = c.pages.flatMap((x) => x.words).map(byName);
-  if (kind == 'match') {
-    const set = shuffle(list).slice(0, 6);
-    R = { set, left: set.length, miss: 0 };
-    const ms = shuffle(set);
-    h = `<h2>Match them up</h2><p>Pick the word for each meaning.</p>${set.map((w, k) => `<div class="card"><p>${w.m}</p><select data-match="${k}"><option value="">Choose a word</option>${ms.map((x) => `<option>${x.w}</option>`).join('')}</select> <span id="mr${k}"></span></div>`).join('')}`;
-  }
-  if (kind == 'yn') {
-    R = { k: 0, right: 0 };
-    h = `<h2>Think it through</h2><div id="yn"></div>`;
-  }
-  if (kind == 'recall') {
-    R = { list: shuffle(list), k: 0, right: 0, missed: [] };
-    h = `<h2>From memory</h2><p>No options this time.</p><div id="rc"></div>`;
-  }
-  if (kind == 'write') {
-    h = `<h2>Make them yours</h2><p>Write a sentence about your own life for at least three words. This is what makes them stick.</p>${list.map((w) => `<div class="card"><b>${w.w}</b><div class="m">${w.m}</div><textarea rows="2" data-own="${esc(w.w)}">${esc(S.own[w.w])}</textarea></div>`).join('')}`;
-  }
-  if (kind == 'done') {
-    const sc = p.right,
-      v = Object.values(sc),
-      pct = v.length ? Math.round((v.reduce((a, b) => a + b, 0) / v.length) * 100) : 0;
-    p.done = true;
-    p.best = Math.max(p.best, pct);
-    save();
-    h = `<div class="card"><h2>Session ${s} complete</h2><p>Practice score: ${pct}%</p><p>These words are now in your review queue and will return tomorrow or later.</p><div class="row"><button class="go" data-act="list">All sessions</button></div></div>`;
-  }
-  const wait = ['match', 'yn', 'recall'].includes(kind);
-  $('view').innerHTML =
-    head +
-    h +
-    `<div class="row"><button data-act="list">All sessions</button>${p.step ? '<button data-act="back">Back</button>' : ''}${kind != 'done' ? `<button class="go" id="cont" data-act="cont" ${wait ? 'disabled' : ''}>Continue</button>` : ''}</div>`;
-  if (kind == 'yn') ynShow();
-  if (kind == 'recall') rcShow();
+
+  const waits = ['match', 'yesno', 'recall'].includes(step.kind);
+  $('view').innerHTML = `<p class="eyebrow">Session ${n} · step ${p.step + 1} of ${all.length}</p>
+    <span class="bar"><i style="width:${((p.step + 1) / all.length) * 100}%"></i></span>${html}
+    <div class="row"><button data-move="-1" ${p.step ? '' : 'disabled'}>Previous</button>
+    <button class="primary end" id="next" data-move="1" ${waits ? 'disabled' : ''}>Next</button></div>`;
+  if (step.kind === 'yesno') yesNo();
+  if (step.kind === 'recall') recall();
 }
-function score(k, v) {
-  cs(open_).right[k] = v;
+
+function finishPractice(name, score) {
+  progressOf(current).score[name] = score;
   save();
-  const c = $('cont');
-  if (c) c.disabled = false;
+  $('next').disabled = false;
 }
-function matchPick(el) {
-  const k = +el.dataset.match,
-    w = R.set[k];
-  if (el.value == w.w) {
-    el.disabled = true;
-    $('mr' + k).innerHTML = '<b class="ok">Right</b>';
-    if (!--R.left) score('match', Math.max(0, 1 - R.miss / R.set.length));
-  } else if (el.value) {
-    R.miss++;
-    $('mr' + k).innerHTML = '<span class="no">Try again</span>';
+function yesNo() {
+  const list = SESSIONS[current].yesNo, q = list[R.i];
+  if (!q) {
+    $('stage').innerHTML = `<p>${R.right} of ${list.length} correct.</p>`;
+    return finishPractice('yesno', R.right / list.length);
   }
+  $('stage').innerHTML = `<div class="card"><p class="small">${R.i + 1} of ${list.length}</p><p>${esc(q[0])}</p>
+    <div class="row"><button data-yn="yes">Yes</button><button data-yn="no">No</button></div><p id="fb" role="status"></p></div>`;
 }
-function ynShow() {
-  const y = COURSE[open_].yn,
-    q_ = y[R.k];
-  if (!q_) {
-    $('yn').innerHTML = `<p>${R.right} of ${y.length} correct.</p>`;
-    return score('yn', R.right / y.length);
-  }
-  $('yn').innerHTML =
-    `<div class="card"><div class="m">${R.k + 1} of ${y.length}</div><p>${q_[0]}</p><div class="row"><button data-yn="1">Yes</button><button data-yn="0">No</button></div><p id="fb" role="status"></p></div>`;
-}
-function rcShow() {
-  const w = R.list[R.k];
+function recall() {
+  const w = R.list[R.i];
   if (!w) {
-    $('rc').innerHTML =
-      `<p>${R.right} of ${R.list.length} recalled.${R.missed.length ? ' Look again at: ' + R.missed.join(', ') : ''}</p>`;
-    return score('recall', R.right / R.list.length);
+    $('stage').innerHTML = `<p>${R.right} of ${R.list.length} recalled.</p>${R.missed.length ? `<p>Look again at: ${R.missed.map(esc).join(', ')}</p>` : ''}`;
+    return finishPractice('recall', R.right / R.list.length);
   }
-  $('rc').innerHTML =
-    `<div class="card"><div class="m">${R.k + 1} of ${R.list.length}</div><p>${w.m}</p><div class="m">Starts with "${w.w[0]}"</div><form id="rf"><input id="ra" autocomplete="off" autocapitalize="off" spellcheck="false"><div class="row"><button class="go">Check</button></div></form><p id="fb" role="status"></p></div>`;
-  $('ra').focus();
+  $('stage').innerHTML = `<form class="card" id="recall"><p class="small">${R.i + 1} of ${R.list.length}</p><p>${esc(w.meaning)}</p>
+    <p class="small">Starts with “${esc(w.word[0])}”</p><input id="answer" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Type the word">
+    <div class="row"><button class="primary">Check</button></div><p id="fb" role="status"></p></form>`;
 }
-function recallCheck() {
-  const w = R.list[R.k],
-    inp = $('ra');
-  if (inp.disabled) return;
-  const ok = inp.value.trim().toLowerCase() == w.w;
-  inp.disabled = true;
+
+document.addEventListener('submit', (e) => {
+  if (e.target.id !== 'recall') return;
+  e.preventDefault();
+  const w = R.list[R.i], input = $('answer');
+  if (input.disabled || !input.value.trim()) return;
+  const ok = input.value.trim().toLowerCase() === w.word.toLowerCase();
+  input.disabled = true;
+  e.target.querySelector('button').disabled = true;
   mark(w, ok);
-  ok ? R.right++ : R.missed.push(w.w);
-  document.querySelector('#rf button').disabled = true;
-  $('fb').innerHTML =
-    `<b class="${ok ? 'ok' : 'no'}">${ok ? 'Correct' : 'It is ' + w.w}</b> <button id="rn" data-act="rn">Next</button>`;
-  $('rn').focus();
-}
+  if (ok) R.right++; else R.missed.push(w.word);
+  $('fb').innerHTML = `<b class="${ok ? 'ok' : 'no'}">${ok ? 'Correct' : 'It is ' + esc(w.word)}</b> <button type="button" data-next="recall">Continue</button>`;
+});
+document.addEventListener('change', (e) => {
+  const i = e.target.dataset.match;
+  if (i === undefined || !e.target.value) return;
+  const ok = e.target.value === R.set[i].word;
+  $('m' + i).innerHTML = ok ? '<b class="ok">Right</b>' : '<span class="no">Try again</span>';
+  if (!ok) { R.slips++; return; }
+  e.target.disabled = true;
+  if (--R.left === 0) finishPractice('match', Math.max(0, 1 - R.slips / R.set.length));
+});
+
 function courseClick(d) {
-  const p = open_ && cs(open_);
-  if (d.ses) {
-    open_ = +d.ses;
-    const x = cs(open_);
-    if (x.done) x.step = 0;
-  } else if (d.act == 'list') open_ = 0;
-  else if (d.act == 'cont' || d.act == 'back') {
-    p.step += d.act == 'cont' ? 1 : -1;
-    save();
-  } else if (d.ck !== undefined) {
-    const g = COURSE[open_].pages[steps(open_)[p.step][1]],
-      ok = R.opts[d.ck] == g.opts[0];
-    $('fb').innerHTML =
-      `<b class="${ok ? 'ok' : 'no'}">${ok ? 'Yes.' : 'Not this one, try again.'}</b> ${ok ? g.why : ''}`;
-    return true;
-  } else if (d.yn !== undefined) {
-    const q_ = COURSE[open_].yn[R.k],
-      ok = (d.yn == '1') == q_[1];
+  if (d.restart) { progressOf(d.restart).step = 0; save(); showSessionList(); }
+  else if (d.move) { progressOf(current).step += +d.move; save(); showSession(current); scrollTo(0, 0); }
+  else if (d.check !== undefined) {
+    const lesson = steps(current)[progressOf(current).step].lesson;
+    const ok = R.options[d.check] === lesson.options[0];
+    $('fb').innerHTML = ok ? `<b class="ok">Yes.</b> ${esc(lesson.why)}` : '<b class="no">Not this one. Try again.</b>';
+  } else if (d.yn) {
+    const q = SESSIONS[current].yesNo[R.i];
+    const ok = (d.yn === 'yes') === q[1];
     if (ok) R.right++;
-    document.querySelectorAll('[data-yn]').forEach((b) => (b.disabled = true));
-    $('fb').innerHTML =
-      `<b class="${ok ? 'ok' : 'no'}">${ok ? 'Correct.' : 'No.'}</b> ${q_[2]} <button data-act="yn">Next</button>`;
-    return true;
-  } else if (d.act == 'yn') {
-    R.k++;
-    ynShow();
-    return true;
-  } else if (d.act == 'rn') {
-    R.k++;
-    rcShow();
-    return true;
-  } else return false;
-  render();
-  scrollTo(0, 0);
+    document.querySelectorAll('[data-yn]').forEach((b) => { b.disabled = true; });
+    $('fb').innerHTML = `<b class="${ok ? 'ok' : 'no'}">${ok ? 'Correct.' : 'No.'}</b> ${esc(q[2])} <button data-next="yesno">Continue</button>`;
+  } else if (d.next === 'yesno') { R.i++; yesNo(); }
+  else if (d.next === 'recall') { R.i++; recall(); }
+  else return false;
   return true;
 }

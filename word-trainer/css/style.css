@@ -1,0 +1,64 @@
+/* ===== 1. Colours ===== */
+:root {
+  --bg: #f6f3ee; --card: #fffdfa; --ink: #1c2128; --muted: #676f7b; --line: #e4ded3;
+  --accent: #1d5c56; --accent-soft: #e3efec; --on-accent: #ffffff; --ok: #1c7a47; --no: #b23b2e;
+  --shadow: 0 1px 2px rgba(30, 25, 15, .05), 0 8px 24px rgba(30, 25, 15, .05);
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #101317; --card: #181c22; --ink: #eae7e1; --muted: #9aa3af; --line: #2a3039;
+  --accent: #79c7bc; --accent-soft: #1d2f30; --on-accent: #0c1716; --ok: #6fd39a; --no: #f2897c;
+  --shadow: none;
+  color-scheme: dark;
+}
+
+/* ===== 2. Type: four sizes only (13, 16, 20, 30) ===== */
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 400 16px/1.65 Inter, system-ui, sans-serif; }
+h1, h2, h3, .brand, .word { font-family: Fraunces, Georgia, serif; font-weight: 600; line-height: 1.25; }
+h1 { font-size: 30px; margin: 8px 0 12px; }
+h2 { font-size: 20px; margin: 0 0 8px; }
+p { margin: 0 0 14px; }
+.small, .eyebrow { font-size: 13px; color: var(--muted); }
+.eyebrow { text-transform: uppercase; letter-spacing: .09em; font-weight: 600; }
+
+/* ===== 3. Layout ===== */
+main { max-width: 640px; margin: 0 auto; padding: 20px 18px 110px; }
+.top { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between;
+  padding: 10px 14px; background: var(--bg); border-bottom: 1px solid var(--line); }
+.brand { color: var(--ink); text-decoration: none; font-size: 20px; }
+#tabs { position: fixed; left: 0; right: 0; bottom: 0; display: flex; justify-content: center;
+  background: var(--card); border-top: 1px solid var(--line); padding: 6px 6px calc(6px + env(safe-area-inset-bottom)); }
+#tabs a { flex: 1; max-width: 110px; text-align: center; padding: 8px 2px; border-radius: 12px;
+  color: var(--muted); text-decoration: none; font-size: 13px; font-weight: 500; }
+#tabs a.on { background: var(--accent-soft); color: var(--accent); }
+
+/* ===== 4. Cards, buttons, inputs ===== */
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 20px; margin-bottom: 16px; box-shadow: var(--shadow); }
+button, .btn, input, textarea, select { font: inherit; color: var(--ink); background: var(--card);
+  border: 1px solid var(--line); border-radius: 12px; padding: 11px 16px; }
+button, .btn { cursor: pointer; font-weight: 500; text-decoration: none; display: inline-block; }
+.primary { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+button:disabled { opacity: .4; cursor: default; }
+input, textarea, select { width: 100%; background: var(--bg); }
+textarea { resize: vertical; min-height: 84px; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.icon { width: 42px; height: 42px; padding: 0; display: grid; place-items: center; border-radius: 50%; }
+.icon svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.row { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 14px; }
+.row .end { margin-left: auto; }
+.option { display: block; width: 100%; text-align: left; margin-top: 10px; }
+
+/* ===== 5. Lessons and words ===== */
+.bar { display: block; height: 6px; border-radius: 9px; background: var(--line); overflow: hidden; margin: 8px 0 20px; }
+.bar i { display: block; height: 100%; background: var(--accent); }
+.word { font-size: 30px; margin: 0; }
+.wordline { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 16px; }
+.chip { background: var(--accent-soft); color: var(--accent); border-radius: 99px; padding: 3px 12px; font-size: 13px; font-weight: 600; }
+blockquote { margin: 0 0 16px; padding-left: 14px; border-left: 3px solid var(--accent); }
+label { display: block; font-weight: 600; margin-bottom: 6px; }
+.ok { color: var(--ok); }
+.no { color: var(--no); }
+.list { padding: 0; margin: 0; list-style: none; }
+.list li { padding: 10px 0; border-top: 1px solid var(--line); }
