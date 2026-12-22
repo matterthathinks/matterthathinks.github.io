@@ -33,6 +33,18 @@ function showSessionList() {
   }).join('');
 }
 
+// In lesson text: a taught word is bold the first time on a page, italic after that.
+function highlight(text, seen) {
+  const names = allWords().map((w) => w.word).sort((a, b) => b.length - a.length);
+  const pattern = new RegExp(`\\b(${names.join('|')})(s|es)?\\b`, 'gi');
+  return esc(text).replace(pattern, (match, word) => {
+    const key = word.toLowerCase();
+    const tag = seen.has(key) ? 'em' : 'strong';
+    seen.add(key);
+    return `<${tag}>${match}</${tag}>`;
+  });
+}
+
 function wordCard(w) {
   const roots = allRoots();
   return `<div class="card">
@@ -57,8 +69,9 @@ function showSession(n) {
   let html = '';
 
   if (step.kind === 'story') {
+    const seen = new Set();
     html = `${p.step ? '' : `<p>${esc(s.intro)}</p>`}<div class="card"><h2>${esc(step.lesson.heading)}</h2>
-      ${step.lesson.text.map((t) => `<p>${esc(t)}</p>`).join('')}</div>`;
+      ${step.lesson.text.map((t) => highlight(t, seen)).map((t) => `<p>${t}</p>`).join('')}</div>`;
   } else if (step.kind === 'word') {
     html = wordCard(findWord(step.word));
   } else if (step.kind === 'check') {
