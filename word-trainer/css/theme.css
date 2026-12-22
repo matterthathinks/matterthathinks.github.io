@@ -1,0 +1,39 @@
+/* Colours. Change them here. */
+:root {
+  --bg: #f7f5f0;
+  --card: #fff;
+  --ink: #1d232b;
+  --mut: #5f6b7a;
+  --line: #dcd7cc;
+  --acc: #1f5f5b;
+  --on: #fff;
+  --ok: #1e7a46;
+  --no: #b03a2e;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --bg: #14171b;
+    --card: #1d2127;
+    --ink: #e8e6e1;
+    --mut: #9aa4b2;
+    --line: #323842;
+    --acc: #6fbfb6;
+    --on: #0f1a19;
+    --ok: #6fd096;
+    --no: #f08a7e;
+    color-scheme: dark;
+  }
+}
+:root[data-theme='dark'] {
+  --bg: #14171b;
+  --card: #1d2127;
+  --ink: #e8e6e1;
+  --mut: #9aa4b2;
+  --line: #323842;
+  --acc: #6fbfb6;
+  --on: #0f1a19;
+  --ok: #6fd096;
+  --no: #f08a7e;
+  color-scheme: dark;
+}

@@ -1,0 +1,51 @@
+/* The My Book reading pages */
+.page {
+  font:
+    18px/1.75 Georgia,
+    serif;
+}
+.page h3 {
+  font:
+    600 15px system-ui,
+    sans-serif;
+  letter-spacing: 0.06em;
+  margin: 28px 0 8px;
+  color: var(--acc);
+}
+.page p {
+  margin: 0 0 14px;
+}
+.sheet {
+  font:
+    16px/1.5 system-ui,
+    sans-serif;
+  border: 1px solid var(--acc);
+  border-radius: 10px;
+  padding: 12px;
+  margin: 18px 0;
+}
+.ans {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+}
+.ans span {
+  min-width: 28px;
+}
+.ans input,
+.ans select {
+  width: auto;
+  flex: 1;
+  max-width: 260px;
+}
+.ans em {
+  font-style: normal;
+}
+.chip {
+  margin: 0 6px 8px 0;
+}
+.chip.done {
+  border-color: var(--ok);
+  color: var(--ok);
+}

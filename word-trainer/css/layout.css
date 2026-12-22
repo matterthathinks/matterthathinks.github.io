@@ -1,0 +1,132 @@
+/* Page layout, buttons, cards */
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font:
+    16px/1.55 system-ui,
+    sans-serif;
+}
+
+main {
+  max-width: 720px;
+  margin: auto;
+  padding: 16px;
+}
+h1 {
+  font:
+    600 26px Georgia,
+    serif;
+  margin: 4px 0 12px;
+}
+h2 {
+  font:
+    600 22px Georgia,
+    serif;
+  margin: 0 0 6px;
+}
+
+nav {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  padding-bottom: 10px;
+}
+
+button,
+select,
+input,
+textarea {
+  font: inherit;
+  color: var(--ink);
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 8px 12px;
+}
+
+button {
+  cursor: pointer;
+  white-space: nowrap;
+}
+button.on,
+button.go {
+  background: var(--acc);
+  color: var(--on);
+  border-color: var(--acc);
+}
+
+input,
+textarea {
+  width: 100%;
+}
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 16px;
+  margin: 0 0 12px;
+}
+
+.read {
+  font:
+    17px/1.7 Georgia,
+    serif;
+}
+.m {
+  color: var(--mut);
+  font-size: 14px;
+}
+.row {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+.opt {
+  display: block;
+  width: 100%;
+  text-align: left;
+  margin-top: 8px;
+  white-space: normal;
+}
+
+.ok {
+  color: var(--ok);
+}
+.no {
+  color: var(--no);
+}
+.bar {
+  height: 8px;
+  background: var(--line);
+  border-radius: 4px;
+}
+.bar i {
+  display: block;
+  height: 8px;
+  background: var(--acc);
+  border-radius: 4px;
+}
+
+pre {
+  white-space: pre-wrap;
+  font:
+    16px/1.65 Georgia,
+    serif;
+  margin: 0;
+}
+summary {
+  cursor: pointer;
+  color: var(--acc);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
