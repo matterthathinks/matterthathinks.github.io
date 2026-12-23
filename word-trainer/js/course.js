@@ -117,11 +117,12 @@ function showSession(n) {
     const percent = scores.length ? Math.round((scores.reduce((a, b) => a + b, 0) / scores.length) * 100) : 0;
     p.done = true;
     p.best = Math.max(p.best, percent);
+    p.score = {};
     p.step = 0; // next visit starts fresh
     save();
-    $('view').innerHTML = `<div class="card"><p class="eyebrow">Session ${n}</p><h1>Done.</h1><p>Practice score: ${percent}%</p>
-      <div class="row"><a class="btn primary" href="#review">Review</a><a class="btn" href="#sessions">All sessions</a></div></div>` +
-      READING.filter((x) => x.after === n).map((x) => pageRow(x.id, 'Intermission', x.title)).join('');
+    $('view').innerHTML = `<div class="card"><p class="eyebrow">Session ${n}</p><h1>Done.</h1><p>${scores.length ? `Practice score: ${percent}%` : 'You skipped the practice. The words will wait for you in Review.'}</p>
+      <div class="row"><a class="btn" href="#review">Review</a><a class="btn" href="#sessions">All sessions</a></div></div>` +
+      flowNav('session-' + n);
     return;
   }
 
@@ -129,7 +130,7 @@ function showSession(n) {
   $('view').innerHTML = `<p class="eyebrow">Session ${n} · step ${p.step + 1} of ${all.length}</p>
     <span class="bar"><i style="width:${((p.step + 1) / all.length) * 100}%"></i></span>${html}
     <div class="row"><button data-move="-1" ${p.step ? '' : 'disabled'}>Previous</button>
-    <button class="primary end" id="next" data-move="1" ${waits ? 'disabled' : ''}>Next</button></div>`;
+    <button class="primary end" id="next" data-move="1">${waits ? 'Skip' : 'Next'}</button></div>`;
   if (step.kind === 'yesno') yesNo();
   if (step.kind === 'recall') recall();
 }
@@ -137,7 +138,7 @@ function showSession(n) {
 function finishPractice(name, score) {
   progressOf(current).score[name] = score;
   save();
-  $('next').disabled = false;
+  $('next').textContent = 'Next';
 }
 function yesNo() {
   const list = SESSIONS[current].yesNo, q = list[R.i];

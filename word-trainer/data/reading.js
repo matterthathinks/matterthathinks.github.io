@@ -144,7 +144,7 @@ const READING = [
   },
 ];
 
-// Starting test: [word, correct meaning, wrong, wrong, wrong]
+// Starting test: [word, correct meaning, wrong, wrong, wrong]. Add as many as you like.
 const START_TEST = [
   ['altruistic', 'unselfish', 'proud', 'very tall', 'quarrelsome'],
   ['gauche', 'socially awkward', 'graceful', 'secretive', 'generous'],
@@ -166,4 +166,24 @@ const START_TEST = [
   ['indigent', 'very poor', 'angry', 'native to a place', 'hard to digest'],
   ['obsequious', 'overeager to please', 'gloomy', 'stubborn', 'out of date'],
   ['ennui', 'weary boredom', 'sudden joy', 'deep hatred', 'annual income'],
+  ['egotistical', 'boastful about oneself', 'very shy', 'fond of others', 'hard working'],
+  ['misogynist', 'one who hates women', 'one who hates marriage', 'one who loves humanity', 'one who studies women'],
+  ['adroit', 'skilful', 'clumsy', 'lazy', 'dishonest'],
+  ['monogamy', 'marriage to one person at a time', 'living alone', 'marriage to many', 'fear of marriage'],
+  ['pediatrician', "children's doctor", 'foot doctor', 'heart doctor', 'teacher of adults'],
+  ['psychosomatic', 'bodily illness linked to the mind', 'pretending to be ill', 'able to read minds', 'relating to old age'],
+  ['anthropology', 'study of humankind', 'study of ants', 'study of caves', 'study of money'],
+  ['etymology', 'study of word origins', 'study of insects', 'study of manners', 'study of diet'],
+  ['euphemism', 'a mild word for something unpleasant', 'a loud complaint', 'a false promise', 'a long speech'],
+  ['gregarious', 'fond of company', 'fond of food', 'full of grief', 'easily frightened'],
+  ['frugal', 'careful with money', 'generous to a fault', 'weak in health', 'quick to anger'],
+  ['pervasive', 'spreading everywhere', 'stubborn', 'persuasive', 'harmless'],
+  ['ephemeral', 'lasting a very short time', 'full of light', 'never ending', 'hard to please'],
+  ['candid', 'frank and honest', 'sweet and sugary', 'secretive', 'careless'],
+  ['placate', 'to calm an angry person', 'to put up posters', 'to replace', 'to insult'],
+  ['clandestine', 'done in secret', 'done by a family', 'done openly', 'done too late'],
+  ['lethargic', 'sluggish', 'deadly', 'cheerful', 'talkative'],
+  ['scrupulous', 'very careful to be honest', 'suspicious', 'untidy', 'boastful'],
+  ['benevolent', 'kindly and well-wishing', 'violent', 'wealthy', 'sleepy'],
+  ['nostalgia', 'longing for the past', 'dislike of noise', 'pain in the nose', 'love of travel'],
 ];
