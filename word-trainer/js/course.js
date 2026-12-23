@@ -21,16 +21,34 @@ function progressOf(n) {
   return S.course[n];
 }
 
+function sessionCard(n) {
+  const s = SESSIONS[n], p = progressOf(n), total = steps(n).length - 1;
+  const status = p.step ? `In progress, step ${p.step + 1}` : p.done ? `Completed, best ${p.best}%` : 'Not started';
+  return `<div class="card"><p class="eyebrow">Session ${n} · ${status}</p><h2>${esc(s.title)}</h2>
+    <p class="small">${s.words.map((w) => esc(w.word)).join(', ')}</p>
+    <span class="bar"><i style="width:${p.step ? (p.step / total) * 100 : p.done ? 100 : 0}%"></i></span>
+    <a class="btn primary" href="#session-${n}">${p.step ? 'Continue' : p.done ? 'Study again' : 'Start'}</a>
+    ${p.step ? `<button data-restart="${n}">Start over</button>` : ''}</div>`;
+}
+const pageRow = (id, label, title) => `<a class="pagerow" href="#read-${id}"><span class="small">${label}</span>${esc(title)}</a>`;
+const group = (label, title, open, body) => `<details class="chapter" ${open ? 'open' : ''}>
+  <summary><span class="eyebrow">${label}</span><h2>${esc(title)}</h2></summary>${body}</details>`;
+
+// Sessions screen: chapters that open and close, with reading pages in between.
 function showSessionList() {
-  $('view').innerHTML = '<h1>Sessions</h1>' + Object.keys(SESSIONS).map((n) => {
-    const s = SESSIONS[n], p = progressOf(n), total = steps(n).length - 1;
-    const status = p.step ? `In progress, step ${p.step + 1}` : p.done ? `Completed, best ${p.best}%` : 'Not started';
-    return `<div class="card"><p class="eyebrow">Session ${n} · ${status}</p><h2>${esc(s.title)}</h2>
-      <p class="small">${s.words.map((w) => esc(w.word)).join(', ')}</p>
-      <span class="bar"><i style="width:${p.step ? (p.step / total) * 100 : p.done ? 100 : 0}%"></i></span>
-      <a class="btn primary" href="#session-${n}">${p.step ? 'Continue' : p.done ? 'Study again' : 'Start'}</a>
-      ${p.step ? `<button data-restart="${n}">Start over</button>` : ''}</div>`;
-  }).join('');
+  const numbers = Object.keys(SESSIONS).map(Number).sort((a, b) => a - b);
+  const last = SESSIONS[S.last] ? +S.last : 0;
+  const test = S.test ? `First ${S.test.first}, latest ${S.test.last} of ${START_TEST.length}` : `${START_TEST.length} words, optional`;
+  const intro = READING.filter((p) => !p.after).map((p) => pageRow(p.id, 'Read', p.title)).join('') + pageRow('test', test, 'Starting test');
+  $('view').innerHTML = '<h1>Sessions</h1>' + group('Before you begin', 'Getting started', !last, intro) +
+    CHAPTERS.map(([title, from, to], i) => {
+      const inside = numbers.filter((n) => n >= from && n <= to);
+      if (!inside.length) return '';
+      const body = inside.map((n) => sessionCard(n) +
+        READING.filter((p) => p.after === n).map((p) => pageRow(p.id, 'Intermission', p.title)).join('')).join('');
+      const open = last ? last >= from && last <= to : i === 0;
+      return group(`Chapter ${i + 1}`, title, open, body);
+    }).join('');
 }
 
 // In lesson text: a taught word is bold the first time on a page, italic after that.
@@ -102,7 +120,8 @@ function showSession(n) {
     p.step = 0; // next visit starts fresh
     save();
     $('view').innerHTML = `<div class="card"><p class="eyebrow">Session ${n}</p><h1>Done.</h1><p>Practice score: ${percent}%</p>
-      <div class="row"><a class="btn primary" href="#review">Review</a><a class="btn" href="#sessions">All sessions</a></div></div>`;
+      <div class="row"><a class="btn primary" href="#review">Review</a><a class="btn" href="#sessions">All sessions</a></div></div>` +
+      READING.filter((x) => x.after === n).map((x) => pageRow(x.id, 'Intermission', x.title)).join('');
     return;
   }
 

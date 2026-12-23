@@ -62,3 +62,15 @@ label { display: block; font-weight: 600; margin-bottom: 6px; }
 .no { color: var(--no); }
 .list { padding: 0; margin: 0; list-style: none; }
 .list li { padding: 10px 0; border-top: 1px solid var(--line); }
+
+/* ===== 6. Chapters and reading pages ===== */
+.chapter { margin-bottom: 20px; }
+.chapter summary { cursor: pointer; list-style: none; display: grid; grid-template-columns: 1fr auto; align-items: center;
+  padding: 12px 4px; margin-bottom: 12px; border-bottom: 1px solid var(--line); }
+.chapter summary::-webkit-details-marker { display: none; }
+.chapter summary > * { grid-column: 1; margin: 0; }
+.chapter summary::after { content: '+'; grid-column: 2; grid-row: 1 / span 2; font-size: 20px; color: var(--muted); }
+.chapter[open] > summary::after { content: '\2212'; }
+.pagerow { display: block; margin-bottom: 16px; padding: 12px 20px; border: 1px dashed var(--line); border-radius: 14px;
+  background: var(--accent-soft); color: var(--ink); text-decoration: none; font-weight: 500; }
+.pagerow span { display: block; }

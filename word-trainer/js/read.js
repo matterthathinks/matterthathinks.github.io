@@ -1,28 +1,18 @@
 /*
- * Read tab: the start page, the starting test and the intermissions (text is in data/reading.js).
+ * Reading pages and the starting test, opened from the Sessions screen (text is in data/reading.js).
  */
 let RT = null; // starting test in progress
-
-SCREENS.read = () => {
-  const t = S.test;
-  $('view').innerHTML = '<h1>Read</h1><p class="small">Short pages to read between sessions.</p>' +
-    `<div class="card"><p class="eyebrow">Before Session 1</p><h2>Starting test</h2>
-      <p class="small">${t ? `First score ${t.first} of ${START_TEST.length}, latest ${t.last}.` : `${START_TEST.length} words. See where you begin.`}</p>
-      <a class="btn" href="#read-test">${t ? 'Take it again' : 'Take the test'}</a></div>` +
-    READING.map((p) => `<div class="card"><p class="eyebrow">${esc(p.when)}</p><h2>${esc(p.title)}</h2>
-      <a class="btn" href="#read-${p.id}">${p.quiz ? 'Open' : 'Read'}</a></div>`).join('');
-};
 
 function showReading(id) {
   if (id === 'test') { RT = { i: 0, right: 0 }; return askTest(); }
   const page = READING.find((p) => p.id === id);
-  if (!page) return SCREENS.read();
+  if (!page) return showSessionList();
   const quiz = (page.quiz || []).map(([q, options], i) => `<div class="card"><p>${i + 1}. ${esc(q)}</p>
     ${shuffle(options).map((o) => `<button class="option" data-rq="${i}" data-answer="${esc(o)}">${esc(o)}</button>`).join('')}
     <p id="rq${i}" role="status"></p></div>`).join('');
-  $('view').innerHTML = `<p class="eyebrow">${esc(page.when)}</p><h1>${esc(page.title)}</h1>
+  $('view').innerHTML = `<p class="eyebrow">${page.after ? 'Intermission' : 'Getting started'}</p><h1>${esc(page.title)}</h1>
     <div class="card">${page.text.map(([h, t]) => `<h2>${esc(h)}</h2><p>${esc(t)}</p>`).join('')}</div>${quiz}
-    <div class="row"><a class="btn" href="#read">All pages</a></div>`;
+    <div class="row"><a class="btn" href="#sessions">All sessions</a></div>`;
   $('view').dataset.page = id;
 }
 
@@ -33,7 +23,7 @@ function askTest() {
     save();
     $('view').innerHTML = `<div class="card"><p class="eyebrow">Starting test</p><h1>${RT.right} of ${START_TEST.length}</h1>
       <p>This is only a rough marker, not a measure of your whole vocabulary. Take it again after some weeks and compare.</p>
-      <div class="row"><a class="btn primary" href="#sessions">Go to sessions</a><a class="btn" href="#read">All pages</a></div></div>`;
+      <div class="row"><a class="btn primary" href="#sessions">Go to sessions</a><a class="btn" href="#read-start">Start here</a></div></div>`;
     return;
   }
   RT.options = shuffle(q.slice(1));

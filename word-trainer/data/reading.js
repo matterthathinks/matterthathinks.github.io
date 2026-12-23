@@ -1,13 +1,30 @@
 /*
- * Reading pages: the start page, the starting test and the intermissions.
- * To add a page, copy one block in READING and give it a new id.
+ * Chapters, reading pages and the starting test.
+ * A session joins its chapter by its number. A page with after: 6 appears
+ * below Session 6, once that session is on the site. after: 0 is Getting started.
  * In a quiz, the first option is the correct one.
  */
+// [name, first session, last session]
+const CHAPTERS = [
+  ['People and personalities', 1, 3],
+  ['Doctors', 4, 6],
+  ['Other practitioners', 7, 10],
+  ['Science and scientists', 11, 13],
+  ['Liars and lying', 14, 18],
+  ['Actions', 19, 23],
+  ['Speech habits', 24, 27],
+  ['Insults', 28, 31],
+  ['Flattery', 32, 38],
+  ['Everyday happenings', 39, 41],
+  ['What goes on', 42, 44],
+  ['Personal qualities', 45, 47],
+];
+
 const READING = [
   {
     id: 'start',
     title: 'Start here',
-    when: 'Before Session 1',
+    after: 0,
     text: [
       ['Why roots', 'Most of us learn words one at a time, and most of them slip away. This course works differently. You learn a root once, say "logos" for study, and it keeps turning up in new words. Soon you can make a fair guess at a word you have never seen.'],
       ['How one session goes', 'Read a short story, meet each word, answer a quick check. At the end you match, answer yes or no, type words from memory and write your own sentences.'],
@@ -20,7 +37,7 @@ const READING = [
   {
     id: 'habit',
     title: 'Building the habit',
-    when: 'Before Session 1',
+    after: 0,
     text: [
       ['Children do it for free', 'A small child picks up new words all day because everything is interesting and no question feels silly. Adults often stop asking. You can start again.'],
       ['Read a little, daily', 'A newspaper column, a chapter before sleep, a long article on the metro. When a new word appears, guess it from the sentence first, then look it up.'],
@@ -32,7 +49,7 @@ const READING = [
   {
     id: 'grammar',
     title: 'A quick grammar check',
-    when: 'After Session 3',
+    after: 3,
     text: [['Try these', 'Ten everyday sentences. Pick what you would write in an exam or a formal email, then read the reason.']],
     quiz: [
       ['___ and I are leaving early.', ['She', 'Her'], 'Drop "and I" and test it: "She is leaving."'],
@@ -50,7 +67,7 @@ const READING = [
   {
     id: 'usage',
     title: 'Rules that have relaxed',
-    when: 'After Session 6',
+    after: 6,
     text: [
       ['Language moves', 'Some things your teacher marked wrong are now accepted by most careful writers. Knowing which is which saves you needless worry.'],
       ['Ending with a preposition', '"Who did you go with?" is perfectly good English. "With whom did you go?" is more formal.'],
@@ -63,7 +80,7 @@ const READING = [
   {
     id: 'natural',
     title: 'Speaking naturally',
-    when: 'After Session 10',
+    after: 10,
     text: [
       ['Plain beats stiff', '"I will reply soon" sounds better than "I shall revert at the earliest". Write the way a clear, polite person talks.'],
       ['Indian English', 'Much of it is lively and widely understood here. "Prepone" is a neat word. But some habits can puzzle readers elsewhere.'],
@@ -75,7 +92,7 @@ const READING = [
   {
     id: 'proper',
     title: 'The right word',
-    when: 'After Session 13',
+    after: 13,
     text: [['Look-alikes', 'These pairs trip up even good writers. Choose, then read why.']],
     quiz: [
       ['The news did not ___ him at all.', ['affect', 'effect'], '"Affect" is usually the verb, "effect" usually the noun.'],
@@ -91,7 +108,7 @@ const READING = [
   {
     id: 'names',
     title: 'Words from names and places',
-    when: 'After Session 23',
+    after: 23,
     text: [
       ['Boycott', 'Charles Boycott was a land agent in Ireland. In 1880 the local people refused to deal with him, and his name became the word for it.'],
       ['Sandwich', 'Named after the fourth Earl of Sandwich, who is said to have liked meat between bread so he could carry on without a proper meal.'],
@@ -105,7 +122,7 @@ const READING = [
   {
     id: 'spelling',
     title: 'Spelling with less pain',
-    when: 'After Session 31',
+    after: 31,
     text: [
       ['Look for the parts', 'Roots help here too. "Misspell" is mis plus spell, so it has two s letters.'],
       ['I before E', '"Believe" and "field" follow it, "receive" flips after c, and "weird" ignores it. Treat it as a hint, not a law.'],

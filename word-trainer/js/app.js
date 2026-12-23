@@ -68,7 +68,7 @@ function firstTheme() {
 }
 
 /* ===== Screens ===== */
-const TABS = { home: 'Home', sessions: 'Sessions', read: 'Read', review: 'Review', roots: 'Roots', progress: 'Progress' };
+const TABS = { home: 'Home', sessions: 'Sessions', review: 'Review', roots: 'Roots', progress: 'Progress' };
 const SCREENS = {
   home() {
     const last = SESSIONS[S.last] ? S.last : null;
@@ -117,7 +117,7 @@ function show() {
   else if (name === 'review') showReview();
   else if (name.startsWith('read-')) showReading(name.slice(5));
   else (SCREENS[name] || SCREENS.home)();
-  const tab = session ? 'sessions' : name.startsWith('read') ? 'read' : SCREENS[name] || name === 'sessions' || name === 'review' ? name : 'home';
+  const tab = session || name.startsWith('read-') ? 'sessions' : SCREENS[name] || name === 'sessions' || name === 'review' ? name : 'home';
   $('tabs').innerHTML = Object.entries(TABS).map(([k, v]) => `<a href="#${k}" class="${k === tab ? 'on' : ''}">${v}</a>`).join('');
   $('back').style.visibility = name === 'home' ? 'hidden' : 'visible';
   scrollTo(0, 0);
