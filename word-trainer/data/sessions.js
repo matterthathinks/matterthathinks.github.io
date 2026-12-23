@@ -3,4 +3,4 @@
  * To add Session 4: upload data/session-04.js, then add 4 to this list.
  * That is the only other change you need.
  */
-const SESSION_LIST = [1, 2, 3, 4, 5, 6];
+const SESSION_LIST = [1, 2, 3, 4, 5, 6, 7];
