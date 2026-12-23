@@ -9,7 +9,6 @@ addSession(13, {
     "a": ["not", "Greek"],
     "ana": ["up", "Greek"],
     "dicha": ["in two", "Greek"],
-    "epi": ["on, upon", "Greek"],
     "lingua": ["tongue", "Latin"],
     "sophos": ["wise", "Greek"],
     "aphrodite": ["Greek love goddess", "Greek"],

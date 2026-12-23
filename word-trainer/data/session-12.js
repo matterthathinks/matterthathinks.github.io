@@ -16,13 +16,6 @@ addSession(12, {
   // [brackets] mark the word inside its example sentence.
   words: [
     {
-      word: "anthropology",
-      say: "an-thruh-POL-uh-jee",
-      roots: ["anthropos", "logos"],
-      meaning: "the study of how human beings and their cultures have developed",
-      example: "Her [anthropology] project compared harvest songs from two districts.",
-    },
-    {
       word: "astronomy",
       say: "uh-STRON-uh-mee",
       roots: ["astron", "nomos"],
@@ -175,9 +168,9 @@ addSession(12, {
   lessons: [
     {
       heading: "Humans, stars and horoscopes",
-      words: ["anthropology", "astronomy", "astrology"],
+      words: ["astronomy", "astrology"],
       text: [
-        "You have met the experts. Now meet their subjects and all the words that travel with them. Anthropos (humankind) with logos (study) gives anthropology. The describing word is anthropological (an-thruh-puh-LOJ-i-kul), as in \"an anthropological survey\".",
+        "You have met the experts. Now meet their subjects and all the words that travel with them. Anthropos (humankind) with logos (study) gives anthropology, a word you learned back in Session 3. The describing word is anthropological (an-thruh-puh-LOJ-i-kul), as in \"an anthropological survey\".",
         "Astron is star, nomos is order. Astronomy studies the order of the heavens. The describing word is astronomical (as-truh-NOM-i-kul). Because distances in space are so huge, we also use it for any enormous figure: \"The wedding bill was astronomical.\"",
         "Astron plus logos gives astrology, which tries to read the influence of the stars on our lives. The person is an astrologer (uh-STROL-uh-jer) and the describing word is astrological (as-truh-LOJ-i-kul).",
         "The trap: by roots, astrology looks like the \"study of stars\", yet the science is astronomy. Astrology is a popular belief, and scientific tests have not supported its predictions.",

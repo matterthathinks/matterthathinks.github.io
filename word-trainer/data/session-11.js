@@ -12,7 +12,6 @@ addSession(11, {
     "zoion": ["animal", "Greek"],
     "en": ["in", "Greek"],
     "tome": ["a cutting", "Greek"],
-    "philein": ["to love", "Greek"],
     "sema": ["sign", "Greek"],
     "socius": ["companion", "Latin"],
   },
