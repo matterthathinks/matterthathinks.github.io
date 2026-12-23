@@ -68,7 +68,7 @@ function firstTheme() {
 }
 
 /* ===== Screens ===== */
-const TABS = { home: 'Home', sessions: 'Sessions', review: 'Review', roots: 'Roots', progress: 'Progress' };
+const TABS = { home: 'Home', sessions: 'Sessions', read: 'Read', review: 'Review', roots: 'Roots', progress: 'Progress' };
 const SCREENS = {
   home() {
     const last = SESSIONS[S.last] ? S.last : null;
@@ -81,6 +81,7 @@ const SCREENS = {
         <p class="small">${resume ? `Session ${last}: ${esc(SESSIONS[last].title)}` : 'Read, practise, then come back to review.'}</p>
         <a class="btn primary" href="#${resume ? 'session-' + last : 'sessions'}">${resume ? 'Continue' : 'Open sessions'}</a>
       </div>
+      ${Object.keys(S.course).length ? '' : '<div class="card"><h2>New here?</h2><p class="small">Two minutes on how the course works.</p><a class="btn" href="#read-start">Start here</a></div>'}
       <div class="card">
         <h2>${dueWords().length} to review</h2>
         <p class="small">${newWords().length} words not tested yet.</p>
@@ -114,8 +115,9 @@ function show() {
   const session = name.match(/^session-(\d+)$/);
   if (session && SESSIONS[session[1]]) showSession(+session[1]);
   else if (name === 'review') showReview();
+  else if (name.startsWith('read-')) showReading(name.slice(5));
   else (SCREENS[name] || SCREENS.home)();
-  const tab = session ? 'sessions' : SCREENS[name] || name === 'sessions' || name === 'review' ? name : 'home';
+  const tab = session ? 'sessions' : name.startsWith('read') ? 'read' : SCREENS[name] || name === 'sessions' || name === 'review' ? name : 'home';
   $('tabs').innerHTML = Object.entries(TABS).map(([k, v]) => `<a href="#${k}" class="${k === tab ? 'on' : ''}">${v}</a>`).join('');
   $('back').style.visibility = name === 'home' ? 'hidden' : 'visible';
   scrollTo(0, 0);
