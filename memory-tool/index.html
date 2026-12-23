@@ -77,8 +77,8 @@
   <!-- SQUARES -->
   <section id="squares" class="panel" role="tabpanel">
     <div class="panel-head">
-      <h2>Squares, 1–25 — and how to get to 125 without memorising them</h2>
-      <p class="panel-note">Lock in 1–25 cold. Past 25, use the 50-Base and 100-Base two-part split rules to derive any square up to 125 in under three seconds.</p>
+      <h2>Squares, 1–50 — and how to get to 125 without memorising them</h2>
+      <p class="panel-note">Lock in 1–25 cold, then ride the +100d mirror around 25 and the 50-base rule straight to 50 (and up to 125) in under three seconds.</p>
     </div>
 
     <div class="ref-table-wrap">
@@ -106,9 +106,20 @@
           <p class="mono">75² → 7×8=56 → <strong>5625</strong>. 85² → 8×9=72 → <strong>7225</strong>.</p>
         </div>
         <div class="trick-card">
-          <h4>Mirror symmetry around 25 &amp; 50</h4>
-          <p>Numbers equidistant from 25 share the same last two digits: 24²=5<strong>76</strong> &amp; 26²=6<strong>76</strong>; 23²=5<strong>29</strong> &amp; 27²=7<strong>29</strong>.</p>
-          <p class="mono">32² = 2¹⁰ = <strong>1024</strong>. 33² = <strong>1089</strong> (reverse of 99² = 9801).</p>
+          <h4>Mirror symmetry around 25 (+100d rule)</h4>
+          <p class="mono">(25 + d)² = (25 − d)² + 100d</p>
+          <p>Same last two digits every time! Just add <span class="mono">100d</span> to its twin below 25.</p>
+          <p class="mono">d=1: 24²=5<strong>76</strong> → 26²=6<strong>76</strong> · d=2: 23²=5<strong>29</strong> → 27²=7<strong>29</strong><br>d=3: 22²=4<strong>84</strong> → 28²=7<strong>84</strong> · d=4: 21²=4<strong>41</strong> → 29²=8<strong>41</strong></p>
+        </div>
+        <div class="trick-card">
+          <h4>41–49 countdown pattern</h4>
+          <p>From 41² to 49², the front digits count <strong>up</strong> <span class="mono">16 → 24</span> while the last two digits are squares counting <strong>down</strong> <span class="mono">9² → 1²</span>.</p>
+          <p class="mono">41²=<strong>16</strong>81 · 42²=<strong>17</strong>64 · … · 48²=<strong>23</strong>04 · 49²=<strong>24</strong>01</p>
+        </div>
+        <div class="trick-card">
+          <h4>Memorable 31–39 landmarks</h4>
+          <p class="mono">32² = 2¹⁰ = <strong>1024</strong> · 33² = <strong>1089</strong> (reverse of 99²=9801)</p>
+          <p class="mono">35² = <strong>1225</strong> (3×4|25) · 36² = <strong>1296</strong> (6⁴) · 38² = <strong>1444</strong> (triple 4)</p>
         </div>
         <div class="trick-card">
           <h4>Step-up / step-down identity</h4>
@@ -122,7 +133,7 @@
         </div>
       </div>
 
-      <button id="revealBig" class="secondary-btn">Show computed values, 26 → 100</button>
+      <button id="revealBig" class="secondary-btn">Show computed values, 51 → 100</button>
       <div class="ref-table-wrap" id="bigSquaresWrap" hidden>
         <table class="ref-table" id="bigSquaresTable"></table>
       </div>
@@ -224,7 +235,7 @@
     <div id="quizSetup" class="quiz-setup">
       <div class="mode-row">
         <button class="mode-btn is-active" data-mode="tables">Tables <span class="mode-sub">type answer · ×1–10 (weighted 13–29)</span></button>
-        <button class="mode-btn" data-mode="squares">Squares &amp; √ <span class="mode-sub">type answer · n² (1–35) &amp; √N</span></button>
+        <button class="mode-btn" data-mode="squares">Squares &amp; √ <span class="mode-sub">type answer · n² (1–50) &amp; √N</span></button>
         <button class="mode-btn" data-mode="cubes">Cubes &amp; ∛ <span class="mode-sub">type answer · n³ (1–20) &amp; ∛N</span></button>
         <button class="mode-btn" data-mode="fractions">Fractions <span class="mode-sub">4 options · n/x → % (x ≤ 30)</span></button>
         <button class="mode-btn" data-mode="mixed">Mixed <span class="mode-sub">all four modes combined</span></button>

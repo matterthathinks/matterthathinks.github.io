@@ -2,8 +2,8 @@
 const TABLES_MAX_N = 30;
 const TABLES_MAX_M = 10;
 const HARD_TABLES = new Set([13, 14, 16, 17, 18, 19, 21, 22, 23, 24, 26, 27, 28, 29]); // weighted higher quietly
-const SQUARES_MEM_MAX = 25;
-const SQUARES_PRACTICE_MAX = 35;               // includes 26-35 so anchor/step-up tricks get drilled too
+const SQUARES_MEM_MAX = 50;
+const SQUARES_PRACTICE_MAX = 50;               // full 1-50 drill including 25-mirror & 50-base tricks
 const SQUARES_REF_MAX = 100;
 const CUBES_MAX = 20;
 const FRACTIONS_MAX_X = 30;
@@ -119,8 +119,10 @@ function renderTablesGrid() {
 /* ===================== REFERENCE: SQUARES ===================== */
 function renderSquares() {
   const t = document.getElementById('squaresTable');
-  let rows = '<tr><th>n</th><th>n²</th></tr>';
-  for (let n = 1; n <= SQUARES_MEM_MAX; n++) rows += `<tr><td>${n}</td><td>${n * n}</td></tr>`;
+  let rows = '<tr><th>n</th><th>n²</th><th>Pattern / shortcut</th></tr>';
+  for (let n = 1; n <= SQUARES_MEM_MAX; n++) {
+    rows += `<tr><td>${n}</td><td>${n * n}</td><td class="hint-cell">${escapeHint(getSquareTableHint(n))}</td></tr>`;
+  }
   t.innerHTML = rows;
 
   const big = document.getElementById('bigSquaresTable');
@@ -128,10 +130,11 @@ function renderSquares() {
   for (let n = SQUARES_MEM_MAX + 1; n <= SQUARES_REF_MAX; n++) bigRows += `<tr><td>${n}</td><td>${n * n}</td></tr>`;
   big.innerHTML = bigRows;
 }
+function escapeHint(s) { return s || '—'; }
 document.getElementById('revealBig').addEventListener('click', (e) => {
   const wrap = document.getElementById('bigSquaresWrap');
   wrap.hidden = !wrap.hidden;
-  e.target.textContent = wrap.hidden ? 'Show computed values, 26 → 100' : 'Hide computed values';
+  e.target.textContent = wrap.hidden ? `Show computed values, ${SQUARES_MEM_MAX + 1} → ${SQUARES_REF_MAX}` : 'Hide computed values';
 });
 
 /* ===================== REFERENCE: CUBES ===================== */
@@ -209,17 +212,52 @@ function formatValue(category, val) {
 }
 
 /* ===================== QUIZ: TRICK HINTS FOR FEEDBACK ===================== */
+function getSquareTableHint(n) {
+  if (n === 25) return 'Anchor (mirror center): 625';
+  if (n === 32) return '2¹⁰ · or 18² + 700';
+  if (n === 33) return 'Reverse of 99² (9801) · 17² + 800';
+  if (n === 38) return 'Triple 4s · 12² + 1300';
+  if (n === 50) return 'Base 50: 25 | 00';
+  if (n % 10 === 5) {
+    const a = Math.floor(n / 10);
+    return `${a}×${a + 1} = ${a * (a + 1)}, append 25`;
+  }
+  if (n >= 41 && n <= 49) {
+    const d = 50 - n;
+    return `50−${d}: ${25 - d} | ${String(d * d).padStart(2, '0')} (${d}²)`;
+  }
+  if (n > 25 && n <= 40) {
+    const d = n - 25;
+    const mirror = 25 - d;
+    return `${mirror}² (${mirror * mirror}) + ${100 * d}`;
+  }
+  return '';
+}
+
 function getSquareHint(n) {
+  if (n === 25) return `Center anchor: 25² = 625 (numbers ±d around it end in the same 2 digits)`;
+  if (n === 32) return `Binary anchor: 32² = 2¹⁰ = 1024 (also 18² + 700 = 324 + 700)`;
+  if (n === 33) return `Mirror of 17²: 289 + 800 = 1089 (and reverse of 99² = 9801)`;
+  if (n === 38) return `Mirror of 12²: 144 + 1300 = 1444 (triple 4!)`;
+  if (n === 50) return `50² = 2500 (center of the 50-base rule)`;
   if (n % 10 === 5) {
     const a = Math.floor(n / 10);
     return `Ending in 5: ${a} × ${a + 1} = ${a * (a + 1)}, append 25 → ${n * n}`;
   }
-  if (n > 25 && n <= 35) {
+  if (n >= 41 && n <= 49) {
     const d = 50 - n;
-    return `50-base (d=${d}): (25−${d}) | ${d}² → ${25 - d} | ${d * d} = ${n * n}`;
+    return `50-base (d=${d}): (25−${d}) | ${d}² → ${25 - d} | ${String(d * d).padStart(2, '0')} = ${n * n}`;
   }
-  if (n === 24 || n === 26) return `Mirror around 25: 24² = 576, 26² = 676 (both end in 76)`;
-  if (n === 23 || n === 27) return `Mirror around 25: 23² = 529, 27² = 729 (both end in 29)`;
+  if (n > 25 && n <= 40) {
+    const d = n - 25;
+    const mirror = 25 - d;
+    return `Mirror around 25 (d=${d}): ${mirror}² + ${100 * d} = ${mirror * mirror} + ${100 * d} = ${n * n}`;
+  }
+  if (n >= 20 && n <= 24) {
+    const d = 25 - n;
+    const twin = 25 + d;
+    return `Mirror pair with ${twin}²: ${n}² = ${n * n}, ${twin}² = ${twin * twin} (+${100 * d}, same last 2 digits)`;
+  }
   return '';
 }
 

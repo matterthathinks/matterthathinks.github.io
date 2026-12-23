@@ -260,6 +260,7 @@ img, svg { max-width: 100%; }
 .ref-table th:first-child { background: var(--focus-zone); z-index: 1; }
 .ref-table tr:last-child td { border-bottom: none; }
 .ref-table tr:hover td { background: var(--focus-zone); }
+.ref-table .hint-cell { text-align: left; color: var(--ink-soft); font-size: 12px; }
 .ref-table--dense th, .ref-table--dense td { padding: 6px 9px; font-size: 12px; }
 .ref-table--dense .blank { color: var(--line-strong); }
 
