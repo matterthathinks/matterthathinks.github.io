@@ -48,7 +48,7 @@
     return all.map((w, i) => {
       const opts = shuffle([w, ...shuffle(all.filter(x => x.word !== w.word && x.meaning !== w.meaning)).slice(0, 3)]);
       return {
-        id: 10000 + i, topic: `Words · S${w.session}`, source: "Word Trainer",
+        id: 10000 + i, topic: `Words · S${w.session}`, source: "Vocabulary",
         prompt: `Choose the meaning of <strong>${esc(w.word)}</strong>:`,
         options: opts.map(o => o.meaning), answer: opts.findIndex(o => o.word === w.word),
         explanation: `${w.word}: ${w.meaning}. ${(w.example || "").replace(/\[|\]/g, "")}`,
@@ -109,10 +109,10 @@
 
         <div class="hub-divider">Single-subject practice</div>
         <div class="solo-links">
-          <a href="../word-trainer/index.html">Word Trainer →</a>
-          <a href="../grammar/index.html">Grammar →</a>
-          <a href="../idioms/index.html">Idioms &amp; Phrases →</a>
-          <a href="../reading/index.html">Reading &amp; Logic →</a>
+          <a href="vocabulary/index.html">Vocabulary →</a>
+          <a href="grammar/index.html">Grammar →</a>
+          <a href="idioms/index.html">Idioms &amp; Phrases →</a>
+          <a href="reading/index.html">Reading &amp; Logic →</a>
         </div>
 
         <div style="margin-top:24px;">
@@ -208,10 +208,10 @@
   // Solo redirect hint inside custom mix
   function updateSoloHint() {
     const checks = [
-      ["cG", "Grammar", "../grammar/index.html"],
-      ["cI", "Idioms & Phrases", "../idioms/index.html"],
-      ["cR", "Reading & Logic", "../reading/index.html"],
-      ["cW", "Word Trainer", "../word-trainer/index.html"]
+      ["cG", "Grammar", "grammar/index.html"],
+      ["cI", "Idioms & Phrases", "idioms/index.html"],
+      ["cR", "Reading & Logic", "reading/index.html"],
+      ["cW", "Vocabulary", "vocabulary/index.html"]
     ].filter(([id]) => document.getElementById(id).checked);
     const el = document.getElementById("soloHint");
     if (checks.length === 1) {
@@ -223,16 +223,16 @@
   }
   ["cG", "cI", "cR", "cW"].forEach(id => document.getElementById(id).onchange = updateSoloHint);
 
-  // Load Word Trainer words silently from ../word-trainer/data/
+  // Load Vocabulary words silently from vocabulary/data/
   (async () => {
     const s = document.createElement("script");
-    s.src = "../word-trainer/data/sessions.js";
+    s.src = "vocabulary/data/sessions.js";
     s.onload = async () => {
       const list = typeof SESSION_LIST !== "undefined" ? SESSION_LIST : [];
       for (const n of list) {
         await new Promise(done => {
           const sc = document.createElement("script");
-          sc.src = `../word-trainer/data/session-${String(n).padStart(2, "0")}.js`;
+          sc.src = `vocabulary/data/session-${String(n).padStart(2, "0")}.js`;
           sc.onload = done; sc.onerror = done; document.body.appendChild(sc);
         });
       }

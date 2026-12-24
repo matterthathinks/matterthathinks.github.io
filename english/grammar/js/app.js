@@ -75,7 +75,7 @@
     document.getElementById("app").innerHTML = `
       <header class="top">
         <div class="top-left">
-          <a class="back-link" href="../english/index.html">${ICON.back}<span>English</span></a>
+          <a class="back-link" href="../index.html">${ICON.back}<span>English</span></a>
         </div>
         <div class="top-center">
           <div class="seg">
@@ -599,34 +599,63 @@
     }
 
     function openData() {
+      const backupStr = JSON.stringify({ app: cfg.key, state: S });
       document.getElementById("dataBody").innerHTML = `
-        <p style="font-size:0.86rem; color:var(--ink-soft); margin-bottom:14px;">Saved automatically in this browser. Reattempt any question as many times as you want.</p>
-        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:16px;">
-          <button class="btn btn-primary" id="bExp">Download backup</button>
-          <button class="btn" id="bImp">Restore backup</button>
+        <p style="font-size:0.84rem; color:var(--ink-soft); margin-bottom:10px;">Saved automatically in this browser. Copy to move progress, or paste/import a backup.</p>
+        <textarea id="bkText" class="note-area" style="min-height:84px; font-family:var(--mono); font-size:0.74rem; margin-bottom:10px;">${esc(backupStr)}</textarea>
+        <div style="display:flex; gap:7px; flex-wrap:wrap; margin-bottom:14px;">
+          <button class="btn btn-sm btn-primary" id="bCopy">Copy</button>
+          <button class="btn btn-sm" id="bPaste">Restore pasted</button>
+          <button class="btn btn-sm" id="bExp">Download</button>
+          <button class="btn btn-sm" id="bImp">Import file</button>
           <input type="file" id="fImp" accept=".json" style="display:none;" />
         </div>
         <div style="border-top:1px solid var(--line); padding-top:12px; display:flex; flex-direction:column; gap:8px;">
-          <button class="btn" id="bClrT">Reset current topic (keep history)</button>
-          <button class="btn btn-danger" id="bWipe">Erase all data</button>
+          <button class="btn btn-sm" id="bClrT">Reset current topic (keep history)</button>
+          <button class="btn btn-sm btn-danger" id="bWipe">Erase all data</button>
         </div>`;
+      const applyBackupText = txt => {
+        const p = JSON.parse(txt), d = defaultState();
+        let nx = null;
+        if (p && p.app === "english.all" && p.sites && p.sites[cfg.key]) {
+          nx = p.sites[cfg.key];
+        } else if (p && p.state && p.state.practiceAnswers) {
+          const valid = new Set(QS.map(q => String(q.id)));
+          const st = defaultState();
+          Object.entries(p.state.practiceAnswers || {}).forEach(([id, a]) => { if (valid.has(String(id))) st.answers[id] = a; });
+          Object.entries(p.state.history || {}).forEach(([id, h]) => { if (valid.has(String(id))) st.history[id] = h; });
+          Object.entries(p.state.bookmarks || {}).forEach(([id, v]) => { if (valid.has(String(id))) st.bookmarks[id] = v; });
+          Object.entries(p.state.notes || {}).forEach(([id, v]) => { if (valid.has(String(id))) st.notes[id] = v; });
+          nx = st;
+        } else {
+          nx = p.state || p;
+          if (!nx || typeof nx.answers !== "object") throw new Error("Invalid backup");
+        }
+        S = { ...d, ...nx, streak: { ...d.streak, ...(nx.streak || {}) }, ui: { ...d.ui, ...(nx.ui || {}) } };
+        save(true);
+        document.getElementById("dataModal").classList.remove("open");
+        rebuildList(false); render(); toast("Restored");
+      };
+      document.getElementById("bCopy").onclick = () => {
+        const ta = document.getElementById("bkText"); ta.select();
+        if (navigator.clipboard) navigator.clipboard.writeText(ta.value).then(() => toast("Copied"), () => toast("Select & copy manually"));
+        else { document.execCommand("copy"); toast("Copied"); }
+      };
+      document.getElementById("bPaste").onclick = () => {
+        try { applyBackupText(document.getElementById("bkText").value); }
+        catch (err) { toast("Invalid backup text"); }
+      };
       document.getElementById("bExp").onclick = () => {
         const a = document.createElement("a");
         a.href = URL.createObjectURL(new Blob([JSON.stringify({ app: cfg.key, state: S }, null, 2)], { type: "application/json" }));
-        a.download = `${cfg.key}.backup.json`; a.click(); URL.revokeObjectURL(a.href); toast("Backup saved");
+        a.download = `${cfg.key}.backup.json`; a.click(); URL.revokeObjectURL(a.href); toast("Downloaded");
       };
       document.getElementById("bImp").onclick = () => document.getElementById("fImp").click();
       document.getElementById("fImp").onchange = e => {
         const f = e.target.files[0]; if (!f) return;
         const r = new FileReader();
-        r.onload = () => {
-          try {
-            const p = JSON.parse(r.result), d = defaultState(), nx = p.state || p;
-            S = { ...d, ...nx }; save(true);
-            document.getElementById("dataModal").classList.remove("open");
-            rebuildList(false); render(); toast("Restored");
-          } catch (err) { toast("Invalid file"); }
-        }; r.readAsText(f);
+        r.onload = () => { try { applyBackupText(r.result); } catch (err) { toast("Invalid file"); } };
+        r.readAsText(f);
       };
       document.getElementById("bClrT").onclick = () => {
         document.getElementById("dataModal").classList.remove("open");
