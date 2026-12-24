@@ -70,8 +70,8 @@
       </div>
       <div class="top-center">
         <div class="seg">
-          <a href="index.html" style="padding:4px 12px; border-radius:7px; color:var(--muted); font-size:0.79rem; font-weight:500;">Overview</a>
-          <a href="mock.html" style="padding:4px 12px; border-radius:7px; background:var(--card); color:var(--ink); font-size:0.79rem; font-weight:600; box-shadow:0 1px 2px rgba(0,0,0,.06);">Test</a>
+          <a href="index.html" style="padding:4px 12px; border-radius:7px; color:var(--muted); font-size:13px; font-weight:500;">Overview</a>
+          <a href="mock.html" style="padding:4px 12px; border-radius:7px; background:var(--card); color:var(--ink); font-size:13px; font-weight:600; box-shadow:0 1px 2px rgba(0,0,0,.06);">Test</a>
         </div>
       </div>
       <div class="top-right">

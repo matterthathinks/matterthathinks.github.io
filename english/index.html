@@ -16,8 +16,8 @@
     </div>
     <div class="top-center">
       <div class="seg">
-        <a href="index.html" style="padding:4px 12px; border-radius:7px; background:var(--card); color:var(--ink); font-size:0.79rem; font-weight:600; box-shadow:0 1px 2px rgba(0,0,0,.06);">Overview</a>
-        <a href="mock.html" style="padding:4px 12px; border-radius:7px; color:var(--muted); font-size:0.79rem; font-weight:500;">Test</a>
+        <a href="index.html" style="padding:4px 12px; border-radius:7px; background:var(--card); color:var(--ink); font-size:13px; font-weight:600; box-shadow:0 1px 2px rgba(0,0,0,.06);">Overview</a>
+        <a href="mock.html" style="padding:4px 12px; border-radius:7px; color:var(--muted); font-size:13px; font-weight:500;">Test</a>
       </div>
     </div>
     <div class="top-right">
@@ -105,16 +105,16 @@
         <button class="btn btn-sm btn-quiet" id="bkClose">Close</button>
       </div>
       <div class="modal-body">
-        <p style="font-size:0.84rem; color:var(--ink-soft); margin-bottom:10px;">Includes Vocabulary, Grammar, Idioms, Reading &amp; Mock history. Paste an all-in-one, single-site, Word Trainer, or v6 backup to restore.</p>
-        <textarea id="bkText" class="note-area" style="min-height:110px; font-family:var(--mono); font-size:0.74rem; margin-bottom:10px;"></textarea>
-        <div style="display:flex; gap:7px; flex-wrap:wrap;">
-          <button class="btn btn-sm btn-primary" id="bkCopy">Copy</button>
-          <button class="btn btn-sm" id="bkPaste">Restore pasted</button>
-          <button class="btn btn-sm" id="bkDown">Download</button>
-          <button class="btn btn-sm" id="bkFileBtn">Import file</button>
+        <p style="font-size:13px; color:var(--muted); margin-bottom:12px;">Includes Vocabulary, Grammar, Idioms, Reading &amp; Mock history. Paste an all-in-one, single-site, Word Trainer, or v6 backup to restore.</p>
+        <textarea id="bkText" class="note-area" style="min-height:110px; margin-bottom:12px;"></textarea>
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <button class="btn btn-primary" id="bkCopy">Copy</button>
+          <button class="btn" id="bkPaste">Restore</button>
+          <button class="btn" id="bkDown">Download</button>
+          <button class="btn" id="bkFileBtn">Import file</button>
           <input type="file" id="bkFile" accept=".json" style="display:none;" />
         </div>
-        <p id="bkMsg" style="font-size:0.8rem; color:var(--muted); margin-top:10px;"></p>
+        <p id="bkMsg" style="font-size:13px; color:var(--muted); margin-top:10px;"></p>
       </div>
     </div>
   </div>

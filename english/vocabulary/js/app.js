@@ -105,9 +105,9 @@ const SCREENS = {
         const known = words.filter((w) => stat(w).box >= 3).length;
         return `<p>Session ${n}: ${known} of ${words.length} mastered</p><span class="bar"><i style="width:${(known / words.length) * 100}%"></i></span>`;
       }).join('') + `<p class="small">Mastered means three correct answers on spaced days.</p></div>
-      <div class="card"><h2>Backup</h2><p class="small">Progress lives in this browser. Copy this text to move it, or paste an old copy and restore.</p>
+      <div class="card"><h2>Backup</h2><p class="small">Progress lives in this browser. Copy to move it, download a file, or paste/import a Word Trainer or all-in-one English backup.</p>
       <textarea id="backup">${esc(JSON.stringify(S))}</textarea>
-      <div class="row"><button data-act="copy">Copy</button><button data-act="restore">Restore</button></div><p id="msg" class="small" role="status"></p></div>`;
+      <div class="row"><button class="primary" data-act="copy">Copy</button><button data-act="restore">Restore</button><button data-act="download">Download</button><button data-act="import">Import file</button><input type="file" id="bkFile" accept=".json" style="display:none;"></div><p id="msg" class="small" role="status"></p></div>`;
   },
 };
 
@@ -152,11 +152,39 @@ document.addEventListener('click', (e) => {
     navigator.clipboard.writeText($('backup').value).then(() => { $('msg').textContent = 'Copied.'; }, () => { $('msg').textContent = 'Use your keyboard to copy.'; });
   } else if (d.act === 'restore') {
     try {
-      const old = JSON.parse($('backup').value);
-      if (!old.p) throw new Error('not a backup');
+      const parsed = JSON.parse($('backup').value);
+      const old = parsed && parsed.app === 'english.all' && parsed.sites && parsed.sites['wordTrainer.v1']
+        ? parsed.sites['wordTrainer.v1'] : parsed;
+      if (!old || !old.p) throw new Error('not a backup');
       S = Object.assign({ p: {}, own: {}, days: {}, course: {} }, old); save(); show();
       $('msg').textContent = 'Restored.';
     } catch (err) { $('msg').textContent = 'That text is not a valid backup.'; }
+  } else if (d.act === 'download') {
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([JSON.stringify(S)], { type: 'application/json' }));
+    a.download = `wordTrainer-backup-${new Date().toISOString().slice(0, 10)}.json`;
+    a.click(); URL.revokeObjectURL(a.href);
+    $('msg').textContent = 'Downloaded.';
+  } else if (d.act === 'import') {
+    const fi = $('bkFile');
+    if (fi) {
+      fi.onchange = (ev) => {
+        const f = ev.target.files[0]; if (!f) return;
+        const rd = new FileReader();
+        rd.onload = () => {
+          try {
+            const parsed = JSON.parse(rd.result);
+            const old = parsed && parsed.app === 'english.all' && parsed.sites && parsed.sites['wordTrainer.v1']
+              ? parsed.sites['wordTrainer.v1'] : parsed;
+            if (!old || !old.p) throw new Error('not a backup');
+            S = Object.assign({ p: {}, own: {}, days: {}, course: {} }, old); save(); show();
+            $('msg').textContent = 'Restored from file.';
+          } catch (err) { $('msg').textContent = 'That file is not a valid backup.'; }
+        };
+        rd.readAsText(f); ev.target.value = '';
+      };
+      fi.click();
+    }
   }
   else if (!courseClick(d)) reviewClick(d);
 });

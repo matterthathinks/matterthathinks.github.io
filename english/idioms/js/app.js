@@ -459,12 +459,12 @@
         <div class="wt-card">
           <h2>Backup</h2>
           <p class="wt-sub">Progress stays in this browser. Copy to move it, download a file, or paste an older backup to restore.</p>
-          <textarea id="pgBkText" class="note-area" style="min-height:92px; font-family:var(--mono); font-size:0.74rem; margin-bottom:10px;">${esc(backupStr)}</textarea>
-          <div class="wt-row" style="margin-bottom:12px;">
-            <button class="btn btn-sm btn-primary" id="pgCopy">Copy</button>
-            <button class="btn btn-sm" id="pgPaste">Restore pasted</button>
-            <button class="btn btn-sm" id="pgExp">Download</button>
-            <button class="btn btn-sm" id="pgImp">Import file</button>
+          <textarea id="pgBkText" class="note-area" style="min-height:92px; margin-bottom:12px;">${esc(backupStr)}</textarea>
+          <div class="wt-row" style="margin-bottom:14px;">
+            <button class="btn btn-primary" id="pgCopy">Copy</button>
+            <button class="btn" id="pgPaste">Restore</button>
+            <button class="btn" id="pgExp">Download</button>
+            <button class="btn" id="pgImp">Import file</button>
             <input type="file" id="pgFile" accept=".json" style="display:none;" />
           </div>
           <div style="border-top:1px solid var(--line); padding-top:12px; display:flex; gap:8px; flex-wrap:wrap;">
@@ -824,48 +824,26 @@
     function openData() {
       const backupStr = JSON.stringify({ app: cfg.key, state: S });
       document.getElementById("dataBody").innerHTML = `
-        <p style="font-size:0.84rem; color:var(--ink-soft); margin-bottom:10px;">Saved automatically in this browser. Copy to move progress, or paste/import a backup.</p>
-        <textarea id="bkText" class="note-area" style="min-height:84px; font-family:var(--mono); font-size:0.74rem; margin-bottom:10px;">${esc(backupStr)}</textarea>
-        <div style="display:flex; gap:7px; flex-wrap:wrap; margin-bottom:14px;">
-          <button class="btn btn-sm btn-primary" id="bCopy">Copy</button>
-          <button class="btn btn-sm" id="bPaste">Restore pasted</button>
-          <button class="btn btn-sm" id="bExp">Download</button>
-          <button class="btn btn-sm" id="bImp">Import file</button>
+        <p style="font-size:13px; color:var(--muted); margin-bottom:12px;">Saved automatically in this browser. Copy to move progress, or paste/import a backup.</p>
+        <textarea id="bkText" class="note-area" style="min-height:92px; margin-bottom:12px;">${esc(backupStr)}</textarea>
+        <div style="display:flex; gap:10px; flex-wrap:wrap; margin-bottom:14px;">
+          <button class="btn btn-primary" id="bCopy">Copy</button>
+          <button class="btn" id="bPaste">Restore</button>
+          <button class="btn" id="bExp">Download</button>
+          <button class="btn" id="bImp">Import file</button>
           <input type="file" id="fImp" accept=".json" style="display:none;" />
         </div>
         <div style="border-top:1px solid var(--line); padding-top:12px; display:flex; flex-direction:column; gap:8px;">
           <button class="btn btn-sm" id="bClrT">Reset current topic (keep history)</button>
           <button class="btn btn-sm btn-danger" id="bWipe">Erase all data</button>
         </div>`;
-      const applyBackupText = txt => {
-        const p = JSON.parse(txt), d = defaultState();
-        let nx = null;
-        if (p && p.app === "english.all" && p.sites && p.sites[cfg.key]) {
-          nx = p.sites[cfg.key];
-        } else if (p && p.state && p.state.practiceAnswers) {
-          const valid = new Set(QS.map(q => String(q.id)));
-          const st = defaultState();
-          Object.entries(p.state.practiceAnswers || {}).forEach(([id, a]) => { if (valid.has(String(id))) st.answers[id] = a; });
-          Object.entries(p.state.history || {}).forEach(([id, h]) => { if (valid.has(String(id))) st.history[id] = h; });
-          Object.entries(p.state.bookmarks || {}).forEach(([id, v]) => { if (valid.has(String(id))) st.bookmarks[id] = v; });
-          Object.entries(p.state.notes || {}).forEach(([id, v]) => { if (valid.has(String(id))) st.notes[id] = v; });
-          nx = st;
-        } else {
-          nx = p.state || p;
-          if (!nx || typeof nx.answers !== "object") throw new Error("Invalid backup");
-        }
-        S = { ...d, ...nx, streak: { ...d.streak, ...(nx.streak || {}) }, ui: { ...d.ui, ...(nx.ui || {}) } };
-        save(true);
-        document.getElementById("dataModal").classList.remove("open");
-        rebuildList(false); render(); toast("Restored");
-      };
       document.getElementById("bCopy").onclick = () => {
         const ta = document.getElementById("bkText"); ta.select();
         if (navigator.clipboard) navigator.clipboard.writeText(ta.value).then(() => toast("Copied"), () => toast("Select & copy manually"));
         else { document.execCommand("copy"); toast("Copied"); }
       };
       document.getElementById("bPaste").onclick = () => {
-        try { applyBackupText(document.getElementById("bkText").value); }
+        try { applyBackupText(document.getElementById("bkText").value, "dataModal"); }
         catch (err) { toast("Invalid backup text"); }
       };
       document.getElementById("bExp").onclick = () => {
@@ -877,7 +855,7 @@
       document.getElementById("fImp").onchange = e => {
         const f = e.target.files[0]; if (!f) return;
         const r = new FileReader();
-        r.onload = () => { try { applyBackupText(r.result); } catch (err) { toast("Invalid file"); } };
+        r.onload = () => { try { applyBackupText(r.result, "dataModal"); } catch (err) { toast("Invalid file"); } };
         r.readAsText(f);
       };
       document.getElementById("bClrT").onclick = () => {
