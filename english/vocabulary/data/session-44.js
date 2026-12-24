@@ -115,9 +115,9 @@ addSession(44, {
       words: ["oscillate", "oscillation"],
       text: [
         "We finish Chapter 15 by splitting mental swinging cleanly from physical swinging. Our third new root is Latin oscillum, a swing.",
-        "Oscillate (OS-uh-layt — double l!) means to move steadily back and forth through space: a pedestal fan head turning left and right, a grandfather clock's pendulum, a swaying mango branch in a breeze, or an electricity needle bouncing on a stabilizer. Its noun is oscillation (os-uh-LAY-shun).",
-        "Keep the final pair pinned to your desk: people's undecided minds vacillate; physical pendulums, fans and needles oscillate.",
-        "Easy to confuse: spelling matters — vacillate has one c and two l's; oscillate has sc and two l's. Do not swap them: calling a swaying fan \"vacillating\" sounds odd, and calling a nervous voter \"oscillating\" sounds mechanical (unless you are joking!).",
+        "Oscillate (OS-uh-layt — double l!) means to move steadily back and forth: a pedestal fan head turning left and right, a grandfather clock's pendulum, a swaying mango branch in a breeze, or an electricity needle bouncing on a stabilizer. Its noun is oscillation (os-uh-LAY-shun). Figuratively, a person can also oscillate between two opinions or choices.",
+        "A handy rule of thumb: vacillate describes an undecided mind, while oscillate starts with physical swinging back and forth and stretches to wavering between options.",
+        "Easy to confuse: spelling matters — vacillate has one c and two l's; oscillate has sc and two l's. Calling a swaying fan \"vacillating\" sounds odd, though a voter can oscillate between two choices.",
       ],
       question: "As the ceiling rope swung the wooden jhoola gently forward and back, children counted every single…",
       options: ["oscillation", "vacillation", "intimation"], // the first one is correct
@@ -143,7 +143,7 @@ addSession(44, {
     ["Does ambivalent mean feeling nothing at all (indifferent)?", false, "Ambi- + valeo means strong conflicting feelings."],
     ["Can someone feel ambivalence about leaving a stressful job they still loved?", true, "Yes, two opposite feelings at once."],
     ["Does a pedestal fan head oscillate back and forth?", true, "From Latin oscillum, a swing."],
-    ["Does oscillate describe physical swaying rather than mental hesitation?", true, "Minds vacillate; pendulums oscillate."],
+    ["Can a person oscillate between two opinions?", true, "Yes, it can describe wavering as well as swinging."],
     ["Does similis in simulation mean 'different'?", false, "Similis means like or similar."],
   ],
 });

@@ -187,7 +187,7 @@ addSession(37, {
     ["Are interpersonal skills mainly about how you interact with other people?", true, "Inter- means between."],
     ["Does intrapersonal awareness take place inside your own mind?", true, "Intra- means within."],
     ["Is an intramuscular injection given directly into a muscle?", true, "Intra- + musculus (muscle)."],
-    ["Big Test 2 check: is a clear, easy-to-read textbook called perspicacious?", false, "Clear writing is perspicuous; a sharp mind is perspicacious."],
-    ["Big Test 2 check: is a frank, artless child called ingenuous?", true, "Ingenuous means frank; ingenious means clever."],
+    ["Is a clear, easy-to-read textbook called perspicacious?", false, "Clear writing is perspicuous; a sharp mind is perspicacious."],
+    ["Is a frank, artless child called ingenuous?", true, "Ingenuous means frank; ingenious means clever."],
   ],
 });
