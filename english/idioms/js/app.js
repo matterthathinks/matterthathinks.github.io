@@ -102,6 +102,7 @@
     let drillActive = false, drillIds = [], peeking = false, flipped = false, noteOpen = null;
     let shufIds = [], optCache = {}, elim = {}, paused = false, qSec = 0, lastQId = null;
     let navStack = [];
+    let sessionWrongTries = Object.create(null);
 
     document.getElementById("app").innerHTML = `
       <header class="top">
@@ -704,25 +705,40 @@
           isQuiz = true;
           const chosen = S.answers[q.id];
           const done = chosen !== undefined;
+          const tries = sessionWrongTries[q.id] || [];
           const order = optOrder(q);
           const optsHtml = order.map((oi, dp) => {
             const isC = oi === q.answer, isP = oi === chosen;
+            const triedWrong = !done && tries.includes(oi);
             let cls = "opt-btn";
             if (done) { if (isC) cls += " correct"; else if (isP) cls += " wrong"; }
-            const mark = done ? (isC ? "Correct" : isP ? "Yours" : "") : "";
-            return `<div class="opt-row"><button class="${cls}" data-sq="${q.id}" data-oi="${oi}" ${done ? "disabled" : ""}>
+            else if (triedWrong) { cls += " wrong"; }
+            const mark = done ? (isC ? "Correct" : isP ? "Yours" : "") : (triedWrong ? "Try again" : "");
+            return `<div class="opt-row"><button class="${cls}" data-sq="${q.id}" data-oi="${oi}" ${(done || triedWrong) ? "disabled" : ""}>
               <span class="opt-key">${"ABCD"[dp]}</span><span class="opt-txt">${esc(q.options[oi])}</span>
               ${mark ? `<span class="opt-mark">${mark}</span>` : ""}
             </button></div>`;
           }).join("");
+          const tryMsg = (!done && tries.length)
+            ? `<div class="explain no" style="display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap;">
+                <span class="exp-head no" style="margin:0;">Not this one. Try again.</span>
+                <button type="button" class="btn btn-sm" id="sqReveal">Show answer</button>
+              </div>`
+            : "";
           const expHtml = done ? `<div class="explain ${chosen === q.answer ? "ok" : "no"}">
-            <div class="exp-head ${chosen === q.answer ? "ok" : "no"}">${chosen === q.answer ? "Correct" : `Answer: ${"ABCD"[order.indexOf(q.answer)]}`}</div>
+            <div class="exp-head ${chosen === q.answer ? "ok" : "no"}">${chosen === q.answer ? "Yes." : `Answer: ${"ABCD"[order.indexOf(q.answer)]}`}</div>
             <div class="exp-body">${esc(q.explanation)}</div>
             ${q.hook ? `<div class="exp-hook">${esc(q.hook)}</div>` : ""}
-          </div>` : "";
+            <div class="exp-foot">
+              <button type="button" class="btn btn-sm btn-quiet" id="sqRetry">Try again</button>
+            </div>
+          </div>` : tryMsg;
           body = `<div class="wt-card">
-            <p class="eyebrow">${esc(step.label || "Quick check")}</p>
-            <div class="q-prompt" style="margin-top:6px;">${q.prompt}</div>
+            <div style="display:flex; align-items:center; justify-content:space-between; gap:8px;">
+              <p class="eyebrow" style="margin:0;">${esc(step.label || "Quick check")}</p>
+              <button type="button" class="btn btn-sm btn-quiet" id="sqSave" style="${S.bookmarks[q.id] ? "color:var(--warn);" : ""}">${S.bookmarks[q.id] ? "Saved" : "Save"}</button>
+            </div>
+            <div class="q-prompt" style="margin-top:8px;">${q.prompt}</div>
             <div class="options">${optsHtml}</div>
             ${expHtml}
           </div>`;
@@ -774,74 +790,48 @@
       document.getElementById("ssPrev").onclick = () => { if (p.step > 0) { p.step--; save(); renderTopicLesson(); window.scrollTo(0, 0); } };
       document.getElementById("ssNext").onclick = () => { if (p.step < all.length - 1) { p.step++; save(); renderTopicLesson(); window.scrollTo(0, 0); } };
       document.querySelectorAll("[data-sq]").forEach(b => b.onclick = () => {
-        pick(Number(b.dataset.sq), Number(b.dataset.oi));
+        const qid = Number(b.dataset.sq), oi = Number(b.dataset.oi);
+        const q = BY_ID[qid];
+        if (!q || S.answers[qid] !== undefined) return;
+        if (oi !== q.answer) {
+          if (!sessionWrongTries[qid]) sessionWrongTries[qid] = [];
+          if (!sessionWrongTries[qid].includes(oi)) {
+            sessionWrongTries[qid].push(oi);
+            const h = S.history[qid] || { attempts: 0, right: 0, wrong: 0, everWrong: false, fixed: false, totalTime: 0, lastTime: null };
+            h.attempts++; h.wrong++; h.everWrong = true; h.fixed = false;
+            S.history[qid] = h;
+            S.streak.current = 0;
+            save();
+          }
+          renderTopicLesson();
+          return;
+        }
+        delete sessionWrongTries[qid];
+        pick(qid, oi);
       });
+      const sqRev = document.getElementById("sqReveal");
+      if (sqRev && isQuiz) sqRev.onclick = () => {
+        const q = BY_ID[step.qid];
+        const lastWrong = (sessionWrongTries[q.id] || []).slice(-1)[0];
+        delete sessionWrongTries[q.id];
+        pick(q.id, lastWrong !== undefined ? lastWrong : (q.answer === 0 ? 1 : 0));
+      };
+      const sqRet = document.getElementById("sqRetry");
+      if (sqRet && isQuiz) sqRet.onclick = () => {
+        delete S.answers[step.qid]; delete S.guesses[step.qid]; delete optCache[step.qid]; delete sessionWrongTries[step.qid];
+        save(); renderTopicLesson();
+      };
+      const sqSav = document.getElementById("sqSave");
+      if (sqSav && isQuiz) sqSav.onclick = () => {
+        if (S.bookmarks[step.qid]) { delete S.bookmarks[step.qid]; toast("Removed"); }
+        else { S.bookmarks[step.qid] = true; toast("Saved"); }
+        save(); renderTopicLesson();
+      };
     }
 
     function renderTopicLesson() {
       if (COURSE && Array.isArray(COURSE.sessions)) { renderSessionStep(); return; }
-      const t = (S.ui.lessonTopic && ORDERED_TOPICS.includes(S.ui.lessonTopic)) ? S.ui.lessonTopic : ORDERED_TOPICS[0];
-      S.ui.lessonTopic = t;
-      const ti = ORDERED_TOPICS.indexOf(t);
-      const prevT = ti > 0 ? ORDERED_TOPICS[ti - 1] : null;
-      const nextT = ti < ORDERED_TOPICS.length - 1 ? ORDERED_TOPICS[ti + 1] : null;
-      const qs = QS.filter(q => q.topic === t);
-      let c = 0, w = 0;
-      qs.forEach(q => { const a = S.answers[q.id]; if (a !== undefined) { if (a === q.answer && !S.guesses[q.id]) c++; else w++; } });
-      const d = c + w;
-      const lesson = LESSONS[t] || {};
-      const ruleIds = (cfg.ruleMap && cfg.ruleMap[t]) || [];
-      const matchedRules = ruleIds.map(id => RULES.find(r => r.id === id)).filter(Boolean);
-      const isRead = !!(S.readTopics && S.readTopics[t]);
-      const pct = qs.length ? Math.round((d / qs.length) * 100) : 0;
-      const paras = (lesson.intro || []).map(p => `<p class="lesson-lead">${esc(p)}</p>`).join("");
-      const tip = lesson.tip ? `<div class="lesson-tip">${esc(lesson.tip)}</div>` : "";
-      const notesHtml = matchedRules.map(r => `
-        <details class="chapter" ${matchedRules.length === 1 ? "open" : ""}>
-          <summary>${esc(r.title)}</summary>
-          <div class="chapter-body">${r.html}</div>
-        </details>`).join("");
-      const labelOf = k => (LESSONS[k] && LESSONS[k].title) || k;
-
-      document.getElementById("topicView").innerHTML = `
-        <div class="book-intro">
-          <p class="eyebrow">${esc(lesson.kicker || "Topic")} · ${d} of ${qs.length} done</p>
-          <h1>${esc(labelOf(t))}</h1>
-          <span class="wt-bar" style="margin:10px 0 0;"><i style="width:${pct}%"></i></span>
-        </div>
-        ${(paras || tip) ? `<div class="wt-card">${paras}${tip}</div>` : ""}
-        ${notesHtml || `<div class="wt-card"><p class="wt-sub" style="margin:0;">Quick practice topic — jump straight into the questions below.</p></div>`}
-        <div class="wt-card">
-          <h2>Ready to try it?</h2>
-          <p class="wt-sub">${qs.length} questions${d ? ` · ${c} right so far` : ""}${w ? ` · ${w} worth another look` : ""}</p>
-          <div class="wt-row">
-            <button class="btn btn-primary" id="tlPrac">${d ? "Continue practice" : "Practise this topic"}</button>
-            ${cfg.flashcards ? `<button class="btn" id="tlCards">Flashcards</button>` : ""}
-            ${w ? `<button class="btn btn-danger" id="tlRetry">Retry ${w}</button>` : ""}
-            <button class="btn btn-quiet btn-sm" id="tlRead">${isRead ? "Marked as read" : "Mark as read"}</button>
-          </div>
-        </div>
-        <div class="lesson-nav">
-          ${prevT ? `<button class="btn btn-sm" id="tlPrev">← ${esc(labelOf(prevT))}</button>` : `<span></span>`}
-          ${nextT ? `<button class="btn btn-sm end" id="tlNext">${esc(labelOf(nextT))} →</button>` : `<button class="btn btn-sm end" id="tlAll">All topics</button>`}
-        </div>`;
-
-      document.getElementById("tlPrac").onclick = () => openTopicPractice(t, "mcq");
-      const tc = document.getElementById("tlCards");
-      if (tc) tc.onclick = () => openTopicPractice(t, "cards");
-      const tr = document.getElementById("tlRetry");
-      if (tr) tr.onclick = () => { navStack.push({ view: "topic", lessonTopic: t }); S.ui.view = "practice"; startWrongDrill(t); };
-      document.getElementById("tlRead").onclick = () => {
-        if (!S.readTopics) S.readTopics = {};
-        if (S.readTopics[t]) delete S.readTopics[t]; else S.readTopics[t] = true;
-        save(); renderTopicLesson();
-      };
-      const tp = document.getElementById("tlPrev");
-      if (tp) tp.onclick = () => { S.ui.lessonTopic = prevT; save(); renderTopicLesson(); window.scrollTo(0, 0); };
-      const tn = document.getElementById("tlNext");
-      if (tn) tn.onclick = () => { S.ui.lessonTopic = nextT; save(); renderTopicLesson(); window.scrollTo(0, 0); };
-      const ta = document.getElementById("tlAll");
-      if (ta) ta.onclick = () => goView("topics", { tab: true });
+      goView("topics", { tab: true });
     }
 
     function renderProgress() {
@@ -1325,7 +1315,21 @@
     document.addEventListener("keydown", e => {
       if (e.key === "Escape") { document.querySelectorAll(".modal-bg.open, .sheet-backdrop.open").forEach(m => m.classList.remove("open")); return; }
       if (["input", "textarea", "select"].includes((e.target.tagName || "").toLowerCase())) return;
-      if (document.querySelector(".modal-bg.open") || S.ui.view !== "practice") return;
+      if (document.querySelector(".modal-bg.open")) return;
+      if (S.ui.view === "topic" && COURSE) {
+        if (e.key === "ArrowLeft") { const p = document.getElementById("ssPrev"); if (p && !p.disabled) { e.preventDefault(); p.click(); } return; }
+        if (e.key === "ArrowRight" || e.key === "Enter") { const n = document.getElementById("ssNext") || document.getElementById("sdNext") || document.getElementById("gpNext") || document.getElementById("gpStart"); if (n) { e.preventDefault(); n.click(); } return; }
+        const l2 = e.key.toLowerCase();
+        let idxOpt = -1;
+        if ("1234".includes(e.key)) idxOpt = Number(e.key) - 1;
+        else if ("abcd".includes(l2)) idxOpt = "abcd".indexOf(l2);
+        if (idxOpt >= 0) {
+          const btns = document.querySelectorAll("[data-sq]");
+          if (btns[idxOpt] && !btns[idxOpt].disabled) { e.preventDefault(); btns[idxOpt].click(); }
+        }
+        return;
+      }
+      if (S.ui.view !== "practice") return;
       const q = curQ();
       if (e.key === "ArrowLeft") { e.preventDefault(); document.getElementById("btnPrev").click(); return; }
       if (e.key === "ArrowRight") { e.preventDefault(); document.getElementById("btnNext").click(); return; }
