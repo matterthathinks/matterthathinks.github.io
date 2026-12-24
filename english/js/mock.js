@@ -147,6 +147,7 @@
           <div class="util-right">
             <button class="timer-chip" id="eTimer" title="Tap to pause/resume">00:00</button>
             <button class="text-btn" id="ePalBtn">Palette</button>
+            <button class="text-btn active" id="eSubmitTop">Submit</button>
           </div>
         </div>
         <div class="thin-bar"><div class="ok" id="eBar"></div></div>
@@ -383,8 +384,15 @@
     document.getElementById("eClear").style.display = ses.done ? "none" : "inline-flex";
     document.getElementById("eClear").disabled = ch === undefined;
     document.getElementById("ePrev").disabled = ses.idx === 0;
-    document.getElementById("eNext").textContent = ses.done ? "Next" : "Save & Next";
-    document.getElementById("eNext").disabled = ses.done && ses.idx === ses.qs.length - 1;
+    const isLast = ses.idx === ses.qs.length - 1;
+    document.getElementById("eNext").textContent = ses.done ? "Next" : (isLast ? "Submit" : "Save & Next");
+    document.getElementById("eNext").disabled = ses.done && isLast;
+    const stop = document.getElementById("eSubmitTop");
+    if (stop) {
+      stop.style.display = "inline-flex";
+      stop.textContent = ses.done ? "Results" : "Submit";
+      stop.classList.toggle("active", !ses.done);
+    }
     document.getElementById("eSubmit").style.display = ses.done ? "none" : "inline-flex";
     document.getElementById("eNew").style.display = ses.done ? "inline-flex" : "none";
     renderPalette();
@@ -422,12 +430,22 @@
   document.getElementById("eMark").onclick = () => { ses.rev[ses.idx] = true; if (ses.idx < ses.qs.length - 1) ses.idx++; render(); };
   document.getElementById("eClear").onclick = () => { delete ses.answers[ses.idx]; render(); };
   document.getElementById("ePrev").onclick = () => { if (ses.idx > 0) { ses.idx--; render(); } };
-  document.getElementById("eNext").onclick = () => { if (!ses.done) delete ses.rev[ses.idx]; if (ses.idx < ses.qs.length - 1) ses.idx++; else if (!ses.done) toast("Saved"); render(); };
-  document.getElementById("eSubmit").onclick = () => {
+  function askSubmit() {
     document.getElementById("eSheet").classList.remove("open");
     const sk = ses.qs.length - Object.keys(ses.answers).length;
     confirmBox("Submit mock?", sk ? `${sk} unanswered. Submit now?` : "Submit and view results?", "Submit", submit);
+  }
+  document.getElementById("eNext").onclick = () => {
+    if (!ses.done) delete ses.rev[ses.idx];
+    if (ses.idx < ses.qs.length - 1) { ses.idx++; render(); }
+    else if (!ses.done) askSubmit();
   };
+  document.getElementById("eSubmitTop").onclick = () => {
+    if (!ses) return;
+    if (ses.done) document.getElementById("repModal").classList.add("open");
+    else askSubmit();
+  };
+  document.getElementById("eSubmit").onclick = askSubmit;
   document.getElementById("eNew").onclick = () => { ses = null; render(); };
   document.getElementById("eExit").onclick = () => {
     document.getElementById("eSheet").classList.remove("open");
