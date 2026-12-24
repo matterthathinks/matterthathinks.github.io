@@ -65,9 +65,13 @@ function highlight(text, seen) {
 
 function wordCard(w) {
   const roots = allRoots();
+  const isSaved = !!(S.saved && S.saved[w.word]);
   return `<div class="card">
     <div class="wordline"><h1 class="word">${esc(w.word)}</h1>
-      <button class="icon" data-say="${esc(w.word)}" aria-label="Hear ${esc(w.word)}">${ICON.sound}</button></div>
+      <div style="display:flex; align-items:center; gap:8px;">
+        <button type="button" class="save-btn${isSaved ? ' on' : ''}" data-save="${esc(w.word)}" aria-pressed="${isSaved ? 'true' : 'false'}">${isSaved ? 'Saved' : 'Save'}</button>
+        <button class="icon" data-say="${esc(w.word)}" aria-label="Hear ${esc(w.word)}">${ICON.sound}</button>
+      </div></div>
     <p class="small">${esc(w.say)}</p>
     <div class="chips">${w.roots.filter((r) => roots[r]).map((r) => `<span class="chip">${esc(r)} = ${esc(roots[r][0])}</span>`).join('')}</div>
     <p>${esc(w.meaning)}</p><blockquote>${example(w)}</blockquote>

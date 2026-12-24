@@ -7,8 +7,16 @@
   const ICON = {
     back: '<svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>',
     sun: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></svg>',
-    moon: '<svg viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 019.5 4a8 8 0 1010.5 10.5z"/></svg>'
+    moon: '<svg viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 019.5 4a8 8 0 1010.5 10.5z"/></svg>',
+    sound: '<svg viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4zM17 9a4 4 0 010 6"/></svg>'
   };
+  function speakText(text) {
+    try {
+      const u = new SpeechSynthesisUtterance(String(text || "").replace(/\s+vs\.\s+/g, " versus "));
+      u.lang = "en-US"; u.rate = 0.88;
+      speechSynthesis.cancel(); speechSynthesis.speak(u);
+    } catch (e) {}
+  }
 
   const today = () => { const d = new Date(); return Math.floor((d.getTime() - d.getTimezoneOffset() * 6e4) / 864e5); };
   const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -60,9 +68,9 @@
 
   function defaultState() {
     return {
-      answers: {}, history: {}, bookmarks: {}, guesses: {}, notes: {}, cards: {}, readTopics: {}, course: {},
+      answers: {}, history: {}, bookmarks: {}, guesses: {}, notes: {}, cards: {}, readTopics: {}, course: {}, days: {},
       streak: { current: 0, best: 0 }, sessionSeconds: 0,
-      ui: { view: "home", mode: "mcq", level: "all", topic: "ALL", status: "all", timer: "per_q", shufOpt: false, shufQ: false, lastQId: null, lessonTopic: null, lastSession: null, guidePage: null }
+      ui: { view: "home", mode: "mcq", level: "all", topic: "ALL", status: "all", timer: "per_q", shufOpt: false, shufQ: false, lastQId: null, lessonTopic: null, lastSession: null, guidePage: null, progTab: "session" }
     };
   }
 
@@ -72,7 +80,7 @@
       if (!raw && legacyKey) raw = localStorage.getItem(legacyKey);
       if (raw) {
         const p = JSON.parse(raw), d = defaultState();
-        return { ...d, ...p, readTopics: { ...(p.readTopics || {}) }, course: { ...(p.course || {}) }, streak: { ...d.streak, ...(p.streak || {}) }, ui: { ...d.ui, ...(p.ui || {}) } };
+        return { ...d, ...p, readTopics: { ...(p.readTopics || {}) }, course: { ...(p.course || {}) }, days: { ...(p.days || {}) }, streak: { ...d.streak, ...(p.streak || {}) }, ui: { ...d.ui, ...(p.ui || {}) } };
       }
     } catch (e) {}
     return defaultState();
@@ -103,6 +111,7 @@
     let shufIds = [], optCache = {}, elim = {}, paused = false, qSec = 0, lastQId = null;
     let navStack = [];
     let sessionWrongTries = Object.create(null);
+    let sessionPeek = Object.create(null);
 
     document.getElementById("app").innerHTML = `
       <header class="top">
@@ -443,6 +452,18 @@
       const lastS = COURSE && S.ui.lastSession ? findSession(S.ui.lastSession) : null;
       const lastSP = lastS ? courseProgress(lastS.id) : null;
       const resumeS = lastS && lastSP && !lastSP.done && lastSP.step > 0;
+      const days = S.days || {};
+      const td = today();
+      let stDays = 0;
+      if (days[td] || days[td - 1]) {
+        let cur = days[td] ? td : td - 1;
+        while (days[cur]) { stDays++; cur--; }
+      }
+      const rhythm = stDays
+        ? (days[td]
+            ? `${stDays === 1 ? "Good to see you today" : `Day ${stDays} in a row`}${ok ? ` · ${ok} right` : ""}`
+            : `${stDays}-day streak waiting for you${ok ? ` · ${ok} right` : ""}`)
+        : (ok ? `${ok} right so far` : "");
       const subText = lastS
         ? `Session ${lastS.id}: ${esc(lastS.title)}${done ? ` · ${done} of ${tot} done` : ""}`
         : `${lastLabel ? `Last topic: ${esc(lastLabel)} · ` : ""}${done ? `${done} of ${tot} attempted${acc !== null ? ` · ${acc}% accuracy` : ""}` : `${tot} questions across ${COURSE ? COURSE.sessions.length + " sessions" : ORDERED_TOPICS.length + " topics"}.`}`;
@@ -451,6 +472,7 @@
         <div class="wt-hero">
           <p class="eyebrow">Welcome back</p>
           <h1>${esc(cfg.title)}</h1>
+          ${rhythm ? `<p class="small" style="margin:-8px 0 16px; font-size:13px; color:var(--muted);">${esc(rhythm)}</p>` : ""}
         </div>
         <div class="wt-card">
           <h2>${resumeS || done || lastT ? "Where you left off" : "Start exploring"}</h2>
@@ -691,11 +713,23 @@
       } else if (step.kind === "cards") {
         body = `<div class="wt-card">
           ${step.heading ? `<h2>${esc(step.heading)}</h2>` : ""}
-          ${(step.items || []).map(it => `<div class="guide-item">
-            <div class="guide-term">${esc(it.term)}</div>
-            <div class="guide-def">${esc(it.def)}</div>
-            ${it.ex ? `<div class="guide-ex">${esc(it.ex)}</div>` : ""}
-          </div>`).join("")}
+          ${(step.items || []).map(it => {
+            const nk = "card:" + it.term;
+            const hasNote = !!S.notes[nk];
+            const openN = noteOpen === nk || hasNote;
+            return `<div class="guide-item">
+              <div class="guide-term-row">
+                <div class="guide-term">${esc(it.term)}</div>
+                ${cfg.speak ? `<button type="button" class="guide-say" data-say="${esc(it.term)}" aria-label="Hear ${esc(it.term)}">${ICON.sound}</button>` : ""}
+              </div>
+              <div class="guide-def">${esc(it.def)}</div>
+              ${it.ex ? `<div class="guide-ex">${esc(it.ex)}</div>` : ""}
+              <div class="note-wrap" style="margin-top:6px;">
+                <button type="button" class="note-toggle" data-cnote="${esc(nk)}">${hasNote ? "Your note" : "+ Add note / own sentence"}</button>
+                ${openN ? `<textarea class="note-area" data-carea="${esc(nk)}" style="min-height:60px;" placeholder="Write a quick note or sentence…">${esc(S.notes[nk] || "")}</textarea>` : ""}
+              </div>
+            </div>`;
+          }).join("")}
           ${step.tip ? `<div class="lesson-tip">${esc(step.tip)}</div>` : ""}
         </div>`;
       } else if (step.kind === "quiz") {
@@ -706,33 +740,34 @@
           const chosen = S.answers[q.id];
           const done = chosen !== undefined;
           const tries = sessionWrongTries[q.id] || [];
+          const activeWrong = sessionPeek[q.id];
           const order = optOrder(q);
           const optsHtml = order.map((oi, dp) => {
-            const isC = oi === q.answer, isP = oi === chosen;
-            const triedWrong = !done && tries.includes(oi);
+            const isC = oi === q.answer;
+            const isPeekW = activeWrong === oi;
+            const isSavedW = done && activeWrong === undefined && chosen === oi && !isC;
+            const triedWrong = tries.includes(oi);
             let cls = "opt-btn";
-            if (done) { if (isC) cls += " correct"; else if (isP) cls += " wrong"; }
-            else if (triedWrong) { cls += " wrong"; }
-            const mark = done ? (isC ? "Correct" : isP ? "Yours" : "") : (triedWrong ? "Try again" : "");
-            return `<div class="opt-row"><button class="${cls}" data-sq="${q.id}" data-oi="${oi}" ${(done || triedWrong) ? "disabled" : ""}>
+            if (isPeekW || isSavedW) cls += " wrong";
+            else if (done && activeWrong === undefined && isC) cls += " correct";
+            else if (triedWrong) cls += " wrong";
+            const mark = (isPeekW || isSavedW) ? "Try again" : (done && activeWrong === undefined && isC) ? "Correct" : (triedWrong ? "Try again" : "");
+            return `<div class="opt-row"><button type="button" class="${cls}" data-sq="${q.id}" data-oi="${oi}">
               <span class="opt-key">${"ABCD"[dp]}</span><span class="opt-txt">${esc(q.options[oi])}</span>
               ${mark ? `<span class="opt-mark">${mark}</span>` : ""}
             </button></div>`;
           }).join("");
-          const tryMsg = (!done && tries.length)
+          const showingWrong = activeWrong !== undefined || (!done && tries.length > 0);
+          const expHtml = showingWrong
             ? `<div class="explain no" style="display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap;">
                 <span class="exp-head no" style="margin:0;">Not this one. Try again.</span>
                 <button type="button" class="btn btn-sm" id="sqReveal">Show answer</button>
               </div>`
-            : "";
-          const expHtml = done ? `<div class="explain ${chosen === q.answer ? "ok" : "no"}">
-            <div class="exp-head ${chosen === q.answer ? "ok" : "no"}">${chosen === q.answer ? "Yes." : `Answer: ${"ABCD"[order.indexOf(q.answer)]}`}</div>
-            <div class="exp-body">${esc(q.explanation)}</div>
-            ${q.hook ? `<div class="exp-hook">${esc(q.hook)}</div>` : ""}
-            <div class="exp-foot">
-              <button type="button" class="btn btn-sm btn-quiet" id="sqRetry">Try again</button>
-            </div>
-          </div>` : tryMsg;
+            : done ? `<div class="explain ${chosen === q.answer ? "ok" : "no"}">
+                <div class="exp-head ${chosen === q.answer ? "ok" : "no"}">${chosen === q.answer ? "Yes." : `Answer: ${"ABCD"[order.indexOf(q.answer)]}`}</div>
+                <div class="exp-body">${esc(q.explanation)}</div>
+                ${q.hook ? `<div class="exp-hook">${esc(q.hook)}</div>` : ""}
+              </div>` : "";
           body = `<div class="wt-card">
             <div style="display:flex; align-items:center; justify-content:space-between; gap:8px;">
               <p class="eyebrow" style="margin:0;">${esc(step.label || "Quick check")}</p>
@@ -741,6 +776,10 @@
             <div class="q-prompt" style="margin-top:8px;">${q.prompt}</div>
             <div class="options">${optsHtml}</div>
             ${expHtml}
+            <div class="note-wrap">
+              <button type="button" class="note-toggle" id="sqNoteBtn">${S.notes[q.id] ? "Your note" : "+ Add note"}</button>
+              ${(noteOpen === q.id || S.notes[q.id]) ? `<textarea id="sqNoteArea" class="note-area" style="min-height:60px;" placeholder="Write a note…">${esc(S.notes[q.id] || "")}</textarea>` : ""}
+            </div>
           </div>`;
         }
       } else {
@@ -792,34 +831,43 @@
       document.querySelectorAll("[data-sq]").forEach(b => b.onclick = () => {
         const qid = Number(b.dataset.sq), oi = Number(b.dataset.oi);
         const q = BY_ID[qid];
-        if (!q || S.answers[qid] !== undefined) return;
+        if (!q) return;
         if (oi !== q.answer) {
+          sessionPeek[qid] = oi;
           if (!sessionWrongTries[qid]) sessionWrongTries[qid] = [];
           if (!sessionWrongTries[qid].includes(oi)) {
             sessionWrongTries[qid].push(oi);
-            const h = S.history[qid] || { attempts: 0, right: 0, wrong: 0, everWrong: false, fixed: false, totalTime: 0, lastTime: null };
-            h.attempts++; h.wrong++; h.everWrong = true; h.fixed = false;
-            S.history[qid] = h;
-            S.streak.current = 0;
-            save();
+            if (S.answers[qid] === undefined) {
+              const h = S.history[qid] || { attempts: 0, right: 0, wrong: 0, everWrong: false, fixed: false, totalTime: 0, lastTime: null };
+              h.attempts++; h.wrong++; h.everWrong = true; h.fixed = false;
+              S.history[qid] = h;
+              if (!S.days) S.days = {};
+              S.days[today()] = 1;
+              S.streak.current = 0;
+              save();
+            }
           }
           renderTopicLesson();
           return;
         }
+        delete sessionPeek[qid];
         delete sessionWrongTries[qid];
-        pick(qid, oi);
+        if (S.answers[qid] !== q.answer) {
+          delete S.answers[qid];
+          delete S.guesses[qid];
+          pick(qid, oi);
+        } else {
+          renderTopicLesson();
+        }
       });
       const sqRev = document.getElementById("sqReveal");
       if (sqRev && isQuiz) sqRev.onclick = () => {
         const q = BY_ID[step.qid];
-        const lastWrong = (sessionWrongTries[q.id] || []).slice(-1)[0];
+        const lastWrong = sessionPeek[q.id] !== undefined ? sessionPeek[q.id] : (sessionWrongTries[q.id] || []).slice(-1)[0];
+        delete sessionPeek[q.id];
         delete sessionWrongTries[q.id];
-        pick(q.id, lastWrong !== undefined ? lastWrong : (q.answer === 0 ? 1 : 0));
-      };
-      const sqRet = document.getElementById("sqRetry");
-      if (sqRet && isQuiz) sqRet.onclick = () => {
-        delete S.answers[step.qid]; delete S.guesses[step.qid]; delete optCache[step.qid]; delete sessionWrongTries[step.qid];
-        save(); renderTopicLesson();
+        if (S.answers[q.id] === undefined) pick(q.id, lastWrong !== undefined ? lastWrong : (q.answer === 0 ? 1 : 0));
+        else renderTopicLesson();
       };
       const sqSav = document.getElementById("sqSave");
       if (sqSav && isQuiz) sqSav.onclick = () => {
@@ -827,6 +875,32 @@
         else { S.bookmarks[step.qid] = true; toast("Saved"); }
         save(); renderTopicLesson();
       };
+      const sqnb = document.getElementById("sqNoteBtn");
+      if (sqnb && isQuiz) sqnb.onclick = () => {
+        noteOpen = noteOpen === step.qid ? null : step.qid;
+        renderTopicLesson();
+        if (noteOpen === step.qid) document.getElementById("sqNoteArea")?.focus();
+      };
+      const sqna = document.getElementById("sqNoteArea");
+      if (sqna && isQuiz) sqna.oninput = () => {
+        if (sqna.value.trim()) S.notes[step.qid] = sqna.value; else delete S.notes[step.qid];
+        save();
+      };
+      document.querySelectorAll("[data-say]").forEach(b => b.onclick = () => speakText(b.dataset.say));
+      document.querySelectorAll("[data-cnote]").forEach(b => b.onclick = () => {
+        const k = b.dataset.cnote;
+        noteOpen = noteOpen === k ? null : k;
+        renderTopicLesson();
+        if (noteOpen === k) {
+          const el = [...document.querySelectorAll("[data-carea]")].find(x => x.dataset.carea === k);
+          if (el) el.focus();
+        }
+      });
+      document.querySelectorAll("[data-carea]").forEach(ta => ta.oninput = () => {
+        const k = ta.dataset.carea;
+        if (ta.value.trim()) S.notes[k] = ta.value; else delete S.notes[k];
+        save();
+      });
     }
 
     function renderTopicLesson() {
@@ -835,25 +909,49 @@
     }
 
     function renderProgress() {
-      const rows = topicSummary().sort((a, b) => (a.acc ?? 999) - (b.acc ?? 999) || b.w - a.w);
+      const pMode = COURSE ? (S.ui.progTab === "topic" ? "topic" : "session") : "topic";
+      const tRows = topicSummary().sort((a, b) => (a.acc ?? 999) - (b.acc ?? 999) || b.w - a.w);
+      const sRows = COURSE ? COURSE.sessions.map(s => {
+        const qids = sessionQIds(s);
+        const right = qids.filter(id => S.answers[id] === BY_ID[id].answer && !S.guesses[id]).length;
+        const doneN = qids.filter(id => S.answers[id] !== undefined).length;
+        return { id: s.id, title: s.title, tot: qids.length, d: doneN, acc: doneN ? Math.round((right / doneN) * 100) : null };
+      }) : [];
       let ok = 0, no = 0;
       QS.forEach(q => { const a = S.answers[q.id]; if (a !== undefined) { if (a === q.answer && !S.guesses[q.id]) ok++; else no++; } });
       const done = ok + no;
       const backupStr = JSON.stringify({ app: cfg.key, state: S });
-      document.getElementById("progressView").innerHTML = `
-        <div class="book-intro">
-          <h1>Progress</h1>
-          <p>${done} of ${QS.length} attempted · ${done ? Math.round((ok / done) * 100) : 0}% accuracy · Best streak ${S.streak.best || 0}</p>
-        </div>
-        <div class="wt-card">
-          ${rows.map(r => `
+      const listHtml = pMode === "session"
+        ? sRows.map(r => `
+            <div style="margin-bottom:12px;">
+              <div style="display:flex; justify-content:space-between; font-size:0.86rem; gap:8px;">
+                <span>Session ${r.id}: ${esc(r.title)}</span>
+                <span style="color:var(--muted); font-variant-numeric:tabular-nums;">${r.d}/${r.tot}${r.acc !== null ? ` · ${r.acc}%` : ""}</span>
+              </div>
+              <span class="wt-bar" style="margin:5px 0 0;"><i style="width:${r.tot ? Math.round((r.d / r.tot) * 100) : 0}%"></i></span>
+            </div>`).join("")
+        : tRows.map(r => `
             <div style="margin-bottom:12px;">
               <div style="display:flex; justify-content:space-between; font-size:0.86rem; gap:8px;">
                 <span>${esc(r.t)}</span>
                 <span style="color:var(--muted); font-variant-numeric:tabular-nums;">${r.d}/${r.tot}${r.acc !== null ? ` · ${r.acc}%` : ""}</span>
               </div>
               <span class="wt-bar" style="margin:5px 0 0;"><i style="width:${r.tot ? Math.round((r.d / r.tot) * 100) : 0}%"></i></span>
-            </div>`).join("")}
+            </div>`).join("");
+      document.getElementById("progressView").innerHTML = `
+        <div class="book-intro">
+          <h1>Progress</h1>
+          <p>${done} of ${QS.length} attempted · ${done ? Math.round((ok / done) * 100) : 0}% accuracy · Best streak ${S.streak.best || 0}</p>
+        </div>
+        <div class="wt-card">
+          ${COURSE ? `<div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:14px; flex-wrap:wrap;">
+            <span class="wt-sub" style="margin:0;">${pMode === "session" ? `${sRows.length} sessions` : `${tRows.length} topics`}</span>
+            <div class="seg scale-seg">
+              <button type="button" data-pm="session" class="${pMode === "session" ? "active" : ""}">By session</button>
+              <button type="button" data-pm="topic" class="${pMode === "topic" ? "active" : ""}">By topic</button>
+            </div>
+          </div>` : ""}
+          ${listHtml}
         </div>
         <div class="wt-card">
           <h2>Display</h2>
@@ -882,6 +980,9 @@
             <button class="btn btn-sm btn-danger" id="pgWipe">Erase all data</button>
           </div>
         </div>`;
+      document.querySelectorAll("#progressView [data-pm]").forEach(b => {
+        b.onclick = () => { S.ui.progTab = b.dataset.pm; save(); renderProgress(); };
+      });
       document.querySelectorAll("#progressView [data-sc]").forEach(b => {
         b.classList.toggle("active", b.dataset.sc === getScale());
         b.onclick = () => setScale(b.dataset.sc);
@@ -1198,6 +1299,8 @@
       else { p.wrong++; p.everWrong = true; p.fixed = false; S.streak.current = 0; }
       if (spent !== null) { p.lastTime = spent; p.totalTime = (p.totalTime || 0) + spent; }
       S.history[qid] = p;
+      if (!S.days) S.days = {};
+      S.days[today()] = 1;
       if (cfg.flashcards) {
         const c = cardStat(qid), early = c.seen && c.due > today();
         c.seen++;
@@ -1325,7 +1428,7 @@
         else if ("abcd".includes(l2)) idxOpt = "abcd".indexOf(l2);
         if (idxOpt >= 0) {
           const btns = document.querySelectorAll("[data-sq]");
-          if (btns[idxOpt] && !btns[idxOpt].disabled) { e.preventDefault(); btns[idxOpt].click(); }
+          if (btns[idxOpt]) { e.preventDefault(); btns[idxOpt].click(); }
         }
         return;
       }

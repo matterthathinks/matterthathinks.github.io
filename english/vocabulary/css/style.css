@@ -57,6 +57,15 @@ textarea { resize: vertical; min-height: 84px; }
 .option { display: block; width: 100%; text-align: left; margin-top: 10px; }
 .option.is-ok { border-color: var(--ok); background: var(--accent-soft); color: var(--ink); opacity: 1; }
 .option.is-no { border-color: var(--no); opacity: 1; }
+.opt-row { display: flex; align-items: stretch; gap: 4px; margin-top: 10px; }
+.opt-row .option { margin-top: 0; flex: 1; }
+.opt-row .option.elim { opacity: .38; text-decoration: line-through; }
+.opt-strike { width: 32px; padding: 0; border: none; background: transparent; color: var(--muted); border-radius: 10px; font-size: 16px; display: grid; place-items: center; flex-shrink: 0; opacity: .45; }
+.opt-row:hover .opt-strike, .opt-strike.on { opacity: 1; }
+.opt-strike:hover, .opt-strike.on { color: var(--no); background: var(--card); }
+.save-btn { font-size: 13px; padding: 6px 12px; border-radius: 99px; color: var(--muted); }
+.save-btn.on { color: var(--accent); border-color: var(--accent); background: var(--accent-soft); }
+.danger-btn { color: var(--no); }
 .roots-search { margin: 8px 0 14px; }
 .roots-search .small { margin: 8px 2px 0; }
 
@@ -68,6 +77,8 @@ textarea { resize: vertical; min-height: 84px; }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 16px; }
 .chip { background: var(--accent-soft); color: var(--accent); border-radius: 99px; padding: 3px 12px; font-size: 13px; font-weight: 600; }
 blockquote { margin: 0 0 16px; padding-left: 14px; border-left: 3px solid var(--accent); }
+blockquote b, .card p strong { color: var(--accent); font-weight: 600; }
+.card p em { color: var(--accent); }
 label { display: block; font-weight: 600; margin-bottom: 6px; }
 .ok { color: var(--ok); }
 .no { color: var(--no); }

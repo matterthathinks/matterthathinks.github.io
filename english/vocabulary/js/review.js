@@ -6,6 +6,7 @@ let quiz = null;
 function showReview() {
   quiz = null;
   const weak = weakWords();
+  const saved = savedWords();
   $('view').innerHTML = `<h1>Review</h1>
     <div class="card"><h2>${dueWords().length} due today</h2>
       <p class="small">Missed words return the same day. Known words return after 1, 3, 7, 16 and 35 days.</p>
@@ -16,7 +17,10 @@ function showReview() {
       <button class="primary" data-quiz="pick">Start</button></div>
     <div class="card"><h2>Missed words</h2>
       ${weak.length ? `<ul class="list">${weak.map((w) => `<li><b>${esc(w.word)}</b><br><span class="small">${esc(w.meaning)}</span></li>`).join('')}</ul>
-      <div class="row"><button data-quiz="weak">Practise these</button></div>` : '<p class="small">Nothing here yet.</p>'}</div>`;
+      <div class="row"><button data-quiz="weak">Practise these</button></div>` : '<p class="small">Nothing here yet.</p>'}</div>
+    <div class="card"><h2>Saved words${saved.length ? ` (${saved.length})` : ''}</h2>
+      ${saved.length ? `<ul class="list">${saved.map((w) => `<li><b>${esc(w.word)}</b><br><span class="small">${esc(w.meaning)}</span></li>`).join('')}</ul>
+      <div class="row"><button data-quiz="saved">Practise these</button></div>` : '<p class="small">Star any tricky word inside a session to keep it here.</p>'}</div>`;
 }
 
 function startQuiz(words, mode, from) {
@@ -75,7 +79,10 @@ function ask() {
   let body;
   if (mode === 'choice') {
     quiz.options = shuffle([w, ...pickDistractors(w)]);
-    body = `<h1 class="word">${esc(w.word)}</h1>` + quiz.options.map((o, i) => `<button class="option" data-pick="${i}">${esc(o.meaning)}</button>`).join('');
+    quiz.elim = {};
+    body = `<h1 class="word">${esc(w.word)}</h1>` + quiz.options.map((o, i) =>
+      `<div class="opt-row"><button class="option" data-pick="${i}">${esc(o.meaning)}</button><button type="button" class="opt-strike" data-strike="${i}" aria-label="Cross out option ${i + 1}">×</button></div>`
+    ).join('');
   } else {
     body = `${mode === 'blank' ? `<blockquote>${example(w, true)}</blockquote><p class="small">Meaning: ${esc(w.meaning)}</p>` : `<p>${esc(w.meaning)}</p>`}
       <form id="quizform"><input id="answer" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Type the word">
@@ -97,9 +104,12 @@ function grade(ok, pickedIdx) {
     else if (i === pickedIdx && !ok) el.classList.add('is-no');
     el.disabled = true;
   });
+  document.querySelectorAll('[data-strike]').forEach((el) => { el.disabled = true; });
   document.querySelectorAll('#quizform button, #answer').forEach((el) => { el.disabled = true; });
+  const isSaved = !!(S.saved && S.saved[w.word]);
   $('fb').innerHTML = `<p class="${ok ? 'ok' : 'no'}" style="margin-top:14px;"><b>${ok ? 'Correct' : 'Not quite'}: ${esc(w.word)}</b>${w.say ? ` <span class="small">(${esc(w.say)})</span>` : ''}</p>
-    <p>${esc(w.meaning)}</p><blockquote>${example(w)}</blockquote><button class="primary" data-quiz="next">Continue</button>`;
+    <p>${esc(w.meaning)}</p><blockquote>${example(w)}</blockquote>
+    <div class="row"><button class="primary" data-quiz="next">Continue</button><button type="button" class="save-btn${isSaved ? ' on' : ''}" data-save="${esc(w.word)}" aria-pressed="${isSaved ? 'true' : 'false'}">${isSaved ? 'Saved' : 'Save'}</button></div>`;
 }
 
 document.addEventListener('submit', (e) => {
@@ -110,10 +120,21 @@ document.addEventListener('submit', (e) => {
 });
 
 function reviewClick(d) {
+  if (d.strike !== undefined) {
+    const i = +d.strike;
+    const btn = document.querySelector(`[data-pick="${i}"]`);
+    const sb = document.querySelector(`[data-strike="${i}"]`);
+    if (btn && !btn.disabled) {
+      const on = btn.classList.toggle('elim');
+      if (sb) sb.classList.toggle('on', on);
+    }
+    return;
+  }
   if (d.pick !== undefined) return grade(quiz.options[d.pick].word === quiz.list[quiz.i].word, +d.pick);
   switch (d.quiz) {
     case 'due': return startQuiz(dueWords(), 'mix');
     case 'weak': return startQuiz(weakWords(), 'mix');
+    case 'saved': return startQuiz(savedWords(), 'mix');
     case 'pick': {
       const scope = $('scope').value;
       return startQuiz(scope === 'all' ? allWords() : allWords().filter((w) => w.session === +scope), $('mode').value);

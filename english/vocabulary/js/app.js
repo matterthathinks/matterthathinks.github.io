@@ -12,14 +12,15 @@ const allRoots = () => Object.assign({}, ...Object.values(SESSIONS).map((s) => s
 /* ===== Saved progress (stays in this browser) ===== */
 const KEY = 'wordTrainer.v1';
 const GAPS = [0, 1, 3, 7, 16, 35]; // days until a word comes back
-let S = { p: {}, own: {}, days: {}, course: {} };
-try { S = Object.assign(S, JSON.parse(localStorage.getItem(KEY))); } catch (e) {}
+let S = { p: {}, own: {}, days: {}, course: {}, saved: {} };
+try { S = Object.assign(S, JSON.parse(localStorage.getItem(KEY))); if (!S.saved) S.saved = {}; } catch (e) {}
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
 const today = () => { const d = new Date(); return Math.floor((d.getTime() - d.getTimezoneOffset() * 6e4) / 864e5); };
 const stat = (w) => S.p[w.word] || { box: 0, due: 0, seen: 0, miss: 0 };
 const dueWords = () => allWords().filter((w) => stat(w).seen && stat(w).due <= today());
 const newWords = () => allWords().filter((w) => !stat(w).seen);
 const weakWords = () => allWords().filter((w) => stat(w).miss && stat(w).box < 3);
+const savedWords = () => allWords().filter((w) => !!(S.saved && S.saved[w.word]));
 
 function mark(word, right) {
   const p = stat(word);
@@ -152,7 +153,8 @@ const SCREENS = {
       </div></div></div>
       <div class="card"><h2>Backup</h2><p class="small">Progress lives in this browser. Copy to move it, download a file, or paste/import a Word Trainer or all-in-one English backup.</p>
       <textarea id="backup">${esc(JSON.stringify(S))}</textarea>
-      <div class="row"><button class="primary" data-act="copy">Copy</button><button data-act="restore">Restore</button><button data-act="download">Download</button><button data-act="import">Import file</button><input type="file" id="bkFile" accept=".json" style="display:none;"></div><p id="msg" class="small" role="status"></p></div>`;
+      <div class="row"><button class="primary" data-act="copy">Copy</button><button data-act="restore">Restore</button><button data-act="download">Download</button><button data-act="import">Import file</button><input type="file" id="bkFile" accept=".json" style="display:none;"></div><p id="msg" class="small" role="status"></p>
+      <div style="border-top:1px solid var(--line); margin-top:14px; padding-top:12px;"><button class="danger-btn" data-act="erase">Erase progress</button></div></div>`;
   },
 };
 
@@ -193,6 +195,21 @@ document.addEventListener('click', (e) => {
     } catch (err) {}
   }
   else if (d.say) speak(d.say);
+  else if (d.save) {
+    if (!S.saved) S.saved = {};
+    const on = !S.saved[d.save];
+    if (on) S.saved[d.save] = true; else delete S.saved[d.save];
+    save();
+    b.classList.toggle('on', on);
+    b.textContent = on ? 'Saved' : 'Save';
+    b.setAttribute('aria-pressed', on ? 'true' : 'false');
+  }
+  else if (d.act === 'erase') {
+    if (!confirm('Erase all saved Vocabulary progress? This cannot be undone.')) return;
+    S = { p: {}, own: {}, days: {}, course: {}, saved: {} };
+    save(); show();
+    if ($('msg')) $('msg').textContent = 'Progress erased.';
+  }
   else if (d.sc) {
     applyScale(d.sc);
     try { localStorage.setItem('english.scale', d.sc); } catch (err) {}
@@ -206,7 +223,7 @@ document.addEventListener('click', (e) => {
       const old = parsed && parsed.app === 'english.all' && parsed.sites && parsed.sites['wordTrainer.v1']
         ? parsed.sites['wordTrainer.v1'] : parsed;
       if (!old || !old.p) throw new Error('not a backup');
-      S = Object.assign({ p: {}, own: {}, days: {}, course: {} }, old); save(); show();
+      S = Object.assign({ p: {}, own: {}, days: {}, course: {}, saved: {} }, old); if (!S.saved) S.saved = {}; save(); show();
       $('msg').textContent = 'Restored.';
     } catch (err) { $('msg').textContent = 'That text is not a valid backup.'; }
   } else if (d.act === 'download') {
@@ -227,7 +244,7 @@ document.addEventListener('click', (e) => {
             const old = parsed && parsed.app === 'english.all' && parsed.sites && parsed.sites['wordTrainer.v1']
               ? parsed.sites['wordTrainer.v1'] : parsed;
             if (!old || !old.p) throw new Error('not a backup');
-            S = Object.assign({ p: {}, own: {}, days: {}, course: {} }, old); save(); show();
+            S = Object.assign({ p: {}, own: {}, days: {}, course: {}, saved: {} }, old); if (!S.saved) S.saved = {}; save(); show();
             $('msg').textContent = 'Restored from file.';
           } catch (err) { $('msg').textContent = 'That file is not a valid backup.'; }
         };
