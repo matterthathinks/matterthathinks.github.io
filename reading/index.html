@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reading &amp; Logic</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="app"></div>
+  <script src="data/rules.js"></script>
+  <script src="data/questions.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+    startSite({
+      key: "reading.v1",
+      legacyKey: "varc_hub_reading",
+      title: "Reading & Logic",
+      questions: window.READING_QUESTIONS,
+      rules: window.SITE_RULES,
+      levels: [
+        { id: "all", label: "All" },
+        { id: "core", label: "Reading" },
+        { id: "vocab", label: "Vocab" }
+      ],
+      flashcards: false,
+      ruleMap: {
+        "Figures of Speech & Sound": [6],
+        "Para-Jumbles (S1-PQRS-S2)": [7],
+        "Synonyms & Antonyms": [23],
+        "Analogies, Spelling & Word Origins": [23],
+        "Odd-One-Out & Sentence Completion": [26],
+        "Reading & Para-Summary": [26],
+        "Argument Vocabulary": [29]
+      }
+    });
+  </script>
+</body>
+</html>

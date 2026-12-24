@@ -7,139 +7,140 @@
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-  <header>
-    <div class="header-inner">
-      <div class="brand-row">
-        <a class="brand" href="index.html">English</a>
-        <nav class="top-nav">
-          <a href="index.html" class="active">Overview</a>
-          <a href="grammar.html">Grammar</a>
-          <a href="idioms.html">Idioms</a>
-          <a href="reading.html">Reading</a>
-          <a href="mock.html">Mock</a>
-        </nav>
+  <header class="top">
+    <div class="top-left">
+      <a class="brand" href="index.html">English</a>
+    </div>
+    <div class="top-center">
+      <div class="seg">
+        <a href="index.html" style="padding:4px 12px; border-radius:7px; background:var(--card); color:var(--ink); font-size:0.79rem; font-weight:600; box-shadow:0 1px 2px rgba(0,0,0,.06);">Overview</a>
+        <a href="mock.html" style="padding:4px 12px; border-radius:7px; color:var(--muted); font-size:0.79rem; font-weight:500;">Mock</a>
       </div>
-      <div class="header-actions">
-        <button class="btn btn-sm btn-quiet" id="btnImp">Import v6</button>
-        <input type="file" id="impFile" accept=".json" style="display:none;" />
-        <button class="btn btn-icon btn-quiet" id="btnTheme"></button>
-      </div>
+    </div>
+    <div class="top-right">
+      <button class="icon-btn" id="btnTheme" aria-label="Toggle theme"></button>
     </div>
   </header>
 
-  <main class="hub">
-    <h1 class="hub-title">English</h1>
-    <p class="hub-sub">MBA &amp; banking entrance preparation</p>
+  <main class="page hub-page">
+    <p class="eyebrow">MBA &amp; Banking</p>
+    <h1 class="hub-h1">English</h1>
+    <p class="hub-sub">Four focused sites, plus mixed timed mocks.</p>
 
-    <section class="subject-list">
-      <a class="subject-row" href="../word-trainer/index.html" id="rowWords">
-        <div>
-          <div class="subject-name">Word Trainer</div>
-          <div class="subject-desc">Roots, vocabulary, spaced review</div>
-        </div>
-        <div class="subject-right">
-          <div>
-            <div class="subject-stat" id="stWords">299 words</div>
-            <div class="hub-mini-bar"><i id="barWords" style="width:0%"></i></div>
-          </div>
-          <span class="subject-arrow">→</span>
-        </div>
-      </a>
+    <a class="hub-card" href="../word-trainer/index.html">
+      <div>
+        <h2>Word Trainer</h2>
+        <p>Roots, vocabulary, spaced review</p>
+      </div>
+      <div class="hub-meta">
+        <div id="stWords">299 words</div>
+        <div class="hub-bar"><i id="barWords" style="width:0%"></i></div>
+      </div>
+    </a>
 
-      <a class="subject-row" href="grammar.html">
-        <div>
-          <div class="subject-name">Grammar</div>
-          <div class="subject-desc">Basic &amp; advanced rules, error spotting</div>
-        </div>
-        <div class="subject-right">
-          <div>
-            <div class="subject-stat" id="stGrammar">0 / 176</div>
-            <div class="hub-mini-bar"><i id="barGrammar" style="width:0%"></i></div>
-          </div>
-          <span class="subject-arrow">→</span>
-        </div>
-      </a>
+    <a class="hub-card" href="../grammar/index.html">
+      <div>
+        <h2>Grammar</h2>
+        <p>Basic &amp; advanced rules, error spotting</p>
+      </div>
+      <div class="hub-meta">
+        <div id="stGrammar">0 / 176</div>
+        <div class="hub-bar"><i id="barGrammar" style="width:0%"></i></div>
+      </div>
+    </a>
 
-      <a class="subject-row" href="idioms.html">
-        <div>
-          <div class="subject-name">Idioms &amp; Phrases</div>
-          <div class="subject-desc">Idioms, phrasal verbs, confusables, foreign phrases, one-word</div>
-        </div>
-        <div class="subject-right">
-          <div>
-            <div class="subject-stat" id="stIdioms">0 / 74</div>
-            <div class="hub-mini-bar"><i id="barIdioms" style="width:0%"></i></div>
-          </div>
-          <span class="subject-arrow">→</span>
-        </div>
-      </a>
+    <a class="hub-card" href="../idioms/index.html">
+      <div>
+        <h2>Idioms &amp; Phrases</h2>
+        <p>Idioms, phrasal verbs, confusables, foreign</p>
+      </div>
+      <div class="hub-meta">
+        <div id="stIdioms">0 / 74</div>
+        <div class="hub-bar"><i id="barIdioms" style="width:0%"></i></div>
+      </div>
+    </a>
 
-      <a class="subject-row" href="reading.html">
-        <div>
-          <div class="subject-name">Reading &amp; Logic</div>
-          <div class="subject-desc">Para-jumbles, summary, odd-one-out, figures, argument vocab</div>
-        </div>
-        <div class="subject-right">
-          <div>
-            <div class="subject-stat" id="stReading">0 / 119</div>
-            <div class="hub-mini-bar"><i id="barReading" style="width:0%"></i></div>
-          </div>
-          <span class="subject-arrow">→</span>
-        </div>
-      </a>
+    <a class="hub-card" href="../reading/index.html">
+      <div>
+        <h2>Reading &amp; Logic</h2>
+        <p>Para-jumbles, summary, odd-one-out, vocab</p>
+      </div>
+      <div class="hub-meta">
+        <div id="stReading">0 / 119</div>
+        <div class="hub-bar"><i id="barReading" style="width:0%"></i></div>
+      </div>
+    </a>
 
-      <a class="subject-row" href="mock.html">
-        <div>
-          <div class="subject-name">Mock Tests</div>
-          <div class="subject-desc">Timed mixed tests across all sections</div>
-        </div>
-        <div class="subject-right">
-          <div class="subject-stat" id="stMocks">0 completed</div>
-          <span class="subject-arrow">→</span>
-        </div>
-      </a>
-    </section>
+    <div class="hub-divider">Mixed Practice</div>
+
+    <a class="hub-card accent" href="mock.html">
+      <div>
+        <h2>Mock Tests</h2>
+        <p>Timed tests pulled live from all four sites</p>
+      </div>
+      <div class="hub-meta">
+        <div id="stMocks">0 done</div>
+      </div>
+    </a>
 
     <div class="hub-foot">
-      <div class="daily-inline">
-        <label class="check-clean"><input type="checkbox" id="dW" /> Words</label>
-        <label class="check-clean"><input type="checkbox" id="dI" /> Idioms</label>
-        <label class="check-clean"><input type="checkbox" id="dG" /> Grammar / Reading</label>
+      <div class="daily-row">
+        <label class="chk"><input type="checkbox" id="dW" /> Words</label>
+        <label class="chk"><input type="checkbox" id="dG" /> Grammar</label>
+        <label class="chk"><input type="checkbox" id="dI" /> Idioms</label>
+        <label class="chk"><input type="checkbox" id="dR" /> Reading</label>
       </div>
-      <span>Daily checklist resets automatically</span>
+      <button class="btn btn-sm btn-quiet" id="btnImp">Import v6 backup</button>
+      <input type="file" id="impFile" accept=".json" style="display:none;" />
     </div>
   </main>
 
-  <script src="data/idioms.js"></script>
-  <script src="data/grammar.js"></script>
-  <script src="data/reading.js"></script>
-  <script src="js/app.js"></script>
+  <div class="toast-wrap" id="toasts"></div>
+
+  <script src="../grammar/data/questions.js"></script>
+  <script src="../idioms/data/questions.js"></script>
+  <script src="../reading/data/questions.js"></script>
   <script>
-    const E = window.ENG;
-    E.applyTheme(E.getTheme());
-    document.getElementById("btnTheme").onclick = E.toggleTheme;
+    const THEME_KEY = "english.theme";
+    const SUN = '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></svg>';
+    const MOON = '<svg viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 019.5 4a8 8 0 1010.5 10.5z"/></svg>';
 
-    // Auto-point Word Trainer link whether it sits in ../word-trainer or ./word-trainer
-    E.detectWordTrainer(base => {
-      if (base) document.getElementById("rowWords").href = `${base}/index.html`;
-    });
+    function applyTheme(t) {
+      document.documentElement.dataset.theme = t;
+      document.getElementById("btnTheme").innerHTML = t === "dark" ? SUN : MOON;
+    }
+    const initTheme = (() => {
+      try { return localStorage.getItem(THEME_KEY) || localStorage.getItem("wordTrainer.theme") || "light"; } catch (e) { return "light"; }
+    })();
+    applyTheme(initTheme);
+    document.getElementById("btnTheme").onclick = () => {
+      const nx = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+      applyTheme(nx);
+      try { localStorage.setItem(THEME_KEY, nx); } catch (e) {}
+    };
 
-    function fill(key, list, statId, barId) {
+    function toast(msg) {
+      const w = document.getElementById("toasts");
+      const el = document.createElement("div"); el.className = "toast"; el.textContent = msg; w.appendChild(el);
+      setTimeout(() => { el.style.opacity = "0"; el.style.transition = "opacity .25s"; setTimeout(() => el.remove(), 260); }, 1800);
+    }
+
+    function readSite(key, legacyKey, list, statId, barId) {
       try {
-        const s = JSON.parse(localStorage.getItem(key) || "{}");
+        const raw = localStorage.getItem(key) || localStorage.getItem(legacyKey);
+        const s = raw ? JSON.parse(raw) : {};
         const ans = s.answers || {};
         const done = Object.keys(ans).length;
         const ok = list.filter(q => ans[q.id] === q.answer).length;
-        const acc = done ? ` · ${Math.round((ok / done) * 100)}%` : "";
-        document.getElementById(statId).textContent = `${done} / ${list.length}${acc}`;
+        document.getElementById(statId).textContent = done ? `${done} / ${list.length} · ${Math.round((ok / done) * 100)}%` : `0 / ${list.length}`;
         document.getElementById(barId).style.width = `${list.length ? (done / list.length) * 100 : 0}%`;
       } catch (e) {}
     }
 
     function refresh() {
-      fill("varc_hub_grammar", window.VARC_GRAMMAR, "stGrammar", "barGrammar");
-      fill("varc_hub_idioms", window.VARC_IDIOMS, "stIdioms", "barIdioms");
-      fill("varc_hub_reading", window.VARC_READING, "stReading", "barReading");
+      readSite("grammar.v1", "varc_hub_grammar", window.GRAMMAR_QUESTIONS || [], "stGrammar", "barGrammar");
+      readSite("idioms.v1", "varc_hub_idioms", window.IDIOMS_QUESTIONS || [], "stIdioms", "barIdioms");
+      readSite("reading.v1", "varc_hub_reading", window.READING_QUESTIONS || [], "stReading", "barReading");
       try {
         const wt = JSON.parse(localStorage.getItem("wordTrainer.v1") || "{}");
         const seen = Object.values(wt.p || {}).filter(p => p.seen > 0).length;
@@ -147,30 +148,60 @@
         document.getElementById("barWords").style.width = `${(seen / 299) * 100}%`;
       } catch (e) {}
       try {
-        const ex = JSON.parse(localStorage.getItem("varc_hub_exam") || "{}");
+        const raw = localStorage.getItem("englishMock.v1") || localStorage.getItem("varc_hub_exam");
+        const ex = raw ? JSON.parse(raw) : {};
         const n = (ex.examHistory || []).length;
-        document.getElementById("stMocks").textContent = `${n} completed`;
+        document.getElementById("stMocks").textContent = `${n} done`;
       } catch (e) {}
     }
 
-    const DKEY = "english_daily", tk = String(E.todayDay());
-    let daily = { d: tk, w: false, i: false, g: false };
-    try { const sv = JSON.parse(localStorage.getItem(DKEY) || "null"); if (sv && sv.d === tk) daily = sv; } catch (e) {}
-    [["dW", "w"], ["dI", "i"], ["dG", "g"]].forEach(([id, k]) => {
-      const el = document.getElementById(id);
-      el.checked = !!daily[k];
-      el.onchange = () => { daily[k] = el.checked; try { localStorage.setItem(DKEY, JSON.stringify(daily)); } catch (e) {} };
+    // Daily checklist
+    const d = new Date();
+    const today = String(Math.floor((d.getTime() - d.getTimezoneOffset() * 6e4) / 864e5));
+    let daily = { d: today, w: false, g: false, i: false, r: false };
+    try { const sv = JSON.parse(localStorage.getItem("english.daily") || "null"); if (sv && sv.d === today) daily = sv; } catch (e) {}
+    [["dW", "w"], ["dG", "g"], ["dI", "i"], ["dR", "r"]].forEach(([id, k]) => {
+      const el = document.getElementById(id); el.checked = !!daily[k];
+      el.onchange = () => { daily[k] = el.checked; try { localStorage.setItem("english.daily", JSON.stringify(daily)); } catch (e) {} };
     });
 
+    // Import v6 backup straight into grammar.v1, idioms.v1, reading.v1, englishMock.v1
     document.getElementById("btnImp").onclick = () => document.getElementById("impFile").click();
     document.getElementById("impFile").onchange = e => {
       const f = e.target.files[0]; if (!f) return;
-      const r = new FileReader();
-      r.onload = () => {
-        try { const n = window.importV6Backup(r.result); refresh(); E.toast(`Imported ${n} answers`); }
-        catch (err) { E.toast(err.message || "Invalid file"); }
+      const rd = new FileReader();
+      rd.onload = () => {
+        try {
+          const parsed = JSON.parse(rd.result);
+          const src = parsed.state || parsed;
+          if (!src || typeof src.practiceAnswers !== "object") throw new Error("Not a v6 backup");
+          let moved = 0;
+          [
+            ["grammar.v1", window.GRAMMAR_QUESTIONS || []],
+            ["idioms.v1", window.IDIOMS_QUESTIONS || []],
+            ["reading.v1", window.READING_QUESTIONS || []]
+          ].forEach(([key, list]) => {
+            const valid = new Set(list.map(q => String(q.id)));
+            let st = { answers: {}, history: {}, bookmarks: {}, guesses: {}, notes: {}, cards: {}, streak: { current: 0, best: 0 }, sessionSeconds: 0, ui: {} };
+            try { const r = localStorage.getItem(key); if (r) st = { ...st, ...JSON.parse(r) }; } catch (err) {}
+            Object.entries(src.practiceAnswers || {}).forEach(([id, a]) => { if (valid.has(String(id))) { st.answers[id] = a; moved++; } });
+            Object.entries(src.history || {}).forEach(([id, h]) => { if (valid.has(String(id))) st.history[id] = h; });
+            Object.entries(src.bookmarks || {}).forEach(([id, v]) => { if (valid.has(String(id))) st.bookmarks[id] = v; });
+            Object.entries(src.notes || {}).forEach(([id, v]) => { if (valid.has(String(id))) st.notes[id] = v; });
+            localStorage.setItem(key, JSON.stringify(st));
+          });
+          if (Array.isArray(src.examHistory) && src.examHistory.length) {
+            let ex = { examHistory: [] };
+            try { const r = localStorage.getItem("englishMock.v1"); if (r) ex = JSON.parse(r); } catch (err) {}
+            const seen = new Set((ex.examHistory || []).map(x => `${x.date}|${x.scopeLabel}|${x.score}`));
+            src.examHistory.forEach(x => { const k = `${x.date}|${x.scopeLabel}|${x.score}`; if (!seen.has(k)) { ex.examHistory.push(x); seen.add(k); } });
+            localStorage.setItem("englishMock.v1", JSON.stringify(ex));
+          }
+          refresh();
+          toast(`Imported ${moved} answers`);
+        } catch (err) { toast(err.message || "Invalid file"); }
       };
-      r.readAsText(f); e.target.value = "";
+      rd.readAsText(f); e.target.value = "";
     };
 
     refresh();

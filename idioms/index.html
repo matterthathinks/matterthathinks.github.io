@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Idioms &amp; Phrases</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="app"></div>
+  <script src="data/rules.js"></script>
+  <script src="data/questions.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+    startSite({
+      key: "idioms.v1",
+      legacyKey: "varc_hub_idioms",
+      title: "Idioms & Phrases",
+      questions: window.IDIOMS_QUESTIONS,
+      rules: window.SITE_RULES,
+      levels: null,
+      flashcards: true,
+      ruleMap: {
+        "Phrasal Verbs": [11],
+        "Idioms by Theme": [14, 15, 16, 17, 18, 19],
+        "Confusable Word Pairs": [20],
+        "Foreign Phrases": [21],
+        "One-Word Substitution": [21]
+      }
+    });
+  </script>
+</body>
+</html>

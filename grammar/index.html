@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grammar</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="app"></div>
+  <script src="data/rules.js"></script>
+  <script src="data/questions.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+    startSite({
+      key: "grammar.v1",
+      legacyKey: "varc_hub_grammar",
+      title: "Grammar",
+      questions: window.GRAMMAR_QUESTIONS,
+      rules: window.SITE_RULES,
+      levels: [
+        { id: "all", label: "All" },
+        { id: "basic", label: "Basic" },
+        { id: "advanced", label: "Advanced" }
+      ],
+      flashcards: false,
+      ruleMap: {
+        "Pair Nouns & Verbs": [1],
+        "Pronoun Case (Who/Whom)": [2],
+        "Parts of Speech & -ly Traps": [3],
+        "Word-Spacing Traps": [4],
+        "Direct & Indirect Speech": [5],
+        "Active & Passive Voice": [5, 28],
+        "Conditionals": [8, 24],
+        "Tenses & Sequence": [9],
+        "Articles & Few/Little": [10],
+        "Prepositions & Conjunctions": [22],
+        "Modifiers & Parallelism": [12],
+        "Question Tags & Inversion": [13, 27],
+        "Agreement & Sentence Errors": [22, 25, 28],
+        "Comparatives & Superlatives": [24],
+        "Modals & Mixed Conditionals": [24, 28],
+        "Gerund vs Infinitive": [24],
+        "Hardly, Scarcely & Inversion": [27]
+      }
+    });
+  </script>
+</body>
+</html>
