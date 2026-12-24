@@ -69,16 +69,44 @@ function firstTheme() {
   } catch (e) {}
   return 'light';
 }
+function firstScale() {
+  try {
+    const s = localStorage.getItem('english.scale');
+    if (s === 'sm' || s === 'md' || s === 'lg') return s;
+  } catch (e) {}
+  return 'md';
+}
+function applyScale(s) {
+  document.documentElement.dataset.scale = s;
+  document.querySelectorAll('[data-sc]').forEach((b) => b.classList.toggle('active', b.dataset.sc === s));
+}
 
 /* ===== Screens ===== */
 const TABS = { home: 'Home', sessions: 'Sessions', review: 'Review', roots: 'Roots', progress: 'Progress' };
+function streakCount() {
+  const days = S.days || {};
+  const t = today();
+  if (!days[t] && !days[t - 1]) return { n: 0, today: false };
+  let cur = days[t] ? t : t - 1;
+  let n = 0;
+  while (days[cur]) { n++; cur--; }
+  return { n, today: !!days[t] };
+}
 const SCREENS = {
   home() {
     const last = SESSIONS[S.last] ? S.last : null;
     const state = last && S.course[last];
     const resume = state && !state.done;
+    const st = streakCount();
+    const mastered = allWords().filter((w) => stat(w).box >= 3).length;
+    const rhythm = st.n
+      ? (st.today
+          ? `${st.n === 1 ? 'Good to see you today' : `Day ${st.n} in a row`}${mastered ? ` · ${mastered} mastered` : ''}`
+          : `${st.n}-day streak waiting for you${mastered ? ` · ${mastered} mastered` : ''}`)
+      : (mastered ? `${mastered} mastered so far` : '');
     $('view').innerHTML = `
       <p class="eyebrow">Welcome back</p><h1>Build your words,<br>one root at a time.</h1>
+      ${rhythm ? `<p class="small" style="margin:-4px 0 18px;">${esc(rhythm)}</p>` : ''}
       <div class="card">
         <h2>${resume ? 'Where you left off' : 'Your course'}</h2>
         <p class="small">${resume ? `Session ${last}: ${esc(SESSIONS[last].title)}` : 'Read, practise, then come back to review.'}</p>
@@ -93,10 +121,19 @@ const SCREENS = {
   },
   roots() {
     const words = allWords();
-    $('view').innerHTML = '<h1>Roots</h1><p class="small">Learn one root and several words open up.</p>' +
-      Object.entries(allRoots()).map(([root, [meaning, language]]) => `
-        <div class="card"><p class="eyebrow">${esc(language)}</p><h2>${esc(root)}: ${esc(meaning)}</h2>
-        <p>${words.filter((w) => w.roots.includes(root)).map((w) => esc(w.word)).join(', ')}</p></div>`).join('');
+    const entries = Object.entries(allRoots());
+    $('view').innerHTML = `<h1>Roots</h1><p class="small">Learn one root and several words open up.</p>
+      <div class="roots-search">
+        <input id="rootSearch" type="search" placeholder="Search a root, meaning, or word" autocomplete="off" aria-label="Search roots">
+        <p id="rootCount" class="small" role="status">${entries.length} roots</p>
+      </div>
+      <div id="rootList">` +
+      entries.map(([root, [meaning, language]]) => {
+        const list = words.filter((w) => w.roots.includes(root)).map((w) => w.word);
+        const hay = `${root} ${meaning} ${language} ${list.join(' ')}`.toLowerCase();
+        return `<div class="card" data-hay="${esc(hay)}"><p class="eyebrow">${esc(language)}</p><h2>${esc(root)}: ${esc(meaning)}</h2>
+        <p>${list.map((w) => esc(w)).join(', ')}</p></div>`;
+      }).join('') + '</div>';
   },
   progress() {
     $('view').innerHTML = '<h1>Progress</h1><div class="card">' +
@@ -105,6 +142,14 @@ const SCREENS = {
         const known = words.filter((w) => stat(w).box >= 3).length;
         return `<p>Session ${n}: ${known} of ${words.length} mastered</p><span class="bar"><i style="width:${(known / words.length) * 100}%"></i></span>`;
       }).join('') + `<p class="small">Mastered means three correct answers on spaced days.</p></div>
+      <div class="card"><h2>Display</h2>
+      <div style="display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap;">
+      <span class="small">Reading text size (synced across sections)</span>
+      <div class="seg" role="group" aria-label="Text size">
+        <button type="button" data-sc="sm">S</button>
+        <button type="button" data-sc="md">M</button>
+        <button type="button" data-sc="lg">L</button>
+      </div></div></div>
       <div class="card"><h2>Backup</h2><p class="small">Progress lives in this browser. Copy to move it, download a file, or paste/import a Word Trainer or all-in-one English backup.</p>
       <textarea id="backup">${esc(JSON.stringify(S))}</textarea>
       <div class="row"><button class="primary" data-act="copy">Copy</button><button data-act="restore">Restore</button><button data-act="download">Download</button><button data-act="import">Import file</button><input type="file" id="bkFile" accept=".json" style="display:none;"></div><p id="msg" class="small" role="status"></p></div>`;
@@ -122,6 +167,7 @@ function show() {
   else (SCREENS[name] || SCREENS.home)();
   const tab = session || name.startsWith('read-') ? 'sessions' : SCREENS[name] || name === 'sessions' || name === 'review' ? name : 'home';
   $('tabs').innerHTML = Object.entries(TABS).map(([k, v]) => `<a href="#${k}" class="${k === tab ? 'on' : ''}">${v}</a>`).join('');
+  applyScale(firstScale());
   $('back').style.visibility = 'visible';
   $('back').setAttribute('aria-label', name === 'home' ? 'Back to English' : 'Back');
   scrollTo(0, 0);
@@ -147,6 +193,10 @@ document.addEventListener('click', (e) => {
     } catch (err) {}
   }
   else if (d.say) speak(d.say);
+  else if (d.sc) {
+    applyScale(d.sc);
+    try { localStorage.setItem('english.scale', d.sc); } catch (err) {}
+  }
   else if (d.act === 'copy') {
     $('backup').select();
     navigator.clipboard.writeText($('backup').value).then(() => { $('msg').textContent = 'Copied.'; }, () => { $('msg').textContent = 'Use your keyboard to copy.'; });
@@ -189,13 +239,46 @@ document.addEventListener('click', (e) => {
   else if (!courseClick(d)) reviewClick(d);
 });
 document.addEventListener('input', (e) => {
+  if (e.target.id === 'rootSearch') {
+    const q = e.target.value.trim().toLowerCase();
+    const cards = document.querySelectorAll('#rootList .card');
+    let shown = 0;
+    cards.forEach((c) => {
+      const ok = !q || c.dataset.hay.includes(q);
+      c.style.display = ok ? '' : 'none';
+      if (ok) shown++;
+    });
+    const cnt = $('rootCount');
+    if (cnt) cnt.textContent = q ? (shown ? `Showing ${shown} of ${cards.length}` : 'No matching roots') : `${cards.length} roots`;
+    return;
+  }
   const word = e.target.dataset.own;
   if (word) { S.own[word] = e.target.value; save(); }
+});
+document.addEventListener('keydown', (e) => {
+  if (e.metaKey || e.ctrlKey || e.altKey) return;
+  const tag = e.target.tagName;
+  if (tag === 'TEXTAREA' || tag === 'SELECT' || (tag === 'INPUT' && !e.target.disabled)) return;
+  if (e.key === 'Enter') {
+    const nx = document.querySelector('[data-quiz="next"], [data-next="yesno"], [data-next="recall"]');
+    if (nx) { e.preventDefault(); nx.click(); }
+    return;
+  }
+  if ('1234'.includes(e.key)) {
+    const idx = Number(e.key) - 1;
+    const opts = document.querySelectorAll('[data-pick]:not(:disabled), [data-check]:not(:disabled), [data-test]:not(:disabled)');
+    if (opts[idx] && opts[idx].dataset.test !== 'skip') { e.preventDefault(); opts[idx].click(); }
+  }
 });
 
 /* ===== Start-up: load each session file named in data/sessions.js ===== */
 async function start() {
   setTheme(firstTheme());
+  applyScale(firstScale());
+  addEventListener('storage', (e) => {
+    if (e.key === 'english.theme' || e.key === 'wordTrainer.theme') setTheme(firstTheme());
+    else if (e.key === 'english.scale') applyScale(firstScale());
+  });
   $('back').innerHTML = ICON.back;
   $('view').innerHTML = '<p class="small">Loading sessions…</p>';
   await Promise.all(SESSION_LIST.map((n) => new Promise((done) => {

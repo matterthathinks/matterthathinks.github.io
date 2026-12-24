@@ -3,6 +3,7 @@
   const GAPS = [0, 1, 3, 7, 16, 35];
   const THEME_KEY = "english.theme";
   const LEGACY_THEME_KEY = "wordTrainer.theme";
+  const SCALE_KEY = "english.scale";
   const ICON = {
     back: '<svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>',
     sun: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></svg>',
@@ -41,12 +42,27 @@
       localStorage.setItem(LEGACY_THEME_KEY, next);
     } catch (e) {}
   }
+  function getScale() {
+    try {
+      const s = localStorage.getItem(SCALE_KEY);
+      if (s === "sm" || s === "md" || s === "lg") return s;
+    } catch (e) {}
+    return "md";
+  }
+  function applyScale(s) {
+    document.documentElement.dataset.scale = s;
+    document.querySelectorAll("[data-sc]").forEach(b => b.classList.toggle("active", b.dataset.sc === s));
+  }
+  function setScale(s) {
+    applyScale(s);
+    try { localStorage.setItem(SCALE_KEY, s); } catch (e) {}
+  }
 
   function defaultState() {
     return {
-      answers: {}, history: {}, bookmarks: {}, guesses: {}, notes: {}, cards: {},
+      answers: {}, history: {}, bookmarks: {}, guesses: {}, notes: {}, cards: {}, readTopics: {},
       streak: { current: 0, best: 0 }, sessionSeconds: 0,
-      ui: { view: "home", mode: "mcq", level: "all", topic: "ALL", status: "all", timer: "per_q", shufOpt: false, shufQ: false, lastQId: null }
+      ui: { view: "home", mode: "mcq", level: "all", topic: "ALL", status: "all", timer: "per_q", shufOpt: false, shufQ: false, lastQId: null, lessonTopic: null }
     };
   }
 
@@ -56,7 +72,7 @@
       if (!raw && legacyKey) raw = localStorage.getItem(legacyKey);
       if (raw) {
         const p = JSON.parse(raw), d = defaultState();
-        return { ...d, ...p, streak: { ...d.streak, ...(p.streak || {}) }, ui: { ...d.ui, ...(p.ui || {}) } };
+        return { ...d, ...p, readTopics: { ...(p.readTopics || {}) }, streak: { ...d.streak, ...(p.streak || {}) }, ui: { ...d.ui, ...(p.ui || {}) } };
       }
     } catch (e) {}
     return defaultState();
@@ -65,8 +81,13 @@
   window.startSite = function (cfg) {
     const QS = cfg.questions || [];
     const RULES = cfg.rules || [];
+    const LESSONS = cfg.lessons || {};
     const BY_ID = Object.create(null);
     QS.forEach(q => { BY_ID[q.id] = q; });
+    const rawTopics = [...new Set(QS.map(q => q.topic))];
+    const ORDERED_TOPICS = Array.isArray(cfg.topicOrder)
+      ? cfg.topicOrder.filter(t => rawTopics.includes(t)).concat(rawTopics.filter(t => !cfg.topicOrder.includes(t)))
+      : rawTopics;
 
     let S = loadState(cfg.key, cfg.legacyKey);
     let saveT = null;
@@ -79,6 +100,7 @@
     let qStr = "", ids = [], idx = 0, drawerOpen = false, palTab = "all";
     let drillActive = false, drillIds = [], peeking = false, flipped = false, noteOpen = null;
     let shufIds = [], optCache = {}, elim = {}, paused = false, qSec = 0, lastQId = null;
+    let navStack = [];
 
     document.getElementById("app").innerHTML = `
       <header class="top">
@@ -97,21 +119,14 @@
         <!-- HOME VIEW (Word Trainer-style landing) -->
         <section id="homeView" style="display:none;"></section>
 
-        <!-- TOPICS VIEW -->
+        <!-- TOPICS VIEW (merged guide + practice) -->
         <section id="topicsView" style="display:none;"></section>
+
+        <!-- SINGLE TOPIC LESSON VIEW (read -> practise) -->
+        <section id="topicView" style="display:none;"></section>
 
         <!-- PROGRESS & BACKUP VIEW -->
         <section id="progressView" style="display:none;"></section>
-
-        <!-- GUIDE / BOOK VIEW -->
-        <section id="studyView" style="display:none;">
-          <div class="book-intro">
-            <h1>${esc(cfg.title)} guide</h1>
-            <p>${RULES.length} notes · ${QS.length} practice questions</p>
-          </div>
-          <div id="rulesList"></div>
-          <div style="margin-top:16px;"><button class="btn btn-primary" id="btnGoPrac">Go to practice</button></div>
-        </section>
 
         <!-- PRACTICE VIEW -->
         <section id="practiceView" style="display:none;">
@@ -172,6 +187,15 @@
               <button class="text-btn" id="btnShufQ">Shuffle Qs</button>
             </div>
 
+            <div class="drawer-row">
+              <span class="drawer-label">Text</span>
+              <div class="seg scale-seg">
+                <button type="button" data-sc="sm" aria-label="Small text">S</button>
+                <button type="button" data-sc="md" aria-label="Default text">M</button>
+                <button type="button" data-sc="lg" aria-label="Large text">L</button>
+              </div>
+            </div>
+
             <div class="drawer-foot">
               <button class="btn btn-sm" id="btnProg">Topic progress</button>
               <button class="btn btn-sm" id="btnRetryWrongDrawer">Retry wrong</button>
@@ -202,15 +226,16 @@
               <button class="btn btn-primary" id="btnNext">Save &amp; Next</button>
             </div>
           </div>
+
+          <div class="finish-card" id="finishCard"></div>
         </section>
       </main>
 
-      <!-- BOTTOM TAB BAR (matches Word Trainer) -->
+      <!-- BOTTOM TAB BAR (4 clean tabs) -->
       <nav class="bottom-tabs" id="bottomTabs" aria-label="Section navigation">
         <button type="button" data-tab="home">Home</button>
         <button type="button" data-tab="topics">Topics</button>
         <button type="button" data-tab="practice">Practice</button>
-        <button type="button" data-tab="study">Guide</button>
         <button type="button" data-tab="progress">Progress</button>
       </nav>
 
@@ -310,12 +335,6 @@
       if (idx >= ids.length) idx = Math.max(0, ids.length - 1);
     }
 
-    function renderRulesList() {
-      document.getElementById("rulesList").innerHTML = RULES.length
-        ? RULES.map(r => `<details class="chapter"><summary>${esc(r.title)}</summary><div class="chapter-body">${r.html}</div></details>`).join("")
-        : `<p style="color:var(--muted);">No guide notes yet.</p>`;
-    }
-
     function applyBackupText(txt, closeModalId) {
       const p = JSON.parse(txt), d = defaultState();
       let nx = null;
@@ -340,21 +359,56 @@
     }
 
     function topicSummary() {
-      const topics = [...new Set(QS.map(q => q.topic))];
-      return topics.map(t => {
+      return ORDERED_TOPICS.map(t => {
         const qs = QS.filter(q => q.topic === t);
         let c = 0, w = 0;
         qs.forEach(q => { const a = S.answers[q.id]; if (a !== undefined) { if (a === q.answer && !S.guesses[q.id]) c++; else w++; } });
         const d = c + w;
-        return { t, tot: qs.length, c, w, d, acc: d ? Math.round((c / d) * 100) : null };
+        const lesson = LESSONS[t] || {};
+        return { t, label: lesson.title || t, tot: qs.length, c, w, d, acc: d ? Math.round((c / d) * 100) : null, read: !!(S.readTopics && S.readTopics[t]) };
       });
     }
 
-    function goView(v) {
+    function goView(v, opts = {}) {
+      const cur = S.ui.view;
+      if (opts.tab) {
+        navStack = [];
+      } else if (opts.push && (cur !== v || (v === "topic" && S.ui.lessonTopic !== opts.topic))) {
+        navStack.push({ view: cur, lessonTopic: S.ui.lessonTopic, topic: S.ui.topic, drillActive });
+      }
+      if (opts.topic !== undefined && v === "topic") S.ui.lessonTopic = opts.topic;
       S.ui.view = v;
       save();
       render();
       window.scrollTo(0, 0);
+    }
+
+    function goBack() {
+      if (navStack.length) {
+        const prev = navStack.pop();
+        S.ui.view = prev.view;
+        if (prev.lessonTopic !== undefined) S.ui.lessonTopic = prev.lessonTopic;
+        if (prev.view === "practice") {
+          S.ui.topic = prev.topic || S.ui.topic;
+          drillActive = !!prev.drillActive;
+          rebuildList(true);
+        } else {
+          drillActive = false;
+        }
+        save(); render(); window.scrollTo(0, 0);
+        return;
+      }
+      if (S.ui.view === "topic") { goView("topics", { tab: true }); return; }
+      if (S.ui.view === "home") { location.href = "../index.html"; return; }
+      goView("home", { tab: true });
+    }
+
+    function openTopicPractice(t, mode = "mcq") {
+      if (cfg.flashcards) S.ui.mode = mode;
+      S.ui.topic = t; S.ui.status = "all"; if (cfg.levels) S.ui.level = "all";
+      drillActive = false; drawerOpen = false; idx = 0; peeking = false; flipped = false;
+      rebuildList(false);
+      goView("practice", { push: true });
     }
 
     function renderHome() {
@@ -367,17 +421,19 @@
       const savedCount = QS.filter(q => !!S.bookmarks[q.id]).length;
       const dueCount = cfg.flashcards ? QS.filter(isDue).length : 0;
       const pct = tot ? Math.round((done / tot) * 100) : 0;
+      const lastT = S.ui.lessonTopic && ORDERED_TOPICS.includes(S.ui.lessonTopic) ? S.ui.lessonTopic : null;
+      const lastLabel = lastT ? ((LESSONS[lastT] && LESSONS[lastT].title) || lastT) : null;
       document.getElementById("homeView").innerHTML = `
         <div class="wt-hero">
           <p class="eyebrow">Welcome back</p>
           <h1>${esc(cfg.title)}</h1>
         </div>
         <div class="wt-card">
-          <h2>${done ? "Where you left off" : "Start practicing"}</h2>
-          <p class="wt-sub">${done ? `${done} of ${tot} attempted${acc !== null ? ` · ${acc}% accuracy` : ""}` : `${tot} questions ready across ${new Set(QS.map(q => q.topic)).size} topics.`}</p>
+          <h2>${done || lastT ? "Where you left off" : "Start exploring"}</h2>
+          <p class="wt-sub">${lastLabel ? `Last topic: ${esc(lastLabel)} · ` : ""}${done ? `${done} of ${tot} attempted${acc !== null ? ` · ${acc}% accuracy` : ""}` : `${tot} questions across ${ORDERED_TOPICS.length} topics.`}</p>
           <span class="wt-bar"><i style="width:${pct}%"></i></span>
           <div class="wt-row">
-            <button class="btn btn-primary" id="hmGoPractice">${done ? "Continue" : "Open practice"}</button>
+            <button class="btn btn-primary" id="hmGoPractice">${lastT ? "Open topic" : done ? "Continue" : "Open topics"}</button>
             ${cfg.flashcards ? `<button class="btn" id="hmGoCards">Flashcards</button>` : ""}
           </div>
         </div>
@@ -391,23 +447,28 @@
           </div>
         </div>
         <div class="wt-card">
-          <h2>Study guide</h2>
-          <p class="wt-sub">${RULES.length} structured chapters with examples and exam traps.</p>
-          <button class="btn" id="hmGoGuide">Open guide</button>
+          <h2>Mixed practice</h2>
+          <p class="wt-sub">Practice across every topic at once, with filters, timers, and wrong-only drills.</p>
+          <button class="btn" id="hmGoMixed">Open practice</button>
         </div>`;
       document.getElementById("hmGoPractice").onclick = () => {
-        if (cfg.flashcards) S.ui.mode = "mcq";
-        drillActive = false; goView("practice");
+        if (lastT) goView("topic", { push: true, topic: lastT });
+        else if (done) { if (cfg.flashcards) S.ui.mode = "mcq"; drillActive = false; goView("practice", { push: true }); }
+        else goView("topics", { tab: true });
       };
       const hc = document.getElementById("hmGoCards");
-      if (hc) hc.onclick = () => { S.ui.mode = "cards"; flipped = false; drillActive = false; goView("practice"); };
+      if (hc) hc.onclick = () => { S.ui.mode = "cards"; S.ui.topic = "ALL"; S.ui.status = "all"; flipped = false; drillActive = false; rebuildList(false); goView("practice", { push: true }); };
       const hr = document.getElementById("hmRetryWrong");
-      if (hr) hr.onclick = () => { S.ui.view = "practice"; startWrongDrill(); };
+      if (hr) hr.onclick = () => { navStack.push({ view: "home" }); S.ui.view = "practice"; startWrongDrill(); };
       const hd = document.getElementById("hmDueCards");
-      if (hd) hd.onclick = () => { S.ui.mode = "cards"; S.ui.status = "due"; S.ui.topic = "ALL"; drillActive = false; idx = 0; flipped = false; rebuildList(false); goView("practice"); };
+      if (hd) hd.onclick = () => { S.ui.mode = "cards"; S.ui.status = "due"; S.ui.topic = "ALL"; drillActive = false; idx = 0; flipped = false; rebuildList(false); goView("practice", { push: true }); };
       const hs = document.getElementById("hmSaved");
-      if (hs) hs.onclick = () => { S.ui.status = "saved"; S.ui.topic = "ALL"; if (cfg.levels) S.ui.level = "all"; drillActive = false; idx = 0; rebuildList(false); goView("practice"); };
-      document.getElementById("hmGoGuide").onclick = () => goView("study");
+      if (hs) hs.onclick = () => { S.ui.status = "saved"; S.ui.topic = "ALL"; if (cfg.levels) S.ui.level = "all"; drillActive = false; idx = 0; rebuildList(false); goView("practice", { push: true }); };
+      document.getElementById("hmGoMixed").onclick = () => {
+        if (cfg.flashcards) S.ui.mode = "mcq";
+        S.ui.topic = "ALL"; S.ui.status = "all"; drillActive = false; rebuildList(false);
+        goView("practice", { push: true });
+      };
     }
 
     function renderTopics() {
@@ -415,24 +476,97 @@
       document.getElementById("topicsView").innerHTML = `
         <div class="book-intro">
           <h1>Topics</h1>
-          <p>${rows.length} topics · ${QS.length} questions</p>
-        </div>` + rows.map(r => `
+          <p>Read the note, then practise right underneath — ${rows.length} topics, ${QS.length} questions.</p>
+        </div>` + rows.map(r => {
+        const l = LESSONS[r.t];
+        return `
         <div class="wt-card">
-          <p class="eyebrow">${r.d} of ${r.tot} done${r.acc !== null ? ` · ${r.acc}%` : ""}</p>
-          <h2>${esc(r.t)}</h2>
+          <p class="eyebrow">${r.d} of ${r.tot} done${r.acc !== null ? ` · ${r.acc}%` : ""}${r.read ? `<span class="topic-read">Read</span>` : ""}</p>
+          <h2>${esc(r.label)}</h2>
+          ${l && l.summary ? `<p class="wt-sub" style="margin-bottom:10px;">${esc(l.summary)}</p>` : ""}
           <span class="wt-bar"><i style="width:${r.tot ? Math.round((r.d / r.tot) * 100) : 0}%"></i></span>
           <div class="wt-row">
-            <button class="btn btn-primary btn-sm" data-topen="${esc(r.t)}">Practice</button>
+            <button class="btn btn-primary btn-sm" data-tread="${esc(r.t)}">${r.read || r.d ? "Open" : "Start"}</button>
+            <button class="btn btn-sm" data-topen="${esc(r.t)}">Practise</button>
             ${r.w ? `<button class="btn btn-danger btn-sm" data-tretry="${esc(r.t)}">Retry ${r.w}</button>` : ""}
           </div>
-        </div>`).join("");
+        </div>`;
+      }).join("");
+      document.querySelectorAll("[data-tread]").forEach(b => b.onclick = () => {
+        goView("topic", { push: true, topic: b.dataset.tread });
+      });
       document.querySelectorAll("[data-topen]").forEach(b => b.onclick = () => {
-        S.ui.topic = b.dataset.topen; S.ui.status = "all"; if (cfg.levels) S.ui.level = "all";
-        drillActive = false; drawerOpen = false; idx = 0; rebuildList(false); goView("practice");
+        openTopicPractice(b.dataset.topen, "mcq");
       });
       document.querySelectorAll("[data-tretry]").forEach(b => b.onclick = () => {
+        navStack.push({ view: "topics" });
         S.ui.view = "practice"; startWrongDrill(b.dataset.tretry);
       });
+    }
+
+    function renderTopicLesson() {
+      const t = (S.ui.lessonTopic && ORDERED_TOPICS.includes(S.ui.lessonTopic)) ? S.ui.lessonTopic : ORDERED_TOPICS[0];
+      S.ui.lessonTopic = t;
+      const ti = ORDERED_TOPICS.indexOf(t);
+      const prevT = ti > 0 ? ORDERED_TOPICS[ti - 1] : null;
+      const nextT = ti < ORDERED_TOPICS.length - 1 ? ORDERED_TOPICS[ti + 1] : null;
+      const qs = QS.filter(q => q.topic === t);
+      let c = 0, w = 0;
+      qs.forEach(q => { const a = S.answers[q.id]; if (a !== undefined) { if (a === q.answer && !S.guesses[q.id]) c++; else w++; } });
+      const d = c + w;
+      const lesson = LESSONS[t] || {};
+      const ruleIds = (cfg.ruleMap && cfg.ruleMap[t]) || [];
+      const matchedRules = ruleIds.map(id => RULES.find(r => r.id === id)).filter(Boolean);
+      const isRead = !!(S.readTopics && S.readTopics[t]);
+      const pct = qs.length ? Math.round((d / qs.length) * 100) : 0;
+      const paras = (lesson.intro || []).map(p => `<p class="lesson-lead">${esc(p)}</p>`).join("");
+      const tip = lesson.tip ? `<div class="lesson-tip">${esc(lesson.tip)}</div>` : "";
+      const notesHtml = matchedRules.map(r => `
+        <details class="chapter" ${matchedRules.length === 1 ? "open" : ""}>
+          <summary>${esc(r.title)}</summary>
+          <div class="chapter-body">${r.html}</div>
+        </details>`).join("");
+      const labelOf = k => (LESSONS[k] && LESSONS[k].title) || k;
+
+      document.getElementById("topicView").innerHTML = `
+        <div class="book-intro">
+          <p class="eyebrow">${esc(lesson.kicker || "Topic")} · ${d} of ${qs.length} done</p>
+          <h1>${esc(labelOf(t))}</h1>
+          <span class="wt-bar" style="margin:10px 0 0;"><i style="width:${pct}%"></i></span>
+        </div>
+        ${(paras || tip) ? `<div class="wt-card">${paras}${tip}</div>` : ""}
+        ${notesHtml || `<div class="wt-card"><p class="wt-sub" style="margin:0;">Quick practice topic — jump straight into the questions below.</p></div>`}
+        <div class="wt-card">
+          <h2>Ready to try it?</h2>
+          <p class="wt-sub">${qs.length} questions${d ? ` · ${c} right so far` : ""}${w ? ` · ${w} worth another look` : ""}</p>
+          <div class="wt-row">
+            <button class="btn btn-primary" id="tlPrac">${d ? "Continue practice" : "Practise this topic"}</button>
+            ${cfg.flashcards ? `<button class="btn" id="tlCards">Flashcards</button>` : ""}
+            ${w ? `<button class="btn btn-danger" id="tlRetry">Retry ${w}</button>` : ""}
+            <button class="btn btn-quiet btn-sm" id="tlRead">${isRead ? "Marked as read" : "Mark as read"}</button>
+          </div>
+        </div>
+        <div class="lesson-nav">
+          ${prevT ? `<button class="btn btn-sm" id="tlPrev">← ${esc(labelOf(prevT))}</button>` : `<span></span>`}
+          ${nextT ? `<button class="btn btn-sm end" id="tlNext">${esc(labelOf(nextT))} →</button>` : `<button class="btn btn-sm end" id="tlAll">All topics</button>`}
+        </div>`;
+
+      document.getElementById("tlPrac").onclick = () => openTopicPractice(t, "mcq");
+      const tc = document.getElementById("tlCards");
+      if (tc) tc.onclick = () => openTopicPractice(t, "cards");
+      const tr = document.getElementById("tlRetry");
+      if (tr) tr.onclick = () => { navStack.push({ view: "topic", lessonTopic: t }); S.ui.view = "practice"; startWrongDrill(t); };
+      document.getElementById("tlRead").onclick = () => {
+        if (!S.readTopics) S.readTopics = {};
+        if (S.readTopics[t]) delete S.readTopics[t]; else S.readTopics[t] = true;
+        save(); renderTopicLesson();
+      };
+      const tp = document.getElementById("tlPrev");
+      if (tp) tp.onclick = () => { S.ui.lessonTopic = prevT; save(); renderTopicLesson(); window.scrollTo(0, 0); };
+      const tn = document.getElementById("tlNext");
+      if (tn) tn.onclick = () => { S.ui.lessonTopic = nextT; save(); renderTopicLesson(); window.scrollTo(0, 0); };
+      const ta = document.getElementById("tlAll");
+      if (ta) ta.onclick = () => goView("topics", { tab: true });
     }
 
     function renderProgress() {
@@ -457,9 +591,20 @@
             </div>`).join("")}
         </div>
         <div class="wt-card">
+          <h2>Display</h2>
+          <div style="display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap;">
+            <span class="wt-sub" style="margin:0;">Reading text size (synced across sections)</span>
+            <div class="seg scale-seg">
+              <button type="button" data-sc="sm">S</button>
+              <button type="button" data-sc="md">M</button>
+              <button type="button" data-sc="lg">L</button>
+            </div>
+          </div>
+        </div>
+        <div class="wt-card">
           <h2>Backup</h2>
           <p class="wt-sub">Progress stays in this browser. Copy to move it, download a file, or paste an older backup to restore.</p>
-          <textarea id="pgBkText" class="note-area" style="min-height:92px; margin-bottom:12px;">${esc(backupStr)}</textarea>
+          <textarea id="pgBkText" class="note-area bk-area" style="min-height:92px; margin-bottom:12px;">${esc(backupStr)}</textarea>
           <div class="wt-row" style="margin-bottom:14px;">
             <button class="btn btn-primary" id="pgCopy">Copy</button>
             <button class="btn" id="pgPaste">Restore</button>
@@ -472,6 +617,10 @@
             <button class="btn btn-sm btn-danger" id="pgWipe">Erase all data</button>
           </div>
         </div>`;
+      document.querySelectorAll("#progressView [data-sc]").forEach(b => {
+        b.classList.toggle("active", b.dataset.sc === getScale());
+        b.onclick = () => setScale(b.dataset.sc);
+      });
       document.getElementById("pgCopy").onclick = () => {
         const ta = document.getElementById("pgBkText"); ta.select();
         if (navigator.clipboard) navigator.clipboard.writeText(ta.value).then(() => toast("Copied"), () => toast("Select & copy manually"));
@@ -528,21 +677,23 @@
     }
 
     function render() {
-      const validViews = ["home", "topics", "practice", "study", "progress"];
+      if (S.ui.view === "study") S.ui.view = "topics";
+      const validViews = ["home", "topics", "topic", "practice", "progress"];
       const view = validViews.includes(S.ui.view) ? S.ui.view : "home";
       S.ui.view = view;
       document.getElementById("homeView").style.display = view === "home" ? "block" : "none";
       document.getElementById("topicsView").style.display = view === "topics" ? "block" : "none";
+      document.getElementById("topicView").style.display = view === "topic" ? "block" : "none";
       document.getElementById("progressView").style.display = view === "progress" ? "block" : "none";
-      document.getElementById("studyView").style.display = view === "study" ? "block" : "none";
       document.getElementById("practiceView").style.display = view === "practice" ? "block" : "none";
-      document.querySelectorAll("[data-tab]").forEach(b => b.classList.toggle("on", b.dataset.tab === view));
+      const activeTab = view === "topic" ? "topics" : view;
+      document.querySelectorAll("[data-tab]").forEach(b => b.classList.toggle("on", b.dataset.tab === activeTab));
       const backBtn = document.getElementById("btnBack");
-      if (backBtn) backBtn.setAttribute("aria-label", view === "home" ? "Back to English" : "Back to Home");
+      if (backBtn) backBtn.setAttribute("aria-label", view === "home" && !navStack.length ? "Back to English" : "Back");
       if (view === "home") { renderHome(); return; }
       if (view === "topics") { renderTopics(); return; }
+      if (view === "topic") { renderTopicLesson(); return; }
       if (view === "progress") { renderProgress(); return; }
-      if (view === "study") { renderRulesList(); return; }
 
       // Stats & Drawer
       const pool = drillActive ? drillIds.map(id => BY_ID[id]).filter(Boolean)
@@ -622,11 +773,13 @@
         document.getElementById("btnRuleQ").style.display = "none";
         body.innerHTML = `<div class="empty"><h3>No questions</h3><p>Try resetting filters.</p><button class="btn" id="bRst">Show all</button></div>`;
         document.getElementById("bRst").onclick = () => { qStr = ""; document.getElementById("searchEl").value = ""; S.ui.status = "all"; S.ui.topic = "ALL"; if (cfg.levels) S.ui.level = "all"; drillActive = false; save(); rebuildList(false); render(); };
-        nav.style.display = "none"; updateTimer(); return;
+        nav.style.display = "none";
+        document.getElementById("finishCard")?.classList.remove("show");
+        updateTimer(); return;
       }
 
       if (q.id !== lastQId) { lastQId = q.id; qSec = 0; flipped = false; }
-      nav.style.display = "flex";
+      nav.style.display = "";
       document.getElementById("uPos").textContent = `${idx + 1} / ${ids.length}`;
       document.getElementById("uTopic").textContent = `· ${q.topic}`;
       document.getElementById("btnSaveQ").style.display = "inline-flex";
@@ -725,7 +878,41 @@
       document.getElementById("btnClear").disabled = chosen === undefined;
       document.getElementById("btnPrev").disabled = idx === 0;
       document.getElementById("btnNext").disabled = idx === ids.length - 1;
+      renderFinishCard(q, chosen);
       updateTimer();
+    }
+
+    function renderFinishCard(q, chosen) {
+      const fc = document.getElementById("finishCard");
+      if (!fc) return;
+      const isLast = ids.length > 0 && idx === ids.length - 1;
+      const isFocused = drillActive || S.ui.topic !== "ALL";
+      const show = isLast && isFocused && chosen !== undefined;
+      fc.classList.toggle("show", show);
+      if (!show) { fc.innerHTML = ""; return; }
+      const setQs = ids.map(id => BY_ID[id]).filter(Boolean);
+      const right = setQs.filter(x => S.answers[x.id] === x.answer && !S.guesses[x.id]).length;
+      const wrong = setQs.filter(isWrong).length;
+      const curT = S.ui.topic !== "ALL" ? S.ui.topic : null;
+      const ti = curT ? ORDERED_TOPICS.indexOf(curT) : -1;
+      const nextT = (ti >= 0 && ti < ORDERED_TOPICS.length - 1) ? ORDERED_TOPICS[ti + 1] : null;
+      const labelOf = k => (LESSONS[k] && LESSONS[k].title) || k;
+      const line = wrong
+        ? `${right} of ${setQs.length} right — ${wrong} worth another look.`
+        : `Nice work — ${right} of ${setQs.length} right.`;
+      fc.innerHTML = `
+        <h3>${drillActive ? "Review complete" : esc(labelOf(curT || "Done"))}</h3>
+        <p>${line}</p>
+        <div class="wt-row">
+          ${wrong ? `<button class="btn btn-danger btn-sm" id="fcRetry">Retry ${wrong}</button>` : ""}
+          <button class="btn btn-sm" id="fcTopics">Back to topics</button>
+          ${nextT ? `<button class="btn btn-primary btn-sm" id="fcNext">Next: ${esc(labelOf(nextT))} →</button>` : ""}
+        </div>`;
+      const fr = document.getElementById("fcRetry");
+      if (fr) fr.onclick = () => startWrongDrill(curT);
+      document.getElementById("fcTopics").onclick = () => goView("topics", { tab: true });
+      const fn = document.getElementById("fcNext");
+      if (fn) fn.onclick = () => goView("topic", { push: true, topic: nextT });
     }
 
     function toggleElim(qid, oi) {
@@ -825,7 +1012,7 @@
       const backupStr = JSON.stringify({ app: cfg.key, state: S });
       document.getElementById("dataBody").innerHTML = `
         <p style="font-size:13px; color:var(--muted); margin-bottom:12px;">Saved automatically in this browser. Copy to move progress, or paste/import a backup.</p>
-        <textarea id="bkText" class="note-area" style="min-height:92px; margin-bottom:12px;">${esc(backupStr)}</textarea>
+        <textarea id="bkText" class="note-area bk-area" style="min-height:92px; margin-bottom:12px;">${esc(backupStr)}</textarea>
         <div style="display:flex; gap:10px; flex-wrap:wrap; margin-bottom:14px;">
           <button class="btn btn-primary" id="bCopy">Copy</button>
           <button class="btn" id="bPaste">Restore</button>
@@ -877,13 +1064,14 @@
 
     // Events
     document.getElementById("btnTheme").onclick = toggleTheme;
-    document.getElementById("btnBack").onclick = () => {
-      if (S.ui.view === "home") location.href = "../index.html";
-      else goView("home");
-    };
-    document.getElementById("brandHome").onclick = e => { e.preventDefault(); goView("home"); };
-    document.querySelectorAll("[data-tab]").forEach(b => b.onclick = () => goView(b.dataset.tab));
-    document.getElementById("btnGoPrac").onclick = () => goView("practice");
+    applyScale(getScale());
+    document.querySelectorAll("[data-sc]").forEach(b => b.onclick = () => setScale(b.dataset.sc));
+    document.getElementById("btnBack").onclick = goBack;
+    document.getElementById("brandHome").onclick = e => { e.preventDefault(); goView("home", { tab: true }); };
+    document.querySelectorAll("[data-tab]").forEach(b => b.onclick = () => {
+      if (b.dataset.tab === "practice") { drillActive = false; rebuildList(true); }
+      goView(b.dataset.tab, { tab: true });
+    });
     document.getElementById("btnFilters").onclick = () => { drawerOpen = !drawerOpen; render(); };
     document.getElementById("btnPal").onclick = () => { renderPalette(); document.getElementById("palSheet").classList.add("open"); };
     document.getElementById("btnClosePal").onclick = () => document.getElementById("palSheet").classList.remove("open");
@@ -967,6 +1155,10 @@
       if (S.ui.timer === "per_q") { if (S.answers[q.id] === undefined) { qSec++; updateTimer(); } }
       else { S.sessionSeconds++; updateTimer(); }
     }, 1000);
+    window.addEventListener("storage", e => {
+      if (e.key === THEME_KEY || e.key === LEGACY_THEME_KEY) applyTheme(getTheme());
+      else if (e.key === SCALE_KEY) applyScale(getScale());
+    });
     window.addEventListener("beforeunload", () => save(true));
 
     if (S.ui.shufQ) shufIds = shuffle(QS.map(q => q.id));

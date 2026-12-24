@@ -24,12 +24,49 @@ function startQuiz(words, mode, from) {
   quiz = { list: shuffle(words), i: 0, right: 0, mode, from, missed: [] };
   ask();
 }
+function pickDistractors(w) {
+  const stop = new Set(['a', 'an', 'the', 'of', 'to', 'in', 'on', 'for', 'or', 'and', 'with', 'by', 'is', 'as', 'that', 'one', 'who', 'something', 'person', 'very', 'not']);
+  const tokens = (s) => new Set(String(s || '').toLowerCase().replace(/[^a-z\s]/g, ' ').split(/\s+/).filter((t) => t.length > 2 && !stop.has(t)));
+  const norm = (s) => String(s || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+  const targetMean = norm(w.meaning);
+  const targetToks = tokens(w.meaning);
+  const overlaps = (a, b) => {
+    if (!a.size || !b.size) return false;
+    let hit = 0;
+    a.forEach((t) => { if (b.has(t)) hit++; });
+    return hit / Math.min(a.size, b.size) >= 0.5;
+  };
+  const pool = shuffle(allWords().filter((x) => x.word !== w.word && norm(x.meaning) !== targetMean));
+  const picked = [];
+  const usedMean = new Set([targetMean]);
+  // Pass 1: prefer clean, distinct meanings with no overlap (nearby sessions first for realistic feel)
+  const ordered = pool.slice().sort((a, b) => Math.abs(a.session - w.session) - Math.abs(b.session - w.session));
+  for (const cand of ordered) {
+    if (picked.length === 3) break;
+    const cm = norm(cand.meaning);
+    if (usedMean.has(cm)) continue;
+    const ct = tokens(cand.meaning);
+    if (overlaps(targetToks, ct)) continue;
+    if (picked.some((p) => overlaps(tokens(p.meaning), ct))) continue;
+    picked.push(cand);
+    usedMean.add(cm);
+  }
+  // Fallback if a narrow pool runs short
+  for (const cand of pool) {
+    if (picked.length === 3) break;
+    const cm = norm(cand.meaning);
+    if (usedMean.has(cm)) continue;
+    picked.push(cand);
+    usedMean.add(cm);
+  }
+  return picked;
+}
 function ask() {
   const w = quiz.list[quiz.i];
   scrollTo(0, 0);
   if (!w) {
     $('view').innerHTML = `<div class="card"><h1>${quiz.right} of ${quiz.list.length}</h1>
-      <p>${quiz.missed.length ? 'Look again at: ' + quiz.missed.map((x) => esc(x.word)).join(', ') : 'Nothing missed.'}</p>
+      <p>${quiz.missed.length ? 'Worth another look: ' + quiz.missed.map((x) => esc(x.word)).join(', ') : 'Every single one right.'}</p>
       <div class="row"><button class="primary" data-quiz="close">Back to review</button>${quiz.missed.length ? '<button data-quiz="retry">Retry missed</button>' : ''}</div></div>` + (quiz.from ? flowNav(quiz.from) : '');
     return;
   }
@@ -37,7 +74,7 @@ function ask() {
   quiz.done = false;
   let body;
   if (mode === 'choice') {
-    quiz.options = shuffle([w, ...shuffle(allWords().filter((x) => x.word !== w.word)).slice(0, 3)]);
+    quiz.options = shuffle([w, ...pickDistractors(w)]);
     body = `<h1 class="word">${esc(w.word)}</h1>` + quiz.options.map((o, i) => `<button class="option" data-pick="${i}">${esc(o.meaning)}</button>`).join('');
   } else {
     body = `${mode === 'blank' ? `<blockquote>${example(w, true)}</blockquote><p class="small">Meaning: ${esc(w.meaning)}</p>` : `<p>${esc(w.meaning)}</p>`}
@@ -46,15 +83,22 @@ function ask() {
   }
   $('view').innerHTML = `<p class="eyebrow">Question ${quiz.i + 1} of ${quiz.list.length}</p><div class="card">${body}<div id="fb" role="status"></div></div>
     <button data-quiz="close">Stop quiz</button>`;
+  if (mode !== 'choice') $('answer')?.focus();
 }
-function grade(ok) {
+function grade(ok, pickedIdx) {
   if (quiz.done) return;
   quiz.done = true;
   const w = quiz.list[quiz.i];
   mark(w, ok);
   if (ok) quiz.right++; else quiz.missed.push(w);
-  document.querySelectorAll('[data-pick], #quizform button, #answer').forEach((el) => { el.disabled = true; });
-  $('fb').innerHTML = `<p class="${ok ? 'ok' : 'no'}"><b>${ok ? 'Correct' : 'Not quite'}: ${esc(w.word)}</b></p>
+  document.querySelectorAll('[data-pick]').forEach((el) => {
+    const i = +el.dataset.pick;
+    if (quiz.options && quiz.options[i]?.word === w.word) el.classList.add('is-ok');
+    else if (i === pickedIdx && !ok) el.classList.add('is-no');
+    el.disabled = true;
+  });
+  document.querySelectorAll('#quizform button, #answer').forEach((el) => { el.disabled = true; });
+  $('fb').innerHTML = `<p class="${ok ? 'ok' : 'no'}" style="margin-top:14px;"><b>${ok ? 'Correct' : 'Not quite'}: ${esc(w.word)}</b>${w.say ? ` <span class="small">(${esc(w.say)})</span>` : ''}</p>
     <p>${esc(w.meaning)}</p><blockquote>${example(w)}</blockquote><button class="primary" data-quiz="next">Continue</button>`;
 }
 
@@ -66,7 +110,7 @@ document.addEventListener('submit', (e) => {
 });
 
 function reviewClick(d) {
-  if (d.pick !== undefined) return grade(quiz.options[d.pick].word === quiz.list[quiz.i].word);
+  if (d.pick !== undefined) return grade(quiz.options[d.pick].word === quiz.list[quiz.i].word, +d.pick);
   switch (d.quiz) {
     case 'due': return startQuiz(dueWords(), 'mix');
     case 'weak': return startQuiz(weakWords(), 'mix');

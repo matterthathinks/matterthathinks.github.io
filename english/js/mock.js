@@ -1,6 +1,7 @@
 /* English Mock — Mixed TCS iON Simulator pulling live from all 4 standalone sites */
 (function () {
   const THEME_KEY = "english.theme";
+  const SCALE_KEY = "english.scale";
   const STORE_KEY = "englishMock.v1";
   const SUN = '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></svg>';
   const MOON = '<svg viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 019.5 4a8 8 0 1010.5 10.5z"/></svg>';
@@ -28,6 +29,19 @@
     const b = document.getElementById("btnTheme");
     if (b) b.innerHTML = t === "dark" ? SUN : MOON;
   }
+  try {
+    const s = localStorage.getItem(SCALE_KEY);
+    if (s === "sm" || s === "md" || s === "lg") document.documentElement.dataset.scale = s;
+  } catch (e) {}
+  window.addEventListener("storage", e => {
+    if (e.key === THEME_KEY || e.key === "wordTrainer.theme") applyTheme(getTheme());
+    else if (e.key === SCALE_KEY) {
+      try {
+        const s = localStorage.getItem(SCALE_KEY);
+        if (s === "sm" || s === "md" || s === "lg") document.documentElement.dataset.scale = s;
+      } catch (err) {}
+    }
+  });
 
   let store = { examHistory: [] };
   try {

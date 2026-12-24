@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>English Practice Hub — CAT, SNAP, MBA &amp; Banking | Matter That Thinks</title>
-  <meta name="description" content="Free English prep hub for CAT, SNAP, MBA and banking exams: 685 root-based vocabulary words, 176 grammar questions, 74 idioms and phrasal verbs, 119 reading &amp; logic questions, and timed mixed mock tests." />
+  <meta name="description" content="Free English prep hub for CAT, SNAP, MBA and banking exams: 685 root-based vocabulary words, 216 grammar questions, 346 idioms, prepositions, collocations &amp; spellings, 203 reading &amp; logic questions, and timed mixed mock tests." />
   <link rel="canonical" href="https://matterthathinks.github.io/english/" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="English Practice Hub — CAT, SNAP, MBA &amp; Banking" />
@@ -54,7 +54,7 @@
         <p>Basic &amp; advanced rules, error spotting</p>
       </div>
       <div class="hub-meta">
-        <div id="stGrammar">0 / 176</div>
+        <div id="stGrammar">0 / 216</div>
         <div class="hub-bar"><i id="barGrammar" style="width:0%"></i></div>
       </div>
     </a>
@@ -62,10 +62,10 @@
     <a class="hub-card" href="idioms/index.html">
       <div>
         <h2>Idioms &amp; Phrases</h2>
-        <p>Idioms, phrasal verbs, confusables, foreign</p>
+        <p>Idioms, prepositions, collocations, spellings</p>
       </div>
       <div class="hub-meta">
-        <div id="stIdioms">0 / 74</div>
+        <div id="stIdioms">0 / 346</div>
         <div class="hub-bar"><i id="barIdioms" style="width:0%"></i></div>
       </div>
     </a>
@@ -73,10 +73,10 @@
     <a class="hub-card" href="reading/index.html">
       <div>
         <h2>Reading &amp; Logic</h2>
-        <p>Para-jumbles, summary, odd-one-out, vocab</p>
+        <p>RC, cloze, para-jumbles, odd-one-out, CR</p>
       </div>
       <div class="hub-meta">
-        <div id="stReading">0 / 119</div>
+        <div id="stReading">0 / 203</div>
         <div class="hub-bar"><i id="barReading" style="width:0%"></i></div>
       </div>
     </a>
@@ -100,7 +100,17 @@
         <label class="chk"><input type="checkbox" id="dI" /> Idioms</label>
         <label class="chk"><input type="checkbox" id="dR" /> Reading</label>
       </div>
-      <button class="btn btn-sm btn-quiet" id="btnBackup">Backup</button>
+      <div class="hub-actions">
+        <div class="scale-wrap">
+          <span>Text</span>
+          <div class="seg scale-seg" role="group" aria-label="Text size">
+            <button type="button" data-sc="sm">S</button>
+            <button type="button" data-sc="md">M</button>
+            <button type="button" data-sc="lg">L</button>
+          </div>
+        </div>
+        <button class="btn btn-sm btn-quiet" id="btnBackup">Backup</button>
+      </div>
     </div>
   </main>
 
@@ -113,7 +123,7 @@
       </div>
       <div class="modal-body">
         <p style="font-size:13px; color:var(--muted); margin-bottom:12px;">Includes Vocabulary, Grammar, Idioms, Reading &amp; Mock history. Paste an all-in-one, single-site, Word Trainer, or v6 backup to restore.</p>
-        <textarea id="bkText" class="note-area" style="min-height:110px; margin-bottom:12px;"></textarea>
+        <textarea id="bkText" class="note-area bk-area" style="min-height:110px; margin-bottom:12px;"></textarea>
         <div style="display:flex; gap:10px; flex-wrap:wrap;">
           <button class="btn btn-primary" id="bkCopy">Copy</button>
           <button class="btn" id="bkPaste">Restore</button>
@@ -133,7 +143,8 @@
   <script src="reading/data/questions.js"></script>
   <script>
     const THEME_KEY = "english.theme";
-    const SITE_KEYS = ["wordTrainer.v1", "grammar.v1", "idioms.v1", "reading.v1", "englishMock.v1", "english.daily", "english.theme"];
+    const SCALE_KEY = "english.scale";
+    const SITE_KEYS = ["wordTrainer.v1", "grammar.v1", "idioms.v1", "reading.v1", "englishMock.v1", "english.daily", "english.theme", "english.scale"];
     const SUN = '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></svg>';
     const MOON = '<svg viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 019.5 4a8 8 0 1010.5 10.5z"/></svg>';
 
@@ -157,6 +168,30 @@
         localStorage.setItem("wordTrainer.theme", nx);
       } catch (e) {}
     };
+
+    function applyScale(s) {
+      document.documentElement.dataset.scale = s;
+      document.querySelectorAll("[data-sc]").forEach(b => b.classList.toggle("active", b.dataset.sc === s));
+    }
+    const initScale = (() => {
+      try {
+        const s = localStorage.getItem(SCALE_KEY);
+        if (s === "sm" || s === "md" || s === "lg") return s;
+      } catch (e) {}
+      return "md";
+    })();
+    applyScale(initScale);
+    document.querySelectorAll("[data-sc]").forEach(b => b.onclick = () => {
+      applyScale(b.dataset.sc);
+      try { localStorage.setItem(SCALE_KEY, b.dataset.sc); } catch (e) {}
+    });
+    window.addEventListener("storage", e => {
+      if (e.key === THEME_KEY || e.key === "wordTrainer.theme") {
+        try { const t = localStorage.getItem(THEME_KEY) || localStorage.getItem("wordTrainer.theme"); if (t === "dark" || t === "light") applyTheme(t); } catch (err) {}
+      } else if (e.key === SCALE_KEY) {
+        try { const s = localStorage.getItem(SCALE_KEY); if (s === "sm" || s === "md" || s === "lg") applyScale(s); } catch (err) {}
+      }
+    });
 
     function toast(msg) {
       const w = document.getElementById("toasts");
@@ -210,7 +245,7 @@
       SITE_KEYS.forEach(k => {
         try {
           const r = localStorage.getItem(k);
-          if (r !== null) sites[k] = k === "english.theme" ? r : JSON.parse(r);
+          if (r !== null) sites[k] = (k === "english.theme" || k === "english.scale") ? r : JSON.parse(r);
         } catch (e) {}
       });
       return JSON.stringify({ app: "english.all", exportedAt: new Date().toISOString(), sites });
@@ -222,10 +257,11 @@
       if (p && p.app === "english.all" && p.sites) {
         let count = 0;
         Object.entries(p.sites).forEach(([k, v]) => {
-          localStorage.setItem(k, k === "english.theme" ? String(v) : JSON.stringify(v));
+          localStorage.setItem(k, (k === "english.theme" || k === "english.scale") ? String(v) : JSON.stringify(v));
           count++;
         });
         if (p.sites["english.theme"]) applyTheme(p.sites["english.theme"]);
+        if (p.sites["english.scale"]) applyScale(p.sites["english.scale"]);
         return `Restored ${count} section(s).`;
       }
       // 2. Word Trainer backup
