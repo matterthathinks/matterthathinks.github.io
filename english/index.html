@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>English</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="brand-row">
+        <a class="brand" href="index.html">English</a>
+        <nav class="top-nav">
+          <a href="index.html" class="active">Overview</a>
+          <a href="grammar.html">Grammar</a>
+          <a href="idioms.html">Idioms</a>
+          <a href="reading.html">Reading</a>
+          <a href="mock.html">Mock</a>
+        </nav>
+      </div>
+      <div class="header-actions">
+        <button class="btn btn-sm btn-quiet" id="btnImp">Import v6</button>
+        <input type="file" id="impFile" accept=".json" style="display:none;" />
+        <button class="btn btn-icon btn-quiet" id="btnTheme"></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="hub">
+    <h1 class="hub-title">English</h1>
+    <p class="hub-sub">MBA &amp; banking entrance preparation</p>
+
+    <section class="subject-list">
+      <a class="subject-row" href="../word-trainer/index.html" id="rowWords">
+        <div>
+          <div class="subject-name">Word Trainer</div>
+          <div class="subject-desc">Roots, vocabulary, spaced review</div>
+        </div>
+        <div class="subject-right">
+          <div>
+            <div class="subject-stat" id="stWords">299 words</div>
+            <div class="hub-mini-bar"><i id="barWords" style="width:0%"></i></div>
+          </div>
+          <span class="subject-arrow">→</span>
+        </div>
+      </a>
+
+      <a class="subject-row" href="grammar.html">
+        <div>
+          <div class="subject-name">Grammar</div>
+          <div class="subject-desc">Basic &amp; advanced rules, error spotting</div>
+        </div>
+        <div class="subject-right">
+          <div>
+            <div class="subject-stat" id="stGrammar">0 / 176</div>
+            <div class="hub-mini-bar"><i id="barGrammar" style="width:0%"></i></div>
+          </div>
+          <span class="subject-arrow">→</span>
+        </div>
+      </a>
+
+      <a class="subject-row" href="idioms.html">
+        <div>
+          <div class="subject-name">Idioms &amp; Phrases</div>
+          <div class="subject-desc">Idioms, phrasal verbs, confusables, foreign phrases, one-word</div>
+        </div>
+        <div class="subject-right">
+          <div>
+            <div class="subject-stat" id="stIdioms">0 / 74</div>
+            <div class="hub-mini-bar"><i id="barIdioms" style="width:0%"></i></div>
+          </div>
+          <span class="subject-arrow">→</span>
+        </div>
+      </a>
+
+      <a class="subject-row" href="reading.html">
+        <div>
+          <div class="subject-name">Reading &amp; Logic</div>
+          <div class="subject-desc">Para-jumbles, summary, odd-one-out, figures, argument vocab</div>
+        </div>
+        <div class="subject-right">
+          <div>
+            <div class="subject-stat" id="stReading">0 / 119</div>
+            <div class="hub-mini-bar"><i id="barReading" style="width:0%"></i></div>
+          </div>
+          <span class="subject-arrow">→</span>
+        </div>
+      </a>
+
+      <a class="subject-row" href="mock.html">
+        <div>
+          <div class="subject-name">Mock Tests</div>
+          <div class="subject-desc">Timed mixed tests across all sections</div>
+        </div>
+        <div class="subject-right">
+          <div class="subject-stat" id="stMocks">0 completed</div>
+          <span class="subject-arrow">→</span>
+        </div>
+      </a>
+    </section>
+
+    <div class="hub-foot">
+      <div class="daily-inline">
+        <label class="check-clean"><input type="checkbox" id="dW" /> Words</label>
+        <label class="check-clean"><input type="checkbox" id="dI" /> Idioms</label>
+        <label class="check-clean"><input type="checkbox" id="dG" /> Grammar / Reading</label>
+      </div>
+      <span>Daily checklist resets automatically</span>
+    </div>
+  </main>
+
+  <script src="data/idioms.js"></script>
+  <script src="data/grammar.js"></script>
+  <script src="data/reading.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+    const E = window.ENG;
+    E.applyTheme(E.getTheme());
+    document.getElementById("btnTheme").onclick = E.toggleTheme;
+
+    // Auto-point Word Trainer link whether it sits in ../word-trainer or ./word-trainer
+    E.detectWordTrainer(base => {
+      if (base) document.getElementById("rowWords").href = `${base}/index.html`;
+    });
+
+    function fill(key, list, statId, barId) {
+      try {
+        const s = JSON.parse(localStorage.getItem(key) || "{}");
+        const ans = s.answers || {};
+        const done = Object.keys(ans).length;
+        const ok = list.filter(q => ans[q.id] === q.answer).length;
+        const acc = done ? ` · ${Math.round((ok / done) * 100)}%` : "";
+        document.getElementById(statId).textContent = `${done} / ${list.length}${acc}`;
+        document.getElementById(barId).style.width = `${list.length ? (done / list.length) * 100 : 0}%`;
+      } catch (e) {}
+    }
+
+    function refresh() {
+      fill("varc_hub_grammar", window.VARC_GRAMMAR, "stGrammar", "barGrammar");
+      fill("varc_hub_idioms", window.VARC_IDIOMS, "stIdioms", "barIdioms");
+      fill("varc_hub_reading", window.VARC_READING, "stReading", "barReading");
+      try {
+        const wt = JSON.parse(localStorage.getItem("wordTrainer.v1") || "{}");
+        const seen = Object.values(wt.p || {}).filter(p => p.seen > 0).length;
+        document.getElementById("stWords").textContent = seen ? `${seen} / 299` : "299 words";
+        document.getElementById("barWords").style.width = `${(seen / 299) * 100}%`;
+      } catch (e) {}
+      try {
+        const ex = JSON.parse(localStorage.getItem("varc_hub_exam") || "{}");
+        const n = (ex.examHistory || []).length;
+        document.getElementById("stMocks").textContent = `${n} completed`;
+      } catch (e) {}
+    }
+
+    const DKEY = "english_daily", tk = String(E.todayDay());
+    let daily = { d: tk, w: false, i: false, g: false };
+    try { const sv = JSON.parse(localStorage.getItem(DKEY) || "null"); if (sv && sv.d === tk) daily = sv; } catch (e) {}
+    [["dW", "w"], ["dI", "i"], ["dG", "g"]].forEach(([id, k]) => {
+      const el = document.getElementById(id);
+      el.checked = !!daily[k];
+      el.onchange = () => { daily[k] = el.checked; try { localStorage.setItem(DKEY, JSON.stringify(daily)); } catch (e) {} };
+    });
+
+    document.getElementById("btnImp").onclick = () => document.getElementById("impFile").click();
+    document.getElementById("impFile").onchange = e => {
+      const f = e.target.files[0]; if (!f) return;
+      const r = new FileReader();
+      r.onload = () => {
+        try { const n = window.importV6Backup(r.result); refresh(); E.toast(`Imported ${n} answers`); }
+        catch (err) { E.toast(err.message || "Invalid file"); }
+      };
+      r.readAsText(f); e.target.value = "";
+    };
+
+    refresh();
+  </script>
+</body>
+</html>
