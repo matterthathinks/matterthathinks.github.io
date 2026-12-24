@@ -23,6 +23,7 @@ function showReading(id) {
   if (id === 'test') return startTest();
   const page = READING.find((p) => p.id === id);
   if (!page) return showSessionList();
+  if (page.big) return showBigTest(page);
   const quiz = shuffle((page.quiz || []).map((item, i) => [...item, i])).map(([q, options, , i], n) => `<div class="card"><p>${n + 1}. ${esc(q)}</p>
     ${shuffle(options).map((o) => `<button class="option" data-rq="${i}" data-answer="${esc(o)}">${esc(o)}</button>`).join('')}
     <p id="rq${i}" role="status"></p></div>`).join('');
@@ -30,6 +31,17 @@ function showReading(id) {
     <div class="card">${page.text.map(([h, t]) => `<h2>${esc(h)}</h2><p>${esc(t)}</p>`).join('')}</div>${quiz}
     ${flowNav('read-' + id)}<p><a class="small" href="#sessions">All sessions</a></p>`;
   $('view').dataset.page = id;
+}
+
+const BIG_SIZE = 60;
+const bigWords = (page) => allWords().filter((w) => w.session >= page.big[0] && w.session <= page.big[1]);
+function showBigTest(page) {
+  const words = bigWords(page), count = Math.min(BIG_SIZE, words.length);
+  $('view').innerHTML = `<p class="eyebrow">Test</p><h1>${esc(page.title)}</h1><div class="card">
+    <p>${count} mixed questions from Sessions ${page.big[0]} to ${page.big[1]}: choose the meaning, type the word or fill the blank.</p>
+    <p class="small">A new mix each time. Words you miss go to Review.</p>
+    <button class="primary" data-big="${page.id}">Start</button></div>${flowNav('read-' + page.id)}
+    <p><a class="small" href="#sessions">All sessions</a></p>`;
 }
 
 // Each attempt uses words you have not met in the test yet, then starts repeating.
@@ -68,6 +80,9 @@ document.addEventListener('click', (e) => {
     RT.i++;
     askTest();
     scrollTo(0, 0);
+  } else if (d.big) {
+    const page = READING.find((p) => p.id === d.big);
+    startQuiz(shuffle(bigWords(page)).slice(0, BIG_SIZE), 'mix', 'read-' + page.id);
   } else if (d.mistakes) {
     b.remove();
     $('mistakes').innerHTML = `<ul class="list">${RT.missed.map(([word, right, picked]) => `<li><b>${esc(word)}</b>: ${esc(right)}<br>

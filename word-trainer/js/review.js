@@ -19,9 +19,9 @@ function showReview() {
       <div class="row"><button data-quiz="weak">Practise these</button></div>` : '<p class="small">Nothing here yet.</p>'}</div>`;
 }
 
-function startQuiz(words, mode) {
+function startQuiz(words, mode, from) {
   if (!words.length) return;
-  quiz = { list: shuffle(words), i: 0, right: 0, mode, missed: [] };
+  quiz = { list: shuffle(words), i: 0, right: 0, mode, from, missed: [] };
   ask();
 }
 function ask() {
@@ -30,7 +30,7 @@ function ask() {
   if (!w) {
     $('view').innerHTML = `<div class="card"><h1>${quiz.right} of ${quiz.list.length}</h1>
       <p>${quiz.missed.length ? 'Look again at: ' + quiz.missed.map((x) => esc(x.word)).join(', ') : 'Nothing missed.'}</p>
-      <div class="row"><button class="primary" data-quiz="close">Back to review</button>${quiz.missed.length ? '<button data-quiz="retry">Retry missed</button>' : ''}</div></div>`;
+      <div class="row"><button class="primary" data-quiz="close">Back to review</button>${quiz.missed.length ? '<button data-quiz="retry">Retry missed</button>' : ''}</div></div>` + (quiz.from ? flowNav(quiz.from) : '');
     return;
   }
   const mode = quiz.mode === 'mix' ? ['type', 'choice', 'blank'][quiz.i % 3] : quiz.mode;
@@ -74,7 +74,7 @@ function reviewClick(d) {
       const scope = $('scope').value;
       return startQuiz(scope === 'all' ? allWords() : allWords().filter((w) => w.session === +scope), $('mode').value);
     }
-    case 'retry': return startQuiz(quiz.missed, quiz.mode);
+    case 'retry': return startQuiz(quiz.missed, quiz.mode, quiz.from);
     case 'skip': return grade(false);
     case 'next': quiz.i++; return ask();
     case 'close': return showReview();

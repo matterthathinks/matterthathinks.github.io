@@ -45,7 +45,7 @@ function showSessionList() {
       const inside = numbers.filter((n) => n >= from && n <= to);
       if (!inside.length) return '';
       const body = inside.map((n) => sessionCard(n) +
-        READING.filter((p) => p.after === n).map((p) => pageRow(p.id, 'Intermission', p.title)).join('')).join('');
+        READING.filter((p) => p.after === n).map((p) => pageRow(p.id, p.big ? 'Test' : 'Intermission', p.title)).join('')).join('');
       const open = last ? last >= from && last <= to : i === 0;
       return group(`Chapter ${i + 1}`, title, open, body);
     }).join('');

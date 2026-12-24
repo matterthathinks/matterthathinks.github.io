@@ -142,6 +142,21 @@ const READING = [
       ['Which is correct?', ['necessary', 'neccessary'], 'One c, two s.'],
     ],
   },
+  // Big tests (the book's Sessions 18, 38 and 47). Questions come from your own session files.
+  { id: 'test-1', title: 'Big test 1', after: 17, big: [1, 17] },
+  { id: 'test-2', title: 'Big test 2', after: 37, big: [19, 37] },
+  { id: 'test-3', title: 'Big test 3', after: 46, big: [39, 46] },
+  {
+    id: 'keep',
+    title: 'Keeping it going',
+    after: 46,
+    text: [
+      ['You have the tool now', 'Roots do not stop working when the course ends. Each time you meet a long new word, look for the parts you know.'],
+      ['Read widely', 'Choose writing slightly harder than what is comfortable, on subjects you normally skip.'],
+      ['Notice and note', 'Keep your small list going. Check the meaning, then check where the word came from.'],
+      ['Keep reviewing', 'Visit the Review tab now and then. A word you use stays; a word you never meet fades.'],
+    ],
+  },
 ];
 
 // Starting test: [word, correct meaning, wrong, wrong, wrong]. Add as many as you like.
