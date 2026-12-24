@@ -139,7 +139,6 @@
                 ${cfg.flashcards ? `<button class="pill" data-st="due">Due <span id="nDue"></span></button>` : ""}
                 <button class="pill" data-st="wrong">Wrong <span id="nWrong"></span></button>
                 <button class="pill" data-st="saved">Saved <span id="nSaved"></span></button>
-                <button class="pill" data-st="pyq">PYQ <span id="nPyq"></span></button>
               </div>
             </div>
 
@@ -355,7 +354,6 @@
       document.getElementById("nUnseen").textContent = tp.filter(q => S.answers[q.id] === undefined).length;
       document.getElementById("nWrong").textContent = tp.filter(isWrong).length;
       document.getElementById("nSaved").textContent = tp.filter(q => !!S.bookmarks[q.id]).length;
-      document.getElementById("nPyq").textContent = tp.filter(isPyq).length;
       if (cfg.flashcards) {
         document.getElementById("nDue").textContent = tp.filter(isDue).length;
         document.getElementById("mMcq").classList.toggle("active", S.ui.mode !== "cards");
@@ -414,7 +412,6 @@
       const chosen = S.answers[q.id], h = S.history[q.id];
       const metaParts = [];
       if (q.subtag) metaParts.push(`<span>${esc(q.subtag)}</span>`);
-      if (q.source) metaParts.push(`<span class="src">${esc(q.source)}</span>`);
       if (h && h.attempts > 0 && chosen === undefined) metaParts.push(`<span class="${h.everWrong ? "miss" : ""}">Attempt ${h.attempts + 1}</span>`);
       if (S.guesses[q.id]) metaParts.push(`<span class="src">Guess</span>`);
       tags.innerHTML = metaParts.join('<span class="sep">·</span>');

@@ -67,7 +67,7 @@
       <div class="top-center">
         <div class="seg">
           <a href="index.html" style="padding:4px 12px; border-radius:7px; color:var(--muted); font-size:0.79rem; font-weight:500;">Overview</a>
-          <a href="mock.html" style="padding:4px 12px; border-radius:7px; background:var(--card); color:var(--ink); font-size:0.79rem; font-weight:600; box-shadow:0 1px 2px rgba(0,0,0,.06);">Mock</a>
+          <a href="mock.html" style="padding:4px 12px; border-radius:7px; background:var(--card); color:var(--ink); font-size:0.79rem; font-weight:600; box-shadow:0 1px 2px rgba(0,0,0,.06);">Test</a>
         </div>
       </div>
       <div class="top-right">
@@ -83,10 +83,10 @@
         </div>
 
         <div class="preset-grid">
-          <button class="preset" data-p="snap15"><strong>SNAP</strong><span>15 questions · 11 min</span></button>
-          <button class="preset" data-p="bank30"><strong>Banking</strong><span>30 questions · 20 min</span></button>
-          <button class="preset" data-p="full40"><strong>Full Mix</strong><span>40 questions · 30 min</span></button>
-          <button class="preset" data-p="pyq"><strong>Official PYQs</strong><span>20 questions · 15 min</span></button>
+          <button class="preset" data-p="q15"><strong>15 questions</strong><span>11 min · mixed</span></button>
+          <button class="preset" data-p="q25"><strong>25 questions</strong><span>18 min · mixed</span></button>
+          <button class="preset" data-p="q40"><strong>40 questions</strong><span>30 min · mixed</span></button>
+          <button class="preset" data-p="q60"><strong>60 questions</strong><span>45 min · mixed</span></button>
         </div>
 
         <details class="chapter" id="customWrap">
@@ -326,7 +326,7 @@
     document.getElementById("ePos").textContent = `${ses.idx + 1} / ${ses.qs.length}`;
     document.getElementById("eTopic").textContent = `· ${q.topic}`;
     document.getElementById("eBar").style.width = `${(doneCnt / ses.qs.length) * 100}%`;
-    document.getElementById("eMeta").innerHTML = q.source ? `<span class="src">${esc(q.source)}</span>` : `<span>${esc(q.topic)}</span>`;
+    document.getElementById("eMeta").innerHTML = `<span>${esc(q.topic)}</span>`;
 
     if (ses.done) {
       let c = 0, w = 0; ses.qs.forEach((it, i) => { const a = ses.answers[i]; if (a !== undefined) { if (a === it.answer) c++; else w++; } });
@@ -380,10 +380,11 @@
 
   document.querySelectorAll("[data-p]").forEach(b => b.onclick = () => {
     const k = b.dataset.p;
-    if (k === "snap15") start("SNAP", shuffle([...shuffle(pools.grammar).slice(0, 6), ...shuffle(pools.idioms).slice(0, 4), ...shuffle(pools.reading).slice(0, 5)]), 660);
-    if (k === "bank30") start("Banking", shuffle([...shuffle(pools.grammar).slice(0, 14), ...shuffle(pools.idioms).slice(0, 8), ...shuffle(pools.reading).slice(0, 8)]), 1200);
-    if (k === "full40") start("Full Mix", shuffle([...pools.grammar, ...pools.idioms, ...pools.reading, ...wordQs]).slice(0, 40), 1800);
-    if (k === "pyq") start("Official PYQs", shuffle([...pools.grammar, ...pools.idioms, ...pools.reading].filter(isPyq)).slice(0, 20), 900);
+    const all = shuffle([...pools.grammar, ...pools.idioms, ...pools.reading, ...wordQs]);
+    if (k === "q15") start("15 questions", all.slice(0, 15), 11 * 60);
+    if (k === "q25") start("25 questions", all.slice(0, 25), 18 * 60);
+    if (k === "q40") start("40 questions", all.slice(0, 40), 30 * 60);
+    if (k === "q60") start("60 questions", all.slice(0, 60), 45 * 60);
   });
   document.getElementById("btnStartCustom").onclick = () => {
     const pool = [];
