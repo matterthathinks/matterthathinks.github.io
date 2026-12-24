@@ -60,9 +60,9 @@
 
   function defaultState() {
     return {
-      answers: {}, history: {}, bookmarks: {}, guesses: {}, notes: {}, cards: {}, readTopics: {},
+      answers: {}, history: {}, bookmarks: {}, guesses: {}, notes: {}, cards: {}, readTopics: {}, course: {},
       streak: { current: 0, best: 0 }, sessionSeconds: 0,
-      ui: { view: "home", mode: "mcq", level: "all", topic: "ALL", status: "all", timer: "per_q", shufOpt: false, shufQ: false, lastQId: null, lessonTopic: null }
+      ui: { view: "home", mode: "mcq", level: "all", topic: "ALL", status: "all", timer: "per_q", shufOpt: false, shufQ: false, lastQId: null, lessonTopic: null, lastSession: null, guidePage: null }
     };
   }
 
@@ -72,7 +72,7 @@
       if (!raw && legacyKey) raw = localStorage.getItem(legacyKey);
       if (raw) {
         const p = JSON.parse(raw), d = defaultState();
-        return { ...d, ...p, readTopics: { ...(p.readTopics || {}) }, streak: { ...d.streak, ...(p.streak || {}) }, ui: { ...d.ui, ...(p.ui || {}) } };
+        return { ...d, ...p, readTopics: { ...(p.readTopics || {}) }, course: { ...(p.course || {}) }, streak: { ...d.streak, ...(p.streak || {}) }, ui: { ...d.ui, ...(p.ui || {}) } };
       }
     } catch (e) {}
     return defaultState();
@@ -82,6 +82,7 @@
     const QS = cfg.questions || [];
     const RULES = cfg.rules || [];
     const LESSONS = cfg.lessons || {};
+    const COURSE = cfg.course || null;
     const BY_ID = Object.create(null);
     QS.forEach(q => { BY_ID[q.id] = q; });
     const rawTopics = [...new Set(QS.map(q => q.topic))];
@@ -124,6 +125,9 @@
 
         <!-- SINGLE TOPIC LESSON VIEW (read -> practise) -->
         <section id="topicView" style="display:none;"></section>
+
+        <!-- REVIEW HUB VIEW (matches Word Trainer) -->
+        <section id="reviewView" style="display:none;"></section>
 
         <!-- PROGRESS & BACKUP VIEW -->
         <section id="progressView" style="display:none;"></section>
@@ -197,9 +201,8 @@
             </div>
 
             <div class="drawer-foot">
-              <button class="btn btn-sm" id="btnProg">Topic progress</button>
               <button class="btn btn-sm" id="btnRetryWrongDrawer">Retry wrong</button>
-              <button class="btn btn-sm" id="btnData">Backup &amp; reset</button>
+              <button class="btn btn-sm btn-quiet" id="btnDrawerProg">Progress &amp; backup</button>
             </div>
           </div>
 
@@ -234,8 +237,8 @@
       <!-- BOTTOM TAB BAR (4 clean tabs) -->
       <nav class="bottom-tabs" id="bottomTabs" aria-label="Section navigation">
         <button type="button" data-tab="home">Home</button>
-        <button type="button" data-tab="topics">Topics</button>
-        <button type="button" data-tab="practice">Practice</button>
+        <button type="button" data-tab="topics">${COURSE ? "Sessions" : "Topics"}</button>
+        <button type="button" data-tab="review">Review</button>
         <button type="button" data-tab="progress">Progress</button>
       </nav>
 
@@ -264,17 +267,9 @@
       </div>
 
       <!-- MODALS -->
-      <div class="modal-bg" id="progModal"><div class="modal">
-        <div class="modal-head"><h2>Topic progress</h2><button class="btn btn-sm btn-quiet" data-close="progModal">Close</button></div>
-        <div class="modal-body" id="progBody"></div>
-      </div></div>
       <div class="modal-bg" id="ruleModal"><div class="modal">
         <div class="modal-head"><h2 id="ruleTitle">Rule</h2><button class="btn btn-sm btn-quiet" data-close="ruleModal">Close</button></div>
         <div class="modal-body" id="ruleBody"></div>
-      </div></div>
-      <div class="modal-bg" id="dataModal"><div class="modal narrow">
-        <div class="modal-head"><h2>Backup &amp; reset</h2><button class="btn btn-sm btn-quiet" data-close="dataModal">Close</button></div>
-        <div class="modal-body" id="dataBody"></div>
       </div></div>
       <div class="modal-bg" id="confirmModal"><div class="modal narrow">
         <div class="modal-head"><h2 id="cTitle">Confirm</h2><button class="btn btn-sm btn-quiet" data-close="confirmModal">Close</button></div>
@@ -373,10 +368,13 @@
       const cur = S.ui.view;
       if (opts.tab) {
         navStack = [];
-      } else if (opts.push && (cur !== v || (v === "topic" && S.ui.lessonTopic !== opts.topic))) {
-        navStack.push({ view: cur, lessonTopic: S.ui.lessonTopic, topic: S.ui.topic, drillActive });
+      } else if (opts.push && (cur !== v || (v === "topic" && (S.ui.lessonTopic !== opts.topic || S.ui.guidePage !== opts.guidePage)))) {
+        navStack.push({ view: cur, lessonTopic: S.ui.lessonTopic, lastSession: S.ui.lastSession, guidePage: S.ui.guidePage, topic: S.ui.topic, drillActive });
       }
       if (opts.topic !== undefined && v === "topic") S.ui.lessonTopic = opts.topic;
+      if (opts.session !== undefined) S.ui.lastSession = opts.session;
+      if (opts.guidePage !== undefined) S.ui.guidePage = opts.guidePage;
+      else if (v === "topic" && opts.session !== undefined) S.ui.guidePage = null;
       S.ui.view = v;
       save();
       render();
@@ -388,6 +386,8 @@
         const prev = navStack.pop();
         S.ui.view = prev.view;
         if (prev.lessonTopic !== undefined) S.ui.lessonTopic = prev.lessonTopic;
+        if (prev.lastSession !== undefined) S.ui.lastSession = prev.lastSession;
+        if (prev.guidePage !== undefined) S.ui.guidePage = prev.guidePage;
         if (prev.view === "practice") {
           S.ui.topic = prev.topic || S.ui.topic;
           drillActive = !!prev.drillActive;
@@ -401,6 +401,22 @@
       if (S.ui.view === "topic") { goView("topics", { tab: true }); return; }
       if (S.ui.view === "home") { location.href = "../index.html"; return; }
       goView("home", { tab: true });
+    }
+
+    function courseProgress(sid) {
+      if (!S.course) S.course = {};
+      if (!S.course[sid]) S.course[sid] = { step: 0, done: false, best: 0 };
+      return S.course[sid];
+    }
+    function findSession(sid) {
+      if (!COURSE || !Array.isArray(COURSE.sessions)) return null;
+      return COURSE.sessions.find(s => s.id === Number(sid)) || null;
+    }
+    function sessionSteps(s) {
+      return (s.steps || []).concat([{ kind: "done" }]);
+    }
+    function sessionQIds(s) {
+      return (s.steps || []).filter(st => st.kind === "quiz" && BY_ID[st.qid]).map(st => st.qid);
     }
 
     function openTopicPractice(t, mode = "mcq") {
@@ -421,57 +437,178 @@
       const savedCount = QS.filter(q => !!S.bookmarks[q.id]).length;
       const dueCount = cfg.flashcards ? QS.filter(isDue).length : 0;
       const pct = tot ? Math.round((done / tot) * 100) : 0;
-      const lastT = S.ui.lessonTopic && ORDERED_TOPICS.includes(S.ui.lessonTopic) ? S.ui.lessonTopic : null;
+      const lastT = !COURSE && S.ui.lessonTopic && ORDERED_TOPICS.includes(S.ui.lessonTopic) ? S.ui.lessonTopic : null;
       const lastLabel = lastT ? ((LESSONS[lastT] && LESSONS[lastT].title) || lastT) : null;
+      const lastS = COURSE && S.ui.lastSession ? findSession(S.ui.lastSession) : null;
+      const lastSP = lastS ? courseProgress(lastS.id) : null;
+      const resumeS = lastS && lastSP && !lastSP.done && lastSP.step > 0;
+      const subText = lastS
+        ? `Session ${lastS.id}: ${esc(lastS.title)}${done ? ` · ${done} of ${tot} done` : ""}`
+        : `${lastLabel ? `Last topic: ${esc(lastLabel)} · ` : ""}${done ? `${done} of ${tot} attempted${acc !== null ? ` · ${acc}% accuracy` : ""}` : `${tot} questions across ${COURSE ? COURSE.sessions.length + " sessions" : ORDERED_TOPICS.length + " topics"}.`}`;
+      const btnText = resumeS ? "Continue" : COURSE ? "Open sessions" : lastT ? "Open topic" : done ? "Continue" : "Open topics";
       document.getElementById("homeView").innerHTML = `
         <div class="wt-hero">
           <p class="eyebrow">Welcome back</p>
           <h1>${esc(cfg.title)}</h1>
         </div>
         <div class="wt-card">
-          <h2>${done || lastT ? "Where you left off" : "Start exploring"}</h2>
-          <p class="wt-sub">${lastLabel ? `Last topic: ${esc(lastLabel)} · ` : ""}${done ? `${done} of ${tot} attempted${acc !== null ? ` · ${acc}% accuracy` : ""}` : `${tot} questions across ${ORDERED_TOPICS.length} topics.`}</p>
+          <h2>${resumeS || done || lastT ? "Where you left off" : "Start exploring"}</h2>
+          <p class="wt-sub">${subText}</p>
           <span class="wt-bar"><i style="width:${pct}%"></i></span>
           <div class="wt-row">
-            <button class="btn btn-primary" id="hmGoPractice">${lastT ? "Open topic" : done ? "Continue" : "Open topics"}</button>
+            <button class="btn btn-primary" id="hmGoPractice">${btnText}</button>
             ${cfg.flashcards ? `<button class="btn" id="hmGoCards">Flashcards</button>` : ""}
           </div>
         </div>
+        ${COURSE && !Object.keys(S.course || {}).length && COURSE.intro && COURSE.intro[0] ? `<div class="wt-card"><h2>New here?</h2><p class="wt-sub">Two minutes on how these sessions work.</p><button class="btn" id="hmStartHere">Start here</button></div>` : ""}
         <div class="wt-card">
-          <h2>${wrongCount ? `${wrongCount} to review` : "All caught up"}</h2>
-          <p class="wt-sub">${savedCount} saved${cfg.flashcards ? ` · ${dueCount} flashcards due` : ""} · ${Math.max(0, tot - done)} unseen</p>
-          <div class="wt-row">
-            <button class="btn" id="hmRetryWrong" ${wrongCount ? "" : "disabled"}>Retry wrong</button>
-            ${cfg.flashcards && dueCount ? `<button class="btn" id="hmDueCards">Review due</button>` : ""}
-            ${savedCount ? `<button class="btn" id="hmSaved">Saved (${savedCount})</button>` : ""}
-          </div>
-        </div>
-        <div class="wt-card">
-          <h2>Mixed practice</h2>
-          <p class="wt-sub">Practice across every topic at once, with filters, timers, and wrong-only drills.</p>
-          <button class="btn" id="hmGoMixed">Open practice</button>
+          <h2>${wrongCount ? `${wrongCount} to review` : "Review &amp; practice"}</h2>
+          <p class="wt-sub">${cfg.flashcards ? `${dueCount} flashcards due · ` : ""}${savedCount} saved · ${Math.max(0, tot - done)} unseen</p>
+          <button class="btn" id="hmGoReview">Go to review</button>
         </div>`;
       document.getElementById("hmGoPractice").onclick = () => {
-        if (lastT) goView("topic", { push: true, topic: lastT });
+        if (resumeS) goView("topic", { push: true, session: lastS.id, guidePage: null });
+        else if (COURSE) goView("topics", { tab: true });
+        else if (lastT) goView("topic", { push: true, topic: lastT });
         else if (done) { if (cfg.flashcards) S.ui.mode = "mcq"; drillActive = false; goView("practice", { push: true }); }
         else goView("topics", { tab: true });
       };
+      const hsh = document.getElementById("hmStartHere");
+      if (hsh) hsh.onclick = () => goView("topic", { push: true, guidePage: COURSE.intro[0].id });
       const hc = document.getElementById("hmGoCards");
       if (hc) hc.onclick = () => { S.ui.mode = "cards"; S.ui.topic = "ALL"; S.ui.status = "all"; flipped = false; drillActive = false; rebuildList(false); goView("practice", { push: true }); };
-      const hr = document.getElementById("hmRetryWrong");
-      if (hr) hr.onclick = () => { navStack.push({ view: "home" }); S.ui.view = "practice"; startWrongDrill(); };
-      const hd = document.getElementById("hmDueCards");
-      if (hd) hd.onclick = () => { S.ui.mode = "cards"; S.ui.status = "due"; S.ui.topic = "ALL"; drillActive = false; idx = 0; flipped = false; rebuildList(false); goView("practice", { push: true }); };
-      const hs = document.getElementById("hmSaved");
-      if (hs) hs.onclick = () => { S.ui.status = "saved"; S.ui.topic = "ALL"; if (cfg.levels) S.ui.level = "all"; drillActive = false; idx = 0; rebuildList(false); goView("practice", { push: true }); };
-      document.getElementById("hmGoMixed").onclick = () => {
-        if (cfg.flashcards) S.ui.mode = "mcq";
-        S.ui.topic = "ALL"; S.ui.status = "all"; drillActive = false; rebuildList(false);
+      document.getElementById("hmGoReview").onclick = () => goView("review", { tab: true });
+    }
+
+    function renderReview() {
+      const missed = QS.filter(isWrong);
+      const due = cfg.flashcards ? QS.filter(isDue) : [];
+      const saved = QS.filter(q => !!S.bookmarks[q.id]);
+      const topics = ORDERED_TOPICS;
+      const preview = missed.slice(0, 8);
+      const snippet = q => {
+        const plain = String(q.prompt || "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+        return plain.length > 82 ? plain.slice(0, 82) + "…" : plain;
+      };
+      document.getElementById("reviewView").innerHTML = `
+        <div class="book-intro">
+          <h1>Review</h1>
+          <p>Mixed drills, missed items, and saved questions across every chapter.</p>
+        </div>
+        ${cfg.flashcards ? `<div class="wt-card">
+          <h2>${due.length} due today</h2>
+          <p class="wt-sub">Missed cards return the same day. Known ones return after 1, 3, 7, 16, and 35 days.</p>
+          <button class="btn btn-primary" id="rvDue" ${due.length ? "" : "disabled"}>Review due cards</button>
+        </div>` : ""}
+        <div class="wt-card">
+          <h2>Quick practice</h2>
+          <div style="display:flex; flex-direction:column; gap:10px; margin:10px 0 14px;">
+            <select id="rvTopic" class="select" aria-label="Topic">
+              <option value="ALL">All topics (${QS.length})</option>
+              ${topics.map(t => `<option value="${esc(t)}">${esc(t)} (${QS.filter(q => q.topic === t).length})</option>`).join("")}
+            </select>
+            <select id="rvStatus" class="select" aria-label="Filter">
+              <option value="all">All questions</option>
+              <option value="unseen">Unseen only (${QS.filter(q => S.answers[q.id] === undefined).length})</option>
+              <option value="wrong">Missed only (${missed.length})</option>
+              <option value="saved">Saved only (${saved.length})</option>
+              ${cfg.flashcards ? `<option value="due">Due cards (${due.length})</option>` : ""}
+            </select>
+            ${cfg.flashcards ? `<select id="rvMode" class="select" aria-label="Format">
+              <option value="mcq">Multiple-choice quiz</option>
+              <option value="cards">Flashcards</option>
+            </select>` : ""}
+          </div>
+          <div class="wt-row">
+            <button class="btn btn-primary" id="rvStart">Start</button>
+            <label class="chk" style="margin-left:auto;"><input type="checkbox" id="rvShuf" ${S.ui.shufQ ? "checked" : ""} /> Shuffle</label>
+          </div>
+        </div>
+        <div class="wt-card">
+          <h2>Missed questions${missed.length ? ` (${missed.length})` : ""}</h2>
+          ${missed.length ? `
+            <div style="margin:6px 0 14px;">
+              ${preview.map(q => `<div class="guide-item"><div class="guide-def"><strong>${esc(q.topic)}</strong> · ${esc(snippet(q))}</div></div>`).join("")}
+              ${missed.length > preview.length ? `<p class="wt-sub" style="margin:8px 0 0;">and ${missed.length - preview.length} more</p>` : ""}
+            </div>
+            <button class="btn btn-danger" id="rvRetry">Retry missed</button>`
+            : `<p class="wt-sub" style="margin:0;">Nothing missed yet.</p>`}
+        </div>`;
+      const rd = document.getElementById("rvDue");
+      if (rd) rd.onclick = () => {
+        S.ui.mode = "cards"; S.ui.topic = "ALL"; S.ui.status = "due"; if (cfg.levels) S.ui.level = "all";
+        drillActive = false; drawerOpen = false; idx = 0; flipped = false; rebuildList(false);
         goView("practice", { push: true });
       };
+      document.getElementById("rvStart").onclick = () => {
+        S.ui.topic = document.getElementById("rvTopic").value;
+        S.ui.status = document.getElementById("rvStatus").value;
+        if (cfg.levels) S.ui.level = "all";
+        if (cfg.flashcards) S.ui.mode = document.getElementById("rvMode").value;
+        S.ui.shufQ = document.getElementById("rvShuf").checked;
+        if (S.ui.shufQ) shufIds = shuffle(QS.map(q => q.id));
+        drillActive = false; drawerOpen = false; idx = 0; peeking = false; flipped = false;
+        rebuildList(false);
+        if (!ids.length) { toast("No questions match that filter"); return; }
+        goView("practice", { push: true });
+      };
+      const rr = document.getElementById("rvRetry");
+      if (rr) rr.onclick = () => { navStack.push({ view: "review" }); S.ui.view = "practice"; startWrongDrill(); };
     }
 
     function renderTopics() {
+      if (COURSE && Array.isArray(COURSE.chapters)) {
+        const last = S.ui.lastSession ? +S.ui.lastSession : 0;
+        const introOpen = !last;
+        const introHtml = (COURSE.intro || []).length ? `
+          <details class="wt-chapter" ${introOpen ? "open" : ""}>
+            <summary><span class="eyebrow">Before you begin</span><h2>Getting started</h2></summary>
+            ${COURSE.intro.map(pg => `<button type="button" class="pagerow-card" data-gpage="${esc(pg.id)}"><span>Read</span>${esc(pg.title)}</button>`).join("")}
+          </details>` : "";
+        const chHtml = COURSE.chapters.map((ch, ci) => {
+          const [title, from, to] = ch;
+          const inside = (COURSE.sessions || []).filter(s => s.id >= from && s.id <= to);
+          if (!inside.length) return "";
+          const open = last ? (last >= from && last <= to) : ci === 0;
+          const cards = inside.map(s => {
+            const p = courseProgress(s.id);
+            const allSteps = sessionSteps(s);
+            const pct = p.step ? Math.round((p.step / Math.max(1, allSteps.length - 1)) * 100) : (p.done ? 100 : 0);
+            const status = p.step ? `In progress, step ${p.step + 1}` : p.done ? `Completed, best ${p.best}%` : "Not started";
+            const qcnt = sessionQIds(s).length;
+            return `<div class="wt-card">
+              <p class="eyebrow">Session ${s.id} · ${status}</p>
+              <h2>${esc(s.title)}</h2>
+              <p class="wt-sub" style="margin-bottom:10px;">${esc(s.summary || "")}${qcnt ? ` · ${qcnt} questions` : ""}</p>
+              <span class="wt-bar" style="margin:6px 0 14px;"><i style="width:${pct}%"></i></span>
+              <div class="wt-row">
+                <button class="btn btn-primary btn-sm" data-sopen="${s.id}">${p.step ? "Continue" : p.done ? "Study again" : "Start"}</button>
+                ${p.step ? `<button class="btn btn-sm" data-sreset="${s.id}">Start over</button>` : ""}
+              </div>
+            </div>`;
+          }).join("");
+          return `<details class="wt-chapter" ${open ? "open" : ""}>
+            <summary><span class="eyebrow">Chapter ${ci + 1}</span><h2>${esc(title)}</h2></summary>
+            ${cards}
+          </details>`;
+        }).join("");
+        document.getElementById("topicsView").innerHTML = `
+          <div class="book-intro">
+            <h1>Sessions</h1>
+            <p>${COURSE.chapters.length} chapters · ${COURSE.sessions.length} short sessions · read a card, answer a quick check, keep going.</p>
+          </div>${introHtml}${chHtml}`;
+        document.querySelectorAll("[data-gpage]").forEach(b => b.onclick = () => {
+          goView("topic", { push: true, guidePage: b.dataset.gpage });
+        });
+        document.querySelectorAll("[data-sopen]").forEach(b => b.onclick = () => {
+          goView("topic", { push: true, session: Number(b.dataset.sopen), guidePage: null });
+        });
+        document.querySelectorAll("[data-sreset]").forEach(b => b.onclick = () => {
+          const p = courseProgress(Number(b.dataset.sreset));
+          p.step = 0; save(); renderTopics();
+        });
+        return;
+      }
       const rows = topicSummary();
       document.getElementById("topicsView").innerHTML = `
         <div class="book-intro">
@@ -504,7 +641,145 @@
       });
     }
 
+    function renderGuidePage(pg) {
+      const idxP = (COURSE.intro || []).findIndex(x => x.id === pg.id);
+      const nextPg = idxP >= 0 && idxP < COURSE.intro.length - 1 ? COURSE.intro[idxP + 1] : null;
+      const firstS = COURSE.sessions && COURSE.sessions[0] ? COURSE.sessions[0] : null;
+      document.getElementById("topicView").innerHTML = `
+        <div class="book-intro">
+          <p class="eyebrow">Getting started</p>
+          <h1>${esc(pg.title)}</h1>
+        </div>
+        <div class="wt-card">
+          ${(pg.sections || []).map(([h, t]) => `<div class="guide-item"><div class="guide-term">${esc(h)}</div><div class="guide-def">${esc(t)}</div></div>`).join("")}
+        </div>
+        <div class="session-pager">
+          <button class="btn" id="gpBack">All sessions</button>
+          ${nextPg ? `<button class="btn btn-primary end" id="gpNext">Next: ${esc(nextPg.title)}</button>` : firstS ? `<button class="btn btn-primary end" id="gpStart">Start Session ${firstS.id}</button>` : ""}
+        </div>`;
+      document.getElementById("gpBack").onclick = () => goView("topics", { tab: true });
+      const gn = document.getElementById("gpNext");
+      if (gn) gn.onclick = () => { S.ui.guidePage = nextPg.id; save(); renderTopicLesson(); window.scrollTo(0, 0); };
+      const gs = document.getElementById("gpStart");
+      if (gs) gs.onclick = () => goView("topic", { push: true, session: firstS.id, guidePage: null });
+    }
+
+    function renderSessionStep() {
+      const s = findSession(S.ui.lastSession) || COURSE.sessions[0];
+      S.ui.lastSession = s.id;
+      if (S.ui.guidePage) {
+        const pg = (COURSE.intro || []).find(x => x.id === S.ui.guidePage);
+        if (pg) { renderGuidePage(pg); return; }
+        S.ui.guidePage = null;
+      }
+      const p = courseProgress(s.id);
+      const all = sessionSteps(s);
+      p.step = Math.min(Math.max(0, p.step || 0), all.length - 1);
+      save();
+      const step = all[p.step];
+      const pct = Math.round(((p.step + 1) / all.length) * 100);
+      let body = "";
+      let isQuiz = false;
+
+      if (step.kind === "story") {
+        body = `<div class="wt-card">
+          <h2>${esc(step.heading || s.title)}</h2>
+          ${(step.text || []).map(line => `<p class="lesson-lead">${esc(line)}</p>`).join("")}
+          ${step.tip ? `<div class="lesson-tip">${esc(step.tip)}</div>` : ""}
+        </div>`;
+      } else if (step.kind === "cards") {
+        body = `<div class="wt-card">
+          ${step.heading ? `<h2>${esc(step.heading)}</h2>` : ""}
+          ${(step.items || []).map(it => `<div class="guide-item">
+            <div class="guide-term">${esc(it.term)}</div>
+            <div class="guide-def">${esc(it.def)}</div>
+            ${it.ex ? `<div class="guide-ex">${esc(it.ex)}</div>` : ""}
+          </div>`).join("")}
+          ${step.tip ? `<div class="lesson-tip">${esc(step.tip)}</div>` : ""}
+        </div>`;
+      } else if (step.kind === "quiz") {
+        const q = BY_ID[step.qid];
+        if (!q) { body = `<div class="wt-card"><p class="wt-sub">Question unavailable.</p></div>`; }
+        else {
+          isQuiz = true;
+          const chosen = S.answers[q.id];
+          const done = chosen !== undefined;
+          const order = optOrder(q);
+          const optsHtml = order.map((oi, dp) => {
+            const isC = oi === q.answer, isP = oi === chosen;
+            let cls = "opt-btn";
+            if (done) { if (isC) cls += " correct"; else if (isP) cls += " wrong"; }
+            const mark = done ? (isC ? "Correct" : isP ? "Yours" : "") : "";
+            return `<div class="opt-row"><button class="${cls}" data-sq="${q.id}" data-oi="${oi}" ${done ? "disabled" : ""}>
+              <span class="opt-key">${"ABCD"[dp]}</span><span class="opt-txt">${esc(q.options[oi])}</span>
+              ${mark ? `<span class="opt-mark">${mark}</span>` : ""}
+            </button></div>`;
+          }).join("");
+          const expHtml = done ? `<div class="explain ${chosen === q.answer ? "ok" : "no"}">
+            <div class="exp-head ${chosen === q.answer ? "ok" : "no"}">${chosen === q.answer ? "Correct" : `Answer: ${"ABCD"[order.indexOf(q.answer)]}`}</div>
+            <div class="exp-body">${esc(q.explanation)}</div>
+            ${q.hook ? `<div class="exp-hook">${esc(q.hook)}</div>` : ""}
+          </div>` : "";
+          body = `<div class="wt-card">
+            <p class="eyebrow">${esc(step.label || "Quick check")}</p>
+            <div class="q-prompt" style="margin-top:6px;">${q.prompt}</div>
+            <div class="options">${optsHtml}</div>
+            ${expHtml}
+          </div>`;
+        }
+      } else {
+        const qids = sessionQIds(s);
+        const right = qids.filter(id => S.answers[id] === BY_ID[id].answer).length;
+        const missed = qids.filter(id => S.answers[id] !== undefined && S.answers[id] !== BY_ID[id].answer);
+        const scorePct = qids.length ? Math.round((right / qids.length) * 100) : 100;
+        p.done = true;
+        p.best = Math.max(p.best || 0, scorePct);
+        p.step = 0;
+        save();
+        const sIdx = COURSE.sessions.findIndex(x => x.id === s.id);
+        const nextS = sIdx >= 0 && sIdx < COURSE.sessions.length - 1 ? COURSE.sessions[sIdx + 1] : null;
+        document.getElementById("topicView").innerHTML = `
+          <div class="wt-card">
+            <p class="eyebrow">Session ${s.id}</p>
+            <h1 style="font-family:var(--serif); font-size:calc(30px * var(--scale)); margin:6px 0 10px;">Done.</h1>
+            <p class="lesson-lead">${qids.length ? `${right} of ${qids.length} right (${scorePct}%).${missed.length ? ` ${missed.length} worth another look.` : " Every single one right."}` : "All cards covered."}</p>
+            <div class="wt-row" style="margin-top:14px;">
+              ${missed.length ? `<button class="btn btn-danger" id="sdRetry">Retry ${missed.length}</button>` : ""}
+              <button class="btn" id="sdAll">All sessions</button>
+              ${nextS ? `<button class="btn btn-primary" id="sdNext">Next: Session ${nextS.id} →</button>` : ""}
+            </div>
+          </div>`;
+        const sr = document.getElementById("sdRetry");
+        if (sr) sr.onclick = () => {
+          missed.forEach(id => { delete S.answers[id]; delete S.guesses[id]; delete optCache[id]; delete elim[id]; });
+          drillIds = missed.slice(); drillActive = true; idx = 0; peeking = false; qSec = 0; lastQId = null;
+          navStack.push({ view: "topics" }); S.ui.view = "practice"; save(true); rebuildList(false); render();
+        };
+        document.getElementById("sdAll").onclick = () => goView("topics", { tab: true });
+        const sn = document.getElementById("sdNext");
+        if (sn) sn.onclick = () => { S.ui.lastSession = nextS.id; S.ui.guidePage = null; save(); renderTopicLesson(); window.scrollTo(0, 0); };
+        return;
+      }
+
+      const answered = isQuiz && S.answers[step.qid] !== undefined;
+      const nextLabel = isQuiz && !answered ? "Skip" : (p.step === all.length - 2 ? "Finish" : "Next");
+      document.getElementById("topicView").innerHTML = `
+        <p class="eyebrow">Session ${s.id} · step ${p.step + 1} of ${all.length}</p>
+        <span class="wt-bar" style="margin:8px 0 18px;"><i style="width:${pct}%"></i></span>
+        ${body}
+        <div class="session-pager">
+          <button class="btn" id="ssPrev" ${p.step ? "" : "disabled"}>Previous</button>
+          <button class="btn btn-primary end" id="ssNext">${nextLabel}</button>
+        </div>`;
+      document.getElementById("ssPrev").onclick = () => { if (p.step > 0) { p.step--; save(); renderTopicLesson(); window.scrollTo(0, 0); } };
+      document.getElementById("ssNext").onclick = () => { if (p.step < all.length - 1) { p.step++; save(); renderTopicLesson(); window.scrollTo(0, 0); } };
+      document.querySelectorAll("[data-sq]").forEach(b => b.onclick = () => {
+        pick(Number(b.dataset.sq), Number(b.dataset.oi));
+      });
+    }
+
     function renderTopicLesson() {
+      if (COURSE && Array.isArray(COURSE.sessions)) { renderSessionStep(); return; }
       const t = (S.ui.lessonTopic && ORDERED_TOPICS.includes(S.ui.lessonTopic)) ? S.ui.lessonTopic : ORDERED_TOPICS[0];
       S.ui.lessonTopic = t;
       const ti = ORDERED_TOPICS.indexOf(t);
@@ -678,21 +953,23 @@
 
     function render() {
       if (S.ui.view === "study") S.ui.view = "topics";
-      const validViews = ["home", "topics", "topic", "practice", "progress"];
+      const validViews = ["home", "topics", "topic", "review", "practice", "progress"];
       const view = validViews.includes(S.ui.view) ? S.ui.view : "home";
       S.ui.view = view;
       document.getElementById("homeView").style.display = view === "home" ? "block" : "none";
       document.getElementById("topicsView").style.display = view === "topics" ? "block" : "none";
       document.getElementById("topicView").style.display = view === "topic" ? "block" : "none";
+      document.getElementById("reviewView").style.display = view === "review" ? "block" : "none";
       document.getElementById("progressView").style.display = view === "progress" ? "block" : "none";
       document.getElementById("practiceView").style.display = view === "practice" ? "block" : "none";
-      const activeTab = view === "topic" ? "topics" : view;
+      const activeTab = view === "topic" ? "topics" : view === "practice" ? "review" : view;
       document.querySelectorAll("[data-tab]").forEach(b => b.classList.toggle("on", b.dataset.tab === activeTab));
       const backBtn = document.getElementById("btnBack");
       if (backBtn) backBtn.setAttribute("aria-label", view === "home" && !navStack.length ? "Back to English" : "Back");
       if (view === "home") { renderHome(); return; }
       if (view === "topics") { renderTopics(); return; }
       if (view === "topic") { renderTopicLesson(); return; }
+      if (view === "review") { renderReview(); return; }
       if (view === "progress") { renderProgress(); return; }
 
       // Stats & Drawer
@@ -982,86 +1259,6 @@
       document.getElementById("ruleModal").classList.add("open");
     }
 
-    function openProgress() {
-      const topics = [...new Set(QS.map(q => q.topic))];
-      const rows = topics.map(t => {
-        const qs = QS.filter(q => q.topic === t);
-        let c = 0, w = 0; qs.forEach(q => { const a = S.answers[q.id]; if (a !== undefined) { if (a === q.answer && !S.guesses[q.id]) c++; else w++; } });
-        const d = c + w; return { t, tot: qs.length, c, w, d, acc: d ? Math.round((c / d) * 100) : null };
-      }).sort((a, b) => (a.acc ?? 999) - (b.acc ?? 999) || b.w - a.w);
-      document.getElementById("progBody").innerHTML = rows.map(r => `
-        <div class="m-row">
-          <div><div style="font-weight:500;">${esc(r.t)}</div><div class="m-sub">${r.d}/${r.tot} · ${r.acc === null ? "—" : r.acc + "%"}</div></div>
-          <div style="display:flex; gap:6px;">
-            <button class="btn btn-sm" data-dr="${esc(r.t)}">Open</button>
-            ${r.w ? `<button class="btn btn-sm btn-danger" data-rt="${esc(r.t)}">Retry ${r.w}</button>` : ""}
-          </div>
-        </div>`).join("");
-      document.querySelectorAll("[data-dr]").forEach(b => b.onclick = () => {
-        document.getElementById("progModal").classList.remove("open");
-        S.ui.topic = b.dataset.dr; S.ui.status = "all"; if (cfg.levels) S.ui.level = "all";
-        drillActive = false; drawerOpen = false; idx = 0; save(); rebuildList(false); render();
-      });
-      document.querySelectorAll("[data-rt]").forEach(b => b.onclick = () => {
-        document.getElementById("progModal").classList.remove("open"); startWrongDrill(b.dataset.rt);
-      });
-      document.getElementById("progModal").classList.add("open");
-    }
-
-    function openData() {
-      const backupStr = JSON.stringify({ app: cfg.key, state: S });
-      document.getElementById("dataBody").innerHTML = `
-        <p style="font-size:13px; color:var(--muted); margin-bottom:12px;">Saved automatically in this browser. Copy to move progress, or paste/import a backup.</p>
-        <textarea id="bkText" class="note-area bk-area" style="min-height:92px; margin-bottom:12px;">${esc(backupStr)}</textarea>
-        <div style="display:flex; gap:10px; flex-wrap:wrap; margin-bottom:14px;">
-          <button class="btn btn-primary" id="bCopy">Copy</button>
-          <button class="btn" id="bPaste">Restore</button>
-          <button class="btn" id="bExp">Download</button>
-          <button class="btn" id="bImp">Import file</button>
-          <input type="file" id="fImp" accept=".json" style="display:none;" />
-        </div>
-        <div style="border-top:1px solid var(--line); padding-top:12px; display:flex; flex-direction:column; gap:8px;">
-          <button class="btn btn-sm" id="bClrT">Reset current topic (keep history)</button>
-          <button class="btn btn-sm btn-danger" id="bWipe">Erase all data</button>
-        </div>`;
-      document.getElementById("bCopy").onclick = () => {
-        const ta = document.getElementById("bkText"); ta.select();
-        if (navigator.clipboard) navigator.clipboard.writeText(ta.value).then(() => toast("Copied"), () => toast("Select & copy manually"));
-        else { document.execCommand("copy"); toast("Copied"); }
-      };
-      document.getElementById("bPaste").onclick = () => {
-        try { applyBackupText(document.getElementById("bkText").value, "dataModal"); }
-        catch (err) { toast("Invalid backup text"); }
-      };
-      document.getElementById("bExp").onclick = () => {
-        const a = document.createElement("a");
-        a.href = URL.createObjectURL(new Blob([JSON.stringify({ app: cfg.key, state: S }, null, 2)], { type: "application/json" }));
-        a.download = `${cfg.key}.backup.json`; a.click(); URL.revokeObjectURL(a.href); toast("Downloaded");
-      };
-      document.getElementById("bImp").onclick = () => document.getElementById("fImp").click();
-      document.getElementById("fImp").onchange = e => {
-        const f = e.target.files[0]; if (!f) return;
-        const r = new FileReader();
-        r.onload = () => { try { applyBackupText(r.result, "dataModal"); } catch (err) { toast("Invalid file"); } };
-        r.readAsText(f);
-      };
-      document.getElementById("bClrT").onclick = () => {
-        document.getElementById("dataModal").classList.remove("open");
-        confirmBox("Reset topic?", "Clears visible answers in the current topic so you can reattempt them.", "Reset", () => {
-          QS.forEach(q => { if (S.ui.topic === "ALL" || q.topic === S.ui.topic) { delete S.answers[q.id]; delete S.guesses[q.id]; } });
-          save(true); rebuildList(false); render();
-        }, true);
-      };
-      document.getElementById("bWipe").onclick = () => {
-        document.getElementById("dataModal").classList.remove("open");
-        confirmBox("Erase all data?", `Deletes all saved progress in ${cfg.title}.`, "Erase", () => {
-          S = defaultState(); drillActive = false; optCache = {}; elim = {}; idx = 0; qSec = 0;
-          save(true); rebuildList(false); render();
-        }, true);
-      };
-      document.getElementById("dataModal").classList.add("open");
-    }
-
     // Events
     document.getElementById("btnTheme").onclick = toggleTheme;
     applyScale(getScale());
@@ -1089,9 +1286,8 @@
       document.getElementById("mMcq").onclick = () => { S.ui.mode = "mcq"; save(); render(); };
       document.getElementById("mCards").onclick = () => { S.ui.mode = "cards"; flipped = false; save(); render(); };
     }
-    document.getElementById("btnProg").onclick = openProgress;
+    document.getElementById("btnDrawerProg").onclick = () => goView("progress", { tab: true });
     document.getElementById("btnRetryWrongDrawer").onclick = () => startWrongDrill();
-    document.getElementById("btnData").onclick = openData;
     document.getElementById("btnRuleQ").onclick = openRuleForCurrent;
     document.getElementById("btnSaveQ").onclick = () => {
       const q = curQ(); if (!q) return;
