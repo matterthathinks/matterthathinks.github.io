@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>The Number Ledger — Tables, Squares, Cubes &amp; Fractions Drill</title>
+<meta name="description" content="Interactive reference and daily active-recall practice for multiplication tables (1–30), squares &amp; roots (1–100), cubes &amp; roots (1–20), and fraction-to-percentage conversion.">
+<link rel="canonical" href="https://matterthathinks.github.io/number-table/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500&family=IBM+Plex+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="margin-rule is-idle" id="marginRule" aria-hidden="true"></div>
+
+<header class="site-head">
+  <div class="brand">
+    <span class="brand-mark">§</span>
+    <div class="brand-text">
+      <h1>The Number Ledger</h1>
+      <p class="tagline">tables · squares &amp; roots · cubes &amp; roots · fractions — kept, and drilled daily</p>
+    </div>
+  </div>
+  <div class="head-actions">
+    <button id="soundToggle" class="icon-btn" aria-label="Toggle sound effects" title="Sound off (click to enable)" aria-pressed="false">
+      <span class="sound-icon" aria-hidden="true">🔇</span>
+    </button>
+    <button id="themeToggle" class="icon-btn" aria-label="Toggle dark mode" title="Toggle light / dark">
+      <span class="theme-icon" aria-hidden="true">☀</span>
+    </button>
+  </div>
+</header>
+
+<div class="tabs-shell">
+  <nav class="tabs" id="mainTabs" role="tablist" aria-label="Sections">
+    <span class="tab-indicator" id="tabIndicator" aria-hidden="true"></span>
+    <button class="tab-btn is-active" data-tab="tables" role="tab" aria-selected="true">Tables <kbd>1</kbd></button>
+    <button class="tab-btn" data-tab="squares" role="tab" aria-selected="false">Squares <kbd>2</kbd></button>
+    <button class="tab-btn" data-tab="cubes" role="tab" aria-selected="false">Cubes <kbd>3</kbd></button>
+    <button class="tab-btn" data-tab="fractions" role="tab" aria-selected="false">Fractions <kbd>4</kbd></button>
+    <button class="tab-btn tab-btn--practice" data-tab="practice" role="tab" aria-selected="false">Practice <kbd>5</kbd></button>
+  </nav>
+</div>
+
+<main class="page">
+
+  <!-- ===================== TABLES ===================== -->
+  <section id="tables" class="panel is-active" role="tabpanel">
+    <div class="panel-head">
+      <h2>Multiplication tables, 1–30</h2>
+      <p class="panel-note">Read cleanly down each column, inspect the full heatmap matrix, or zoom into one table with live mental splits. Press <kbd>/</kbd> to search a number, pair (<span class="mono">17x8</span>), or product (<span class="mono">136</span>).</p>
+    </div>
+
+    <!-- Unified Toolbar -->
+    <div class="toolbar">
+      <div class="toolbar-group">
+        <div class="seg-control" id="tableViewSwitch" role="group" aria-label="Table view">
+          <button class="seg-btn is-active" data-view="cards">Cards</button>
+          <button class="seg-btn" data-view="focus">Focus</button>
+          <button class="seg-btn" data-view="grid">Grid</button>
+        </div>
+        <div class="seg-control seg-control--compact" id="tableMaxMSwitch" role="group" aria-label="Multiplier range">
+          <button class="seg-btn is-active" data-maxm="10">×10</button>
+          <button class="seg-btn" data-maxm="12">×12</button>
+          <button class="seg-btn" data-maxm="20">×20</button>
+        </div>
+      </div>
+
+      <div class="toolbar-group toolbar-group--grow">
+        <div class="search-wrap">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input type="text" id="tableSearch" class="search-input" placeholder="Search 17, 17x8, or 136…" autocomplete="off" spellcheck="false" aria-label="Search tables or products">
+          <button id="clearTableSearch" class="search-clear" hidden aria-label="Clear search">×</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="subbar">
+      <div class="filter-pills" id="tableFilterPills" role="group" aria-label="Filter tables">
+        <button class="pill is-active" data-filter="all">All (30)</button>
+        <button class="pill" data-filter="hard">Hard / Primes</button>
+        <button class="pill" data-filter="weak">Needs work <span class="pill-count" id="weakTablesCount">0</span></button>
+      </div>
+      <div class="subbar-actions" id="cardsActions">
+        <button class="mini-btn" id="expandAllTables">Expand all</button>
+        <button class="mini-btn" id="collapseAllTables">Collapse all</button>
+      </div>
+    </div>
+
+    <!-- Search reverse-lookup / instant result strip -->
+    <div id="tableSearchResult" class="search-result" hidden></div>
+
+    <!-- VIEW: CARDS -->
+    <div id="tablesCardsView">
+      <div id="tablesBandContainer"></div>
+    </div>
+
+    <!-- VIEW: SINGLE FOCUS -->
+    <div id="tablesFocusView" hidden>
+      <div class="focus-controls">
+        <div class="focus-nav">
+          <button class="icon-btn icon-btn--sm" id="focusPrev" aria-label="Previous table">←</button>
+          <div class="focus-title">
+            <span class="focus-num" id="focusNumLabel">17×</span>
+            <span class="focus-meta" id="focusMetaLabel">Hard prime · split into 10 + 7</span>
+          </div>
+          <button class="icon-btn icon-btn--sm" id="focusNext" aria-label="Next table">→</button>
+        </div>
+        <div class="focus-actions">
+          <button class="mini-btn" id="focusToggleAnswers" aria-pressed="false">Hide answers <kbd>Space</kbd></button>
+          <button class="primary-btn primary-btn--sm" id="focusDrillBtn">Drill 17× now</button>
+        </div>
+      </div>
+      <div class="chip-row chip-row--tight" id="focusChips"></div>
+      <div class="focus-ledger" id="focusLedger"></div>
+    </div>
+
+    <!-- VIEW: INTERACTIVE HEATMAP GRID -->
+    <div id="tablesGridView" hidden>
+      <div class="grid-readout" id="gridReadout">
+        <span class="readout-eq">Hover or tap any cell</span>
+        <span class="readout-detail">Row and column highlight together · cell tint tracks your Practice accuracy</span>
+      </div>
+      <div class="grid-legend">
+        <span><i class="leg-swatch leg-new"></i>Untested</span>
+        <span><i class="leg-swatch leg-strong"></i>Strong</span>
+        <span><i class="leg-swatch leg-mid"></i>Slow / mixed</span>
+        <span><i class="leg-swatch leg-weak"></i>Needs work</span>
+      </div>
+      <div class="ref-table-wrap matrix-wrap">
+        <table class="matrix-table" id="tablesMatrix"></table>
+      </div>
+    </div>
+
+    <div class="tricks">
+      <h3>Mental split rules for prime &amp; teen tables</h3>
+      <div class="trick-cards">
+        <div class="trick-card">
+          <h4>Table of 19: 20n − n</h4>
+          <p>Never multiply by 19 directly. Multiply by 20 and subtract the multiplier.</p>
+          <p class="mono">19 × 7 = 140 − 7 = <strong>133</strong>. 19 × 8 = 160 − 8 = <strong>152</strong>.</p>
+        </div>
+        <div class="trick-card">
+          <h4>Table of 13 &amp; 17: 10n + unit×n</h4>
+          <p>Split into tens and units so you only add two clean chunks.</p>
+          <p class="mono">17 × 7 = 70 + 49 = <strong>119</strong>. 13 × 8 = 80 + 24 = <strong>104</strong>.</p>
+        </div>
+        <div class="trick-card">
+          <h4>Table of 23 &amp; 29: Round anchor ± n</h4>
+          <p>Use 25n − 2n for 23, and 30n − n for 29.</p>
+          <p class="mono">29 × 6 = 180 − 6 = <strong>174</strong>. 23 × 7 = 175 − 14 = <strong>161</strong>.</p>
+        </div>
+        <div class="trick-card">
+          <h4>Double &amp; half rule</h4>
+          <p>Halve an even factor and double the other to turn awkward products into instant ones.</p>
+          <p class="mono">18 × 15 → 9 × 30 = <strong>270</strong>. 16 × 25 → 4 × 100 = <strong>400</strong>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SQUARES ===================== -->
+  <section id="squares" class="panel" role="tabpanel">
+    <div class="panel-head">
+      <h2>Squares, 1–50 — and how to get to 125 without memorising them</h2>
+      <p class="panel-note">Grouped by the trick that unlocks each band. Tap any row to reveal its step-by-step derivation, or launch a targeted drill straight from here.</p>
+    </div>
+
+    <div class="launch-bar">
+      <div class="filter-pills" id="squareRangePills" role="group" aria-label="Square drill range">
+        <button class="pill is-active" data-sqrange="1-50">1–50</button>
+        <button class="pill" data-sqrange="1-25">1–25</button>
+        <button class="pill" data-sqrange="26-50">26–50</button>
+        <button class="pill" data-sqrange="51-100">51–100</button>
+      </div>
+      <div class="launch-actions">
+        <label class="toggle-chip">
+          <input type="checkbox" id="squareReverseQuick">
+          <span>√N only</span>
+        </label>
+        <button class="primary-btn primary-btn--sm" id="launchSquaresDrill">Drill this range</button>
+      </div>
+    </div>
+
+    <!-- Live Derivation Drawer -->
+    <div id="squareDetailBar" class="detail-bar" hidden></div>
+
+    <!-- Balanced multi-column grouped layout -->
+    <div id="squaresGroups" class="squares-groups"></div>
+
+    <div class="tricks">
+      <h3>Base-50 &amp; Base-100 two-part rules (26 → 125)</h3>
+      <p>Write the two-digit tail <span class="mono">d²</span> on the right (carry the hundreds digit left whenever <span class="mono">d² ≥ 100</span>).</p>
+
+      <div class="trick-cards">
+        <div class="trick-card">
+          <h4>50-Base Rule (26 to 75)</h4>
+          <p class="mono">(50 ± d)² = (25 ± d) | d²</p>
+          <p class="mono">47² (d=3) → 25−3 | 09 = <strong>2209</strong>.<br>64² (d=14) → 25+14 | 196 → 39+1 | 96 = <strong>4096</strong>.</p>
+        </div>
+        <div class="trick-card">
+          <h4>100-Base Rule (76 to 125)</h4>
+          <p class="mono">(N ± d)² = (N ± d) | d²</p>
+          <p class="mono">94² (d=6) → 94−6 | 36 = <strong>8836</strong>.<br>88² (d=12) → 88−12 | 144 → 76+1 | 44 = <strong>7744</strong>.</p>
+        </div>
+        <div class="trick-card">
+          <h4>Ending in 5 (any size)</h4>
+          <p>Multiply the front digit(s) <span class="mono">a</span> by <span class="mono">(a + 1)</span> and append <span class="mono">25</span>.</p>
+          <p class="mono">75² → 7×8=56 → <strong>5625</strong>. 85² → 8×9=72 → <strong>7225</strong>.</p>
+        </div>
+        <div class="trick-card">
+          <h4>Mirror symmetry around 25 (+100d rule)</h4>
+          <p class="mono">(25 + d)² = (25 − d)² + 100d</p>
+          <p>Same last two digits every time! Just add <span class="mono">100d</span> to its twin below 25.</p>
+          <p class="mono">d=1: 24²=5<strong>76</strong> → 26²=6<strong>76</strong> · d=2: 23²=5<strong>29</strong> → 27²=7<strong>29</strong><br>d=3: 22²=4<strong>84</strong> → 28²=7<strong>84</strong> · d=4: 21²=4<strong>41</strong> → 29²=8<strong>41</strong></p>
+        </div>
+        <div class="trick-card">
+          <h4>41–49 countdown pattern</h4>
+          <p>From 41² to 49², the front digits count <strong>up</strong> <span class="mono">16 → 24</span> while the last two digits are squares counting <strong>down</strong> <span class="mono">9² → 1²</span>.</p>
+          <p class="mono">41²=<strong>16</strong>81 · 42²=<strong>17</strong>64 · … · 48²=<strong>23</strong>04 · 49²=<strong>24</strong>01</p>
+        </div>
+        <div class="trick-card">
+          <h4>Memorable 31–39 landmarks</h4>
+          <p class="mono">32² = 2¹⁰ = <strong>1024</strong> · 33² = <strong>1089</strong> (reverse of 99²=9801)</p>
+          <p class="mono">35² = <strong>1225</strong> (3×4|25) · 36² = <strong>1296</strong> (6⁴) · 38² = <strong>1444</strong> (triple 4)</p>
+        </div>
+        <div class="trick-card">
+          <h4>Step-up / step-down identity</h4>
+          <p class="mono">(n ± 1)² = n² ± (2n ± 1)</p>
+          <p class="mono">29² = 900 − (30+29) = <strong>841</strong>. 31² = 900 + (30+31) = <strong>961</strong>.</p>
+        </div>
+        <div class="trick-card">
+          <h4>Fast square root check (√N)</h4>
+          <p>Match the last digit (<span class="mono">1→1/9, 4→2/8, 5→5, 6→4/6, 9→3/7</span>), drop the last two digits, and bracket the remaining prefix between consecutive squares.</p>
+          <p class="mono">√784: prefix 7 is between 2² and 3² → 22 or 28; since 7 &gt; 2×3, pick <strong>28</strong>.</p>
+        </div>
+      </div>
+
+      <button id="revealBig" class="secondary-btn">Show computed values, 51 → 100</button>
+      <div id="bigSquaresWrap" hidden>
+        <div id="bigSquaresGrid" class="compact-num-grid"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CUBES ===================== -->
+  <section id="cubes" class="panel" role="tabpanel">
+    <div class="panel-head">
+      <h2>Cubes &amp; cube roots, 1–20</h2>
+      <p class="panel-note">Split cleanly into two balanced columns. Tap any row to see its binomial expansion, last-digit pair, or memory hook.</p>
+    </div>
+
+    <div class="launch-bar">
+      <div class="filter-pills" id="cubeRangePills" role="group" aria-label="Cube drill range">
+        <button class="pill is-active" data-cbrange="1-20">1–20</button>
+        <button class="pill" data-cbrange="1-10">1–10</button>
+        <button class="pill" data-cbrange="11-20">11–20</button>
+      </div>
+      <div class="launch-actions">
+        <label class="toggle-chip">
+          <input type="checkbox" id="cubeReverseQuick">
+          <span>∛N only</span>
+        </label>
+        <button class="primary-btn primary-btn--sm" id="launchCubesDrill">Drill cubes</button>
+      </div>
+    </div>
+
+    <div id="cubeDetailBar" class="detail-bar" hidden></div>
+
+    <div id="cubesColumns" class="two-col-groups"></div>
+
+    <div class="tricks">
+      <h3>Memory hooks &amp; instant cube roots</h3>
+      <div class="trick-cards">
+        <div class="trick-card">
+          <h4>Unique last-digit map (instant ∛N)</h4>
+          <p>Every cube from 0–9 ends in a unique digit: <span class="mono">2↔8</span> and <span class="mono">3↔7</span> swap, all others (<span class="mono">0,1,4,5,6,9</span>) stay identical.</p>
+          <p class="mono">∛4913: ends in 3 → unit digit is <strong>7</strong>; prefix 4 is between 1³ and 2³ → <strong>17</strong>.</p>
+        </div>
+        <div class="trick-card">
+          <h4>Landmarks for 13³ – 19³</h4>
+          <p class="mono">13³ = <strong>2197</strong> · 14³ = <strong>2744</strong> · 15³ = <strong>3375</strong> (.375 = 3/8)</p>
+          <p class="mono">16³ = <strong>4096</strong> (2¹²) · 17³ = <strong>4913</strong> (7²=49, then 13) · 18³ = <strong>5832</strong> (5+8+3+2=18) · 19³ = <strong>6859</strong></p>
+        </div>
+        <div class="trick-card">
+          <h4>Binomial expansion</h4>
+          <p class="mono">(a+b)³ = a³ + 3a²b + 3ab² + b³</p>
+          <p class="mono">13³ = 1000 + 900 + 270 + 27 = <strong>2197</strong></p>
+        </div>
+        <div class="trick-card">
+          <h4>Sum-of-cubes identity</h4>
+          <p class="mono">1³ + 2³ + … + n³ = [n(n+1)/2]²</p>
+          <p class="mono">1³ + … + 10³ = 55² = <strong>3025</strong></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FRACTIONS ===================== -->
+  <section id="fractions" class="panel" role="tabpanel">
+    <div class="panel-head">
+      <h2>Fractions → percentages, 1/x to 5/x for x up to 30</h2>
+      <p class="panel-note">Every cell carries a subtle proportional fill bar. Tap any cell to inspect its visual bar, unit fraction, reduced form, and equivalent reverse-change percentage.</p>
+    </div>
+
+    <div class="launch-bar">
+      <div class="filter-pills" id="fractionRangePills" role="group" aria-label="Fraction drill range">
+        <button class="pill is-active" data-frange="all">x ≤ 30</button>
+        <button class="pill" data-frange="11-29">Hard (11–29)</button>
+        <button class="pill" data-frange="2-15">Core (≤ 15)</button>
+      </div>
+      <div class="launch-actions">
+        <label class="toggle-chip">
+          <input type="checkbox" id="fractionReverseQuick">
+          <span>% → n/x only</span>
+        </label>
+        <button class="primary-btn primary-btn--sm" id="launchFractionsDrill">Drill fractions</button>
+      </div>
+    </div>
+
+    <!-- Visual Fraction Explorer Bar -->
+    <div id="fractionExplorer" class="frac-explorer">
+      <div class="frac-exp-head">
+        <span class="frac-exp-title" id="fracExpTitle">1/7 = 14.29%</span>
+        <span class="frac-exp-sub" id="fracExpSub">Tap any cell below to inspect its bar &amp; reversal trick</span>
+      </div>
+      <div class="frac-bar-track">
+        <div class="frac-bar-fill" id="fracBarFill" style="width: 14.29%"></div>
+      </div>
+      <div class="frac-exp-meta" id="fracExpMeta"></div>
+    </div>
+
+    <div class="ref-table-wrap">
+      <table class="ref-table ref-table--dense ref-table--frac" id="fractionsTable"></table>
+    </div>
+
+    <div class="tricks">
+      <h3>How to derive any cell without rote-memorising all 100+ values</h3>
+      <div class="trick-cards">
+        <div class="trick-card">
+          <h4>Halving chain (4 base fractions)</h4>
+          <p>Memorise only <span class="mono">1/3, 1/4, 1/5, 1/7</span> and halve repeatedly: <span class="mono">1/3=33.33% → 1/6=16.67% → 1/12=8.33% → 1/24=4.17%</span>.</p>
+          <p class="mono">1/8 = 12.5% → <strong>1/16 = 6.25%</strong>. 1/7 = 14.28% → <strong>1/14 = 7.14%</strong>.</p>
+        </div>
+        <div class="trick-card">
+          <h4>The 9–11 mirror swap</h4>
+          <p><span class="mono">1/9</span> repeats <span class="mono">11</span> (<span class="mono">11.11%</span>) and <span class="mono">1/11</span> repeats <span class="mono">09</span> (<span class="mono">9.09%</span>) — they point straight at each other.</p>
+          <p class="mono">4/9 = <strong>44.44%</strong> · 5/11 = <strong>45.45%</strong>.</p>
+        </div>
+        <div class="trick-card">
+          <h4>The 1/7 doubling &amp; divisor chain</h4>
+          <p>Double 7 twice for the first four digits: <span class="mono">7×2=14, 14×2=28 → 14.28%</span>. Divide by 2, 3, or 4 for 14, 21, 28.</p>
+          <p class="mono">1/21 = 14.28/3 = <strong>4.76%</strong> · 1/28 = 14.28/4 = <strong>3.57%</strong>.</p>
+        </div>
+        <div class="trick-card">
+          <h4>13–15 pair &amp; 3-4-5 triplet</h4>
+          <p><span class="mono">1/13 = 7.69%</span> (13×7=91) and <span class="mono">1/15 = 6.67%</span> (one-third of 20%). For primes 23 and 29: <span class="mono">1/23 = 4.35%</span> &amp; <span class="mono">1/29 = 3.45%</span>.</p>
+        </div>
+        <div class="trick-card">
+          <h4>Percentage-swap &amp; zero-shift</h4>
+          <p><span class="mono">A% of B = B% of A</span>, and doubling one side while halving the other keeps the product unchanged.</p>
+          <p class="mono">44% of 750 → 22% of 1500 = <strong>330</strong>. 66% of 350 → 33% of 700 = <strong>231</strong>.</p>
+        </div>
+        <div class="trick-card">
+          <h4>Increase ↔ equivalent decrease</h4>
+          <p>An increase of <span class="mono">n/x</span> is reversed by a decrease of <span class="mono">n/(x+n)</span> (for constant Price×Qty or Speed×Time).</p>
+          <p class="mono">+25% (1/4) reverses with −20% (1/5). +16.67% (1/6) reverses with −14.28% (1/7).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PRACTICE ===================== -->
+  <section id="practice" class="panel" role="tabpanel">
+    <div class="panel-head">
+      <h2>Practice</h2>
+      <p class="panel-note">Direct numeric input for Tables, Squares/Roots, and Cubes/Roots (auto-submits the instant you type the exact value) + 4-option recall for Fractions in both directions.</p>
+    </div>
+
+    <div id="quizSetup" class="quiz-setup">
+      <div class="mode-row">
+        <button class="mode-btn is-active" data-mode="tables">Tables <span class="mode-sub">type answer · 1–30 weighted</span></button>
+        <button class="mode-btn" data-mode="squares">Squares &amp; √ <span class="mode-sub">type answer · up to 100²</span></button>
+        <button class="mode-btn" data-mode="cubes">Cubes &amp; ∛ <span class="mode-sub">type answer · 1–20³</span></button>
+        <button class="mode-btn" data-mode="fractions">Fractions <span class="mode-sub">4 options · n/x ↔ %</span></button>
+        <button class="mode-btn" data-mode="mixed">Mixed <span class="mode-sub">all four modes combined</span></button>
+        <button class="mode-btn mode-btn--weak" data-mode="weak">Weak spots <span class="mode-sub" id="weakModeSub">0 missed facts yet</span></button>
+      </div>
+
+      <!-- Contextual session configuration -->
+      <div class="practice-opts">
+        <div class="opt-group">
+          <span class="opt-label">Round</span>
+          <div class="seg-control seg-control--compact" id="roundLengthSwitch">
+            <button class="seg-btn is-active" data-len="10">10</button>
+            <button class="seg-btn" data-len="25">25</button>
+            <button class="seg-btn" data-len="0">Endless</button>
+          </div>
+        </div>
+
+        <div class="opt-group" id="directionOptGroup">
+          <span class="opt-label">Direction</span>
+          <div class="seg-control seg-control--compact" id="directionSwitch">
+            <button class="seg-btn is-active" data-dir="both">Both</button>
+            <button class="seg-btn" data-dir="forward">Forward</button>
+            <button class="seg-btn" data-dir="reverse">Reverse</button>
+          </div>
+        </div>
+
+        <div class="opt-group opt-group--wide" id="rangeOptGroup">
+          <span class="opt-label">Range</span>
+          <div class="filter-pills" id="practiceRangePills"></div>
+        </div>
+      </div>
+
+      <div class="stats-row" id="modeStats"></div>
+
+      <!-- Weakest 5 mastery strip -->
+      <div class="weak-strip" id="weakStrip" hidden>
+        <div class="weak-strip-head">
+          <span>Weakest facts right now</span>
+          <button class="mini-btn" id="drillWeakQuick">Drill weak spots →</button>
+        </div>
+        <div class="weak-chips" id="weakChips"></div>
+      </div>
+
+      <div class="setup-actions">
+        <button id="startQuiz" class="primary-btn">Start session</button>
+        <button id="resetProgress" class="ghost-btn">Reset all progress</button>
+      </div>
+    </div>
+
+    <div id="quizLive" class="quiz-live" hidden>
+      <div class="quiz-top">
+        <div class="quiz-top-left">
+          <span id="quizModeLabel" class="quiz-mode-label"></span>
+          <span id="quizScopeBadge" class="scope-badge" hidden></span>
+        </div>
+        <div class="quiz-top-right">
+          <span id="quizProgressLabel" class="quiz-progress-label"></span>
+          <span id="quizStreakBadge" class="streak-badge" hidden></span>
+          <span id="quizTimeLimitLabel" class="quiz-time-label"></span>
+          <span id="quizScore" class="quiz-score"></span>
+        </div>
+      </div>
+
+      <div class="session-track" id="sessionTrack">
+        <div class="session-fill" id="sessionFill" style="width: 0%"></div>
+      </div>
+
+      <div class="question-card">
+        <p class="question-sub" id="questionSub"></p>
+        <p class="question-text" id="questionText">—</p>
+
+        <!-- Direct numeric input -->
+        <div id="inputArea" class="input-area" hidden>
+          <div class="input-row">
+            <input type="text" inputmode="numeric" pattern="[0-9]*" id="answerInput" class="answer-input" placeholder="?" autocomplete="off" autocorrect="off" spellcheck="false" aria-label="Type your numeric answer">
+            <button id="submitAnswerBtn" class="primary-btn submit-btn" type="button">Check ↵</button>
+          </div>
+          <p class="input-hint" id="inputHint">Auto-submits when exact digits match · Enter to submit early</p>
+        </div>
+
+        <!-- Multiple choice (Fractions) -->
+        <div class="options-grid" id="optionsGrid" hidden></div>
+
+        <p class="feedback" id="feedbackText" aria-live="polite"></p>
+        <div class="mini-frac-bar" id="feedbackFracBar" hidden><div class="mini-frac-fill" id="feedbackFracFill"></div></div>
+        <p class="trick-tip" id="trickTip" hidden></p>
+        <button id="nextQuestionBtn" class="primary-btn next-btn" hidden>Next question →</button>
+      </div>
+
+      <button id="stopQuiz" class="ghost-btn">End session</button>
+    </div>
+
+    <div id="quizSummary" class="quiz-summary" hidden>
+      <h3>Session done</h3>
+      <div class="summary-kpis" id="summaryKpis"></div>
+      <p id="summaryText"></p>
+      <div id="missedSection" class="missed-section" hidden>
+        <h4>Review missed items</h4>
+        <ul id="missedList" class="missed-list"></ul>
+      </div>
+      <div class="summary-actions">
+        <button id="retryMissedBtn" class="primary-btn" hidden>Retry missed</button>
+        <button id="againQuiz" class="secondary-btn">Go again</button>
+        <button id="backToSetup" class="ghost-btn">Back to setup</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- Mobile bottom navigation -->
+<nav class="bottom-nav" id="bottomNav" aria-label="Mobile sections">
+  <button class="bnav-btn is-active" data-tab="tables"><span class="bnav-ico">×</span><span>Tables</span></button>
+  <button class="bnav-btn" data-tab="squares"><span class="bnav-ico">x²</span><span>Squares</span></button>
+  <button class="bnav-btn" data-tab="cubes"><span class="bnav-ico">x³</span><span>Cubes</span></button>
+  <button class="bnav-btn" data-tab="fractions"><span class="bnav-ico">%</span><span>Fractions</span></button>
+  <button class="bnav-btn bnav-btn--accent" data-tab="practice"><span class="bnav-ico">⚡</span><span>Practice</span></button>
+</nav>
+
+<footer class="site-foot">
+  <p>Shortcuts: <kbd>1</kbd>–<kbd>5</kbd> switch sections · <kbd>/</kbd> search tables · <kbd>←</kbd>/<kbd>→</kbd> step Focus table · <kbd>Space</kbd> hide/show answers. Everything saves locally in your browser.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
