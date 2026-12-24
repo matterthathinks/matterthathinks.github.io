@@ -2,6 +2,7 @@
 (function () {
   const GAPS = [0, 1, 3, 7, 16, 35];
   const THEME_KEY = "english.theme";
+  const LEGACY_THEME_KEY = "wordTrainer.theme";
   const ICON = {
     back: '<svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>',
     sun: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></svg>',
@@ -21,7 +22,11 @@
     setTimeout(() => { el.style.opacity = "0"; el.style.transition = "opacity .25s"; setTimeout(() => el.remove(), 260); }, 1800);
   }
   function getTheme() {
-    try { return localStorage.getItem(THEME_KEY) || localStorage.getItem("wordTrainer.theme") || "light"; } catch (e) { return "light"; }
+    try {
+      const t = localStorage.getItem(THEME_KEY) || localStorage.getItem(LEGACY_THEME_KEY);
+      if (t === "dark" || t === "light") return t;
+    } catch (e) {}
+    return "light";
   }
   function applyTheme(t) {
     document.documentElement.dataset.theme = t;
@@ -31,14 +36,17 @@
   function toggleTheme() {
     const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
     applyTheme(next);
-    try { localStorage.setItem(THEME_KEY, next); } catch (e) {}
+    try {
+      localStorage.setItem(THEME_KEY, next);
+      localStorage.setItem(LEGACY_THEME_KEY, next);
+    } catch (e) {}
   }
 
   function defaultState() {
     return {
       answers: {}, history: {}, bookmarks: {}, guesses: {}, notes: {}, cards: {},
       streak: { current: 0, best: 0 }, sessionSeconds: 0,
-      ui: { view: "practice", mode: "mcq", level: "all", topic: "ALL", status: "all", timer: "per_q", shufOpt: false, shufQ: false, lastQId: null }
+      ui: { view: "home", mode: "mcq", level: "all", topic: "ALL", status: "all", timer: "per_q", shufOpt: false, shufQ: false, lastQId: null }
     };
   }
 
@@ -75,24 +83,30 @@
     document.getElementById("app").innerHTML = `
       <header class="top">
         <div class="top-left">
-          <a class="back-link" href="../index.html">${ICON.back}<span>English</span></a>
+          <button class="icon-btn round" id="btnBack" type="button" aria-label="Back to English">${ICON.back}</button>
         </div>
         <div class="top-center">
-          <div class="seg">
-            <button id="vStudy">Guide</button>
-            <button id="vPractice">Practice</button>
-          </div>
+          <a class="brand" href="#home" id="brandHome">${esc(cfg.title)}</a>
         </div>
         <div class="top-right">
-          <button class="icon-btn" id="btnTheme"></button>
+          <button class="icon-btn round" id="btnTheme" type="button"></button>
         </div>
       </header>
 
-      <main class="page">
+      <main class="page has-tabs">
+        <!-- HOME VIEW (Word Trainer-style landing) -->
+        <section id="homeView" style="display:none;"></section>
+
+        <!-- TOPICS VIEW -->
+        <section id="topicsView" style="display:none;"></section>
+
+        <!-- PROGRESS & BACKUP VIEW -->
+        <section id="progressView" style="display:none;"></section>
+
         <!-- GUIDE / BOOK VIEW -->
         <section id="studyView" style="display:none;">
           <div class="book-intro">
-            <h1>${esc(cfg.title)}</h1>
+            <h1>${esc(cfg.title)} guide</h1>
             <p>${RULES.length} notes · ${QS.length} practice questions</p>
           </div>
           <div id="rulesList"></div>
@@ -100,7 +114,7 @@
         </section>
 
         <!-- PRACTICE VIEW -->
-        <section id="practiceView">
+        <section id="practiceView" style="display:none;">
           <div class="util-bar">
             <div class="util-left">
               <span class="util-pos" id="uPos"></span>
@@ -190,6 +204,15 @@
           </div>
         </section>
       </main>
+
+      <!-- BOTTOM TAB BAR (matches Word Trainer) -->
+      <nav class="bottom-tabs" id="bottomTabs" aria-label="Section navigation">
+        <button type="button" data-tab="home">Home</button>
+        <button type="button" data-tab="topics">Topics</button>
+        <button type="button" data-tab="practice">Practice</button>
+        <button type="button" data-tab="study">Guide</button>
+        <button type="button" data-tab="progress">Progress</button>
+      </nav>
 
       <!-- SLIDE-OVER PALETTE -->
       <div class="sheet-backdrop" id="palSheet">
@@ -293,6 +316,197 @@
         : `<p style="color:var(--muted);">No guide notes yet.</p>`;
     }
 
+    function applyBackupText(txt, closeModalId) {
+      const p = JSON.parse(txt), d = defaultState();
+      let nx = null;
+      if (p && p.app === "english.all" && p.sites && p.sites[cfg.key]) {
+        nx = p.sites[cfg.key];
+      } else if (p && p.state && p.state.practiceAnswers) {
+        const valid = new Set(QS.map(q => String(q.id)));
+        const st = defaultState();
+        Object.entries(p.state.practiceAnswers || {}).forEach(([id, a]) => { if (valid.has(String(id))) st.answers[id] = a; });
+        Object.entries(p.state.history || {}).forEach(([id, h]) => { if (valid.has(String(id))) st.history[id] = h; });
+        Object.entries(p.state.bookmarks || {}).forEach(([id, v]) => { if (valid.has(String(id))) st.bookmarks[id] = v; });
+        Object.entries(p.state.notes || {}).forEach(([id, v]) => { if (valid.has(String(id))) st.notes[id] = v; });
+        nx = st;
+      } else {
+        nx = p.state || p;
+        if (!nx || typeof nx.answers !== "object") throw new Error("Invalid backup");
+      }
+      S = { ...d, ...nx, streak: { ...d.streak, ...(nx.streak || {}) }, ui: { ...d.ui, ...(nx.ui || {}) } };
+      save(true);
+      if (closeModalId) document.getElementById(closeModalId).classList.remove("open");
+      rebuildList(false); render(); toast("Restored");
+    }
+
+    function topicSummary() {
+      const topics = [...new Set(QS.map(q => q.topic))];
+      return topics.map(t => {
+        const qs = QS.filter(q => q.topic === t);
+        let c = 0, w = 0;
+        qs.forEach(q => { const a = S.answers[q.id]; if (a !== undefined) { if (a === q.answer && !S.guesses[q.id]) c++; else w++; } });
+        const d = c + w;
+        return { t, tot: qs.length, c, w, d, acc: d ? Math.round((c / d) * 100) : null };
+      });
+    }
+
+    function goView(v) {
+      S.ui.view = v;
+      save();
+      render();
+      window.scrollTo(0, 0);
+    }
+
+    function renderHome() {
+      const tot = QS.length;
+      let ok = 0, no = 0;
+      QS.forEach(q => { const a = S.answers[q.id]; if (a !== undefined) { if (a === q.answer && !S.guesses[q.id]) ok++; else no++; } });
+      const done = ok + no;
+      const acc = done ? Math.round((ok / done) * 100) : null;
+      const wrongCount = QS.filter(isWrong).length;
+      const savedCount = QS.filter(q => !!S.bookmarks[q.id]).length;
+      const dueCount = cfg.flashcards ? QS.filter(isDue).length : 0;
+      const pct = tot ? Math.round((done / tot) * 100) : 0;
+      document.getElementById("homeView").innerHTML = `
+        <div class="wt-hero">
+          <p class="eyebrow">Welcome back</p>
+          <h1>${esc(cfg.title)}</h1>
+        </div>
+        <div class="wt-card">
+          <h2>${done ? "Where you left off" : "Start practicing"}</h2>
+          <p class="wt-sub">${done ? `${done} of ${tot} attempted${acc !== null ? ` · ${acc}% accuracy` : ""}` : `${tot} questions ready across ${new Set(QS.map(q => q.topic)).size} topics.`}</p>
+          <span class="wt-bar"><i style="width:${pct}%"></i></span>
+          <div class="wt-row">
+            <button class="btn btn-primary" id="hmGoPractice">${done ? "Continue" : "Open practice"}</button>
+            ${cfg.flashcards ? `<button class="btn" id="hmGoCards">Flashcards</button>` : ""}
+          </div>
+        </div>
+        <div class="wt-card">
+          <h2>${wrongCount ? `${wrongCount} to review` : "All caught up"}</h2>
+          <p class="wt-sub">${savedCount} saved${cfg.flashcards ? ` · ${dueCount} flashcards due` : ""} · ${Math.max(0, tot - done)} unseen</p>
+          <div class="wt-row">
+            <button class="btn" id="hmRetryWrong" ${wrongCount ? "" : "disabled"}>Retry wrong</button>
+            ${cfg.flashcards && dueCount ? `<button class="btn" id="hmDueCards">Review due</button>` : ""}
+            ${savedCount ? `<button class="btn" id="hmSaved">Saved (${savedCount})</button>` : ""}
+          </div>
+        </div>
+        <div class="wt-card">
+          <h2>Study guide</h2>
+          <p class="wt-sub">${RULES.length} structured chapters with examples and exam traps.</p>
+          <button class="btn" id="hmGoGuide">Open guide</button>
+        </div>`;
+      document.getElementById("hmGoPractice").onclick = () => {
+        if (cfg.flashcards) S.ui.mode = "mcq";
+        drillActive = false; goView("practice");
+      };
+      const hc = document.getElementById("hmGoCards");
+      if (hc) hc.onclick = () => { S.ui.mode = "cards"; flipped = false; drillActive = false; goView("practice"); };
+      const hr = document.getElementById("hmRetryWrong");
+      if (hr) hr.onclick = () => { S.ui.view = "practice"; startWrongDrill(); };
+      const hd = document.getElementById("hmDueCards");
+      if (hd) hd.onclick = () => { S.ui.mode = "cards"; S.ui.status = "due"; S.ui.topic = "ALL"; drillActive = false; idx = 0; flipped = false; rebuildList(false); goView("practice"); };
+      const hs = document.getElementById("hmSaved");
+      if (hs) hs.onclick = () => { S.ui.status = "saved"; S.ui.topic = "ALL"; if (cfg.levels) S.ui.level = "all"; drillActive = false; idx = 0; rebuildList(false); goView("practice"); };
+      document.getElementById("hmGoGuide").onclick = () => goView("study");
+    }
+
+    function renderTopics() {
+      const rows = topicSummary();
+      document.getElementById("topicsView").innerHTML = `
+        <div class="book-intro">
+          <h1>Topics</h1>
+          <p>${rows.length} topics · ${QS.length} questions</p>
+        </div>` + rows.map(r => `
+        <div class="wt-card">
+          <p class="eyebrow">${r.d} of ${r.tot} done${r.acc !== null ? ` · ${r.acc}%` : ""}</p>
+          <h2>${esc(r.t)}</h2>
+          <span class="wt-bar"><i style="width:${r.tot ? Math.round((r.d / r.tot) * 100) : 0}%"></i></span>
+          <div class="wt-row">
+            <button class="btn btn-primary btn-sm" data-topen="${esc(r.t)}">Practice</button>
+            ${r.w ? `<button class="btn btn-danger btn-sm" data-tretry="${esc(r.t)}">Retry ${r.w}</button>` : ""}
+          </div>
+        </div>`).join("");
+      document.querySelectorAll("[data-topen]").forEach(b => b.onclick = () => {
+        S.ui.topic = b.dataset.topen; S.ui.status = "all"; if (cfg.levels) S.ui.level = "all";
+        drillActive = false; drawerOpen = false; idx = 0; rebuildList(false); goView("practice");
+      });
+      document.querySelectorAll("[data-tretry]").forEach(b => b.onclick = () => {
+        S.ui.view = "practice"; startWrongDrill(b.dataset.tretry);
+      });
+    }
+
+    function renderProgress() {
+      const rows = topicSummary().sort((a, b) => (a.acc ?? 999) - (b.acc ?? 999) || b.w - a.w);
+      let ok = 0, no = 0;
+      QS.forEach(q => { const a = S.answers[q.id]; if (a !== undefined) { if (a === q.answer && !S.guesses[q.id]) ok++; else no++; } });
+      const done = ok + no;
+      const backupStr = JSON.stringify({ app: cfg.key, state: S });
+      document.getElementById("progressView").innerHTML = `
+        <div class="book-intro">
+          <h1>Progress</h1>
+          <p>${done} of ${QS.length} attempted · ${done ? Math.round((ok / done) * 100) : 0}% accuracy · Best streak ${S.streak.best || 0}</p>
+        </div>
+        <div class="wt-card">
+          ${rows.map(r => `
+            <div style="margin-bottom:12px;">
+              <div style="display:flex; justify-content:space-between; font-size:0.86rem; gap:8px;">
+                <span>${esc(r.t)}</span>
+                <span style="color:var(--muted); font-variant-numeric:tabular-nums;">${r.d}/${r.tot}${r.acc !== null ? ` · ${r.acc}%` : ""}</span>
+              </div>
+              <span class="wt-bar" style="margin:5px 0 0;"><i style="width:${r.tot ? Math.round((r.d / r.tot) * 100) : 0}%"></i></span>
+            </div>`).join("")}
+        </div>
+        <div class="wt-card">
+          <h2>Backup</h2>
+          <p class="wt-sub">Progress stays in this browser. Copy to move it, download a file, or paste an older backup to restore.</p>
+          <textarea id="pgBkText" class="note-area" style="min-height:92px; font-family:var(--mono); font-size:0.74rem; margin-bottom:10px;">${esc(backupStr)}</textarea>
+          <div class="wt-row" style="margin-bottom:12px;">
+            <button class="btn btn-sm btn-primary" id="pgCopy">Copy</button>
+            <button class="btn btn-sm" id="pgPaste">Restore pasted</button>
+            <button class="btn btn-sm" id="pgExp">Download</button>
+            <button class="btn btn-sm" id="pgImp">Import file</button>
+            <input type="file" id="pgFile" accept=".json" style="display:none;" />
+          </div>
+          <div style="border-top:1px solid var(--line); padding-top:12px; display:flex; gap:8px; flex-wrap:wrap;">
+            <button class="btn btn-sm" id="pgClrT">Reset current topic</button>
+            <button class="btn btn-sm btn-danger" id="pgWipe">Erase all data</button>
+          </div>
+        </div>`;
+      document.getElementById("pgCopy").onclick = () => {
+        const ta = document.getElementById("pgBkText"); ta.select();
+        if (navigator.clipboard) navigator.clipboard.writeText(ta.value).then(() => toast("Copied"), () => toast("Select & copy manually"));
+        else { document.execCommand("copy"); toast("Copied"); }
+      };
+      document.getElementById("pgPaste").onclick = () => {
+        try { applyBackupText(document.getElementById("pgBkText").value); }
+        catch (err) { toast("Invalid backup text"); }
+      };
+      document.getElementById("pgExp").onclick = () => {
+        const a = document.createElement("a");
+        a.href = URL.createObjectURL(new Blob([JSON.stringify({ app: cfg.key, state: S }, null, 2)], { type: "application/json" }));
+        a.download = `${cfg.key}.backup.json`; a.click(); URL.revokeObjectURL(a.href); toast("Downloaded");
+      };
+      document.getElementById("pgImp").onclick = () => document.getElementById("pgFile").click();
+      document.getElementById("pgFile").onchange = e => {
+        const f = e.target.files[0]; if (!f) return;
+        const r = new FileReader();
+        r.onload = () => { try { applyBackupText(r.result); } catch (err) { toast("Invalid file"); } };
+        r.readAsText(f); e.target.value = "";
+      };
+      document.getElementById("pgClrT").onclick = () => {
+        confirmBox("Reset topic?", "Clears visible answers in the current topic so you can reattempt them.", "Reset", () => {
+          QS.forEach(q => { if (S.ui.topic === "ALL" || q.topic === S.ui.topic) { delete S.answers[q.id]; delete S.guesses[q.id]; } });
+          save(true); rebuildList(false); render();
+        }, true);
+      };
+      document.getElementById("pgWipe").onclick = () => {
+        confirmBox("Erase all data?", `Deletes all saved progress in ${cfg.title}.`, "Erase", () => {
+          S = defaultState(); drillActive = false; optCache = {}; elim = {}; idx = 0; qSec = 0;
+          save(true); rebuildList(false); render();
+        }, true);
+      };
+    }
+
     function updateTimer() {
       const el = document.getElementById("uTimer");
       document.getElementById("tQ").classList.toggle("active", S.ui.timer === "per_q");
@@ -314,12 +528,21 @@
     }
 
     function render() {
-      const isStudy = S.ui.view === "study";
-      document.getElementById("studyView").style.display = isStudy ? "block" : "none";
-      document.getElementById("practiceView").style.display = isStudy ? "none" : "block";
-      document.getElementById("vStudy").classList.toggle("active", isStudy);
-      document.getElementById("vPractice").classList.toggle("active", !isStudy);
-      if (isStudy) { renderRulesList(); return; }
+      const validViews = ["home", "topics", "practice", "study", "progress"];
+      const view = validViews.includes(S.ui.view) ? S.ui.view : "home";
+      S.ui.view = view;
+      document.getElementById("homeView").style.display = view === "home" ? "block" : "none";
+      document.getElementById("topicsView").style.display = view === "topics" ? "block" : "none";
+      document.getElementById("progressView").style.display = view === "progress" ? "block" : "none";
+      document.getElementById("studyView").style.display = view === "study" ? "block" : "none";
+      document.getElementById("practiceView").style.display = view === "practice" ? "block" : "none";
+      document.querySelectorAll("[data-tab]").forEach(b => b.classList.toggle("on", b.dataset.tab === view));
+      const backBtn = document.getElementById("btnBack");
+      if (backBtn) backBtn.setAttribute("aria-label", view === "home" ? "Back to English" : "Back to Home");
+      if (view === "home") { renderHome(); return; }
+      if (view === "topics") { renderTopics(); return; }
+      if (view === "progress") { renderProgress(); return; }
+      if (view === "study") { renderRulesList(); return; }
 
       // Stats & Drawer
       const pool = drillActive ? drillIds.map(id => BY_ID[id]).filter(Boolean)
@@ -676,9 +899,13 @@
 
     // Events
     document.getElementById("btnTheme").onclick = toggleTheme;
-    document.getElementById("vStudy").onclick = () => { S.ui.view = "study"; save(); render(); };
-    document.getElementById("vPractice").onclick = () => { S.ui.view = "practice"; save(); render(); };
-    document.getElementById("btnGoPrac").onclick = () => { S.ui.view = "practice"; save(); render(); };
+    document.getElementById("btnBack").onclick = () => {
+      if (S.ui.view === "home") location.href = "../index.html";
+      else goView("home");
+    };
+    document.getElementById("brandHome").onclick = e => { e.preventDefault(); goView("home"); };
+    document.querySelectorAll("[data-tab]").forEach(b => b.onclick = () => goView(b.dataset.tab));
+    document.getElementById("btnGoPrac").onclick = () => goView("practice");
     document.getElementById("btnFilters").onclick = () => { drawerOpen = !drawerOpen; render(); };
     document.getElementById("btnPal").onclick = () => { renderPalette(); document.getElementById("palSheet").classList.add("open"); };
     document.getElementById("btnClosePal").onclick = () => document.getElementById("palSheet").classList.remove("open");
@@ -736,7 +963,7 @@
     document.addEventListener("keydown", e => {
       if (e.key === "Escape") { document.querySelectorAll(".modal-bg.open, .sheet-backdrop.open").forEach(m => m.classList.remove("open")); return; }
       if (["input", "textarea", "select"].includes((e.target.tagName || "").toLowerCase())) return;
-      if (document.querySelector(".modal-bg.open") || S.ui.view === "study") return;
+      if (document.querySelector(".modal-bg.open") || S.ui.view !== "practice") return;
       const q = curQ();
       if (e.key === "ArrowLeft") { e.preventDefault(); document.getElementById("btnPrev").click(); return; }
       if (e.key === "ArrowRight") { e.preventDefault(); document.getElementById("btnNext").click(); return; }
@@ -757,7 +984,7 @@
     });
 
     setInterval(() => {
-      if (document.hidden || paused || S.ui.view === "study" || document.querySelector(".modal-bg.open")) return;
+      if (document.hidden || paused || S.ui.view !== "practice" || document.querySelector(".modal-bg.open")) return;
       const q = curQ(); if (!q || S.ui.timer === "off") return;
       if (S.ui.timer === "per_q") { if (S.answers[q.id] === undefined) { qSec++; updateTimer(); } }
       else { S.sessionSeconds++; updateTimer(); }

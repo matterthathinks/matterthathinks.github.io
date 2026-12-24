@@ -17,7 +17,11 @@
     setTimeout(() => { el.style.opacity = "0"; el.style.transition = "opacity .25s"; setTimeout(() => el.remove(), 260); }, 1800);
   }
   function getTheme() {
-    try { return localStorage.getItem(THEME_KEY) || localStorage.getItem("wordTrainer.theme") || "light"; } catch (e) { return "light"; }
+    try {
+      const t = localStorage.getItem(THEME_KEY) || localStorage.getItem("wordTrainer.theme");
+      if (t === "dark" || t === "light") return t;
+    } catch (e) {}
+    return "light";
   }
   function applyTheme(t) {
     document.documentElement.dataset.theme = t;
@@ -71,7 +75,7 @@
         </div>
       </div>
       <div class="top-right">
-        <button class="icon-btn" id="btnTheme" aria-label="Toggle theme"></button>
+        <button class="icon-btn round" id="btnTheme" aria-label="Toggle theme"></button>
       </div>
     </header>
 
@@ -191,7 +195,11 @@
   applyTheme(getTheme());
   document.getElementById("btnTheme").onclick = () => {
     const nx = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
-    applyTheme(nx); try { localStorage.setItem(THEME_KEY, nx); } catch (e) {}
+    applyTheme(nx);
+    try {
+      localStorage.setItem(THEME_KEY, nx);
+      localStorage.setItem("wordTrainer.theme", nx);
+    } catch (e) {}
   };
   document.querySelectorAll(".modal-bg").forEach(m => m.onclick = e => { if (e.target === m) m.classList.remove("open"); });
   document.querySelectorAll("[data-close]").forEach(b => b.onclick = () => document.getElementById(b.dataset.close).classList.remove("open"));
@@ -229,13 +237,11 @@
     s.src = "vocabulary/data/sessions.js";
     s.onload = async () => {
       const list = typeof SESSION_LIST !== "undefined" ? SESSION_LIST : [];
-      for (const n of list) {
-        await new Promise(done => {
-          const sc = document.createElement("script");
-          sc.src = `vocabulary/data/session-${String(n).padStart(2, "0")}.js`;
-          sc.onload = done; sc.onerror = done; document.body.appendChild(sc);
-        });
-      }
+      await Promise.all(list.map(n => new Promise(done => {
+        const sc = document.createElement("script");
+        sc.src = `vocabulary/data/session-${String(n).padStart(2, "0")}.js`;
+        sc.onload = done; sc.onerror = done; document.body.appendChild(sc);
+      })));
       wordQs = buildWordQs();
       document.getElementById("wCnt").textContent = wordQs.length;
       const tot = pools.grammar.length + pools.idioms.length + pools.reading.length + wordQs.length;

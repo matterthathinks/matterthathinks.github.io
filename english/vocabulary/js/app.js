@@ -63,8 +63,11 @@ function setTheme(theme) {
   $('theme').setAttribute('aria-label', theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode');
 }
 function firstTheme() {
-  try { const t = localStorage.getItem('wordTrainer.theme'); if (t) return t; } catch (e) {}
-  return matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  try {
+    const t = localStorage.getItem('english.theme') || localStorage.getItem('wordTrainer.theme');
+    if (t === 'dark' || t === 'light') return t;
+  } catch (e) {}
+  return 'light';
 }
 
 /* ===== Screens ===== */
@@ -119,7 +122,8 @@ function show() {
   else (SCREENS[name] || SCREENS.home)();
   const tab = session || name.startsWith('read-') ? 'sessions' : SCREENS[name] || name === 'sessions' || name === 'review' ? name : 'home';
   $('tabs').innerHTML = Object.entries(TABS).map(([k, v]) => `<a href="#${k}" class="${k === tab ? 'on' : ''}">${v}</a>`).join('');
-  $('back').style.visibility = name === 'home' ? 'hidden' : 'visible';
+  $('back').style.visibility = 'visible';
+  $('back').setAttribute('aria-label', name === 'home' ? 'Back to English' : 'Back');
   scrollTo(0, 0);
 }
 SCREENS.sessions = () => showSessionList();
@@ -128,11 +132,19 @@ document.addEventListener('click', (e) => {
   const b = e.target.closest('button');
   if (!b) return;
   const d = b.dataset;
-  if (b.id === 'back') { if (moves > 0) history.back(); else location.hash = 'home'; }
+  if (b.id === 'back') {
+    const name = location.hash.slice(1) || 'home';
+    if (name === 'home') location.href = '../index.html';
+    else if (moves > 0) history.back();
+    else location.hash = 'home';
+  }
   else if (b.id === 'theme') {
     const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
     setTheme(next);
-    try { localStorage.setItem('wordTrainer.theme', next); } catch (err) {}
+    try {
+      localStorage.setItem('english.theme', next);
+      localStorage.setItem('wordTrainer.theme', next);
+    } catch (err) {}
   }
   else if (d.say) speak(d.say);
   else if (d.act === 'copy') {
@@ -157,15 +169,14 @@ document.addEventListener('input', (e) => {
 async function start() {
   setTheme(firstTheme());
   $('back').innerHTML = ICON.back;
-  for (const n of SESSION_LIST) {
-    await new Promise((done) => {
-      const script = document.createElement('script');
-      script.src = `data/session-${String(n).padStart(2, '0')}.js`;
-      script.onload = done;
-      script.onerror = done; // a missing file is skipped
-      document.body.appendChild(script);
-    });
-  }
+  $('view').innerHTML = '<p class="small">Loading sessions…</p>';
+  await Promise.all(SESSION_LIST.map((n) => new Promise((done) => {
+    const script = document.createElement('script');
+    script.src = `data/session-${String(n).padStart(2, '0')}.js`;
+    script.onload = done;
+    script.onerror = done; // a missing file is skipped
+    document.body.appendChild(script);
+  })));
   addEventListener('hashchange', () => { moves++; show(); });
   show();
 }
