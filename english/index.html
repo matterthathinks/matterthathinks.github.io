@@ -205,8 +205,9 @@
         const raw = localStorage.getItem(key) || localStorage.getItem(legacyKey);
         const s = raw ? JSON.parse(raw) : {};
         const ans = s.answers || {};
+        const guesses = s.guesses || {};
         const done = Object.keys(ans).length;
-        const ok = list.filter(q => ans[q.id] === q.answer).length;
+        const ok = list.filter(q => ans[q.id] === q.answer && !guesses[q.id]).length;
         document.getElementById(statId).textContent = done ? `${done} / ${list.length} · ${Math.round((ok / done) * 100)}%` : `0 / ${list.length}`;
         document.getElementById(barId).style.width = `${list.length ? (done / list.length) * 100 : 0}%`;
       } catch (e) {}
