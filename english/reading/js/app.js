@@ -1417,11 +1417,12 @@
 
     document.addEventListener("keydown", e => {
       if (e.key === "Escape") { document.querySelectorAll(".modal-bg.open, .sheet-backdrop.open").forEach(m => m.classList.remove("open")); return; }
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
       if (["input", "textarea", "select"].includes((e.target.tagName || "").toLowerCase())) return;
-      if (document.querySelector(".modal-bg.open")) return;
+      if (document.querySelector(".modal-bg.open, .sheet-backdrop.open")) return;
       if (S.ui.view === "topic" && COURSE) {
         if (e.key === "ArrowLeft") { const p = document.getElementById("ssPrev"); if (p && !p.disabled) { e.preventDefault(); p.click(); } return; }
-        if (e.key === "ArrowRight" || e.key === "Enter") { const n = document.getElementById("ssNext") || document.getElementById("sdNext") || document.getElementById("gpNext") || document.getElementById("gpStart"); if (n) { e.preventDefault(); n.click(); } return; }
+        if (e.key === "ArrowRight" || (e.key === "Enter" && !["button", "a"].includes((e.target.tagName || "").toLowerCase()))) { const n = document.getElementById("ssNext") || document.getElementById("sdNext") || document.getElementById("gpNext") || document.getElementById("gpStart"); if (n) { e.preventDefault(); n.click(); } return; }
         const l2 = e.key.toLowerCase();
         let idxOpt = -1;
         if ("1234".includes(e.key)) idxOpt = Number(e.key) - 1;
