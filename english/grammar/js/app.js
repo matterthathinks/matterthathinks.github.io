@@ -1424,6 +1424,7 @@
         if (e.key === "ArrowLeft") { const p = document.getElementById("ssPrev"); if (p && !p.disabled) { e.preventDefault(); p.click(); } return; }
         if (e.key === "ArrowRight" || (e.key === "Enter" && !["button", "a"].includes((e.target.tagName || "").toLowerCase()))) { const n = document.getElementById("ssNext") || document.getElementById("sdNext") || document.getElementById("gpNext") || document.getElementById("gpStart"); if (n) { e.preventDefault(); n.click(); } return; }
         const l2 = e.key.toLowerCase();
+        if (l2 === "s") { const rv = document.getElementById("sqReveal"); if (rv) { e.preventDefault(); rv.click(); } return; }
         let idxOpt = -1;
         if ("1234".includes(e.key)) idxOpt = Number(e.key) - 1;
         else if ("abcd".includes(l2)) idxOpt = "abcd".indexOf(l2);
@@ -1442,6 +1443,7 @@
       if (l === "f") { document.getElementById("btnSaveQ").click(); return; }
       if (l === "r") { clearOne(); return; }
       if (l === "g") { openRuleForCurrent(); return; }
+      if (l === "s") { const bp = document.getElementById("bPeek") || document.getElementById("bUnpeek"); if (bp) { e.preventDefault(); bp.click(); } return; }
       if (e.key === " " && q) {
         if (cfg.flashcards && S.ui.mode === "cards") { e.preventDefault(); flipped = !flipped; render(); return; }
         if (S.answers[q.id] !== undefined) { e.preventDefault(); document.getElementById("btnNext").click(); return; }
