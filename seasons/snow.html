@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Settling Snow</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #12151d; user-select: none; -webkit-user-select: none; }
+  canvas { display: block; width: 100%; height: 100%; touch-action: none; }
+
+  /* Unified discreet hover-to-expand control orb */
+  .dock {
+    position: fixed; top: 16px; right: 16px; z-index: 10;
+    display: flex; align-items: center; flex-direction: row-reverse;
+    height: 36px; padding: 0; border-radius: 999px;
+    border: 1px solid rgba(220, 228, 240, 0.16);
+    background: rgba(18, 22, 32, 0.28);
+    backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.16);
+    opacity: 0.28;
+    transition: opacity .35s ease, background .35s ease, border-color .35s ease, box-shadow .35s ease, padding .35s cubic-bezier(.22,1,.36,1);
+  }
+  .dock:hover, .dock:focus-within, .dock.open {
+    opacity: 0.96; padding: 0 4px;
+    background: rgba(22, 26, 38, 0.6);
+    border-color: rgba(220, 228, 240, 0.3);
+    box-shadow: 0 8px 26px rgba(0, 0, 0, 0.26), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  }
+  .dock-toggle {
+    flex: 0 0 36px; width: 36px; height: 36px; border: 0; padding: 0;
+    background: transparent; color: #e8eaf0;
+    display: grid; place-items: center; cursor: pointer; border-radius: 50%;
+    transition: transform .35s cubic-bezier(.22,1,.36,1), opacity .25s ease;
+  }
+  .dock:hover .dock-toggle, .dock:focus-within .dock-toggle, .dock.open .dock-toggle { transform: rotate(90deg); opacity: 0.65; }
+  .dock-items {
+    display: flex; align-items: center; gap: 2px;
+    max-width: 0; opacity: 0; overflow: hidden; pointer-events: none;
+    transition: max-width .42s cubic-bezier(.22,1,.36,1), opacity .26s ease .04s, margin .35s ease;
+  }
+  .dock:hover .dock-items, .dock:focus-within .dock-items, .dock.open .dock-items { max-width: 140px; opacity: 1; pointer-events: auto; margin-right: 2px; }
+  .dock button.item {
+    width: 32px; height: 32px; padding: 0; border: 0; border-radius: 50%;
+    display: grid; place-items: center; cursor: pointer;
+    background: transparent; color: #e8eaf0;
+    transition: background .2s ease, color .2s ease, transform .14s ease, opacity .2s ease;
+  }
+  .dock button.item:hover { background: rgba(232, 238, 248, 0.14); transform: scale(1.06); }
+  .dock button.item:active { transform: scale(0.92); }
+  .dock button.item.off { opacity: 0.45; }
+  .dock button.item.active { background: rgba(186, 208, 236, 0.22); color: #eef4fc; }
+  .dock svg { width: 16px; height: 16px; display: block; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+  body.day .dock { background: rgba(244, 250, 255, 0.36); border-color: rgba(29, 51, 71, 0.16); }
+  body.day .dock:hover, body.day .dock:focus-within, body.day .dock.open { background: rgba(248, 252, 255, 0.72); border-color: rgba(29, 51, 71, 0.28); }
+  body.day .dock-toggle, body.day .dock button.item { color: #1d3347; }
+  body.day .dock button.item:hover { background: rgba(29, 51, 71, 0.1); }
+  body.day .dock button.item.active { background: rgba(110, 152, 192, 0.22); color: #14283b; }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div class="dock" id="dock" aria-label="Scene controls">
+  <button class="dock-toggle" id="dockToggle" aria-label="Controls" title="Controls">
+    <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.2"/><circle cx="12" cy="12" r="7.5" stroke-dasharray="2.4 4.2"/></svg>
+  </button>
+  <div class="dock-items">
+    <button class="item" id="mode" aria-label="Day or Night" title="Night / Day"></button>
+    <button class="item active" id="fall" aria-label="Snow" title="Snow"></button>
+    <button class="item" id="reset" aria-label="Reset" title="Reset">
+      <svg viewBox="0 0 24 24"><path d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3L4.5 8.9"/><path d="M4.5 4.5v4.4h4.4"/></svg>
+    </button>
+  </div>
+</div>
+<script>
+// ---------- SETTINGS ----------
+const SNOWFALL = 35;        // new flakes per second
+const FLAKE_DEPTH = 1.0;    // how fast snow builds up
+const MAX_DEPTH = 24;       // tallest pile, in pixels
+const EDGE_TAPER = 80;      // how gradually the pile rises from the box edges
+const REPEL_RADIUS = 52;    // gentle parting radius around the pointer
+const HEADING = '';         // optional heading text (e.g. 'Season\u2019s cheer')
+const PLACEHOLDER = '';     // optional card text
+const THEMES = {
+  night: { sky: ['#12151d', '#1d2230'], snow: '#e9ebee', shade: '#b9c1ce', box: '#2a2e38', text: '#eef0f4', muted: '#8b91a0' },
+  day:   { sky: ['#9fcbe8', '#dcedf8'], snow: '#ffffff', shade: '#bfd3e6', box: '#eef6fc', text: '#1d3347', muted: '#6b8296' }
+};
+// ------------------------------
+
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+const STEP = 4;
+let W, H, card, ledges = [], theme = THEMES.night, snowing = true;
+const flakes = [], balls = [], rolls = [], puffs = [];
+const pointer = { x: -999, y: -999 };
+const rand = (a, b) => a + Math.random() * (b - a);
+const newFlake = y => ({ x: rand(0, W), y, r: rand(0.6, 1.8), v: rand(30, 65), p: rand(0, 6.3), vx: 0, vy: 0 });
+
+// ---------- surfaces that collect snow ----------
+function ledge(x, y, w, taper) { return { x, y, w, taper, h: new Array(Math.ceil(w / STEP)).fill(0) }; }
+// 0 at an edge of the box, rising smoothly to 1 towards the middle
+function edge(l, i) {
+  if (!l.taper) return 1;
+  const d = Math.max(0, Math.min(i * STEP, l.w - i * STEP));
+  return Math.sin(Math.min(1, d / l.taper) * Math.PI / 2);
+}
+function addSnow(l, x, amount, spread) {
+  const c = Math.floor((x - l.x) / STEP);
+  for (let i = -spread; i <= spread; i++) {
+    const j = c + i;
+    if (j < 0 || j >= l.h.length) continue;
+    const limit = MAX_DEPTH * edge(l, j) * (0.8 + 0.2 * Math.sin(j * 0.13));
+    if (l.h[j] < limit) l.h[j] = Math.min(limit, l.h[j] + amount * (1 - Math.abs(i) / (spread + 1)));
+  }
+}
+function settle(l) {
+  for (let i = 0; i < l.h.length - 1; i++) {
+    const diff = l.h[i] - l.h[i + 1];
+    if (Math.abs(diff) > 1.5) {
+      const move = (Math.abs(diff) - 1.5) * 0.25 * Math.sign(diff);
+      l.h[i] -= move; l.h[i + 1] += move;
+    }
+  }
+}
+
+function resize() {
+  const d = window.devicePixelRatio || 1;
+  W = innerWidth; H = innerHeight;
+  canvas.width = W * d; canvas.height = H * d;
+  ctx.setTransform(d, 0, 0, d, 0, 0);
+  const w = Math.min(960, W * 0.9, Math.max(Math.min(560, W * 0.9), W * 0.55));
+  card = { x: (W - w) / 2, y: H * 0.5, w, h: 130 };
+  ledges = [ledge(card.x, card.y, card.w, EDGE_TAPER), ledge(0, H, W, 0)];
+  rolls.length = 0;
+}
+addEventListener('resize', resize);
+resize();
+for (let i = 0; i < 250; i++) flakes.push(newFlake(rand(0, H)));
+
+// ---------- snowballs ----------
+const radius = mass => Math.min(28, 4 + Math.sqrt(mass) * 0.7);
+const lumps = () => Array.from({ length: 12 }, () => rand(0.95, 1.05));
+const specks = () => Array.from({ length: 4 }, () => ({ a: rand(0, 6.3), d: rand(0.3, 0.7), s: rand(0.07, 0.13) }));
+const level = o => o.on ? 1 + level(o.on) : 0;
+const topOf = o => rolls.find(t => t.on === o);
+const centreY = o => o.on ? centreY(o.on) - o.on.size * 0.75 - o.size * 0.7 : o.l.y - o.size * 0.9;
+const centreX = o => o.on ? centreX(o.on) : o.x;
+
+function push(x, y, dx) {
+  if (Math.abs(dx) < 2) return;
+  const dir = Math.sign(dx);
+  for (const l of ledges) {
+    if (x < l.x - 10 || x > l.x + l.w + 10 || y > l.y + 6) continue;
+    let roll = rolls.find(o => {
+      if (o.on || o.l !== l) return false;
+      const ahead = (o.x - (x - dx)) * dir;
+      return ahead >= 0 && ahead <= Math.abs(dx) + o.size + 4 && y > l.y - Math.max(2 * o.size, MAX_DEPTH) - 6;
+    });
+    if (!roll) {
+      const depth = l.h[Math.floor((x - l.x) / STEP)];
+      if (!(depth > 3) || y < l.y - depth - 6) continue;
+      if (rolls.some(o => !o.on && o.l === l && Math.abs(o.x - x) < o.size + 14)) continue;
+      rolls.push(roll = { l, x: x + dir * 6, mass: 0, size: 4, angle: 0, shape: lumps(), specks: specks(), on: null });
+    }
+    const r = roll.size, target = x + dir * (r + 2);
+    if ((target - roll.x) * dir <= 0) continue;
+    const from = roll.x;
+    roll.x = target;
+    roll.angle += (roll.x - from) / r;                       // turns as far as it travels
+    const lo = Math.min(from, roll.x) - r / 2, hi = Math.max(from, roll.x) + r / 2;
+    for (let i = 0; i < l.h.length; i++) {
+      const sx = l.x + i * STEP + STEP / 2;
+      if (sx >= lo && sx <= hi) { roll.mass += l.h[i]; l.h[i] = 0; }
+    }
+    meet(roll, dir);
+  }
+}
+
+// a small ball pushed into a clearly bigger one hops on top (snowman); otherwise it nudges it
+function meet(roll, dir) {
+  if (topOf(roll)) return nudge(roll, dir);
+  for (let o of rolls) {
+    if (o === roll || o.on || o.l !== roll.l || (o.x - roll.x) * dir < 0) continue;
+    if (Math.abs(o.x - roll.x) >= roll.size + o.size) continue;
+    while (topOf(o)) o = topOf(o);
+    if (roll.mass >= 1 && o.size > 9 && roll.size < o.size * 0.85 && level(o) < 2) { roll.on = o; return; }
+    return nudge(roll, dir);
+  }
+}
+function nudge(roll, dir) {
+  for (const o of rolls) {
+    const gap = roll.size + o.size;
+    if (o !== roll && !o.on && o.l === roll.l && (o.x - roll.x) * dir >= 0 && Math.abs(o.x - roll.x) < gap) {
+      o.x = roll.x + dir * gap;
+      nudge(o, dir);
+    }
+  }
+}
+function dropOffEdges() {
+  const l = ledges[0];
+  const gone = rolls.filter(o => {
+    let base = o;
+    while (base.on) base = base.on;
+    return base.l === l && (base.x < l.x || base.x > l.x + l.w);
+  });
+  const fallen = gone.map(o => ({ x: centreX(o), y: centreY(o), vx: (centreX(o) < l.x ? -1 : 1) * rand(80, 140),
+    vy: 0, r: o.size, mass: o.mass, shape: o.shape, specks: o.specks, angle: o.angle }));
+  balls.push(...fallen);
+  for (const o of gone) rolls.splice(rolls.indexOf(o), 1);
+}
+
+addEventListener('pointermove', e => {
+  if (pointer.x > -900) push(e.clientX, e.clientY, e.clientX - pointer.x);
+  pointer.x = e.clientX; pointer.y = e.clientY;
+});
+const leave = () => { pointer.x = pointer.y = -999; };
+addEventListener('pointercancel', leave);
+addEventListener('pointerup', e => { if (e.pointerType !== 'mouse') leave(); });
+document.addEventListener('pointerleave', leave);
+
+// ---------- buttons ----------
+const ICONS = {
+  night:   '<svg viewBox="0 0 24 24"><path d="M19 14.2A7.5 7.5 0 0 1 9.8 5a7.5 7.5 0 1 0 9.2 9.2Z"/></svg>',
+  day:     '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 3v2.2M12 18.8V21M3 12h2.2M18.8 12H21M5.6 5.6l1.6 1.6M16.8 16.8l1.6 1.6M18.4 5.6l-1.6 1.6M7.2 16.8l-1.6 1.6"/></svg>',
+  snowOn:  '<svg viewBox="0 0 24 24"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4"/></svg>',
+  snowOff: '<svg viewBox="0 0 24 24"><path d="M12 3v18M3 12h18"/><path d="M4 4l16 16"/></svg>'
+};
+const $ = id => document.getElementById(id);
+function refreshDock() {
+  $('mode').innerHTML = theme === THEMES.day ? ICONS.day : ICONS.night;
+  $('fall').innerHTML = snowing ? ICONS.snowOn : ICONS.snowOff;
+  $('fall').classList.toggle('active', snowing);
+  $('fall').classList.toggle('off', !snowing);
+}
+$('dockToggle').onclick = e => { e.stopPropagation(); $('dock').classList.toggle('open'); };
+addEventListener('pointerdown', e => { if (!$('dock').contains(e.target)) $('dock').classList.remove('open'); });
+$('mode').onclick = () => {
+  const night = theme !== THEMES.day;
+  theme = night ? THEMES.day : THEMES.night;
+  document.body.classList.toggle('day', night);
+  refreshDock();
+};
+$('fall').onclick = () => { snowing = !snowing; refreshDock(); };
+$('reset').onclick = () => { ledges.forEach(l => l.h.fill(0)); rolls.length = balls.length = puffs.length = 0; };
+refreshDock();
+
+// ---------- update ----------
+let due = 0;
+function update(dt, t) {
+  if (snowing) {
+    due += SNOWFALL * dt;
+    while (due >= 1) { due--; flakes.push(newFlake(-5)); }
+    // a little snow drifts in under the box so the floor fills evenly
+    if (Math.random() < 1.8 * dt) addSnow(ledges[1], rand(card.x, card.x + card.w), 3, 10);
+  }
+  for (let i = flakes.length - 1; i >= 0; i--) {
+    const f = flakes[i], oldY = f.y;
+    f.y += f.v * dt;
+    f.x += Math.sin(t + f.p) * 10 * dt;
+    const px = f.x - pointer.x, py = f.y - pointer.y, pd = Math.hypot(px, py);
+    if (pd < REPEL_RADIUS && pd > 0) {
+      const force = (1 - pd / REPEL_RADIUS) * 580 * dt;
+      f.vx += px / pd * force; f.vy += py / pd * force;
+    }
+    f.x += f.vx * dt; f.y += f.vy * dt;
+    f.vx *= 1 - 3 * dt; f.vy *= 1 - 3 * dt;
+    let landed = f.y > H;
+    for (const l of ledges) {
+      const c = Math.floor((f.x - l.x) / STEP);
+      if (c < 0 || c >= l.h.length) continue;
+      const top = l.y - l.h[c];
+      if (oldY <= top && f.y >= top) { addSnow(l, f.x, FLAKE_DEPTH, 3); landed = true; break; }
+    }
+    if (landed) flakes.splice(i, 1);
+  }
+  for (let i = balls.length - 1; i >= 0; i--) {
+    const b = balls[i];
+    b.vy += 900 * dt; b.x += b.vx * dt; b.y += b.vy * dt; b.angle += b.vx / b.r * dt;
+    if (b.y + b.r >= H - 6) {                               // break with a puff
+      addSnow(ledges[1], b.x, 6, Math.ceil(b.r / 2));
+      for (let k = 0; k < 8 + b.r; k++)
+        puffs.push({ x: b.x, y: H - 10, vx: rand(-140, 140), vy: rand(-220, -40), r: rand(1, 3), life: 1 });
+      balls.splice(i, 1);
+    }
+  }
+  for (let i = puffs.length - 1; i >= 0; i--) {
+    const p = puffs[i];
+    p.vy += 500 * dt; p.x += p.vx * dt; p.y += p.vy * dt; p.life -= dt * 1.4;
+    if (p.life <= 0) puffs.splice(i, 1);
+  }
+  dropOffEdges();
+  for (const o of rolls) o.size += ((o.on ? o.on.size * 0.72 : radius(o.mass)) - o.size) * Math.min(1, 6 * dt);
+  if (rolls.length > 30) {
+    const rmIdx = rolls.findIndex(o => !o.on && !topOf(o));
+    if (rmIdx >= 0) rolls.splice(rmIdx, 1);
+  }
+  ledges.forEach(settle);
+}
+
+// ---------- drawing helpers ----------
+function dot(x, y, r, color) { if (color) ctx.fillStyle = color; ctx.beginPath(); ctx.arc(x, y, r, 0, 7); ctx.fill(); }
+function poly(color, ...p) {
+  ctx.fillStyle = color; ctx.beginPath(); ctx.moveTo(p[0], p[1]);
+  for (let i = 2; i < p.length; i += 2) ctx.lineTo(p[i], p[i + 1]);
+  ctx.fill();
+}
+
+function drawBall(x, y, r, o) {
+  const pts = o.shape.map((k, i) => {
+    const a = o.angle + i / o.shape.length * Math.PI * 2;
+    return [x + Math.cos(a) * r * k, y + Math.sin(a) * r * k];
+  });
+  const mid = i => { const p = pts[i % pts.length], q = pts[(i + 1) % pts.length]; return [(p[0] + q[0]) / 2, (p[1] + q[1]) / 2]; };
+  const g = ctx.createRadialGradient(x - r * 0.35, y - r * 0.4, r * 0.2, x, y, r * 1.15);
+  g.addColorStop(0, theme.snow); g.addColorStop(0.6, theme.snow); g.addColorStop(1, theme.shade);
+  ctx.fillStyle = g;
+  ctx.beginPath(); ctx.moveTo(...mid(pts.length - 1));
+  pts.forEach((p, i) => ctx.quadraticCurveTo(p[0], p[1], ...mid(i)));
+  ctx.fill();
+  ctx.globalAlpha = 0.5;                      // faint flecks that turn, so you can see it roll
+  for (const s of o.specks) dot(x + Math.cos(o.angle + s.a) * r * s.d, y + Math.sin(o.angle + s.a) * r * s.d, r * s.s, theme.shade);
+  ctx.globalAlpha = 1;
+}
+
+function drawPile(l) {
+  const soft = l.h.map((_, i) => {
+    let sum = 0, n = 0;
+    for (let j = Math.max(0, i - 6); j <= Math.min(l.h.length - 1, i + 6); j++) { sum += l.h[j]; n++; }
+    return sum / n * edge(l, i);
+  });
+  const pts = [[l.x, l.y - soft[0]]];
+  for (let i = 4; i < soft.length - 2; i += 5)
+    pts.push([l.x + i * STEP, l.y - soft[i] * (1 + 0.08 * Math.sin(i * 0.9) + 0.05 * Math.sin(i * 0.37))]);
+  pts.push([l.x + l.w, l.y - (l.taper ? 0 : soft[soft.length - 1])]);
+  ctx.fillStyle = theme.snow;
+  ctx.beginPath(); ctx.moveTo(l.x, l.y); ctx.lineTo(...pts[0]);
+  for (let i = 1; i < pts.length - 1; i++)
+    ctx.quadraticCurveTo(pts[i][0], pts[i][1], (pts[i][0] + pts[i + 1][0]) / 2, (pts[i][1] + pts[i + 1][1]) / 2);
+  ctx.lineTo(...pts[pts.length - 1]); ctx.lineTo(l.x + l.w, l.y); ctx.fill();
+}
+
+// ---------- festive pieces ----------
+function lights(t) {
+  const n = Math.round(W / 90);
+  const sag = x => 6 + 26 * Math.abs(Math.sin(x / W * Math.PI * 4));
+  ctx.strokeStyle = theme.muted; ctx.lineWidth = 1; ctx.beginPath();
+  for (let x = 0; x <= W; x += 8) ctx.lineTo(x, sag(x) - 4);
+  ctx.stroke();
+  for (let i = 0; i < n; i++) {
+    const x = (i + 0.5) * W / n, y = sag(x), glow = 0.7 + 0.3 * Math.sin(t * 1.5 + i * 2);
+    const color = ['#e8b75a', '#c8504a', '#5f9e78'][i % 3];
+    ctx.globalAlpha = 0.18 * glow; dot(x, y, 10, color);
+    ctx.globalAlpha = glow; dot(x, y, 3.2, color);
+  }
+  ctx.globalAlpha = 1;
+}
+// soft ground shadow, so things sit on the floor instead of floating
+function shadow(x, y, w) {
+  ctx.fillStyle = 'rgba(20,35,55,0.18)'; ctx.beginPath(); ctx.ellipse(x, y, w, w * 0.12, 0, 0, 7); ctx.fill();
+}
+// one rounded, drooping layer of branches with a little snow resting on it
+function bough(y, w, h) {
+  const g = ctx.createLinearGradient(-w, y - h, w, y);
+  g.addColorStop(0, '#5d7f70'); g.addColorStop(1, '#3a594f');
+  ctx.fillStyle = g; ctx.beginPath(); ctx.moveTo(0, y - h);
+  ctx.quadraticCurveTo(w * 0.3, y - h * 0.35, w, y - 5);
+  ctx.quadraticCurveTo(w * 0.7, y + 8, w * 0.35, y);
+  ctx.quadraticCurveTo(0, y + 9, -w * 0.35, y);
+  ctx.quadraticCurveTo(-w * 0.7, y + 8, -w, y - 5);
+  ctx.quadraticCurveTo(-w * 0.3, y - h * 0.35, 0, y - h);
+  ctx.fill();
+  ctx.strokeStyle = 'rgba(240,244,248,0.65)'; ctx.lineWidth = 3; ctx.lineCap = 'round';
+  for (const side of [-1, 1]) {
+    ctx.beginPath(); ctx.moveTo(side * w * 0.45, y - h * 0.27);
+    ctx.quadraticCurveTo(side * w * 0.7, y - 10, side * w * 0.9, y - 7); ctx.stroke();
+  }
+}
+function fir() {
+  ctx.fillStyle = '#6d584a'; ctx.fillRect(-5, -26, 10, 26);
+  bough(-20, 50, 62); bough(-52, 41, 58); bough(-83, 32, 52); bough(-112, 22, 46);
+}
+function tree(x, y, s, t) {
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  shadow(0, -2, 58);
+  fir();
+  [[-24, -30], [20, -38], [-6, -55], [17, -70], [-14, -84], [6, -104], [-4, -128]].forEach(([a, b], i) => {
+    const glow = 0.6 + 0.2 * Math.sin(t * 0.8 + i);
+    ctx.globalAlpha = glow * 0.25; dot(a, b, 6, '#f3d9a4');
+    ctx.globalAlpha = glow; dot(a, b, 1.8, '#f8e6bd');
+  });
+  ctx.globalAlpha = 0.25; dot(0, -158, 9, '#f3d9a4');
+  ctx.globalAlpha = 1; dot(0, -158, 2.8, '#f3d9a4');
+  ctx.restore();
+}
+const flurry = Array.from({ length: 22 }, () => ({ x: rand(-34, 34), y: rand(-34, 28), p: rand(0, 6.3) }));
+function globe(x, y, s, t) {
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  const stirred = Math.hypot(pointer.x - x, pointer.y - (y - 70 * s)) < 70 * s;
+  shadow(0, -2, 52);
+  const wood = ctx.createLinearGradient(-44, 0, 44, 0);
+  wood.addColorStop(0, '#8a6a55'); wood.addColorStop(1, '#5f463a');
+  ctx.fillStyle = wood; ctx.beginPath(); ctx.roundRect(-40, -30, 80, 30, [6, 6, 12, 12]); ctx.fill();
+  ctx.save(); ctx.beginPath(); ctx.arc(0, -70, 46, 0, 7); ctx.clip();
+  const glass = ctx.createRadialGradient(-16, -90, 5, 0, -70, 48);
+  glass.addColorStop(0, 'rgba(225,238,250,0.10)'); glass.addColorStop(1, 'rgba(180,205,230,0.30)');
+  ctx.fillStyle = glass; ctx.fillRect(-50, -120, 100, 100);
+  ctx.save(); ctx.translate(0, -36); ctx.scale(0.4, 0.4); fir(); ctx.restore();
+  ctx.fillStyle = theme.snow; ctx.beginPath(); ctx.ellipse(0, -24, 48, 17, 0, 0, 7); ctx.fill();
+  const speed = stirred ? 2.5 : 0.4, reach = stirred ? 7 : 2;
+  ctx.globalAlpha = 0.8;
+  for (const f of flurry)
+    dot(f.x + Math.sin(t * speed + f.p) * reach, -72 + f.y + Math.cos(t * speed + f.p) * reach, 1.1, '#fff');
+  ctx.restore();
+  ctx.strokeStyle = 'rgba(255,255,255,0.3)'; ctx.lineWidth = 1;
+  ctx.beginPath(); ctx.arc(0, -70, 46, 0, 7); ctx.stroke();
+  ctx.strokeStyle = 'rgba(255,255,255,0.45)'; ctx.lineWidth = 3; ctx.lineCap = 'round';
+  ctx.beginPath(); ctx.arc(0, -70, 38, 3.6, 4.3); ctx.stroke();
+  ctx.restore();
+}
+function candyCane(x, y, s, tilt) {
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.rotate(tilt);
+  ctx.lineWidth = 11; ctx.lineCap = 'round';
+  const path = () => { ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(0, -70); ctx.arc(16, -70, 16, Math.PI, Math.PI * 2); ctx.stroke(); };
+  ctx.strokeStyle = '#f4f1ec'; path();
+  ctx.strokeStyle = '#b93d3d'; ctx.setLineDash([9, 11]); ctx.lineCap = 'butt'; path();
+  ctx.restore();
+}
+function chocolates(x, y, s) {
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  [[0, 0, '#4a2c22'], [30, 0, '#6b3f2a'], [15, -22, '#c9a45c']].forEach(([a, b, color]) => {
+    ctx.fillStyle = color; ctx.beginPath(); ctx.roundRect(a, b - 22, 26, 22, 5); ctx.fill();
+    ctx.strokeStyle = '#e8c98a'; ctx.lineWidth = 1.5;
+    ctx.beginPath(); ctx.moveTo(a + 5, b - 15); ctx.quadraticCurveTo(a + 13, b - 5, a + 21, b - 15); ctx.stroke();
+  });
+  ctx.restore();
+}
+
+// ---------- draw ----------
+function draw(t) {
+  const sky = ctx.createLinearGradient(0, 0, 0, H);
+  sky.addColorStop(0, theme.sky[0]); sky.addColorStop(1, theme.sky[1]);
+  ctx.fillStyle = sky; ctx.fillRect(0, 0, W, H);
+  ctx.fillStyle = theme.snow;
+  for (const f of flakes) dot(f.x, f.y, f.r);
+  ctx.save(); ctx.translate(0, 52); lights(t); ctx.restore();
+
+  const s = Math.max(0.55, Math.min(1.15, W / 1500, H / 800));
+  tree(W * 0.1, H - 8, s * 1.3, t);
+  candyCane(W * 0.1 + 95 * s, H - 6, s, 0.18);
+  globe(W * 0.88, H - 8, s * 1.15, t);
+  chocolates(W * 0.88 - 140 * s, H - 17, s);
+
+  if (HEADING) {
+    ctx.textAlign = 'center'; ctx.fillStyle = theme.text;
+    ctx.font = Math.min(40, W / 12) + 'px Georgia, serif';
+    ctx.fillText(HEADING, W / 2, card.y - 80);
+  }
+  ctx.fillStyle = theme.box;
+  ctx.beginPath(); ctx.roundRect(card.x, card.y, card.w, card.h, 16); ctx.fill();
+  if (PLACEHOLDER) {
+    ctx.fillStyle = theme.muted; ctx.textAlign = 'left'; ctx.font = '16px system-ui, sans-serif';
+    ctx.fillText(PLACEHOLDER, card.x + 20, card.y + 36);
+  }
+
+  ledges.forEach(drawPile);
+  for (const o of [...rolls].sort((a, b) => level(a) - level(b))) {
+    if (o.mass < 1) continue;
+    const x = centreX(o), y = centreY(o);
+    drawBall(x, y, o.size, o);
+    if (level(o) === 2) {                     // three high: give the snowman a face
+      dot(x - o.size * 0.3, y - o.size * 0.15, 1.3, '#3a3f4a'); dot(x + o.size * 0.3, y - o.size * 0.15, 1.3, '#3a3f4a');
+      poly('#c98a55', x, y + 1, x + o.size * 0.65, y + 3, x, y + 4);
+    }
+  }
+  for (const b of balls) drawBall(b.x, b.y, b.r, b);
+  for (const p of puffs) { ctx.globalAlpha = p.life; dot(p.x, p.y, p.r, theme.snow); }
+  ctx.globalAlpha = 1;
+}
+
+let prev = performance.now();
+function frame(now) {
+  const dt = Math.min((now - prev) / 1000, 0.03);
+  prev = now;
+  update(dt, now / 1000);
+  draw(now / 1000);
+  requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+</script>
+</body>
+</html>

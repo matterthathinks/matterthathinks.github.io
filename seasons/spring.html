@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spring by Fuji</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #141826; user-select: none; -webkit-user-select: none; }
+  canvas { display: block; width: 100%; height: 100%; touch-action: none; }
+
+  /* Unified discreet hover-to-expand control orb */
+  .dock {
+    position: fixed; top: 16px; right: 16px; z-index: 10;
+    display: flex; align-items: center; flex-direction: row-reverse;
+    height: 36px; padding: 0; border-radius: 999px;
+    border: 1px solid rgba(110, 92, 118, 0.22);
+    background: rgba(255, 250, 252, 0.34);
+    backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+    box-shadow: 0 4px 18px rgba(60, 40, 62, 0.1);
+    opacity: 0.3;
+    transition: opacity .35s ease, background .35s ease, border-color .35s ease, box-shadow .35s ease, padding .35s cubic-bezier(.22,1,.36,1);
+  }
+  .dock:hover, .dock:focus-within, .dock.open {
+    opacity: 0.96; padding: 0 4px;
+    background: rgba(255, 250, 252, 0.72);
+    border-color: rgba(110, 92, 118, 0.34);
+    box-shadow: 0 8px 24px rgba(60, 40, 62, 0.16), inset 0 1px 0 rgba(255, 255, 255, 0.65);
+  }
+  .dock-toggle {
+    flex: 0 0 36px; width: 36px; height: 36px; border: 0; padding: 0;
+    background: transparent; color: #4a3a48;
+    display: grid; place-items: center; cursor: pointer; border-radius: 50%;
+    transition: transform .35s cubic-bezier(.22,1,.36,1), opacity .25s ease;
+  }
+  .dock:hover .dock-toggle, .dock:focus-within .dock-toggle, .dock.open .dock-toggle { transform: rotate(90deg); opacity: 0.65; }
+  .dock-items {
+    display: flex; align-items: center; gap: 2px;
+    max-width: 0; opacity: 0; overflow: hidden; pointer-events: none;
+    transition: max-width .42s cubic-bezier(.22,1,.36,1), opacity .26s ease .04s, margin .35s ease;
+  }
+  .dock:hover .dock-items, .dock:focus-within .dock-items, .dock.open .dock-items { max-width: 140px; opacity: 1; pointer-events: auto; margin-right: 2px; }
+  .dock button.item {
+    width: 32px; height: 32px; padding: 0; border: 0; border-radius: 50%;
+    display: grid; place-items: center; cursor: pointer;
+    background: transparent; color: #4a3a48;
+    transition: background .2s ease, color .2s ease, transform .14s ease, opacity .2s ease;
+  }
+  .dock button.item:hover { background: rgba(160, 110, 130, 0.14); transform: scale(1.06); }
+  .dock button.item:active { transform: scale(0.92); }
+  .dock button.item.off { opacity: 0.45; }
+  .dock button.item.active { background: rgba(218, 152, 174, 0.25); color: #6e2d45; }
+  .dock svg { width: 16px; height: 16px; display: block; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+  body.night .dock { background: rgba(22, 20, 38, 0.28); border-color: rgba(238, 224, 240, 0.18); box-shadow: 0 4px 18px rgba(0,0,0,0.18); }
+  body.night .dock:hover, body.night .dock:focus-within, body.night .dock.open { background: rgba(26, 24, 46, 0.62); border-color: rgba(238, 224, 240, 0.32); }
+  body.night .dock-toggle, body.night .dock button.item { color: #f3ecf2; }
+  body.night .dock button.item:hover { background: rgba(244, 220, 236, 0.14); }
+  body.night .dock button.item.active { background: rgba(236, 176, 198, 0.24); color: #ffe0ec; }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div class="dock" id="dock" aria-label="Scene controls">
+  <button class="dock-toggle" id="dockToggle" aria-label="Controls" title="Controls">
+    <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.2"/><circle cx="12" cy="12" r="7.5" stroke-dasharray="2.4 4.2"/></svg>
+  </button>
+  <div class="dock-items">
+    <button class="item" id="mode" aria-label="Day or Night" title="Day / Night"></button>
+    <button class="item active" id="fall" aria-label="Petals" title="Petals"></button>
+    <button class="item" id="reset" aria-label="Reset" title="Reset">
+      <svg viewBox="0 0 24 24"><path d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3L4.5 8.9"/><path d="M4.5 4.5v4.4h4.4"/></svg>
+    </button>
+  </div>
+</div>
+<script>
+// ---------- SETTINGS ----------
+const FALL_RATE = 6;        // new petals per second
+const MAX_PETALS = 500;     // oldest are removed after this
+const SWEEP_RADIUS = 38;    // gentle breeze brush radius
+const HEADING = '';         // optional heading text (e.g. 'Early spring')
+const PINKS = ['#f6cdd8', '#efb4c5', '#fbe3e8', '#e99db6', '#fdf0f2'];
+const THEMES = {
+  day:   { sky: ['#8fbbe3', '#f7d9dc'], cloud: '255,246,246', range: '#a3b1d2', fuji: ['#6d7fb3', '#bcc2de'], cap: '#fdfbff', capShade: '#d9dcef',
+           hills: ['#8291ba', '#5f7a86'], water: ['#c9d8ec', '#7e9dc4'], bank: ['#6f7f6a', '#47594c'], bark: '#3f2a33', barkLight: '#8a626c',
+           pine: '#3f5a68', pagoda: '#a5474c', roof: '#33304a', text: '#33294a', light: '#4a4564' },
+  night: { sky: ['#121735', '#584870'], cloud: '150,130,175', range: '#343a66', fuji: ['#343b6b', '#59598a'], cap: '#c9cbe8', capShade: '#9699c4',
+           hills: ['#2a3058', '#1d2844'], water: ['#484b7a', '#161b36'], bank: ['#222f36', '#141c24'], bark: '#1f141d', barkLight: '#4c3342',
+           pine: '#141d33', pagoda: '#57283a', roof: '#161428', text: '#f4eefa', light: '#ffd590' }
+};
+// ------------------------------
+
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+let W, H, shore, bankY, u, ratio, theme = THEMES.day, falling = true, wood, back, front, clumps = [];
+const petals = [], ripples = [];
+const pointer = { x: -999, y: -999 };
+const rand = (a, b) => a + Math.random() * (b - a);
+const pick = list => list[Math.floor(Math.random() * list.length)];
+// the same random numbers on every build, so the tree keeps its shape
+let seed = 1;
+const chance = (a, b) => { seed = (seed * 16807) % 2147483647; return a + (seed / 2147483647) * (b - a); };
+const bankTop = x => bankY + Math.sin(x / W * 7) * 9 + Math.sin(x / W * 17) * 4;
+
+function sheet(w, h, paint) {
+  const c = document.createElement('canvas');
+  c.width = Math.ceil(w * ratio); c.height = Math.ceil(h * ratio);
+  const g = c.getContext('2d'); g.setTransform(ratio, 0, 0, ratio, 0, 0);
+  paint(g);
+  return c;
+}
+
+function petal(g, size, color) {
+  g.fillStyle = color; g.beginPath(); g.moveTo(0, size * 0.75);
+  g.bezierCurveTo(-size, size * 0.2, -size * 0.8, -size * 0.9, -size * 0.18, -size * 0.75);
+  g.lineTo(0, -size * 0.52); g.lineTo(size * 0.18, -size * 0.75);
+  g.bezierCurveTo(size * 0.8, -size * 0.9, size, size * 0.2, 0, size * 0.75);
+  g.fill();
+}
+function blossom(g, size, angle, color) {
+  g.rotate(angle);
+  for (let i = 0; i < 5; i++) {
+    g.rotate(Math.PI * 2 / 5);
+    g.save(); g.translate(0, -size * 0.55); petal(g, size * 0.68, color); g.restore();
+  }
+  g.fillStyle = '#c4607c';
+  for (let i = 0; i < 5; i++) { g.beginPath(); g.arc(Math.cos(i * 1.26) * size * 0.2, Math.sin(i * 1.26) * size * 0.2, size * 0.07, 0, 7); g.fill(); }
+}
+
+// ---------- the cherry trees ----------
+// Branches fork again and again into fine twigs; small flowers gather in loose clumps along them
+function buildTree() {
+  seed = 41;
+  const spots = [];
+  wood = sheet(W, H, g => {
+    g.lineCap = 'round';
+    function stroke(x0, y0, cx, cy, x1, y1, w0, w1) {        // a tapering curved branch
+      let px = x0, py = y0;
+      g.strokeStyle = theme.bark;
+      for (let i = 1; i <= 10; i++) {
+        const t = i / 10, x = (1-t)**2*x0 + 2*(1-t)*t*cx + t*t*x1, y = (1-t)**2*y0 + 2*(1-t)*t*cy + t*t*y1;
+        g.lineWidth = w0 + (w1 - w0) * t; g.beginPath(); g.moveTo(px, py); g.lineTo(x, y); g.stroke();
+        px = x; py = y;
+      }
+    }
+    function grow(x, y, angle, length, width, depth) {
+      const x1 = x + Math.cos(angle) * length, y1 = y + Math.sin(angle) * length, bend = chance(-0.25, 0.25) * length;
+      const cx = (x + x1) / 2 - Math.sin(angle) * bend, cy = (y + y1) / 2 + Math.cos(angle) * bend;
+      stroke(x, y, cx, cy, x1, y1, width, width * 0.62);
+      if (depth <= 3) spots.push([x1 + chance(-8, 8) * u, y1 + chance(-8, 8) * u, chance(15, 27) * u]);
+      if (depth <= 2) spots.push([cx, cy, chance(11, 20) * u]);
+      if (depth === 0) return;
+      grow(x1, y1, angle + chance(-0.35, 0.15), length * chance(0.72, 0.86), width * 0.62, depth - 1);
+      grow(x1, y1, angle + chance(0.3, 0.85), length * chance(0.55, 0.75), width * 0.48, depth - 1);
+      if (depth > 2 && chance(0, 1) < 0.55) grow(cx, cy, angle - chance(0.5, 1.1), length * 0.5, width * 0.34, depth - 2);
+    }
+    const base = H + 20, P = (x, y) => [x * u, H * y];
+    const fork = P(92, 0.45);
+    // the old trunk: broad at the foot, twisting as it rises
+    g.fillStyle = theme.bark; g.beginPath(); g.moveTo(-20, base);
+    g.bezierCurveTo(...P(38, 0.9), ...P(14, 0.74), ...P(46, 0.62));
+    g.bezierCurveTo(...P(68, 0.55), ...P(48, 0.5), ...P(62, 0.44));
+    g.lineTo(...P(122, 0.43));
+    g.bezierCurveTo(...P(108, 0.54), ...P(146, 0.6), ...P(112, 0.69));
+    g.bezierCurveTo(...P(86, 0.78), ...P(112, 0.92), 190 * u, base);
+    g.fill();
+    for (let i = 0; i < 90; i++) {                            // ridges and knots in the bark
+      const y = chance(0.46, 0.98), x = chance(40, 118) + (y > 0.85 ? chance(-20, 30) : 0);
+      g.strokeStyle = theme.barkLight; g.globalAlpha = chance(0.2, 0.55); g.lineWidth = chance(1, 2.5) * u;
+      g.beginPath(); g.moveTo(x * u, H * y);
+      g.quadraticCurveTo((x + chance(-9, 9)) * u, H * (y - 0.025), (x + chance(-4, 12)) * u, H * (y - chance(0.02, 0.05)));
+      g.stroke();
+    }
+    g.globalAlpha = 1;
+    const L = Math.min(W * 0.085, H * 0.16);
+    grow(fork[0], fork[1] + 10, -1.75, L * 1.05, 30 * u, 5);
+    grow(fork[0] + 8 * u, fork[1] + 6, -0.95, L * 1.25, 32 * u, 6);
+    grow(fork[0] - 10 * u, fork[1] + 20, -2.5, L * 0.8, 20 * u, 4);
+    grow(P(112, 0.62)[0], H * 0.62, -0.28, L * 0.95, 14 * u, 4);
+    // young trees in the two lower corners
+    for (const [x, y, a, len] of [[0.17, 1.03, -1.5, 0.75], [0.04, 0.98, -1.2, 0.7], [0.94, 1.04, -1.75, 0.95], [1.01, 0.95, -2.3, 0.75]])
+      grow(W * x, H * y, a, L * len * 0.7, 13 * u, 4);
+  });
+  // flower stamps, painted once and reused for thousands of blossoms
+  const stamps = PINKS.concat('#d9708f', '#e58aa6').map(color => sheet(24, 24, g => { g.translate(12, 12); blossom(g, 9, 0, color); }));
+  clumps = spots.filter(([x, y]) => x < W && y < H && !(x > W * 0.52 && x < W * 0.84 && y > H * 0.25)).map(([x, y, r]) => ({
+    x, y, r, shake: 0, p: chance(0, 6.3), image: sheet(r * 3, r * 3, g => {
+      for (let i = 0; i < r * r / 17; i++) {
+        const a = chance(0, 6.3), k = Math.sqrt(chance(0, 1)) * chance(0.8, 1.3), size = chance(6, 13) * u;
+        // darker flowers underneath, paler ones on top where the light falls
+        const up = r * 1.5 + Math.sin(a) * r * k * 0.7;
+        const n = chance(0, 1) < (up > r * 1.6 ? 0.55 : 0.1) ? 5 + Math.floor(chance(0, 2)) : Math.floor(chance(0, 5));
+        g.drawImage(stamps[n], r * 1.5 + Math.cos(a) * r * k - size / 2, up - size / 2, size, size);
+      }
+    }) }));
+}
+
+// ---------- the landscape ----------
+function cloud(g, x, y, w, alpha) {
+  for (let i = 0; i < 14; i++) {
+    const cx = x + chance(-w, w), cy = y - chance(0, w * 0.18) * (1 - Math.abs(cx - x) / w), r = chance(w * 0.14, w * 0.34);
+    const fill = g.createRadialGradient(cx, cy, 0, cx, cy, r);
+    fill.addColorStop(0, `rgba(${theme.cloud},${alpha})`); fill.addColorStop(0.65, `rgba(${theme.cloud},${alpha * 0.6})`);
+    fill.addColorStop(1, `rgba(${theme.cloud},0)`);
+    g.save(); g.translate(cx, cy); g.scale(1, 0.55); g.translate(-cx, -cy);
+    g.fillStyle = fill; g.beginPath(); g.arc(cx, cy, r, 0, Math.PI * 2); g.fill(); g.restore();
+  }
+}
+// a ragged ridge line from a few control heights
+function ridge(g, points, color, floor) {
+  g.fillStyle = color; g.beginPath(); g.moveTo(0, floor);
+  for (let i = 0; i < points.length - 1; i++) {
+    const [x0, y0] = points[i], [x1, y1] = points[i + 1];
+    for (let k = 0; k < 10; k++) g.lineTo(W * (x0 + (x1 - x0) * k / 10), H * (y0 + (y1 - y0) * k / 10) + chance(-2.5, 2.5));
+  }
+  g.lineTo(W, H * points[points.length - 1][1]); g.lineTo(W, floor); g.fill();
+}
+function pine(g, x, base, h) {
+  g.fillStyle = theme.pine;
+  for (let i = 0; i < 4; i++) {
+    const y = base - h * i * 0.2, w = h * (0.28 - i * 0.05);
+    g.beginPath(); g.moveTo(x - w, y); g.lineTo(x, y - h * 0.42); g.lineTo(x + w, y); g.fill();
+  }
+}
+function pagoda(g, x, base, s) {
+  g.save(); g.translate(x, base); g.scale(s, s);
+  for (let i = 0; i < 5; i++) {
+    const y = -i * 30, w = 40 - i * 4.5;
+    g.fillStyle = theme.pagoda; g.fillRect(-w * 0.55, y - 22, w * 1.1, 22);
+    g.fillStyle = theme === THEMES.night ? theme.light : '#f3dfd0';
+    for (const k of [-0.3, 0, 0.3]) g.fillRect(w * k - 2.5, y - 17, 5, 10);
+    g.fillStyle = theme.roof; g.beginPath(); g.moveTo(-w - 12, y - 25);
+    g.quadraticCurveTo(-w * 0.6, y - 22, -w * 0.4, y - 32); g.lineTo(w * 0.4, y - 32);
+    g.quadraticCurveTo(w * 0.6, y - 22, w + 12, y - 25); g.quadraticCurveTo(0, y - 14, -w - 12, y - 25); g.fill();
+  }
+  g.fillStyle = theme.roof; g.fillRect(-1.5, -180, 3, 34);
+  for (let y = -174; y < -154; y += 6) g.fillRect(-5, y, 10, 2.5);
+  g.restore();
+}
+function buildLand() {
+  seed = 9;
+  back = sheet(W, H, g => {
+    const sky = g.createLinearGradient(0, 0, 0, shore); sky.addColorStop(0, theme.sky[0]); sky.addColorStop(1, theme.sky[1]);
+    g.fillStyle = sky; g.fillRect(0, 0, W, H);
+    g.fillStyle = theme === THEMES.night ? '#f0e3cc' : '#fff0d6';
+    g.beginPath(); g.arc(W * 0.87, H * 0.2, 24 * u, 0, 7); g.fill();
+    cloud(g, W * 0.82, H * 0.33, W * 0.13, 0.8); cloud(g, W * 0.38, H * 0.27, W * 0.09, 0.6);
+
+    // Fuji, far away: long curving slopes and a small flat summit
+    const cx = W * 0.62, peak = H * 0.34, h = shore - peak, half = Math.min(W * 0.34, h * 2.3), top = half * 0.085;
+    const outline = () => {
+      g.beginPath(); g.moveTo(cx - half * 1.25, shore);
+      g.bezierCurveTo(cx - half * 0.7, shore - h * 0.12, cx - half * 0.34, shore - h * 0.55, cx - top, peak + 2);
+      g.lineTo(cx - top * 0.55, peak - 2); g.lineTo(cx - top * 0.1, peak + 4); g.lineTo(cx + top * 0.4, peak - 3); g.lineTo(cx + top, peak + 3);
+      g.bezierCurveTo(cx + half * 0.32, shore - h * 0.55, cx + half * 0.7, shore - h * 0.14, cx + half * 1.2, shore);
+    };
+    const body = g.createLinearGradient(0, peak, 0, shore); body.addColorStop(0, theme.fuji[0]); body.addColorStop(1, theme.fuji[1]);
+    outline(); g.fillStyle = body; g.fill();
+    g.save(); outline(); g.clip();
+    // snow lies in long thin fingers running down the gullies
+    for (const [color, shift] of [[theme.capShade, 0], [theme.cap, -top * 0.55]]) {
+      g.fillStyle = color; g.beginPath(); g.moveTo(cx - half, peak - 12); g.lineTo(cx + half, peak - 12);
+      const n = 22, span = half * 0.44;
+      for (let i = n; i >= 0; i--) {
+        const x = cx + shift + (i / n * 2 - 1) * span, side = Math.abs(i / n - 0.5) * 2;
+        const long = i % 2 === 0;
+        g.lineTo(x, peak + h * (long ? chance(0.3, 0.52) - side * 0.04 : chance(0.17, 0.27)));
+      }
+      g.fill();
+    }
+    g.restore();
+    const haze = g.createLinearGradient(0, shore - h * 0.45, 0, shore);
+    haze.addColorStop(0, `rgba(${theme.cloud},0)`); haze.addColorStop(1, `rgba(${theme.cloud},0.55)`);
+    g.fillStyle = haze; g.fillRect(0, shore - h * 0.45, W, h * 0.45);
+    cloud(g, cx - half * 0.7, shore - h * 0.28, half * 0.45, 0.75); cloud(g, cx + half * 0.75, shore - h * 0.22, half * 0.4, 0.65);
+
+    ridge(g, [[0, .56], [.1, .52], [.22, .59], [.32, .57], [.45, .645], [.7, .65], [.84, .575], [.93, .6], [1, .55]], theme.range, shore);
+    ridge(g, [[0, .60], [.12, .595], [.26, .645], [.5, .655], [.68, .645], [.78, .615], [.9, .59], [1, .61]], theme.hills[0], shore);
+    ridge(g, [[0, .63], [.18, .645], [.4, .66], [.7, .66], [.82, .625], [.9, .615], [1, .64]], theme.hills[1], shore);
+    // a village along the far shore
+    for (let i = 0; i < 46; i++) {
+      const x = W * chance(0.4, 0.72), w = chance(5, 13) * u, hh = chance(4, 9) * u;
+      g.fillStyle = theme === THEMES.night ? (i % 3 ? '#2d3050' : theme.light) : ['#f2e9ea', '#dcd5e3', '#c99a9d'][i % 3];
+      g.fillRect(x, shore - hh, theme === THEMES.night && !(i % 3) ? 3 : w, hh);
+    }
+    for (let i = 0; i < 90; i++) { const x = chance(0, 1); if (x < 0.4 || x > 0.73) pine(g, W * x, shore + 1, chance(9, 22) * u); }
+
+    const water = g.createLinearGradient(0, shore, 0, H); water.addColorStop(0, theme.water[0]); water.addColorStop(1, theme.water[1]);
+    g.fillStyle = water; g.fillRect(0, shore, W, H - shore);
+    // the mountain's reflection, broken into bands
+    for (let y = 3; y < (H - shore) * 0.8; y += 5) {
+      const k = y / (H - shore), w = half * (1.1 - k * 1.25);
+      g.globalAlpha = 0.3 * (1 - k); g.fillStyle = k > 0.55 ? theme.cap : theme.fuji[0];
+      g.fillRect(cx - w + chance(-12, 12), shore + y, w * 2 * chance(0.75, 1), 2);
+    }
+    g.globalAlpha = 1;
+  });
+  // a wooded headland with the pagoda, and the near bank
+  front = sheet(W, H, g => {
+    g.fillStyle = theme.hills[1]; g.beginPath(); g.moveTo(W * 0.76, shore + 14);
+    g.bezierCurveTo(W * 0.82, shore - 6, W * 0.86, shore - 48, W * 0.91, shore - 50);
+    g.quadraticCurveTo(W * 0.97, shore - 46, W, shore - 64); g.lineTo(W, shore + 34); g.quadraticCurveTo(W * 0.88, shore + 34, W * 0.76, shore + 14); g.fill();
+    for (const k of [0.83, 0.85, 0.87, 0.95, 0.975, 0.995]) pine(g, W * k, shore - (k - 0.78) * 250, chance(40, 70) * u);
+    pagoda(g, W * 0.91, shore - 44, u * 0.85);
+    for (const k of [0.885, 0.94, 0.92, 0.855]) pine(g, W * k, shore + 8, chance(26, 46) * u);
+    const bank = g.createLinearGradient(0, bankY - 10, 0, H); bank.addColorStop(0, theme.bank[0]); bank.addColorStop(1, theme.bank[1]);
+    g.fillStyle = bank; g.beginPath(); g.moveTo(0, H);
+    for (let x = 0; x <= W + 14; x += 14) g.lineTo(x, bankTop(x) + chance(-2, 2));
+    g.lineTo(W, H); g.fill();
+    g.strokeStyle = theme.bank[0]; g.lineWidth = 1.2;
+    for (let i = 0; i < W / 5; i++) {
+      const x = chance(0, W), y = bankTop(x) + chance(0, (H - bankY) * 0.9);
+      g.beginPath(); g.moveTo(x, y); g.quadraticCurveTo(x + 1, y - 6, x + chance(-4, 6), y - chance(6, 13)); g.stroke();
+    }
+  });
+}
+
+function resize() {
+  ratio = window.devicePixelRatio || 1;
+  W = innerWidth; H = innerHeight; shore = H * 0.67; bankY = H * 0.89;
+  u = Math.max(0.55, Math.min(1.25, W / 1500, H / 750));
+  canvas.width = W * ratio; canvas.height = H * ratio;
+  ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
+  petals.length = 0;
+  buildLand(); buildTree();
+}
+addEventListener('resize', resize);
+
+// ---------- petals ----------
+function newPetal(x, y) {
+  // each petal has its own landing depth, so they scatter over the lake and the bank
+  return { x, y, vx: rand(-10, 20), vy: rand(0, 20), a: rand(0, 6.3), spin: rand(-2, 2), p: rand(0, 6.3),
+           size: rand(4, 6.5), color: pick(PINKS), end: rand(shore + 8, H - 6), down: false };
+}
+function add(p) { petals.push(p); if (petals.length > MAX_PETALS) petals.shift(); }
+
+const ripple = (x, y, size) => ripples.push({ x, y, size, age: 0 });
+let lastRipple = 0, lastX = 0, lastY = 0;
+addEventListener('pointermove', e => {
+  const first = pointer.x < -900, dx = first ? 0 : e.clientX - pointer.x, dy = first ? 0 : e.clientY - pointer.y;
+  pointer.x = e.clientX; pointer.y = e.clientY;
+  const speed = Math.hypot(dx, dy);
+  if (speed < 3.5) return;
+  for (const p of petals) {
+    const d = Math.hypot(p.x - pointer.x, p.y - pointer.y);
+    if (d > SWEEP_RADIUS) continue;
+    const falloff = (1 - d / SWEEP_RADIUS) * Math.min(speed / 24, 1);
+    p.vx += Math.max(-20, Math.min(20, dx)) * falloff * 1.1;
+    p.vy -= falloff * rand(12, 26);
+    p.spin = rand(-2.8, 2.8);
+    if (speed > 8) p.down = false;
+  }
+  if (speed > 8) {
+    for (const c of clumps) if (Math.hypot(c.x - pointer.x, c.y - pointer.y) < c.r) {
+      if (c.shake < 0.14 && falling && Math.random() < 0.55) add(newPetal(pointer.x + rand(-14, 14), pointer.y + rand(-8, 12)));
+      c.shake = Math.max(c.shake, 0.5);
+    }
+  }
+  const onWater = pointer.y > shore && pointer.y < bankTop(pointer.x);
+  if (onWater && e.timeStamp - lastRipple > 250 && Math.hypot(pointer.x - lastX, pointer.y - lastY) > 35) {
+    ripple(pointer.x, pointer.y, 30); lastRipple = e.timeStamp; lastX = pointer.x; lastY = pointer.y;
+  }
+});
+const leave = () => { pointer.x = pointer.y = -999; };
+addEventListener('pointercancel', leave);
+addEventListener('pointerup', e => { if (e.pointerType !== 'mouse') leave(); });
+document.addEventListener('pointerleave', leave);
+
+const ICONS = {
+  day:      '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 3v2.2M12 18.8V21M3 12h2.2M18.8 12H21M5.6 5.6l1.6 1.6M16.8 16.8l1.6 1.6M18.4 5.6l-1.6 1.6M7.2 16.8l-1.6 1.6"/></svg>',
+  night:    '<svg viewBox="0 0 24 24"><path d="M19 14.2A7.5 7.5 0 0 1 9.8 5a7.5 7.5 0 1 0 9.2 9.2Z"/></svg>',
+  petalOn:  '<svg viewBox="0 0 24 24"><path d="M19 5C11 5 6 9.5 6 16.5 6 18 6.5 19 6.5 19s1 .5 2.5.5C16 19.5 19 13 19 5Z"/><path d="M5 20c3-4 6.5-7 10.5-10.5"/></svg>',
+  petalOff: '<svg viewBox="0 0 24 24"><path d="M19 5C11 5 6 9.5 6 16.5c0 1.5.5 2.5.5 2.5s1 .5 2.5.5C16 19.5 19 13 19 5Z"/><path d="M4 4l16 16"/></svg>'
+};
+const $ = id => document.getElementById(id);
+function refreshDock() {
+  $('mode').innerHTML = theme === THEMES.night ? ICONS.night : ICONS.day;
+  $('fall').innerHTML = falling ? ICONS.petalOn : ICONS.petalOff;
+  $('fall').classList.toggle('active', falling);
+  $('fall').classList.toggle('off', !falling);
+}
+$('dockToggle').onclick = e => { e.stopPropagation(); $('dock').classList.toggle('open'); };
+addEventListener('pointerdown', e => { if (!$('dock').contains(e.target)) $('dock').classList.remove('open'); });
+$('mode').onclick = () => {
+  const night = theme === THEMES.day;
+  theme = night ? THEMES.night : THEMES.day;
+  document.body.classList.toggle('night', night);
+  buildLand(); buildTree(); refreshDock();
+};
+$('fall').onclick = () => { falling = !falling; refreshDock(); };
+$('reset').onclick = () => { petals.length = 0; };
+refreshDock();
+
+let due = 0;
+function update(dt, t) {
+  if (falling) due += FALL_RATE * dt;
+  while (due >= 1) { due--; const c = pick(clumps); add(newPetal(c.x + rand(-c.r, c.r), c.y + rand(0, c.r))); }
+  const breeze = 16 + Math.sin(t * 0.3) * 16;
+  for (const c of clumps) c.shake = Math.max(0, c.shake - dt * 0.6);
+  for (const p of petals) {
+    if (p.down) {                                  // petals on the lake drift slowly
+      if (p.y < bankTop(p.x)) { p.x += (3 + Math.sin(t * 0.7 + p.p) * 4) * dt; if (p.x > W) p.x = 0; }
+      continue;
+    }
+    p.vy += (120 - p.vy * 3) * dt;
+    p.vx += ((breeze + Math.sin(t * 2 + p.p) * 36) - p.vx) * 1.2 * dt;
+    p.x += p.vx * dt; p.y += p.vy * dt; p.a += p.spin * dt;
+    if (p.x < 0) p.x = W; if (p.x > W) p.x = 0;
+    if (p.vy > 0 && p.y >= p.end) {
+      p.y = p.end; p.down = true; p.vx = p.vy = 0;
+      if (p.y < bankTop(p.x) && Math.random() < 0.15) ripple(p.x, p.y, 9);
+    }
+  }
+  for (let i = ripples.length - 1; i >= 0; i--) { ripples[i].age += dt; if (ripples[i].age > 2) ripples.splice(i, 1); }
+}
+
+function draw(t) {
+  ctx.drawImage(back, 0, 0, W, H);
+  ctx.lineWidth = 1;
+  for (const r of ripples) for (let ring = 0; ring < 2; ring++) {
+    const k = (r.age - ring * 0.35) / 1.5;
+    if (k <= 0 || k >= 1) continue;
+    const size = r.size * (0.25 + Math.sqrt(k));
+    ctx.strokeStyle = `rgba(255,255,255,${(0.45 - ring * 0.15) * (1 - k)})`;
+    ctx.beginPath(); ctx.ellipse(r.x, r.y, size, size * 0.3, 0, 0, 7); ctx.stroke();
+  }
+  ctx.drawImage(front, 0, 0, W, H);
+  if (HEADING) {
+    ctx.textAlign = 'center'; ctx.fillStyle = theme.text;
+    ctx.font = Math.min(38, W / 13) + 'px Georgia, serif';
+    ctx.fillText(HEADING, W * 0.62, H * 0.17);
+  }
+  ctx.drawImage(wood, 0, 0, W, H);
+  for (const c of clumps) {
+    const sway = Math.sin(t * 0.8 + c.p) * 1.6 + Math.sin(t * 5) * 5 * c.shake * c.shake;
+    ctx.drawImage(c.image, c.x - c.r * 1.5 + sway, c.y - c.r * 1.5, c.r * 3, c.r * 3);
+  }
+  for (const p of petals) {
+    ctx.save(); ctx.translate(p.x, p.y);
+    ctx.scale(1, p.down ? 0.5 : 0.55 + 0.45 * Math.abs(Math.cos(p.a * 1.3)));
+    ctx.rotate(p.a); petal(ctx, p.size, p.color); ctx.restore();
+  }
+}
+
+resize();
+let prev = performance.now();
+function frame(now) {
+  const dt = Math.min((now - prev) / 1000, 0.03);
+  prev = now;
+  update(dt, now / 1000);
+  draw(now / 1000);
+  requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+</script>
+</body>
+</html>

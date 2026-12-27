@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quiet Monsoon</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #141c26; user-select: none; -webkit-user-select: none; }
+  canvas { display: block; width: 100%; height: 100%; touch-action: none; }
+
+  /* Unified discreet hover-to-expand control orb */
+  .dock {
+    position: fixed; top: 16px; right: 16px; z-index: 10;
+    display: flex; align-items: center; flex-direction: row-reverse;
+    height: 36px; padding: 0; border-radius: 999px;
+    border: 1px solid rgba(210, 224, 236, 0.16);
+    background: rgba(16, 24, 34, 0.28);
+    backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.16);
+    opacity: 0.28;
+    transition: opacity .35s ease, background .35s ease, border-color .35s ease, box-shadow .35s ease, padding .35s cubic-bezier(.22,1,.36,1);
+  }
+  .dock:hover, .dock:focus-within, .dock.open {
+    opacity: 0.96; padding: 0 4px;
+    background: rgba(18, 28, 38, 0.6);
+    border-color: rgba(210, 224, 236, 0.3);
+    box-shadow: 0 8px 26px rgba(0, 0, 0, 0.26), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  }
+  .dock-toggle {
+    flex: 0 0 36px; width: 36px; height: 36px; border: 0; padding: 0;
+    background: transparent; color: rgba(232, 240, 244, 0.9);
+    display: grid; place-items: center; cursor: pointer; border-radius: 50%;
+    transition: transform .35s cubic-bezier(.22,1,.36,1), opacity .25s ease;
+  }
+  .dock:hover .dock-toggle, .dock:focus-within .dock-toggle, .dock.open .dock-toggle { transform: rotate(90deg); opacity: 0.65; }
+  .dock-items {
+    display: flex; align-items: center; gap: 2px;
+    max-width: 0; opacity: 0; overflow: hidden; pointer-events: none;
+    transition: max-width .42s cubic-bezier(.22,1,.36,1), opacity .26s ease .04s, margin .35s ease;
+  }
+  .dock:hover .dock-items, .dock:focus-within .dock-items, .dock.open .dock-items { max-width: 140px; opacity: 1; pointer-events: auto; margin-right: 2px; }
+  .dock button.item {
+    width: 32px; height: 32px; padding: 0; border: 0; border-radius: 50%;
+    display: grid; place-items: center; cursor: pointer;
+    background: transparent; color: rgba(232, 240, 244, 0.88);
+    transition: background .2s ease, color .2s ease, transform .14s ease, opacity .2s ease;
+  }
+  .dock button.item:hover { background: rgba(224, 238, 246, 0.14); transform: scale(1.06); }
+  .dock button.item:active { transform: scale(0.92); }
+  .dock button.item.off { opacity: 0.45; }
+  .dock button.item.active { background: rgba(168, 204, 224, 0.22); color: #e2f2fa; }
+  .dock svg { width: 16px; height: 16px; display: block; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+  body.day .dock { background: rgba(242, 248, 248, 0.36); border-color: rgba(36, 54, 66, 0.16); }
+  body.day .dock:hover, body.day .dock:focus-within, body.day .dock.open { background: rgba(248, 252, 252, 0.72); border-color: rgba(36, 54, 66, 0.28); }
+  body.day .dock-toggle, body.day .dock button.item { color: #243642; }
+  body.day .dock button.item:hover { background: rgba(36, 54, 66, 0.1); }
+  body.day .dock button.item.active { background: rgba(84, 128, 144, 0.2); color: #1b313d; }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div class="dock" id="dock" aria-label="Scene controls">
+  <button class="dock-toggle" id="dockToggle" aria-label="Controls" title="Controls">
+    <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.2"/><circle cx="12" cy="12" r="7.5" stroke-dasharray="2.4 4.2"/></svg>
+  </button>
+  <div class="dock-items">
+    <button class="item" id="mode" aria-label="Day or Night" title="Night / Day (1, 2)"></button>
+    <button class="item active" id="fall" aria-label="Rain" title="Rain (R)"></button>
+    <button class="item off" id="sound" aria-label="Sound" title="Sound (M)"></button>
+  </div>
+</div>
+<script>
+// ---------- SETTINGS ----------
+const RAIN = 220;           // drops per second
+const WIND = 45;            // sideways slant of the rain
+const SHELTER = 80;         // how far rain bends around the pointer
+const HEADING = '';               // optional heading text (e.g. 'First rain')
+const THEMES = {
+  night: { sky: ['#151d27', '#34444f'], water: ['#2c3e4a', '#111a22'], hill: '#243440', drop: '190,212,228', text: '#e8eef2' },
+  day:   { sky: ['#9fb4bf', '#d8e3e4'], water: ['#a9bfc4', '#6e8a94'], hill: '#8aa29b', drop: '255,255,255', text: '#243642' }
+};
+// ------------------------------
+
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+let W, H, shore, theme = THEMES.night, raining = true;
+const drops = [], ripples = [];
+const pointer = { x: -999, y: -999 };
+const rand = (a, b) => a + Math.random() * (b - a);
+const boat = { x: 0, y: 0, vx: 18, vy: 5 };
+// far things are higher up and smaller
+const depth = y => 0.55 + 0.75 * (y - shore) / (H - shore);
+// lotus groups: across (0-1), down the water (0-1), and whether it flowers
+const lotuses = [[0.08, 0.62, true], [0.17, 0.85, false], [0.25, 0.3, true], [0.75, 0.22, false],
+                 [0.83, 0.68, true], [0.94, 0.42, true], [0.68, 0.88, false]]
+  .map(([u, v, flower]) => ({ u, v, flower, shake: 0,
+    // only leaves without a flower hold water: three drops each, filling at their own pace
+    drops: flower ? [] : [
+      { from: [-40, 3], edge: [-66, 7], down: 27 },
+      { from: [10, -3], edge: [31, 1], down: 22 },
+      { from: [40, 10], edge: [62, 13], down: 27 }
+    ].map(path => ({ ...path, water: rand(0, 0.8), slide: 0 })) }));
+
+function resize() {
+  const d = window.devicePixelRatio || 1;
+  W = innerWidth; H = innerHeight; shore = H * 0.62;
+  canvas.width = W * d; canvas.height = H * d;
+  ctx.setTransform(d, 0, 0, d, 0, 0);
+  boat.x = W * 0.45; boat.y = shore + (H - shore) * 0.45;
+}
+addEventListener('resize', resize);
+resize();
+
+const ripple = (x, y, size) => ripples.push({ x, y, size, age: 0, seed: rand(0, 6.3) });
+let boatRipple = 0;
+
+let lastRipple = 0, lastX = 0, lastY = 0;
+addEventListener('pointermove', e => {
+  pointer.x = e.clientX; pointer.y = e.clientY;
+  if (pointer.y > shore && e.timeStamp - lastRipple > 250 && Math.hypot(pointer.x - lastX, pointer.y - lastY) > 35) {
+    ripple(pointer.x, pointer.y, 30); lastRipple = e.timeStamp; lastX = pointer.x; lastY = pointer.y;
+  }
+});
+const leave = () => { pointer.x = pointer.y = -999; };
+addEventListener('pointercancel', leave);
+addEventListener('pointerup', e => { if (e.pointerType !== 'mouse') leave(); });
+document.addEventListener('pointerleave', leave);
+
+const ICONS = {
+  night:    '<svg viewBox="0 0 24 24"><path d="M19 14.2A7.5 7.5 0 0 1 9.8 5a7.5 7.5 0 1 0 9.2 9.2Z"/></svg>',
+  day:      '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 3v2.2M12 18.8V21M3 12h2.2M18.8 12H21M5.6 5.6l1.6 1.6M16.8 16.8l1.6 1.6M18.4 5.6l-1.6 1.6M7.2 16.8l-1.6 1.6"/></svg>',
+  rainOn:   '<svg viewBox="0 0 24 24"><path d="M6.5 14.5a4 4 0 0 1-.4-8A5.5 5.5 0 0 1 16.7 8a3.5 3.5 0 0 1 .8 6.5"/><path d="M8.5 17.5 7.5 20M12.5 17.5l-1 2.5M16.5 17.5l-1 2.5"/></svg>',
+  rainOff:  '<svg viewBox="0 0 24 24"><path d="M6.5 14.5a4 4 0 0 1-.4-8A5.5 5.5 0 0 1 16.7 8a3.5 3.5 0 0 1 .8 6.5"/><path d="M4 4l16 16"/></svg>',
+  soundOn:  '<svg viewBox="0 0 24 24"><path d="M11 5.5 6.8 9H4v6h2.8L11 18.5V5.5Z"/><path d="M15.2 9.2a4 4 0 0 1 0 5.6"/><path d="M18 6.8a7.4 7.4 0 0 1 0 10.4"/></svg>',
+  soundOff: '<svg viewBox="0 0 24 24"><path d="M11 5.5 6.8 9H4v6h2.8L11 18.5V5.5Z"/><path d="m15.5 9.5 5 5M20.5 9.5l-5 5"/></svg>'
+};
+
+const $ = id => document.getElementById(id);
+let audio = null, soundOn = false, rainGain = null;
+function initRainAudio() {
+  if (audio) return;
+  audio = new (window.AudioContext || window.webkitAudioContext)();
+  const len = audio.sampleRate * 3, buf = audio.createBuffer(1, len, audio.sampleRate), d = buf.getChannelData(0);
+  let last = 0;
+  for (let i = 0; i < len; i++) { last = (last + 0.04 * (Math.random() * 2 - 1)) / 1.04; d[i] = last * 2.8; }
+  const src = audio.createBufferSource(); src.buffer = buf; src.loop = true;
+  const filt = audio.createBiquadFilter(); filt.type = 'bandpass'; filt.frequency.value = 1150; filt.Q.value = 0.55;
+  rainGain = audio.createGain(); rainGain.gain.value = 0;
+  src.connect(filt); filt.connect(rainGain); rainGain.connect(audio.destination); src.start();
+}
+function syncRainGain() {
+  if (!audio || !rainGain) return;
+  rainGain.gain.setTargetAtTime(soundOn && raining ? 0.065 : 0, audio.currentTime, 0.35);
+}
+function refreshDock() {
+  $('mode').innerHTML = theme === THEMES.day ? ICONS.day : ICONS.night;
+  $('fall').innerHTML = raining ? ICONS.rainOn : ICONS.rainOff;
+  $('fall').classList.toggle('active', raining);
+  $('fall').classList.toggle('off', !raining);
+  $('sound').innerHTML = soundOn ? ICONS.soundOn : ICONS.soundOff;
+  $('sound').classList.toggle('active', soundOn);
+  $('sound').classList.toggle('off', !soundOn);
+}
+$('dockToggle').onclick = e => { e.stopPropagation(); $('dock').classList.toggle('open'); };
+addEventListener('pointerdown', e => { if (!$('dock').contains(e.target)) $('dock').classList.remove('open'); });
+$('mode').onclick = () => {
+  const day = theme === THEMES.night;
+  theme = day ? THEMES.day : THEMES.night;
+  document.body.classList.toggle('day', day);
+  refreshDock();
+};
+$('fall').onclick = () => { raining = !raining; syncRainGain(); refreshDock(); };
+$('sound').onclick = () => {
+  soundOn = !soundOn;
+  if (soundOn) { initRainAudio(); audio.resume(); croak(); }
+  syncRainGain(); refreshDock();
+};
+refreshDock();
+// if you upload a recording called frog.mp3 next to this page, it is used instead
+const recording = new Audio('frog.mp3');
+let hasRecording = false;
+recording.addEventListener('canplaythrough', () => { hasRecording = true; });
+
+// one short rattling note: pitch in Hz, rattles per second, loudness
+function note(delay, length, from, to, rattle, loud) {
+  const start = audio.currentTime + delay;
+  const out = audio.createGain(); out.gain.value = loud; out.connect(audio.destination);
+  const vol = audio.createGain(); vol.gain.setValueAtTime(0, start);
+  for (let t = 0; t < length; t += 1 / rattle) {
+    const shape = Math.sin(Math.PI * (t + 0.5 / rattle) / (length + 1 / rattle));
+    vol.gain.linearRampToValueAtTime(shape, start + t + 0.3 / rattle);
+    vol.gain.exponentialRampToValueAtTime(0.02, start + t + 0.95 / rattle);
+  }
+  vol.gain.linearRampToValueAtTime(0, start + length + 0.03);
+  const tone = audio.createOscillator(); tone.type = 'sawtooth';
+  tone.frequency.setValueAtTime(from, start);
+  tone.frequency.exponentialRampToValueAtTime(to, start + length);
+  for (const [pitch, q] of [[from * 4.5, 5], [from * 11, 8]]) {   // two resonances, like a throat sac
+    const f = audio.createBiquadFilter(); f.type = 'bandpass'; f.frequency.value = pitch; f.Q.value = q;
+    tone.connect(f); f.connect(vol);
+  }
+  vol.connect(out);
+  tone.start(start); tone.stop(start + length + 0.05);
+}
+let call = 0;
+function croak() {
+  if (!soundOn || !audio) return;
+  if (hasRecording) { recording.currentTime = 0; recording.play().catch(() => {}); return; }
+  const p = rand(0.92, 1.08);                        // never quite the same twice
+  const calls = [
+    () => { note(0, 0.16, 130 * p, 170 * p, 38, 0.9); note(0.22, 0.28, 150 * p, 230 * p, 45, 1); },     // rib-bit
+    () => { for (let i = 0; i < 3; i++) note(i * 0.2, 0.13, 160 * p, 190 * p, 50, 0.9 - i * 0.15); },  // chatter
+    () => { note(0, 0.55, 105 * p, 85 * p, 26, 1); }                                                   // deep croak
+  ];
+  calls[call++ % calls.length]();
+  // now and then another frog answers softly from far away
+  if (Math.random() < 0.6) { note(1.1, 0.12, 240 * p, 290 * p, 55, 0.18); note(1.3, 0.14, 240 * p, 300 * p, 55, 0.14); }
+}
+
+let due = 0;
+function update(dt) {
+  if (raining) due += RAIN * dt;
+  while (due >= 1) {
+    due--;
+    // each drop has its own landing depth on the water
+    drops.push({ x: rand(-100, W), y: rand(-60, -10), v: rand(560, 760), end: rand(shore + 4, H), bend: 0 });
+  }
+  for (let i = drops.length - 1; i >= 0; i--) {
+    const d = drops[i];
+    const px = d.x - pointer.x, dist = Math.hypot(px, d.y - pointer.y);
+    if (dist < SHELTER) d.bend += Math.sign(px || 1) * (1 - dist / SHELTER) * 3000 * dt;
+    d.bend *= 1 - 4 * dt;
+    d.x += (WIND + d.bend) * dt; d.y += d.v * dt;
+    if (d.y >= d.end) {
+      if (Math.random() < 0.05) ripple(d.x, d.end, rand(8, 20));
+      drops.splice(i, 1);
+    }
+  }
+  for (let i = ripples.length - 1; i >= 0; i--) {
+    ripples[i].age += dt;
+    if (ripples[i].age > 2) ripples.splice(i, 1);
+  }
+  // the boat drifts across and in depth, and glides away from the pointer
+  const dx = boat.x - pointer.x, dy = boat.y - pointer.y, dist = Math.hypot(dx, dy);
+  if (dist < 130 && dist > 0) {
+    const force = (1 - dist / 130) * 320 * dt;
+    boat.vx += dx / dist * force; boat.vy += dy / dist * force * 0.7;
+  }
+  boat.vx += (18 * Math.sign(boat.vx || 1) - boat.vx) * 0.6 * dt;
+  boat.vy += (5 * Math.sign(boat.vy || 1) - boat.vy) * 0.6 * dt;
+  boat.x += boat.vx * dt; boat.y += boat.vy * dt;
+  const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
+  if (boat.x !== clamp(boat.x, 45, W - 45)) { boat.x = clamp(boat.x, 45, W - 45); boat.vx *= -1; }
+  if (boat.y !== clamp(boat.y, shore + 30, H - 30)) { boat.y = clamp(boat.y, shore + 30, H - 30); boat.vy *= -1; }
+  boatRipple += dt;                        // one soft ring now and then
+  if (boatRipple > 2.5) { boatRipple = 0; const k = depth(boat.y); ripple(boat.x, boat.y + 6 * k, 34 * k); }
+  // lotuses stay put and only tremble when touched
+  for (const l of lotuses) {
+    const x = l.u * W, y = shore + l.v * (H - shore), k = depth(y);
+    const touching = Math.hypot(pointer.x - x, pointer.y - y + 15 * k) < 55 * k;
+    if (touching && !l.touched) l.shake = 1;
+    l.touched = touching;
+    l.shake = Math.max(0, l.shake - dt * 0.5);
+    // the boat cannot pass through a lotus: it bumps the leaves and turns away
+    const rx = 70 * k + 42 * depth(boat.y), ry = 26 * k + 20 * depth(boat.y);
+    let nx = (boat.x - x) / rx, ny = (boat.y - y) / ry;
+    const d = Math.hypot(nx, ny);
+    if (d < 1 && d > 0) {
+      nx /= d; ny /= d;
+      boat.x = x + nx * rx; boat.y = y + ny * ry;
+      const into = boat.vx * nx + boat.vy * ny;
+      if (into < 0) {
+        boat.vx -= 1.8 * into * nx; boat.vy -= 1.8 * into * ny;
+        if (l.shake < 0.3) l.shake = 0.7;
+      }
+    }
+  }
+}
+
+function pad(x, y, rx, turn) {
+  const g = ctx.createRadialGradient(x, y, 2, x, y, rx);
+  g.addColorStop(0, '#5f8a6c'); g.addColorStop(1, '#2f5545');
+  ctx.fillStyle = g; ctx.beginPath(); ctx.moveTo(x, y);
+  ctx.ellipse(x, y, rx, rx * 0.34, 0, turn + 0.35, turn + Math.PI * 2);
+  ctx.fill();
+  ctx.strokeStyle = 'rgba(210,235,215,0.18)'; ctx.lineWidth = 1; ctx.beginPath();
+  for (let i = 1; i < 7; i++) {
+    const a = turn + 0.35 + i * 0.85;
+    ctx.moveTo(x, y); ctx.lineTo(x + Math.cos(a) * rx * 0.85, y + Math.sin(a) * rx * 0.29);
+  }
+  ctx.stroke();
+}
+function petal(angle, length, width, color) {
+  ctx.save(); ctx.rotate(angle);
+  const g = ctx.createLinearGradient(0, 0, 0, -length);
+  g.addColorStop(0, '#f7e9e4'); g.addColorStop(1, color);
+  ctx.fillStyle = g; ctx.beginPath(); ctx.moveTo(0, 0);
+  ctx.bezierCurveTo(-width, -length * 0.25, -width * 0.8, -length * 0.75, 0, -length);
+  ctx.bezierCurveTo(width * 0.8, -length * 0.75, width, -length * 0.25, 0, 0);
+  ctx.fill(); ctx.restore();
+}
+function lotus(l, t) {
+  const x = l.u * W, y = shore + l.v * (H - shore), k = depth(y);
+  const sway = Math.sin(t * 5) * l.shake * l.shake;   // slow rocking that dies down
+  ctx.save(); ctx.translate(x + sway * 3, y + Math.abs(sway) * 1.5); ctx.scale(k, k); ctx.rotate(sway * 0.05);
+  pad(-30, 4, 40, 2.6); pad(34, 10, 30, 0.4);
+  if (l.flower) {
+    ctx.translate(2, 0); ctx.rotate(sway * 0.12);
+    for (const a of [-1.15, -0.6, 0, 0.6, 1.15]) petal(a, 36, 11, '#c9768f');
+    for (const a of [-0.85, -0.3, 0.3, 0.85]) petal(a, 29, 10, '#dc95a9');
+    for (const a of [-1.45, -0.45, 0.45, 1.45]) petal(a, 21, 9, '#eab4c2');
+  } else {
+    pad(6, -2, 26, 4.4);
+  }
+  l.drops.forEach(drawDrop);
+  ctx.restore();
+}
+// one frog, living only on the leaves without flowers
+const perches = lotuses.filter(l => !l.flower);
+const frog = { at: 0, from: 0, jump: 1, crouch: 0, facing: -1 };
+const perch = i => {
+  const l = perches[i], y = shore + l.v * (H - shore), k = depth(y);
+  return { x: l.u * W - 24 * k, y: y + 2 * k, k };
+};
+function updateFrog(dt) {
+  if (frog.crouch > 0) {                              // gathers itself before leaping
+    frog.crouch -= dt;
+    if (frog.crouch <= 0) {
+      frog.from = frog.at; frog.at = (frog.at + 1) % perches.length; frog.jump = 0;
+      frog.facing = perch(frog.at).x < perch(frog.from).x ? -1 : 1;
+      perches[frog.from].shake = 0.8;
+      const p = perch(frog.from); ripple(p.x, p.y + 8, 30);
+    }
+    return;
+  }
+  if (frog.jump < 1) {
+    frog.jump = Math.min(1, frog.jump + dt / 0.9);
+    if (frog.jump === 1) { const p = perch(frog.at); perches[frog.at].shake = 0.8; ripple(p.x, p.y + 8, 48); }
+    return;
+  }
+  const p = perch(frog.at);
+  if (Math.hypot(pointer.x - p.x, pointer.y - p.y) < 55) {   // croaks, crouches, then hops away
+    frog.facing = perch((frog.at + 1) % perches.length).x < p.x ? -1 : 1;
+    frog.crouch = 0.55; croak();
+  }
+}
+function drawFrog(t) {
+  const a = perch(frog.from), b = perch(frog.at), j = frog.jump, air = j < 1;
+  const k = a.k + (b.k - a.k) * j;
+  const x = a.x + (b.x - a.x) * j, y = a.y + (b.y - a.y) * j - Math.sin(j * Math.PI) * 120;
+  const oval = (cx, cy, rx, ry, turn, color) => {
+    ctx.fillStyle = color; ctx.beginPath(); ctx.ellipse(cx, cy, rx, ry, turn, 0, 7); ctx.fill();
+  };
+  const limb = (width, color, ...p) => {
+    ctx.strokeStyle = color; ctx.lineWidth = width; ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+    ctx.beginPath(); ctx.moveTo(p[0], p[1]);
+    for (let i = 2; i < p.length; i += 2) ctx.lineTo(p[i], p[i + 1]);
+    ctx.stroke();
+  };
+  const skin = ctx.createLinearGradient(0, -24, 0, 0);
+  skin.addColorStop(0, '#64753a'); skin.addColorStop(1, '#8c9656');
+  const dark = '#47552a';
+  ctx.save(); ctx.translate(x, y); ctx.scale(k * 0.9 * frog.facing, k * 0.9);
+  const crouch = frog.crouch > 0 ? Math.sin(Math.min(1, (0.55 - frog.crouch) / 0.55) * Math.PI / 2) : 0;
+  ctx.scale(1 + crouch * 0.06, 1 - crouch * 0.14);
+  if (air) {                                          // tilts up on take-off, down on landing
+    ctx.translate(0, -10); ctx.rotate((j - 0.5) * 1.1); ctx.translate(0, 10);
+    limb(5, dark, -10, -9, -23, -3, -35, -6); limb(2, dark, -35, -6, -42, -2);
+    limb(3.5, dark, 8, -8, 17, -2, 22, -3);
+  } else {
+    limb(4, dark, -9, -6, 3, -4, -9, -1, 1, 0);       // far hind leg, folded
+    limb(3, dark, 11, -9, 14, 0);
+  }
+  ctx.fillStyle = skin; ctx.beginPath();              // one smooth body with a pointed snout
+  ctx.moveTo(-15, -6);
+  ctx.bezierCurveTo(-12, -16, -2, -18, 6, -20);
+  ctx.bezierCurveTo(10, -25, 16, -23, 17, -20);
+  ctx.quadraticCurveTo(24, -18, 24, -14);
+  ctx.bezierCurveTo(20, -8, 14, -5, 6, -4);
+  ctx.bezierCurveTo(-4, -1, -13, -1, -15, -6);
+  ctx.fill();
+  const throat = frog.crouch > 0.1 ? 2.5 * Math.abs(Math.sin(t * 16)) : 0.4 * Math.sin(t * 5);
+  oval(15, -10, 6 + throat, 3.5 + throat, -0.3, '#c4c493');   // throat swells as it croaks
+  for (const [sx, sy, r] of [[-6, -10, 1.6], [0, -14, 1.2], [-1, -8, 1], [6, -16, 1]]) oval(sx, sy, r, r * 0.7, 0, dark);
+  limb(1, dark, 11, -13, 17, -14, 23, -14);           // mouth line
+  oval(13, -21.5, 3.4, 3.2, 0, '#7d8a45'); oval(13.6, -21.8, 2.1, 2, 0, '#c9a14a');
+  oval(14, -21.8, 1.3, 0.8, 0, '#14180d'); oval(13.2, -22.6, 0.5, 0.5, 0, '#fff');
+  if (air) {
+    limb(6, '#6d7d40', -9, -7, -22, 1, -34, -1); limb(2.5, '#6d7d40', -34, -1, -43, 4);
+    limb(3.5, '#6d7d40', 9, -7, 19, 1, 25, 0);
+  } else {
+    oval(-6, -7, 10, 5.5, -0.35, '#6d7d40');          // near thigh, shin and long toes
+    limb(3.5, '#6d7d40', -13, -5, 1, -2, -8, 1);
+    limb(1.6, '#6d7d40', -8, 1, 5, 2); limb(1.3, '#6d7d40', -8, 1, 3, 4);
+    limb(3.2, '#6d7d40', 9, -8, 10, -2, 14, 1); limb(1.2, '#6d7d40', 14, 1, 19, 2);
+  }
+  ctx.restore();
+}
+
+function updateDrops(dt) {
+  for (const l of lotuses) for (const d of l.drops) {
+    if (d.slide === 0) {
+      if (raining) d.water += dt * rand(0.05, 0.2);          // rain slowly fills the drop
+      if (d.water >= 1 || (d.water > 0.45 && l.shake > 0.6)) d.slide = 0.001;   // full, or shaken loose
+    } else {
+      d.slide += dt * (0.25 + d.slide * 1.6);                // slow at first, then quicker
+      if (d.slide >= 1) {
+        const y = shore + l.v * (H - shore), k = depth(y), side = Math.sign(d.edge[0]);
+        ripple(l.u * W + (d.edge[0] + 3 * side) * k, y + d.down * k, 15 * k);
+        d.water = 0; d.slide = 0;
+      }
+    }
+  }
+}
+function drawDrop(d) {
+  if (d.water < 0.05) return;
+  const r = 1.2 + 2.2 * Math.sqrt(Math.min(1, d.water));
+  let [x, y] = d.from, stretch = 1;
+  if (d.slide > 0 && d.slide < 0.65) {                        // rolling to the edge
+    const k = d.slide / 0.65;
+    x += (d.edge[0] - x) * k; y += (d.edge[1] - y) * k;
+  } else if (d.slide >= 0.65) {                               // falling off
+    const k = (d.slide - 0.65) / 0.35;
+    x = d.edge[0] + 3 * Math.sign(d.edge[0]) * k; y = d.edge[1] + (d.down - d.edge[1]) * k; stretch = 1.6;
+  }
+  ctx.fillStyle = 'rgba(205,228,242,0.75)'; ctx.beginPath(); ctx.ellipse(x, y, r / Math.sqrt(stretch), r * stretch * 0.85, 0, 0, 7); ctx.fill();
+  ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.arc(x - r * 0.3, y - r * 0.3, r * 0.25, 0, 7); ctx.fill();
+}
+
+function paperBoat(t) {
+  const k = depth(boat.y), bob = Math.sin(t * 1.6) * 2;
+  ctx.save(); ctx.translate(boat.x, boat.y + bob); ctx.scale(k, k); ctx.rotate(Math.sin(t * 1.1) * 0.04);
+  ctx.globalAlpha = 0.18; shape('#f3efe6', [[-40, 4], [40, 4], [22, 22], [-22, 22]]); ctx.globalAlpha = 1;
+  shape('#d9d4c8', [[-20, -14], [2, -46], [2, -14]]);
+  shape('#f3efe6', [[2, -46], [22, -14], [2, -14]]);
+  shape('#ece7dc', [[-42, -16], [42, -16], [24, 4], [-24, 4]]);
+  shape('#d9d4c8', [[-42, -16], [0, -7], [-24, 4]]);
+  ctx.restore();
+}
+// soft smooth reeds swaying gently and bowing slightly when brushed
+const reedBend = new Array(14).fill(0);
+function reeds(x, side, t, offset) {
+  ctx.lineCap = 'round';
+  for (let i = 0; i < 7; i++) {
+    const idx = offset + i;
+    const height = 90 + (i * 47) % 120, bx = x + side * i * 13;
+    const near = Math.hypot(pointer.x - bx, pointer.y - (H - height * 0.6)) < 75;
+    const target = near ? Math.sign(bx - pointer.x || side) * 14 : 0;
+    reedBend[idx] += (target - reedBend[idx]) * 0.08;
+    const sway = Math.sin(t * 0.85 + idx) * 4 + side * (i - 2) * 6 + reedBend[idx];
+    ctx.strokeStyle = '#1f3a34'; ctx.lineWidth = 2.5; ctx.beginPath(); ctx.moveTo(bx, H);
+    ctx.quadraticCurveTo(bx + sway * 0.3, H - height * 0.55, bx + sway, H - height); ctx.stroke();
+    if (i % 2 === 0) {
+      ctx.strokeStyle = '#6b4c3a'; ctx.lineWidth = 7; ctx.beginPath();
+      ctx.moveTo(bx + sway * 0.82, H - height * 0.9); ctx.lineTo(bx + sway * 0.96, H - height * 0.98 + 4); ctx.stroke();
+    }
+  }
+}
+// two smooth, faint rings, one following the other
+function drawRipple(r) {
+  for (let ring = 0; ring < 2; ring++) {
+    const k = (r.age - ring * 0.35) / 1.5;
+    if (k <= 0 || k >= 1) continue;
+    const size = r.size * (0.25 + Math.sqrt(k));
+    ctx.strokeStyle = `rgba(${theme.drop},${(0.28 - ring * 0.12) * (1 - k)})`;
+    ctx.beginPath(); ctx.ellipse(r.x, r.y, size, size * 0.3, 0, 0, 7); ctx.stroke();
+  }
+}
+
+function moon(t) {
+  const x = W * 0.78, y = H * 0.2, warm = theme === THEMES.night ? '236,232,215' : '255,244,214';
+  const glow = ctx.createRadialGradient(x, y, 20, x, y, 120);
+  glow.addColorStop(0, `rgba(${warm},0.28)`); glow.addColorStop(1, `rgba(${warm},0)`);
+  ctx.fillStyle = glow; ctx.beginPath(); ctx.arc(x, y, 120, 0, Math.PI * 2); ctx.fill();
+  ctx.fillStyle = `rgb(${warm})`; ctx.beginPath(); ctx.arc(x, y, 30, 0, 7); ctx.fill();
+  // soft feathered water reflection (no harsh horizontal lines)
+  for (let i = 0; i < 10; i++) {
+    const ry = shore + 16 + i * 16;
+    const rw = 44 + i * 4 + Math.sin(t * 1.4 + i) * 10;
+    ctx.save(); ctx.translate(x + Math.sin(t * 1.1 + i * 1.8) * 6, ry); ctx.scale(1, 0.14);
+    const rg = ctx.createRadialGradient(0, 0, 0, 0, 0, rw);
+    rg.addColorStop(0, `rgba(${warm},${0.16 - i * 0.013})`); rg.addColorStop(1, `rgba(${warm},0)`);
+    ctx.fillStyle = rg; ctx.beginPath(); ctx.arc(0, 0, rw, 0, Math.PI * 2); ctx.fill();
+    ctx.restore();
+  }
+}
+function mist(t) {
+  for (let i = 0; i < 3; i++) {
+    const x = ((t * (6 + i * 3) + i * W * 0.4) % (W + 700)) - 350, y = shore - 12 + i * 8;
+    ctx.save(); ctx.translate(x, y); ctx.scale(1, 0.1);
+    const g = ctx.createRadialGradient(0, 0, 0, 0, 0, 340);
+    g.addColorStop(0, `rgba(${theme.drop},0.16)`); g.addColorStop(1, `rgba(${theme.drop},0)`);
+    ctx.fillStyle = g; ctx.beginPath(); ctx.arc(0, 0, 340, 0, Math.PI * 2); ctx.fill(); ctx.restore();
+  }
+}
+
+function gradient(top, bottom, colors) {
+  const g = ctx.createLinearGradient(0, top, 0, bottom);
+  g.addColorStop(0, colors[0]); g.addColorStop(1, colors[1]);
+  return g;
+}
+function shape(color, points) {
+  ctx.fillStyle = color; ctx.beginPath();
+  points.forEach(([x, y]) => ctx.lineTo(x, y));
+  ctx.fill();
+}
+function draw(t) {
+  ctx.fillStyle = gradient(0, shore, theme.sky); ctx.fillRect(0, 0, W, H);
+  ctx.fillStyle = theme.hill; ctx.beginPath(); ctx.moveTo(0, shore);
+  ctx.bezierCurveTo(W * 0.15, shore - 110, W * 0.32, shore - 90, W * 0.5, shore - 30);
+  ctx.bezierCurveTo(W * 0.68, shore - 120, W * 0.88, shore - 100, W, shore - 40);
+  ctx.lineTo(W, shore); ctx.fill();
+  ctx.fillStyle = gradient(shore, H, theme.water); ctx.fillRect(0, shore, W, H - shore);
+  moon(t);
+  ctx.lineWidth = 1;
+  for (const r of ripples) drawRipple(r);
+  mist(t);
+  // draw far things first, so the boat passes behind or in front of the lotuses
+  const things = lotuses.map(l => ({ y: shore + l.v * (H - shore), draw: () => lotus(l, t) }));
+  things.push({ y: boat.y, draw: () => paperBoat(t) });
+  things.push({ y: (frog.jump < 1 ? H : perch(frog.at).y + 14), draw: () => drawFrog(t) });
+  things.sort((a, b) => a.y - b.y).forEach(o => o.draw());
+  reeds(14, 1, t, 0); reeds(W - 14, -1, t, 7);
+  ctx.lineWidth = 1; ctx.lineCap = "butt";
+  ctx.strokeStyle = `rgba(${theme.drop},0.4)`; ctx.beginPath();
+  for (const d of drops) {
+    ctx.moveTo(d.x, d.y);
+    ctx.lineTo(d.x - (WIND + d.bend) * 0.022, d.y - d.v * 0.022);
+  }
+  ctx.stroke();
+  if (HEADING) {
+    ctx.fillStyle = theme.text; ctx.textAlign = 'center';
+    ctx.font = Math.min(40, W / 12) + 'px Georgia, serif';
+    ctx.fillText(HEADING, W / 2, H * 0.3);
+  }
+}
+
+let prev = performance.now();
+function frame(now) {
+  const dt = Math.min((now - prev) / 1000, 0.03);
+  prev = now;
+  update(dt);
+  updateFrog(dt);
+  updateDrops(dt);
+  draw(now / 1000);
+  requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+</script>
+</body>
+</html>
