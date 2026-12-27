@@ -234,53 +234,30 @@ function drawBlossom(g, x, y, r, angle, color, centerColor) {
   g.restore();
 }
 
-// Smooth continuous tapered Bezier branch ribbon (with optional sunlit left-side bark highlight)
-function drawBranchRibbon(g, b, fill, barkLightColor, highlightStrength = 0) {
-  const N = 16;
-  const left = [], right = [];
-  for (let i = 0; i <= N; i++) {
-    const t = i / N, mt = 1 - t;
-    const qx = mt * mt * b.x0 + 2 * mt * t * b.cx + t * t * b.x1;
-    const qy = mt * mt * b.y0 + 2 * mt * t * b.cy + t * t * b.y1;
-    const tx = 2 * mt * (b.cx - b.x0) + 2 * t * (b.x1 - b.cx);
-    const ty = 2 * mt * (b.cy - b.y0) + 2 * t * (b.y1 - b.cy);
-    const len = Math.max(1e-4, Math.hypot(tx, ty));
-    const nx = -ty / len, ny = tx / len;
-    const r = (b.w0 + (b.w1 - b.w0) * Math.pow(t, 0.85)) * 0.5;
-    left.push([qx + nx * r, qy + ny * r, qx, qy, r, nx, ny]);
-    right.push([qx - nx * r, qy - ny * r]);
-  }
-  g.fillStyle = fill;
-  g.beginPath();
-  g.moveTo(left[0][0], left[0][1]);
-  for (let i = 1; i <= N; i++) g.lineTo(left[i][0], left[i][1]);
-  g.arc(b.x1, b.y1, Math.max(0.6, b.w1 * 0.5), 0, Math.PI * 2);
-  for (let i = N; i >= 0; i--) g.lineTo(right[i][0], right[i][1]);
-  g.closePath();
-  g.fill();
-
-  // Organic sunlit edge strip along left/lit flank (NO polka dots!)
-  if (highlightStrength > 0 && b.w0 > 11 * s) {
-    g.save();
-    g.strokeStyle = barkLightColor;
-    g.lineCap = 'round';
-    g.globalAlpha = highlightStrength * 0.72;
-    g.lineWidth = Math.max(1.8, b.w0 * 0.14);
+// Seamless continuous tapered curved branch using round-capped centerline strokes
+// (mathematically impossible to pinch, crack, or show join gaps!)
+function drawSmoothStem(g, x0, y0, cx, cy, x1, y1, w0, w1, color) {
+  const steps = 28;
+  g.save();
+  g.lineCap = 'round';
+  g.lineJoin = 'round';
+  g.strokeStyle = color;
+  let px = x0, py = y0;
+  for (let i = 1; i <= steps; i++) {
+    const t = i / steps, mt = 1 - t;
+    const qx = mt * mt * x0 + 2 * mt * t * cx + t * t * x1;
+    const qy = mt * mt * y0 + 2 * mt * t * cy + t * t * y1;
+    g.lineWidth = w0 + (w1 - w0) * Math.pow(t, 0.9);
     g.beginPath();
-    for (let i = 1; i < N - 1; i++) {
-      const [, , qx, qy, r, nx, ny] = left[i];
-      // choose whichever side faces left/upper-left sunlight
-      const side = (nx < 0 || (Math.abs(nx) < 0.25 && ny < 0)) ? 1 : -1;
-      const hx = qx + nx * side * r * 0.68;
-      const hy = qy + ny * side * r * 0.68;
-      if (i === 1) g.moveTo(hx, hy); else g.lineTo(hx, hy);
-    }
+    g.moveTo(px, py);
+    g.lineTo(qx, qy);
     g.stroke();
-    g.restore();
+    px = qx; py = qy;
   }
+  g.restore();
 }
 
-// ---------- LANDSCAPE: SKY, CLOUDS, MT. FUJI, FOOTHILLS, TOWN & MIRROR LAKE ----------
+// ---------- LANDSCAPE: SKY, CLOUDS, GRACEFUL MT. FUJI, PROPER LAYERED HILLS & LAKE ----------
 function drawCirrusCloud(g, x, y, w, h) {
   const [cr, cg, cb] = theme.cloud;
   g.save();
@@ -293,32 +270,45 @@ function drawCirrusCloud(g, x, y, w, h) {
   g.quadraticCurveTo(x + w * 0.18, y + h * 0.34, x - w * 0.52, y + h * 0.22);
   g.closePath();
   g.fill();
-  // soft feathered wisps trailing right
-  g.globalAlpha = theme.cloudAlpha * 0.45;
+  g.globalAlpha = theme.cloudAlpha * 0.42;
   g.beginPath(); g.ellipse(x + w * 0.68, y + h * 0.1, w * 0.16, h * 0.18, -0.05, 0, Math.PI * 2); g.fill();
   g.beginPath(); g.ellipse(x - w * 0.64, y + h * 0.16, w * 0.12, h * 0.13, 0.04, 0, Math.PI * 2); g.fill();
   g.restore();
 }
 
-function drawRidgePoly(g, pts, fill, bottomY) {
+function drawLayeredRidge(g, pts, fill, bottomY, trees = false, treeColor = fill) {
   g.fillStyle = fill;
   g.beginPath();
   g.moveTo(0, bottomY);
-  for (let i = 0; i < pts.length; i++) {
-    const px = pts[i][0] * W, py = pts[i][1] * H;
-    if (i === 0) g.lineTo(px, py);
-    else {
-      const prev = pts[i - 1];
-      const mx = (prev[0] + pts[i][0]) * 0.5 * W;
-      const my = (prev[1] + pts[i][1]) * 0.5 * H;
-      g.quadraticCurveTo(prev[0] * W, prev[1] * H, mx, my);
-    }
+  const samplePts = [];
+  for (let i = 0; i < pts.length; i++) samplePts.push([pts[i][0] * W, pts[i][1] * H]);
+  g.lineTo(samplePts[0][0], samplePts[0][1]);
+  for (let i = 0; i < samplePts.length - 1; i++) {
+    const a = samplePts[i], b = samplePts[i + 1];
+    const mx = (a[0] + b[0]) * 0.5, my = (a[1] + b[1]) * 0.5;
+    g.quadraticCurveTo(a[0], a[1], mx, my);
   }
-  const last = pts[pts.length - 1];
-  g.lineTo(last[0] * W, last[1] * H);
+  const last = samplePts[samplePts.length - 1];
+  g.lineTo(last[0], last[1]);
   g.lineTo(W, bottomY);
   g.closePath();
   g.fill();
+
+  if (trees) {
+    // Soft continuous woodland treeline hugging the ridge smoothly
+    g.fillStyle = treeColor;
+    for (let i = 0; i < samplePts.length - 1; i++) {
+      const a = samplePts[i], b = samplePts[i + 1];
+      const segs = Math.max(3, Math.round((b[0] - a[0]) / (18 * s)));
+      for (let k = 0; k < segs; k++) {
+        const f = k / segs;
+        const tx = a[0] + (b[0] - a[0]) * f + chance(-4, 4) * s;
+        const ty = a[1] + (b[1] - a[1]) * f + 2 * s;
+        const r = chance(8, 15) * s;
+        g.beginPath(); g.ellipse(tx, ty - r * 0.15, r * 1.15, r * 0.72, 0, 0, Math.PI * 2); g.fill();
+      }
+    }
+  }
 }
 
 function buildLand() {
@@ -332,7 +322,7 @@ function buildLand() {
   }));
 
   backLayer = sheet(W, H, g => {
-    // 1. Crisp luminous sky gradient matching the reference
+    // 1. Crisp luminous cerulean-to-blush sky
     const sky = g.createLinearGradient(0, 0, 0, shore);
     sky.addColorStop(0, theme.sky[0]);
     sky.addColorStop(0.45, theme.sky[1]);
@@ -348,31 +338,28 @@ function buildLand() {
     g.fillStyle = hg;
     g.fillRect(0, 0, W, shore);
 
-    // Delicate airy cirrus cloud wisps on the upper-left open sky
-    drawCirrusCloud(g, W * 0.12, H * 0.25, 130 * s, 12 * s);
-    drawCirrusCloud(g, W * 0.24, H * 0.34, 86 * s, 7 * s);
+    drawCirrusCloud(g, W * 0.13, H * 0.26, 130 * s, 12 * s);
+    drawCirrusCloud(g, W * 0.27, H * 0.36, 86 * s, 7 * s);
 
-    // 2. ICONIC MT. FUJI — wide sweeping concave slopes, razor-sharp snow gullies!
-    const fx = W * 0.625;
-    const peakY = H * 0.325;
+    // 2. SMALLER, GRACEFUL, PROPORTIONATE MT. FUJI framed calmly by open sky
+    const fx = W * 0.58;
+    const peakY = H * 0.415;
     const fujiH = shore - peakY;
-    const baseHalf = Math.min(W * 0.42, fujiH * 2.15);
-    const summitHalf = baseHalf * 0.082;
+    const baseHalf = Math.min(W * 0.33, fujiH * 1.98);
+    const summitHalf = baseHalf * 0.088;
 
     const fujiPath = () => {
       g.beginPath();
       g.moveTo(fx - baseHalf * 1.18, shore);
-      g.bezierCurveTo(fx - baseHalf * 0.68, shore - fujiH * 0.14, fx - baseHalf * 0.28, shore - fujiH * 0.56, fx - summitHalf, peakY + 4 * s);
-      // Iconic gently crenellated flat volcanic summit
+      g.bezierCurveTo(fx - baseHalf * 0.68, shore - fujiH * 0.13, fx - baseHalf * 0.29, shore - fujiH * 0.56, fx - summitHalf, peakY + 4 * s);
       g.lineTo(fx - summitHalf * 0.52, peakY - 1 * s);
       g.lineTo(fx - summitHalf * 0.08, peakY + 3 * s);
       g.lineTo(fx + summitHalf * 0.45, peakY - 2 * s);
       g.lineTo(fx + summitHalf, peakY + 5 * s);
-      g.bezierCurveTo(fx + baseHalf * 0.28, shore - fujiH * 0.56, fx + baseHalf * 0.68, shore - fujiH * 0.14, fx + baseHalf * 1.18, shore);
+      g.bezierCurveTo(fx + baseHalf * 0.29, shore - fujiH * 0.56, fx + baseHalf * 0.68, shore - fujiH * 0.13, fx + baseHalf * 1.18, shore);
       g.closePath();
     };
 
-    // Main mountain slope gradient (deep cobalt shadow → sunlit base fade)
     const mGrad = g.createLinearGradient(0, peakY, 0, shore);
     mGrad.addColorStop(0, theme.fujiShadow);
     mGrad.addColorStop(0.58, theme.fujiLit);
@@ -381,27 +368,24 @@ function buildLand() {
     g.fillStyle = mGrad;
     g.fill();
 
-    // Clip snow cap & crisp shadow flank right inside Fuji's silhouette
+    // Soft smooth side shading across Fuji (ZERO hard diagonal cut!)
     g.save();
     fujiPath();
     g.clip();
+    const shGrad = g.createLinearGradient(fx - baseHalf * 0.6, peakY + fujiH * 0.2, fx + baseHalf * 0.45, peakY + fujiH * 0.65);
+    shGrad.addColorStop(0, mode === 'day' ? 'rgba(32, 56, 114, 0.34)' : 'rgba(12, 16, 42, 0.4)');
+    shGrad.addColorStop(0.55, mode === 'day' ? 'rgba(32, 56, 114, 0.08)' : 'rgba(12, 16, 42, 0.1)');
+    shGrad.addColorStop(1, 'rgba(32, 56, 114, 0)');
+    g.fillStyle = shGrad;
+    g.fillRect(fx - baseHalf * 1.2, peakY - 10, baseHalf * 2.4, fujiH + 20);
 
-    // Diagonal shadowed left flank following Fuji's natural ridge (NO vertical center seam!)
-    g.fillStyle = mode === 'day' ? 'rgba(34, 58, 118, 0.28)' : 'rgba(12, 16, 42, 0.36)';
-    g.beginPath();
-    g.moveTo(fx - baseHalf * 1.2, shore + 10);
-    g.lineTo(fx - summitHalf * 0.35, peakY - 4);
-    g.quadraticCurveTo(fx - baseHalf * 0.08, peakY + fujiH * 0.42, fx - baseHalf * 0.22, shore + 10);
-    g.closePath();
-    g.fill();
-
-    // Organic curved snow cap with realistic irregular volcanic gullies
+    // Organic curved snow cap with soft ice-blue gullies
     const drawSnowCap = (color, xShift, yScale) => {
       const pts = [
         [-0.45, 0.30], [-0.40, 0.26], [-0.34, 0.35], [-0.28, 0.23],
-        [-0.22, 0.41], [-0.17, 0.28], [-0.11, 0.44], [-0.07, 0.31],
-        [-0.02, 0.39], [0.03, 0.26], [0.08, 0.43], [0.14, 0.27],
-        [0.19, 0.40], [0.25, 0.24], [0.32, 0.35], [0.39, 0.25], [0.45, 0.31]
+        [-0.22, 0.40], [-0.17, 0.28], [-0.11, 0.43], [-0.07, 0.30],
+        [-0.02, 0.38], [0.03, 0.26], [0.08, 0.42], [0.14, 0.27],
+        [0.19, 0.39], [0.25, 0.24], [0.32, 0.35], [0.39, 0.25], [0.45, 0.31]
       ];
       g.fillStyle = color;
       g.beginPath();
@@ -422,16 +406,15 @@ function buildLand() {
       g.closePath();
       g.fill();
     };
-    drawSnowCap(theme.snowShade, 10 * s, 1.03);
+    drawSnowCap(theme.snowShade, 8 * s, 1.03);
     drawSnowCap(theme.snowLit, -3 * s, 0.96);
 
-    // Delicate curved ice-blue gullies sweeping outward along Fuji's concave slope
     g.strokeStyle = theme.snowShade;
     g.lineCap = 'round';
-    g.globalAlpha = 0.6;
+    g.globalAlpha = 0.55;
     for (const [startX, endX, endY, lw] of [
-      [-0.05, -0.26, 0.42, 2.2], [-0.01, -0.14, 0.46, 1.8],
-      [0.02, 0.05, 0.44, 1.7], [0.05, 0.19, 0.43, 2.1], [0.08, 0.32, 0.38, 1.6]
+      [-0.05, -0.25, 0.41, 2.0], [-0.01, -0.13, 0.45, 1.6],
+      [0.02, 0.05, 0.43, 1.5], [0.05, 0.18, 0.42, 1.9], [0.08, 0.30, 0.37, 1.4]
     ]) {
       g.lineWidth = lw * s;
       g.beginPath();
@@ -441,65 +424,58 @@ function buildLand() {
     }
     g.globalAlpha = 1;
 
-    // Atmospheric morning haze band softly fading the foot of Fuji
-    const fHaze = g.createLinearGradient(0, shore - fujiH * 0.35, 0, shore);
+    // Gentle morning haze dissolving Fuji's foot into the foothills
+    const fHaze = g.createLinearGradient(0, shore - fujiH * 0.4, 0, shore);
     fHaze.addColorStop(0, 'rgba(218, 232, 245, 0)');
-    fHaze.addColorStop(1, mode === 'day' ? 'rgba(218, 230, 244, 0.45)' : 'rgba(66, 62, 102, 0.38)');
+    fHaze.addColorStop(1, mode === 'day' ? 'rgba(222, 234, 246, 0.52)' : 'rgba(62, 58, 98, 0.44)');
     g.fillStyle = fHaze;
-    g.fillRect(0, shore - fujiH * 0.35, W, fujiH * 0.35);
+    g.fillRect(0, shore - fujiH * 0.4, W, fujiH * 0.4);
     g.restore();
 
-    // 3. Layered foothills sweeping right-to-left (exact silhouette flow from reference!)
-    drawRidgePoly(g, [
-      [0, 0.72], [0.1, 0.65], [0.22, 0.60], [0.34, 0.57], [0.46, 0.63],
-      [0.62, 0.69], [0.78, 0.67], [0.92, 0.62], [1, 0.58]
+    // 3. Proper natural layered hills curving gracefully across the horizon (NO boxy homes!)
+    // Distant misty blue range
+    drawLayeredRidge(g, [
+      [0, 0.68], [0.07, 0.64], [0.15, 0.61], [0.23, 0.65], [0.31, 0.62],
+      [0.39, 0.67], [0.49, 0.72], [0.64, 0.74], [0.78, 0.69], [0.89, 0.64], [1, 0.62]
     ], theme.farHill, shore);
 
-    drawRidgePoly(g, [
-      [0, 0.74], [0.14, 0.69], [0.28, 0.67], [0.42, 0.68], [0.56, 0.72],
-      [0.72, 0.73], [0.88, 0.69], [1, 0.66]
-    ], theme.midHill, shore);
+    // Subtle mist veil between far and mid hills
+    const hMist = g.createLinearGradient(0, shore - 64 * s, 0, shore);
+    hMist.addColorStop(0, 'rgba(255,255,255,0)');
+    hMist.addColorStop(1, mode === 'day' ? 'rgba(232, 238, 246, 0.44)' : 'rgba(92, 86, 130, 0.25)');
+    g.fillStyle = hMist;
+    g.fillRect(0, shore - 64 * s, W, 64 * s);
 
-    // 4. Distant lakeside town (Kawaguchiko-inspired low serene white/blue/terracotta clusters)
-    for (let i = 0; i < 64; i++) {
-      const tx = W * chance(0.28, 0.78);
-      const tw = chance(5, 13) * s;
-      const th = chance(4, 11) * s;
-      g.fillStyle = theme.townPal[Math.floor(chance(0, theme.townPal.length))];
-      g.fillRect(tx, shore - th, tw, th);
-      if (theme.townLight && chance(0, 1) > 0.42) {
-        g.fillStyle = theme.townLight;
-        g.globalAlpha = chance(0.45, 0.9);
-        g.fillRect(tx + tw * 0.25, shore - th * 0.68, Math.max(1.5, tw * 0.28), Math.max(1.5, th * 0.24));
-        g.globalAlpha = 1;
-      }
-    }
+    // Mid rolling hill range with soft continuous woodland treeline
+    drawLayeredRidge(g, [
+      [0, 0.72], [0.09, 0.70], [0.18, 0.71], [0.27, 0.72], [0.36, 0.735],
+      [0.48, 0.75], [0.62, 0.76], [0.74, 0.74], [0.86, 0.71], [0.95, 0.69], [1, 0.70]
+    ], theme.midHill, shore, true, theme.midHill);
 
     // Left sunlit wooded peninsula jutting softly into the lake
     g.fillStyle = theme.foothill;
     g.beginPath();
     g.moveTo(0, shore + 10 * s);
-    g.lineTo(0, shore - 26 * s);
-    for (let x = 0; x <= W * 0.30; x += 14 * s) {
-      const taper = 1 - Math.pow(x / (W * 0.30), 2.2);
-      g.lineTo(x, shore - (8 + 20 * taper + Math.sin(x * 0.08) * 5) * s);
+    g.lineTo(0, shore - 28 * s);
+    for (let x = 0; x <= W * 0.34; x += 14 * s) {
+      const taper = 1 - Math.pow(x / (W * 0.34), 2.1);
+      g.lineTo(x, shore - (6 + 24 * taper + Math.sin(x * 0.06) * 6) * s);
     }
-    g.lineTo(W * 0.33, shore + 10 * s);
+    g.lineTo(W * 0.36, shore + 10 * s);
     g.closePath();
     g.fill();
-    // Sunlit green rim along peninsula crest
     g.fillStyle = theme.foothillLit;
     g.beginPath();
     g.moveTo(0, shore - 14 * s);
-    for (let x = 0; x <= W * 0.28; x += 14 * s) {
-      const taper = 1 - Math.pow(x / (W * 0.28), 2.2);
-      g.lineTo(x, shore - (8 + 20 * taper + Math.sin(x * 0.08) * 5) * s);
+    for (let x = 0; x <= W * 0.31; x += 14 * s) {
+      const taper = 1 - Math.pow(x / (W * 0.31), 2.1);
+      g.lineTo(x, shore - (6 + 24 * taper + Math.sin(x * 0.06) * 6) * s);
     }
-    g.lineTo(W * 0.28, shore - 4 * s);
+    g.lineTo(W * 0.31, shore - 3 * s);
     g.closePath();
     g.fill();
 
-    // 5. Calm mirror lake reflecting sky & snow cap
+    // 4. Serene mirror lake reflecting sky & snow cap
     const water = g.createLinearGradient(0, shore, 0, H);
     water.addColorStop(0, theme.waterTop);
     water.addColorStop(0.28, theme.waterMid);
@@ -507,62 +483,77 @@ function buildLand() {
     g.fillStyle = water;
     g.fillRect(0, shore, W, H - shore);
 
-    // Subtle serene mountain reflection shimmering vertically into water
+    // Soft feathered mountain reflection (no hard stripes!)
     g.save();
     g.beginPath(); g.rect(0, shore, W, H - shore); g.clip();
-    const reflH = (H - shore) * 0.85;
-    for (let i = 0; i < 28; i++) {
-      const f = i / 28;
-      const ry = shore + 4 + f * reflH;
-      const rw = baseHalf * (0.95 - f * 0.72) * chance(0.82, 1.08);
-      g.globalAlpha = (1 - f) * (mode === 'day' ? 0.14 : 0.18);
-      g.fillStyle = f > 0.38 ? theme.snowLit : theme.fujiLit;
-      g.beginPath(); g.ellipse(fx + chance(-12, 12), ry, rw, 2.5 * s, 0, 0, Math.PI * 2); g.fill();
+    g.save();
+    g.translate(fx, shore + (H - shore) * 0.25);
+    g.scale(1.15, 0.55);
+    const rGrad = g.createRadialGradient(0, 0, 10, 0, 0, baseHalf * 0.65);
+    rGrad.addColorStop(0, mode === 'day' ? 'rgba(255, 250, 248, 0.24)' : 'rgba(218, 224, 248, 0.2)');
+    rGrad.addColorStop(0.55, mode === 'day' ? 'rgba(130, 168, 212, 0.14)' : 'rgba(84, 96, 152, 0.14)');
+    rGrad.addColorStop(1, 'rgba(0,0,0,0)');
+    g.fillStyle = rGrad;
+    g.beginPath(); g.arc(0, 0, baseHalf * 0.65, 0, Math.PI * 2); g.fill();
+    g.restore();
+
+    const reflH = (H - shore) * 0.72;
+    for (let i = 0; i < 18; i++) {
+      const f = i / 18;
+      const ry = shore + 6 + f * reflH;
+      const rw = baseHalf * (0.72 - f * 0.5) * chance(0.84, 1.06);
+      g.save();
+      g.translate(fx + chance(-10, 10), ry);
+      g.scale(1, 0.08);
+      const sg = g.createRadialGradient(0, 0, 0, 0, 0, rw);
+      sg.addColorStop(0, mode === 'day' ? `rgba(255,252,250,${(1 - f) * 0.14})` : `rgba(224,228,250,${(1 - f) * 0.14})`);
+      sg.addColorStop(1, 'rgba(255,255,255,0)');
+      g.fillStyle = sg;
+      g.beginPath(); g.arc(0, 0, rw, 0, Math.PI * 2); g.fill();
+      g.restore();
     }
     g.restore();
 
-    // Delicate right-side low rocky sandy promontory anchoring the sakura corner
+    // Right low grassy shoreline bank framing the sakura tree
     g.fillStyle = theme.shoreDirt;
     g.beginPath();
-    g.moveTo(W * 0.56, shore + 8 * s);
-    g.quadraticCurveTo(W * 0.68, shore + 18 * s, W * 0.82, shore + 34 * s);
-    g.lineTo(W, shore + 48 * s);
+    g.moveTo(W * 0.60, shore + 8 * s);
+    g.quadraticCurveTo(W * 0.72, shore + 20 * s, W * 0.85, shore + 36 * s);
+    g.lineTo(W, shore + 50 * s);
     g.lineTo(W, shore + 2 * s);
-    g.quadraticCurveTo(W * 0.72, shore - 6 * s, W * 0.56, shore + 8 * s);
+    g.quadraticCurveTo(W * 0.76, shore - 8 * s, W * 0.60, shore + 8 * s);
     g.closePath();
     g.fill();
     g.fillStyle = theme.shoreGrass;
     g.beginPath();
-    g.moveTo(W * 0.64, shore + 10 * s);
-    g.quadraticCurveTo(W * 0.82, shore - 6 * s, W, shore - 14 * s);
+    g.moveTo(W * 0.66, shore + 10 * s);
+    g.quadraticCurveTo(W * 0.84, shore - 10 * s, W, shore - 18 * s);
     g.lineTo(W, shore + 16 * s);
-    g.quadraticCurveTo(W * 0.82, shore + 22 * s, W * 0.64, shore + 10 * s);
+    g.quadraticCurveTo(W * 0.84, shore + 22 * s, W * 0.66, shore + 10 * s);
     g.closePath();
     g.fill();
   });
 }
 
-// ---------- FOREGROUND RIGHT SAKURA TREE (ANIME-PAINTED, NATURAL & PROPORTIONATE!) ----------
+// ---------- SEAMLESS, LUSH SAKURA TREE (ZERO DISCONTINUITIES, ABUNDANT BLOSSOMS!) ----------
 function paintBlossomSpray(g, cx, cy, rx, ry, density, layer, u) {
   const count = Math.round(density);
   for (let i = 0; i < count; i++) {
-    // Cluster irregularly along an elongated airy spray
     const a = chance(0, Math.PI * 2);
-    const k = Math.pow(chance(0, 1), 0.7);
+    const k = Math.pow(chance(0, 1), 0.68);
     const bx = cx + Math.cos(a) * rx * k;
     const by = cy + Math.sin(a) * ry * k;
-    const sz = chance(5.2, 11.5) * u;
+    const sz = chance(5.8, 12.6) * u;
 
-    // Shade naturally: deeper crimson undersides → vibrant pink mids → sunlit blush tips!
     let col;
     if (layer === 'back') {
-      col = chance(0, 1) > 0.35 ? theme.sakuraDeep : theme.sakuraMid;
+      col = chance(0, 1) > 0.3 ? theme.sakuraDeep : theme.sakuraMid;
     } else {
       const topBias = clamp((cy + ry - by) / (ry * 2.1), 0, 1);
-      const r = chance(0, 1) + topBias * 0.35;
-      col = r > 0.92 ? theme.sakuraTip : (r > 0.52 ? theme.sakuraLight : theme.sakuraMid);
+      const r = chance(0, 1) + topBias * 0.38;
+      col = r > 0.9 ? theme.sakuraTip : (r > 0.48 ? theme.sakuraLight : theme.sakuraMid);
     }
-    const center = sz > 8.5 * u && chance(0, 1) > 0.55 ? theme.sakuraDeep : null;
+    const center = sz > 8.6 * u && chance(0, 1) > 0.5 ? theme.sakuraDeep : null;
     drawBlossom(g, bx, by, sz, chance(0, Math.PI * 2), col, center);
   }
 }
@@ -572,87 +563,80 @@ function buildSakuraTree() {
   blossomSpawnPoints = [];
   const u = clamp(Math.min(W / 1280, H / 720), 0.6, 1.35);
 
-  const branches = [];
   const sprays = [];
-
-  // Sweeping sculptural Japanese cherry trunk anchored at right foreground
-  const addB = (x0, y0, cx, cy, x1, y1, w0, w1, lit = 0) => {
-    branches.push({
-      x0: W * x0, y0: H * y0,
-      cx: W * cx, cy: H * cy,
-      x1: W * x1, y1: H * y1,
-      w0: w0 * u, w1: w1 * u,
-      lit
-    });
-  };
-
-  // Main gnarled S-curved trunk overlapped smoothly (zero hairline join gaps!)
-  addB(0.955, 1.08, 0.87, 0.78, 0.855, 0.50, 44, 27, 0.95);
-  addB(0.856, 0.54, 0.83, 0.38, 0.902, 0.235, 28, 19, 0.85);
-  addB(0.896, 0.265, 0.94, 0.14, 0.88, -0.02, 19, 10, 0.72);
-
-  // Iconic sweeping upper bough arcing cleanly ABOVE Mt. Fuji's summit (never touching snow peak!)
-  addB(0.895, 0.24, 0.69, 0.10, 0.42, 0.06, 15, 6.0, 0.65);
-  addB(0.43, 0.062, 0.31, 0.035, 0.19, 0.01, 6.0, 2.2, 0.25);
-  addB(0.56, 0.095, 0.48, 0.135, 0.38, 0.18, 6.8, 2.0, 0.28);
-  addB(0.71, 0.125, 0.61, 0.035, 0.48, -0.02, 7.8, 2.4, 0.25);
-
-  // Graceful secondary upper-right bough (stays well right of Fuji peak!)
-  addB(0.868, 0.37, 0.79, 0.25, 0.70, 0.21, 10.5, 2.8, 0.45);
-  addB(0.80, 0.27, 0.76, 0.30, 0.72, 0.32, 4.8, 1.6, 0.1);
-
-  // Delicate nestled twigs inside blossom canopy
-  addB(0.61, 0.12, 0.58, 0.165, 0.54, 0.19, 2.8, 0.9, 0);
-  addB(0.47, 0.07, 0.44, 0.115, 0.41, 0.145, 2.4, 0.8, 0);
-  addB(0.90, 0.23, 0.98, 0.19, 1.04, 0.14, 9.5, 3.2, 0.3);
-  addB(0.865, 0.57, 0.96, 0.52, 1.03, 0.46, 10.5, 3.2, 0.3);
-  // Lower foreground framing branch entering bottom-right corner
-  addB(0.925, 0.87, 0.83, 0.82, 0.75, 0.90, 9.0, 2.4, 0.2);
-
-  // Airy, lush blossom sprays framing Mt. Fuji while leaving the peak 100% pure & unobstructed!
   const addSpray = (x, y, rx, ry, density) => {
     const sx = W * x, sy = H * y;
     sprays.push({ x: sx, y: sy, rx: rx * u, ry: ry * u, density });
     blossomSpawnPoints.push({ x: sx, y: sy, r: rx * u * 0.8 });
   };
 
-  addSpray(0.24, 0.025, 76, 36, 48);
-  addSpray(0.36, 0.075, 74, 42, 54);
-  addSpray(0.43, 0.15, 62, 34, 42);
-  addSpray(0.51, 0.045, 82, 42, 60);
-  addSpray(0.61, 0.11, 86, 46, 66);
-  addSpray(0.71, 0.055, 96, 52, 80);
-  addSpray(0.79, 0.14, 90, 56, 82);
-  addSpray(0.89, 0.08, 106, 64, 94);
-  addSpray(0.96, 0.17, 88, 64, 78);
-  // Right-side sprays framing trunk without intruding on Fuji's snow peak
-  addSpray(0.75, 0.23, 62, 36, 46);
-  addSpray(0.84, 0.29, 68, 42, 54);
-  addSpray(0.96, 0.39, 78, 54, 66);
-  // Lower right foreground framing sprays
-  addSpray(0.95, 0.56, 70, 48, 54);
-  addSpray(0.82, 0.86, 80, 52, 64);
-  addSpray(0.94, 0.90, 90, 58, 76);
-  addSpray(0.76, 0.96, 64, 38, 44);
+  // Fewer, cleaner, silky-smooth sweeping limbs — ALL mathematically continuous via round-capped stems!
+  const stems = [
+    // Continuous graceful S-curved trunk from bottom-right up to upper canopy
+    [0.955, 1.05, 0.865, 0.66, 0.885, 0.24, 38, 18, true],
+    [0.885, 0.24, 0.915, 0.12, 0.88, -0.02, 18, 10, true],
+    // Grand sweeping left bough arching high over Mt. Fuji (one continuous curve!)
+    [0.885, 0.24, 0.64, 0.08, 0.28, 0.04, 15, 3.6, true],
+    // Soft secondary lower-left curve nestled directly inside blossoms
+    [0.64, 0.115, 0.54, 0.15, 0.44, 0.165, 7.2, 2.2, false],
+    // Soft upper crown fork
+    [0.74, 0.14, 0.65, 0.05, 0.54, -0.02, 8.2, 2.6, false],
+    // Right mid-trunk soft fork framing trunk
+    [0.875, 0.34, 0.81, 0.26, 0.74, 0.22, 9.2, 2.8, false],
+    // Rightward balanced canopy limb
+    [0.885, 0.23, 0.95, 0.20, 1.02, 0.15, 9.5, 3.5, false],
+    // Lower foreground framing limb tucked into abundant blossoms
+    [0.925, 0.87, 0.84, 0.83, 0.76, 0.89, 8.5, 2.8, false]
+  ];
 
-  // Layer 1: Deep rose back blossoms BEHIND branches for real 3D foliage depth!
+  // Lush, abundant, billowing sakura canopy wrapping seamlessly around every branch joint!
+  addSpray(0.24, 0.03, 86, 44, 72);
+  addSpray(0.35, 0.06, 92, 50, 88);
+  addSpray(0.45, 0.12, 88, 52, 88);
+  addSpray(0.55, 0.06, 98, 54, 104);
+  addSpray(0.64, 0.12, 102, 58, 114);
+  addSpray(0.73, 0.06, 110, 62, 128);
+  addSpray(0.82, 0.14, 108, 66, 134);
+  addSpray(0.91, 0.08, 116, 70, 140);
+  addSpray(0.97, 0.20, 96, 68, 108);
+  // Rich mid-right billowing clusters framing trunk cleanly (well above & right of Fuji's peak!)
+  addSpray(0.76, 0.22, 78, 48, 76);
+  addSpray(0.86, 0.27, 84, 52, 88);
+  addSpray(0.95, 0.37, 88, 60, 96);
+  // Abundant foreground lower-right blossom cluster
+  addSpray(0.95, 0.56, 76, 54, 82);
+  addSpray(0.83, 0.84, 92, 60, 96);
+  addSpray(0.94, 0.89, 102, 64, 114);
+  addSpray(0.76, 0.94, 74, 46, 68);
+
   treeBack = sheet(W, H, g => {
     for (const sp of sprays) {
-      paintBlossomSpray(g, sp.x, sp.y + 4 * u, sp.rx * 1.04, sp.ry * 1.04, sp.density * 0.72, 'back', u);
+      paintBlossomSpray(g, sp.x, sp.y + 5 * u, sp.rx * 1.06, sp.ry * 1.06, sp.density * 0.78, 'back', u);
     }
   });
 
-  // Layer 2: Crisp dark silhouette gnarled trunk & fine twigs WITH sunlit amber bark patches!
   treeWood = sheet(W, H, g => {
-    for (const b of branches) {
-      drawBranchRibbon(g, b, theme.bark, theme.barkLight, b.lit);
+    for (const [x0, y0, cx, cy, x1, y1, w0, w1, hasLight] of stems) {
+      drawSmoothStem(g, W * x0, H * y0, W * cx, H * cy, W * x1, H * y1, w0 * u, w1 * u, theme.bark);
+      if (hasLight) {
+        g.save();
+        g.globalAlpha = mode === 'day' ? 0.55 : 0.38;
+        drawSmoothStem(
+          g,
+          W * x0 - w0 * 0.22 * u, H * y0,
+          W * cx - (w0 + w1) * 0.11 * u, H * cy - 1 * u,
+          W * x1 - w1 * 0.18 * u, H * y1,
+          Math.max(1.5, w0 * 0.16 * u), Math.max(0.8, w1 * 0.14 * u),
+          theme.barkLight
+        );
+        g.restore();
+      }
     }
   });
 
-  // Layer 3: Sunlit vivid pink & blush-white front blossoms weaving around twigs!
   treeFront = sheet(W, H, g => {
     for (const sp of sprays) {
-      paintBlossomSpray(g, sp.x - 4 * u, sp.y - 3 * u, sp.rx * 0.9, sp.ry * 0.86, sp.density * 0.58, 'front', u);
+      paintBlossomSpray(g, sp.x - 4 * u, sp.y - 3 * u, sp.rx * 0.92, sp.ry * 0.88, sp.density * 0.65, 'front', u);
     }
   });
 }
