@@ -5,30 +5,35 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Spring by Fuji</title>
 <style>
-  html, body { margin: 0; height: 100%; overflow: hidden; background: #141826; user-select: none; -webkit-user-select: none; }
-  canvas { display: block; width: 100%; height: 100%; touch-action: none; }
+  html, body {
+    margin: 0; height: 100%; overflow: hidden;
+    background: #5ca2e0;
+    user-select: none; -webkit-user-select: none;
+  }
+  body.night { background: #0d1532; }
+  canvas { display: block; width: 100%; height: 100%; touch-action: none; cursor: default; }
 
   /* Unified discreet hover-to-expand control orb */
   .dock {
     position: fixed; top: 16px; right: 16px; z-index: 10;
     display: flex; align-items: center; flex-direction: row-reverse;
     height: 36px; padding: 0; border-radius: 999px;
-    border: 1px solid rgba(110, 92, 118, 0.22);
-    background: rgba(255, 250, 252, 0.34);
+    border: 1px solid rgba(255, 240, 246, 0.36);
+    background: rgba(255, 248, 250, 0.36);
     backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
-    box-shadow: 0 4px 18px rgba(60, 40, 62, 0.1);
-    opacity: 0.3;
+    box-shadow: 0 4px 18px rgba(42, 26, 42, 0.14);
+    opacity: 0.34;
     transition: opacity .35s ease, background .35s ease, border-color .35s ease, box-shadow .35s ease, padding .35s cubic-bezier(.22,1,.36,1);
   }
   .dock:hover, .dock:focus-within, .dock.open {
     opacity: 0.96; padding: 0 4px;
-    background: rgba(255, 250, 252, 0.72);
-    border-color: rgba(110, 92, 118, 0.34);
-    box-shadow: 0 8px 24px rgba(60, 40, 62, 0.16), inset 0 1px 0 rgba(255, 255, 255, 0.65);
+    background: rgba(255, 250, 252, 0.78);
+    border-color: rgba(120, 72, 92, 0.28);
+    box-shadow: 0 8px 24px rgba(42, 26, 42, 0.2), inset 0 1px 0 rgba(255, 255, 255, 0.7);
   }
   .dock-toggle {
     flex: 0 0 36px; width: 36px; height: 36px; border: 0; padding: 0;
-    background: transparent; color: #4a3a48;
+    background: transparent; color: #3a2432;
     display: grid; place-items: center; cursor: pointer; border-radius: 50%;
     transition: transform .35s cubic-bezier(.22,1,.36,1), opacity .25s ease;
   }
@@ -42,327 +47,121 @@
   .dock button.item {
     width: 32px; height: 32px; padding: 0; border: 0; border-radius: 50%;
     display: grid; place-items: center; cursor: pointer;
-    background: transparent; color: #4a3a48;
+    background: transparent; color: #3a2432;
     transition: background .2s ease, color .2s ease, transform .14s ease, opacity .2s ease;
   }
-  .dock button.item:hover { background: rgba(160, 110, 130, 0.14); transform: scale(1.06); }
+  .dock button.item:hover { background: rgba(208, 108, 144, 0.16); transform: scale(1.06); }
   .dock button.item:active { transform: scale(0.92); }
   .dock button.item.off { opacity: 0.45; }
-  .dock button.item.active { background: rgba(218, 152, 174, 0.25); color: #6e2d45; }
+  .dock button.item.active { background: rgba(232, 128, 162, 0.24); color: #7a2648; }
   .dock svg { width: 16px; height: 16px; display: block; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
-  body.night .dock { background: rgba(22, 20, 38, 0.28); border-color: rgba(238, 224, 240, 0.18); box-shadow: 0 4px 18px rgba(0,0,0,0.18); }
-  body.night .dock:hover, body.night .dock:focus-within, body.night .dock.open { background: rgba(26, 24, 46, 0.62); border-color: rgba(238, 224, 240, 0.32); }
-  body.night .dock-toggle, body.night .dock button.item { color: #f3ecf2; }
-  body.night .dock button.item:hover { background: rgba(244, 220, 236, 0.14); }
-  body.night .dock button.item.active { background: rgba(236, 176, 198, 0.24); color: #ffe0ec; }
+
+  body.night .dock { background: rgba(18, 22, 42, 0.34); border-color: rgba(236, 220, 240, 0.2); box-shadow: 0 4px 18px rgba(0,0,0,0.22); }
+  body.night .dock:hover, body.night .dock:focus-within, body.night .dock.open { background: rgba(22, 26, 48, 0.68); border-color: rgba(236, 220, 240, 0.34); }
+  body.night .dock-toggle, body.night .dock button.item { color: #f4ecf4; }
+  body.night .dock button.item:hover { background: rgba(244, 198, 220, 0.16); }
+  body.night .dock button.item.active { background: rgba(232, 148, 182, 0.24); color: #ffd9ea; }
 </style>
 </head>
 <body>
 <canvas id="c"></canvas>
+
 <div class="dock" id="dock" aria-label="Scene controls">
   <button class="dock-toggle" id="dockToggle" aria-label="Controls" title="Controls">
     <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.2"/><circle cx="12" cy="12" r="7.5" stroke-dasharray="2.4 4.2"/></svg>
   </button>
   <div class="dock-items">
-    <button class="item" id="mode" aria-label="Day or Night" title="Day / Night"></button>
-    <button class="item active" id="fall" aria-label="Petals" title="Petals"></button>
-    <button class="item" id="reset" aria-label="Reset" title="Reset">
+    <button class="item" id="mode" aria-label="Day or Night" title="Day / Night (1, 2)"></button>
+    <button class="item active" id="fall" aria-label="Petals" title="Petals (P)"></button>
+    <button class="item" id="reset" aria-label="Reset" title="Reset (R)">
       <svg viewBox="0 0 24 24"><path d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3L4.5 8.9"/><path d="M4.5 4.5v4.4h4.4"/></svg>
     </button>
   </div>
 </div>
+
 <script>
 // ---------- SETTINGS ----------
-const FALL_RATE = 6;        // new petals per second
-const MAX_PETALS = 500;     // oldest are removed after this
+const FALL_RATE = 5.5;      // drifting petals per second
+const MAX_PETALS = 260;     // active petal cap
 const SWEEP_RADIUS = 38;    // gentle breeze brush radius
 const HEADING = '';         // optional heading text (e.g. 'Early spring')
-const PINKS = ['#f6cdd8', '#efb4c5', '#fbe3e8', '#e99db6', '#fdf0f2'];
-const THEMES = {
-  day:   { sky: ['#8fbbe3', '#f7d9dc'], cloud: '255,246,246', range: '#a3b1d2', fuji: ['#6d7fb3', '#bcc2de'], cap: '#fdfbff', capShade: '#d9dcef',
-           hills: ['#8291ba', '#5f7a86'], water: ['#c9d8ec', '#7e9dc4'], bank: ['#6f7f6a', '#47594c'], bark: '#3f2a33', barkLight: '#8a626c',
-           pine: '#3f5a68', pagoda: '#a5474c', roof: '#33304a', text: '#33294a', light: '#4a4564' },
-  night: { sky: ['#121735', '#584870'], cloud: '150,130,175', range: '#343a66', fuji: ['#343b6b', '#59598a'], cap: '#c9cbe8', capShade: '#9699c4',
-           hills: ['#2a3058', '#1d2844'], water: ['#484b7a', '#161b36'], bank: ['#222f36', '#141c24'], bark: '#1f141d', barkLight: '#4c3342',
-           pine: '#141d33', pagoda: '#57283a', roof: '#161428', text: '#f4eefa', light: '#ffd590' }
-};
+const INITIAL_MODE = 'day'; // 'day' or 'night'
 // ------------------------------
 
-const canvas = document.getElementById('c');
-const ctx = canvas.getContext('2d');
-let W, H, shore, bankY, u, ratio, theme = THEMES.day, falling = true, wood, back, front, clumps = [];
-const petals = [], ripples = [];
-const pointer = { x: -999, y: -999 };
-const rand = (a, b) => a + Math.random() * (b - a);
-const pick = list => list[Math.floor(Math.random() * list.length)];
-// the same random numbers on every build, so the tree keeps its shape
-let seed = 1;
-const chance = (a, b) => { seed = (seed * 16807) % 2147483647; return a + (seed / 2147483647) * (b - a); };
-const bankTop = x => bankY + Math.sin(x / W * 7) * 9 + Math.sin(x / W * 17) * 4;
-
-function sheet(w, h, paint) {
-  const c = document.createElement('canvas');
-  c.width = Math.ceil(w * ratio); c.height = Math.ceil(h * ratio);
-  const g = c.getContext('2d'); g.setTransform(ratio, 0, 0, ratio, 0, 0);
-  paint(g);
-  return c;
-}
-
-function petal(g, size, color) {
-  g.fillStyle = color; g.beginPath(); g.moveTo(0, size * 0.75);
-  g.bezierCurveTo(-size, size * 0.2, -size * 0.8, -size * 0.9, -size * 0.18, -size * 0.75);
-  g.lineTo(0, -size * 0.52); g.lineTo(size * 0.18, -size * 0.75);
-  g.bezierCurveTo(size * 0.8, -size * 0.9, size, size * 0.2, 0, size * 0.75);
-  g.fill();
-}
-function blossom(g, size, angle, color) {
-  g.rotate(angle);
-  for (let i = 0; i < 5; i++) {
-    g.rotate(Math.PI * 2 / 5);
-    g.save(); g.translate(0, -size * 0.55); petal(g, size * 0.68, color); g.restore();
+const THEMES = {
+  day: {
+    sky: ['#5ba0e0', '#8dc2ee', '#d4e4f0', '#f9ddd2'],
+    horizonBlush: 'rgba(255, 212, 192, 0.52)',
+    cloud: [255, 253, 252],
+    cloudShade: [176, 198, 224],
+    cloudAlpha: 0.92,
+    stars: 0,
+    moonAlpha: 0,
+    fujiShadow: '#3f62a5',
+    fujiLit: '#6086c4',
+    fujiBase: '#87a8d4',
+    snowLit: '#fcfdff',
+    snowShade: '#b4cbe6',
+    farHill: '#526fa3',
+    midHill: '#39557a',
+    foothill: '#34544c',
+    foothillLit: '#547864',
+    shoreDirt: '#8c6f59',
+    shoreGrass: '#5c7c4c',
+    townPal: ['#f4f1ea', '#dce4ed', '#c7d3e3', '#e8d9cf', '#c4b8b4', '#b66c5c'],
+    townLight: null,
+    waterTop: '#f3ddd6',
+    waterMid: '#9ec4e0',
+    waterBot: '#5ea6d6',
+    bark: '#1d1018',
+    barkDark: '#12080f',
+    barkLight: '#be8366',
+    barkMid: '#6e4542',
+    sakuraDeep: '#d4507a',
+    sakuraMid: '#f486a8',
+    sakuraLight: '#ffafc8',
+    sakuraTip: '#ffe6f0',
+    petalColors: ['#ffbcd2', '#f78fb0', '#ffe4ee', '#ee749a'],
+    rippleColor: '255,255,255',
+    text: '#2d3a5c'
+  },
+  night: {
+    sky: ['#0c1430', '#1c2852', '#353966', '#5c4b74'],
+    horizonBlush: 'rgba(182, 126, 148, 0.22)',
+    cloud: [110, 108, 148],
+    cloudShade: [46, 48, 84],
+    cloudAlpha: 0.36,
+    stars: 0.9,
+    moonAlpha: 0.92,
+    fujiShadow: '#232e58',
+    fujiLit: '#3a4b80',
+    fujiBase: '#505885',
+    snowLit: '#e6e8f8',
+    snowShade: '#8896c8',
+    farHill: '#253156',
+    midHill: '#192542',
+    foothill: '#15222c',
+    foothillLit: '#223540',
+    shoreDirt: '#3c3234',
+    shoreGrass: '#223434',
+    townPal: ['#2a304d', '#343b5e', '#262b46', '#3a344c'],
+    townLight: '#ffd998',
+    waterTop: '#564c76',
+    waterMid: '#2e3866',
+    waterBot: '#161e42',
+    bark: '#120a13',
+    barkDark: '#0a050c',
+    barkLight: '#5a3a4c',
+    barkMid: '#2e1d2a',
+    sakuraDeep: '#6c2946',
+    sakuraMid: '#a64d74',
+    sakuraLight: '#d47ca2',
+    sakuraTip: '#f0b8cf',
+    petalColors: ['#e094b4', '#c97096', '#f2cadb', '#b85c84'],
+    rippleColor: '220,216,245',
+    text: '#f3eaf4'
   }
-  g.fillStyle = '#c4607c';
-  for (let i = 0; i < 5; i++) { g.beginPath(); g.arc(Math.cos(i * 1.26) * size * 0.2, Math.sin(i * 1.26) * size * 0.2, size * 0.07, 0, 7); g.fill(); }
-}
-
-// ---------- the cherry trees ----------
-// Branches fork again and again into fine twigs; small flowers gather in loose clumps along them
-function buildTree() {
-  seed = 41;
-  const spots = [];
-  wood = sheet(W, H, g => {
-    g.lineCap = 'round';
-    function stroke(x0, y0, cx, cy, x1, y1, w0, w1) {        // a tapering curved branch
-      let px = x0, py = y0;
-      g.strokeStyle = theme.bark;
-      for (let i = 1; i <= 10; i++) {
-        const t = i / 10, x = (1-t)**2*x0 + 2*(1-t)*t*cx + t*t*x1, y = (1-t)**2*y0 + 2*(1-t)*t*cy + t*t*y1;
-        g.lineWidth = w0 + (w1 - w0) * t; g.beginPath(); g.moveTo(px, py); g.lineTo(x, y); g.stroke();
-        px = x; py = y;
-      }
-    }
-    function grow(x, y, angle, length, width, depth) {
-      const x1 = x + Math.cos(angle) * length, y1 = y + Math.sin(angle) * length, bend = chance(-0.25, 0.25) * length;
-      const cx = (x + x1) / 2 - Math.sin(angle) * bend, cy = (y + y1) / 2 + Math.cos(angle) * bend;
-      stroke(x, y, cx, cy, x1, y1, width, width * 0.62);
-      if (depth <= 3) spots.push([x1 + chance(-8, 8) * u, y1 + chance(-8, 8) * u, chance(15, 27) * u]);
-      if (depth <= 2) spots.push([cx, cy, chance(11, 20) * u]);
-      if (depth === 0) return;
-      grow(x1, y1, angle + chance(-0.35, 0.15), length * chance(0.72, 0.86), width * 0.62, depth - 1);
-      grow(x1, y1, angle + chance(0.3, 0.85), length * chance(0.55, 0.75), width * 0.48, depth - 1);
-      if (depth > 2 && chance(0, 1) < 0.55) grow(cx, cy, angle - chance(0.5, 1.1), length * 0.5, width * 0.34, depth - 2);
-    }
-    const base = H + 20, P = (x, y) => [x * u, H * y];
-    const fork = P(92, 0.45);
-    // the old trunk: broad at the foot, twisting as it rises
-    g.fillStyle = theme.bark; g.beginPath(); g.moveTo(-20, base);
-    g.bezierCurveTo(...P(38, 0.9), ...P(14, 0.74), ...P(46, 0.62));
-    g.bezierCurveTo(...P(68, 0.55), ...P(48, 0.5), ...P(62, 0.44));
-    g.lineTo(...P(122, 0.43));
-    g.bezierCurveTo(...P(108, 0.54), ...P(146, 0.6), ...P(112, 0.69));
-    g.bezierCurveTo(...P(86, 0.78), ...P(112, 0.92), 190 * u, base);
-    g.fill();
-    for (let i = 0; i < 90; i++) {                            // ridges and knots in the bark
-      const y = chance(0.46, 0.98), x = chance(40, 118) + (y > 0.85 ? chance(-20, 30) : 0);
-      g.strokeStyle = theme.barkLight; g.globalAlpha = chance(0.2, 0.55); g.lineWidth = chance(1, 2.5) * u;
-      g.beginPath(); g.moveTo(x * u, H * y);
-      g.quadraticCurveTo((x + chance(-9, 9)) * u, H * (y - 0.025), (x + chance(-4, 12)) * u, H * (y - chance(0.02, 0.05)));
-      g.stroke();
-    }
-    g.globalAlpha = 1;
-    const L = Math.min(W * 0.085, H * 0.16);
-    grow(fork[0], fork[1] + 10, -1.75, L * 1.05, 30 * u, 5);
-    grow(fork[0] + 8 * u, fork[1] + 6, -0.95, L * 1.25, 32 * u, 6);
-    grow(fork[0] - 10 * u, fork[1] + 20, -2.5, L * 0.8, 20 * u, 4);
-    grow(P(112, 0.62)[0], H * 0.62, -0.28, L * 0.95, 14 * u, 4);
-    // young trees in the two lower corners
-    for (const [x, y, a, len] of [[0.17, 1.03, -1.5, 0.75], [0.04, 0.98, -1.2, 0.7], [0.94, 1.04, -1.75, 0.95], [1.01, 0.95, -2.3, 0.75]])
-      grow(W * x, H * y, a, L * len * 0.7, 13 * u, 4);
-  });
-  // flower stamps, painted once and reused for thousands of blossoms
-  const stamps = PINKS.concat('#d9708f', '#e58aa6').map(color => sheet(24, 24, g => { g.translate(12, 12); blossom(g, 9, 0, color); }));
-  clumps = spots.filter(([x, y]) => x < W && y < H && !(x > W * 0.52 && x < W * 0.84 && y > H * 0.25)).map(([x, y, r]) => ({
-    x, y, r, shake: 0, p: chance(0, 6.3), image: sheet(r * 3, r * 3, g => {
-      for (let i = 0; i < r * r / 17; i++) {
-        const a = chance(0, 6.3), k = Math.sqrt(chance(0, 1)) * chance(0.8, 1.3), size = chance(6, 13) * u;
-        // darker flowers underneath, paler ones on top where the light falls
-        const up = r * 1.5 + Math.sin(a) * r * k * 0.7;
-        const n = chance(0, 1) < (up > r * 1.6 ? 0.55 : 0.1) ? 5 + Math.floor(chance(0, 2)) : Math.floor(chance(0, 5));
-        g.drawImage(stamps[n], r * 1.5 + Math.cos(a) * r * k - size / 2, up - size / 2, size, size);
-      }
-    }) }));
-}
-
-// ---------- the landscape ----------
-function cloud(g, x, y, w, alpha) {
-  for (let i = 0; i < 14; i++) {
-    const cx = x + chance(-w, w), cy = y - chance(0, w * 0.18) * (1 - Math.abs(cx - x) / w), r = chance(w * 0.14, w * 0.34);
-    const fill = g.createRadialGradient(cx, cy, 0, cx, cy, r);
-    fill.addColorStop(0, `rgba(${theme.cloud},${alpha})`); fill.addColorStop(0.65, `rgba(${theme.cloud},${alpha * 0.6})`);
-    fill.addColorStop(1, `rgba(${theme.cloud},0)`);
-    g.save(); g.translate(cx, cy); g.scale(1, 0.55); g.translate(-cx, -cy);
-    g.fillStyle = fill; g.beginPath(); g.arc(cx, cy, r, 0, Math.PI * 2); g.fill(); g.restore();
-  }
-}
-// a ragged ridge line from a few control heights
-function ridge(g, points, color, floor) {
-  g.fillStyle = color; g.beginPath(); g.moveTo(0, floor);
-  for (let i = 0; i < points.length - 1; i++) {
-    const [x0, y0] = points[i], [x1, y1] = points[i + 1];
-    for (let k = 0; k < 10; k++) g.lineTo(W * (x0 + (x1 - x0) * k / 10), H * (y0 + (y1 - y0) * k / 10) + chance(-2.5, 2.5));
-  }
-  g.lineTo(W, H * points[points.length - 1][1]); g.lineTo(W, floor); g.fill();
-}
-function pine(g, x, base, h) {
-  g.fillStyle = theme.pine;
-  for (let i = 0; i < 4; i++) {
-    const y = base - h * i * 0.2, w = h * (0.28 - i * 0.05);
-    g.beginPath(); g.moveTo(x - w, y); g.lineTo(x, y - h * 0.42); g.lineTo(x + w, y); g.fill();
-  }
-}
-function pagoda(g, x, base, s) {
-  g.save(); g.translate(x, base); g.scale(s, s);
-  for (let i = 0; i < 5; i++) {
-    const y = -i * 30, w = 40 - i * 4.5;
-    g.fillStyle = theme.pagoda; g.fillRect(-w * 0.55, y - 22, w * 1.1, 22);
-    g.fillStyle = theme === THEMES.night ? theme.light : '#f3dfd0';
-    for (const k of [-0.3, 0, 0.3]) g.fillRect(w * k - 2.5, y - 17, 5, 10);
-    g.fillStyle = theme.roof; g.beginPath(); g.moveTo(-w - 12, y - 25);
-    g.quadraticCurveTo(-w * 0.6, y - 22, -w * 0.4, y - 32); g.lineTo(w * 0.4, y - 32);
-    g.quadraticCurveTo(w * 0.6, y - 22, w + 12, y - 25); g.quadraticCurveTo(0, y - 14, -w - 12, y - 25); g.fill();
-  }
-  g.fillStyle = theme.roof; g.fillRect(-1.5, -180, 3, 34);
-  for (let y = -174; y < -154; y += 6) g.fillRect(-5, y, 10, 2.5);
-  g.restore();
-}
-function buildLand() {
-  seed = 9;
-  back = sheet(W, H, g => {
-    const sky = g.createLinearGradient(0, 0, 0, shore); sky.addColorStop(0, theme.sky[0]); sky.addColorStop(1, theme.sky[1]);
-    g.fillStyle = sky; g.fillRect(0, 0, W, H);
-    g.fillStyle = theme === THEMES.night ? '#f0e3cc' : '#fff0d6';
-    g.beginPath(); g.arc(W * 0.87, H * 0.2, 24 * u, 0, 7); g.fill();
-    cloud(g, W * 0.82, H * 0.33, W * 0.13, 0.8); cloud(g, W * 0.38, H * 0.27, W * 0.09, 0.6);
-
-    // Fuji, far away: long curving slopes and a small flat summit
-    const cx = W * 0.62, peak = H * 0.34, h = shore - peak, half = Math.min(W * 0.34, h * 2.3), top = half * 0.085;
-    const outline = () => {
-      g.beginPath(); g.moveTo(cx - half * 1.25, shore);
-      g.bezierCurveTo(cx - half * 0.7, shore - h * 0.12, cx - half * 0.34, shore - h * 0.55, cx - top, peak + 2);
-      g.lineTo(cx - top * 0.55, peak - 2); g.lineTo(cx - top * 0.1, peak + 4); g.lineTo(cx + top * 0.4, peak - 3); g.lineTo(cx + top, peak + 3);
-      g.bezierCurveTo(cx + half * 0.32, shore - h * 0.55, cx + half * 0.7, shore - h * 0.14, cx + half * 1.2, shore);
-    };
-    const body = g.createLinearGradient(0, peak, 0, shore); body.addColorStop(0, theme.fuji[0]); body.addColorStop(1, theme.fuji[1]);
-    outline(); g.fillStyle = body; g.fill();
-    g.save(); outline(); g.clip();
-    // snow lies in long thin fingers running down the gullies
-    for (const [color, shift] of [[theme.capShade, 0], [theme.cap, -top * 0.55]]) {
-      g.fillStyle = color; g.beginPath(); g.moveTo(cx - half, peak - 12); g.lineTo(cx + half, peak - 12);
-      const n = 22, span = half * 0.44;
-      for (let i = n; i >= 0; i--) {
-        const x = cx + shift + (i / n * 2 - 1) * span, side = Math.abs(i / n - 0.5) * 2;
-        const long = i % 2 === 0;
-        g.lineTo(x, peak + h * (long ? chance(0.3, 0.52) - side * 0.04 : chance(0.17, 0.27)));
-      }
-      g.fill();
-    }
-    g.restore();
-    const haze = g.createLinearGradient(0, shore - h * 0.45, 0, shore);
-    haze.addColorStop(0, `rgba(${theme.cloud},0)`); haze.addColorStop(1, `rgba(${theme.cloud},0.55)`);
-    g.fillStyle = haze; g.fillRect(0, shore - h * 0.45, W, h * 0.45);
-    cloud(g, cx - half * 0.7, shore - h * 0.28, half * 0.45, 0.75); cloud(g, cx + half * 0.75, shore - h * 0.22, half * 0.4, 0.65);
-
-    ridge(g, [[0, .56], [.1, .52], [.22, .59], [.32, .57], [.45, .645], [.7, .65], [.84, .575], [.93, .6], [1, .55]], theme.range, shore);
-    ridge(g, [[0, .60], [.12, .595], [.26, .645], [.5, .655], [.68, .645], [.78, .615], [.9, .59], [1, .61]], theme.hills[0], shore);
-    ridge(g, [[0, .63], [.18, .645], [.4, .66], [.7, .66], [.82, .625], [.9, .615], [1, .64]], theme.hills[1], shore);
-    // a village along the far shore
-    for (let i = 0; i < 46; i++) {
-      const x = W * chance(0.4, 0.72), w = chance(5, 13) * u, hh = chance(4, 9) * u;
-      g.fillStyle = theme === THEMES.night ? (i % 3 ? '#2d3050' : theme.light) : ['#f2e9ea', '#dcd5e3', '#c99a9d'][i % 3];
-      g.fillRect(x, shore - hh, theme === THEMES.night && !(i % 3) ? 3 : w, hh);
-    }
-    for (let i = 0; i < 90; i++) { const x = chance(0, 1); if (x < 0.4 || x > 0.73) pine(g, W * x, shore + 1, chance(9, 22) * u); }
-
-    const water = g.createLinearGradient(0, shore, 0, H); water.addColorStop(0, theme.water[0]); water.addColorStop(1, theme.water[1]);
-    g.fillStyle = water; g.fillRect(0, shore, W, H - shore);
-    // the mountain's reflection, broken into bands
-    for (let y = 3; y < (H - shore) * 0.8; y += 5) {
-      const k = y / (H - shore), w = half * (1.1 - k * 1.25);
-      g.globalAlpha = 0.3 * (1 - k); g.fillStyle = k > 0.55 ? theme.cap : theme.fuji[0];
-      g.fillRect(cx - w + chance(-12, 12), shore + y, w * 2 * chance(0.75, 1), 2);
-    }
-    g.globalAlpha = 1;
-  });
-  // a wooded headland with the pagoda, and the near bank
-  front = sheet(W, H, g => {
-    g.fillStyle = theme.hills[1]; g.beginPath(); g.moveTo(W * 0.76, shore + 14);
-    g.bezierCurveTo(W * 0.82, shore - 6, W * 0.86, shore - 48, W * 0.91, shore - 50);
-    g.quadraticCurveTo(W * 0.97, shore - 46, W, shore - 64); g.lineTo(W, shore + 34); g.quadraticCurveTo(W * 0.88, shore + 34, W * 0.76, shore + 14); g.fill();
-    for (const k of [0.83, 0.85, 0.87, 0.95, 0.975, 0.995]) pine(g, W * k, shore - (k - 0.78) * 250, chance(40, 70) * u);
-    pagoda(g, W * 0.91, shore - 44, u * 0.85);
-    for (const k of [0.885, 0.94, 0.92, 0.855]) pine(g, W * k, shore + 8, chance(26, 46) * u);
-    const bank = g.createLinearGradient(0, bankY - 10, 0, H); bank.addColorStop(0, theme.bank[0]); bank.addColorStop(1, theme.bank[1]);
-    g.fillStyle = bank; g.beginPath(); g.moveTo(0, H);
-    for (let x = 0; x <= W + 14; x += 14) g.lineTo(x, bankTop(x) + chance(-2, 2));
-    g.lineTo(W, H); g.fill();
-    g.strokeStyle = theme.bank[0]; g.lineWidth = 1.2;
-    for (let i = 0; i < W / 5; i++) {
-      const x = chance(0, W), y = bankTop(x) + chance(0, (H - bankY) * 0.9);
-      g.beginPath(); g.moveTo(x, y); g.quadraticCurveTo(x + 1, y - 6, x + chance(-4, 6), y - chance(6, 13)); g.stroke();
-    }
-  });
-}
-
-function resize() {
-  ratio = window.devicePixelRatio || 1;
-  W = innerWidth; H = innerHeight; shore = H * 0.67; bankY = H * 0.89;
-  u = Math.max(0.55, Math.min(1.25, W / 1500, H / 750));
-  canvas.width = W * ratio; canvas.height = H * ratio;
-  ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
-  petals.length = 0;
-  buildLand(); buildTree();
-}
-addEventListener('resize', resize);
-
-// ---------- petals ----------
-function newPetal(x, y) {
-  // each petal has its own landing depth, so they scatter over the lake and the bank
-  return { x, y, vx: rand(-10, 20), vy: rand(0, 20), a: rand(0, 6.3), spin: rand(-2, 2), p: rand(0, 6.3),
-           size: rand(4, 6.5), color: pick(PINKS), end: rand(shore + 8, H - 6), down: false };
-}
-function add(p) { petals.push(p); if (petals.length > MAX_PETALS) petals.shift(); }
-
-const ripple = (x, y, size) => ripples.push({ x, y, size, age: 0 });
-let lastRipple = 0, lastX = 0, lastY = 0;
-addEventListener('pointermove', e => {
-  const first = pointer.x < -900, dx = first ? 0 : e.clientX - pointer.x, dy = first ? 0 : e.clientY - pointer.y;
-  pointer.x = e.clientX; pointer.y = e.clientY;
-  const speed = Math.hypot(dx, dy);
-  if (speed < 3.5) return;
-  for (const p of petals) {
-    const d = Math.hypot(p.x - pointer.x, p.y - pointer.y);
-    if (d > SWEEP_RADIUS) continue;
-    const falloff = (1 - d / SWEEP_RADIUS) * Math.min(speed / 24, 1);
-    p.vx += Math.max(-20, Math.min(20, dx)) * falloff * 1.1;
-    p.vy -= falloff * rand(12, 26);
-    p.spin = rand(-2.8, 2.8);
-    if (speed > 8) p.down = false;
-  }
-  if (speed > 8) {
-    for (const c of clumps) if (Math.hypot(c.x - pointer.x, c.y - pointer.y) < c.r) {
-      if (c.shake < 0.14 && falling && Math.random() < 0.55) add(newPetal(pointer.x + rand(-14, 14), pointer.y + rand(-8, 12)));
-      c.shake = Math.max(c.shake, 0.5);
-    }
-  }
-  const onWater = pointer.y > shore && pointer.y < bankTop(pointer.x);
-  if (onWater && e.timeStamp - lastRipple > 250 && Math.hypot(pointer.x - lastX, pointer.y - lastY) > 35) {
-    ripple(pointer.x, pointer.y, 30); lastRipple = e.timeStamp; lastX = pointer.x; lastY = pointer.y;
-  }
-});
-const leave = () => { pointer.x = pointer.y = -999; };
-addEventListener('pointercancel', leave);
-addEventListener('pointerup', e => { if (e.pointerType !== 'mouse') leave(); });
-document.addEventListener('pointerleave', leave);
+};
 
 const ICONS = {
   day:      '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 3v2.2M12 18.8V21M3 12h2.2M18.8 12H21M5.6 5.6l1.6 1.6M16.8 16.8l1.6 1.6M18.4 5.6l-1.6 1.6M7.2 16.8l-1.6 1.6"/></svg>',
@@ -370,83 +169,701 @@ const ICONS = {
   petalOn:  '<svg viewBox="0 0 24 24"><path d="M19 5C11 5 6 9.5 6 16.5 6 18 6.5 19 6.5 19s1 .5 2.5.5C16 19.5 19 13 19 5Z"/><path d="M5 20c3-4 6.5-7 10.5-10.5"/></svg>',
   petalOff: '<svg viewBox="0 0 24 24"><path d="M19 5C11 5 6 9.5 6 16.5c0 1.5.5 2.5.5 2.5s1 .5 2.5.5C16 19.5 19 13 19 5Z"/><path d="M4 4l16 16"/></svg>'
 };
+
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
 const $ = id => document.getElementById(id);
+
+let W = 1, H = 1, dpr = 1, shore = 1, s = 1;
+let mode = THEMES[INITIAL_MODE] ? INITIAL_MODE : 'day';
+let theme = THEMES[mode];
+let falling = true;
+
+let backLayer = null, treeBack = null, treeWood = null, treeFront = null;
+let stars = [], blossomSpawnPoints = [];
+const petals = [], ripples = [];
+const pointer = { x: -999, y: -999, prevX: -999, prevY: -999, active: false };
+let lastRippleTime = 0, due = 0;
+
+const rand = (a, b) => a + Math.random() * (b - a);
+const pick = arr => arr[Math.floor(Math.random() * arr.length)];
+const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
+
+let seed = 1;
+const reseed = n => { seed = n; };
+const chance = (a, b) => { seed = (seed * 16807) % 2147483647; return a + (seed / 2147483647) * (b - a); };
+
+function sheet(w, h, paint) {
+  const c = document.createElement('canvas');
+  c.width = Math.max(2, Math.ceil(w * dpr));
+  c.height = Math.max(2, Math.ceil(h * dpr));
+  const g = c.getContext('2d');
+  g.setTransform(dpr, 0, 0, dpr, 0, 0);
+  paint(g);
+  return c;
+}
+
+// ---------- ANIME-PAINTED SAKURA BLOSSOMS ----------
+function drawSakuraPetalShape(g, size, color) {
+  g.fillStyle = color;
+  g.beginPath();
+  g.moveTo(0, size * 0.72);
+  g.bezierCurveTo(-size * 0.92, size * 0.16, -size * 0.76, -size * 0.88, -size * 0.18, -size * 0.78);
+  g.lineTo(0, -size * 0.5);
+  g.lineTo(size * 0.18, -size * 0.78);
+  g.bezierCurveTo(size * 0.76, -size * 0.88, size * 0.92, size * 0.16, 0, size * 0.72);
+  g.closePath();
+  g.fill();
+}
+
+function drawBlossom(g, x, y, r, angle, color, centerColor) {
+  g.save();
+  g.translate(x, y);
+  g.rotate(angle);
+  g.fillStyle = color;
+  for (let i = 0; i < 5; i++) {
+    g.rotate(Math.PI * 2 / 5);
+    g.beginPath();
+    g.ellipse(0, -r * 0.52, r * 0.4, r * 0.54, 0, 0, Math.PI * 2);
+    g.fill();
+  }
+  if (centerColor) {
+    g.fillStyle = centerColor;
+    g.beginPath(); g.arc(0, 0, r * 0.2, 0, Math.PI * 2); g.fill();
+  }
+  g.restore();
+}
+
+// Smooth continuous tapered Bezier branch ribbon (with optional sunlit left-side bark highlight)
+function drawBranchRibbon(g, b, fill, barkLightColor, highlightStrength = 0) {
+  const N = 16;
+  const left = [], right = [];
+  for (let i = 0; i <= N; i++) {
+    const t = i / N, mt = 1 - t;
+    const qx = mt * mt * b.x0 + 2 * mt * t * b.cx + t * t * b.x1;
+    const qy = mt * mt * b.y0 + 2 * mt * t * b.cy + t * t * b.y1;
+    const tx = 2 * mt * (b.cx - b.x0) + 2 * t * (b.x1 - b.cx);
+    const ty = 2 * mt * (b.cy - b.y0) + 2 * t * (b.y1 - b.cy);
+    const len = Math.max(1e-4, Math.hypot(tx, ty));
+    const nx = -ty / len, ny = tx / len;
+    const r = (b.w0 + (b.w1 - b.w0) * Math.pow(t, 0.85)) * 0.5;
+    left.push([qx + nx * r, qy + ny * r, qx, qy, r, nx, ny]);
+    right.push([qx - nx * r, qy - ny * r]);
+  }
+  g.fillStyle = fill;
+  g.beginPath();
+  g.moveTo(left[0][0], left[0][1]);
+  for (let i = 1; i <= N; i++) g.lineTo(left[i][0], left[i][1]);
+  g.arc(b.x1, b.y1, Math.max(0.6, b.w1 * 0.5), 0, Math.PI * 2);
+  for (let i = N; i >= 0; i--) g.lineTo(right[i][0], right[i][1]);
+  g.closePath();
+  g.fill();
+
+  // Organic sunlit edge strip along left/lit flank (NO polka dots!)
+  if (highlightStrength > 0 && b.w0 > 11 * s) {
+    g.save();
+    g.strokeStyle = barkLightColor;
+    g.lineCap = 'round';
+    g.globalAlpha = highlightStrength * 0.72;
+    g.lineWidth = Math.max(1.8, b.w0 * 0.14);
+    g.beginPath();
+    for (let i = 1; i < N - 1; i++) {
+      const [, , qx, qy, r, nx, ny] = left[i];
+      // choose whichever side faces left/upper-left sunlight
+      const side = (nx < 0 || (Math.abs(nx) < 0.25 && ny < 0)) ? 1 : -1;
+      const hx = qx + nx * side * r * 0.68;
+      const hy = qy + ny * side * r * 0.68;
+      if (i === 1) g.moveTo(hx, hy); else g.lineTo(hx, hy);
+    }
+    g.stroke();
+    g.restore();
+  }
+}
+
+// ---------- LANDSCAPE: SKY, CLOUDS, MT. FUJI, FOOTHILLS, TOWN & MIRROR LAKE ----------
+function drawCirrusCloud(g, x, y, w, h) {
+  const [cr, cg, cb] = theme.cloud;
+  g.save();
+  g.fillStyle = `rgba(${cr},${cg},${cb},${theme.cloudAlpha * 0.72})`;
+  g.beginPath();
+  g.moveTo(x - w * 0.52, y + h * 0.22);
+  g.quadraticCurveTo(x - w * 0.36, y - h * 0.35, x - w * 0.12, y - h * 0.18);
+  g.quadraticCurveTo(x + w * 0.05, y - h * 0.85, x + w * 0.26, y - h * 0.22);
+  g.quadraticCurveTo(x + w * 0.44, y - h * 0.42, x + w * 0.54, y + h * 0.22);
+  g.quadraticCurveTo(x + w * 0.18, y + h * 0.34, x - w * 0.52, y + h * 0.22);
+  g.closePath();
+  g.fill();
+  // soft feathered wisps trailing right
+  g.globalAlpha = theme.cloudAlpha * 0.45;
+  g.beginPath(); g.ellipse(x + w * 0.68, y + h * 0.1, w * 0.16, h * 0.18, -0.05, 0, Math.PI * 2); g.fill();
+  g.beginPath(); g.ellipse(x - w * 0.64, y + h * 0.16, w * 0.12, h * 0.13, 0.04, 0, Math.PI * 2); g.fill();
+  g.restore();
+}
+
+function drawRidgePoly(g, pts, fill, bottomY) {
+  g.fillStyle = fill;
+  g.beginPath();
+  g.moveTo(0, bottomY);
+  for (let i = 0; i < pts.length; i++) {
+    const px = pts[i][0] * W, py = pts[i][1] * H;
+    if (i === 0) g.lineTo(px, py);
+    else {
+      const prev = pts[i - 1];
+      const mx = (prev[0] + pts[i][0]) * 0.5 * W;
+      const my = (prev[1] + pts[i][1]) * 0.5 * H;
+      g.quadraticCurveTo(prev[0] * W, prev[1] * H, mx, my);
+    }
+  }
+  const last = pts[pts.length - 1];
+  g.lineTo(last[0] * W, last[1] * H);
+  g.lineTo(W, bottomY);
+  g.closePath();
+  g.fill();
+}
+
+function buildLand() {
+  reseed(19);
+  stars = Array.from({ length: Math.round(clamp(W * 0.055, 40, 90)) }, () => ({
+    x: chance(0, W * 0.85),
+    y: chance(14, shore * 0.66),
+    r: chance(0.55, 1.45),
+    phase: chance(0, Math.PI * 2),
+    speed: chance(0.6, 1.8)
+  }));
+
+  backLayer = sheet(W, H, g => {
+    // 1. Crisp luminous sky gradient matching the reference
+    const sky = g.createLinearGradient(0, 0, 0, shore);
+    sky.addColorStop(0, theme.sky[0]);
+    sky.addColorStop(0.45, theme.sky[1]);
+    sky.addColorStop(0.78, theme.sky[2]);
+    sky.addColorStop(1, theme.sky[3]);
+    g.fillStyle = sky;
+    g.fillRect(0, 0, W, shore + 2);
+
+    // Warm peach horizon blush sweeping across left horizon
+    const hg = g.createRadialGradient(W * 0.18, shore * 0.96, 10, W * 0.25, shore * 0.96, W * 0.56);
+    hg.addColorStop(0, theme.horizonBlush);
+    hg.addColorStop(1, 'rgba(255,212,192,0)');
+    g.fillStyle = hg;
+    g.fillRect(0, 0, W, shore);
+
+    // Delicate airy cirrus cloud wisps on the upper-left open sky
+    drawCirrusCloud(g, W * 0.12, H * 0.25, 130 * s, 12 * s);
+    drawCirrusCloud(g, W * 0.24, H * 0.34, 86 * s, 7 * s);
+
+    // 2. ICONIC MT. FUJI — wide sweeping concave slopes, razor-sharp snow gullies!
+    const fx = W * 0.625;
+    const peakY = H * 0.325;
+    const fujiH = shore - peakY;
+    const baseHalf = Math.min(W * 0.42, fujiH * 2.15);
+    const summitHalf = baseHalf * 0.082;
+
+    const fujiPath = () => {
+      g.beginPath();
+      g.moveTo(fx - baseHalf * 1.18, shore);
+      g.bezierCurveTo(fx - baseHalf * 0.68, shore - fujiH * 0.14, fx - baseHalf * 0.28, shore - fujiH * 0.56, fx - summitHalf, peakY + 4 * s);
+      // Iconic gently crenellated flat volcanic summit
+      g.lineTo(fx - summitHalf * 0.52, peakY - 1 * s);
+      g.lineTo(fx - summitHalf * 0.08, peakY + 3 * s);
+      g.lineTo(fx + summitHalf * 0.45, peakY - 2 * s);
+      g.lineTo(fx + summitHalf, peakY + 5 * s);
+      g.bezierCurveTo(fx + baseHalf * 0.28, shore - fujiH * 0.56, fx + baseHalf * 0.68, shore - fujiH * 0.14, fx + baseHalf * 1.18, shore);
+      g.closePath();
+    };
+
+    // Main mountain slope gradient (deep cobalt shadow → sunlit base fade)
+    const mGrad = g.createLinearGradient(0, peakY, 0, shore);
+    mGrad.addColorStop(0, theme.fujiShadow);
+    mGrad.addColorStop(0.58, theme.fujiLit);
+    mGrad.addColorStop(1, theme.fujiBase);
+    fujiPath();
+    g.fillStyle = mGrad;
+    g.fill();
+
+    // Clip snow cap & crisp shadow flank right inside Fuji's silhouette
+    g.save();
+    fujiPath();
+    g.clip();
+
+    // Diagonal shadowed left flank following Fuji's natural ridge (NO vertical center seam!)
+    g.fillStyle = mode === 'day' ? 'rgba(34, 58, 118, 0.28)' : 'rgba(12, 16, 42, 0.36)';
+    g.beginPath();
+    g.moveTo(fx - baseHalf * 1.2, shore + 10);
+    g.lineTo(fx - summitHalf * 0.35, peakY - 4);
+    g.quadraticCurveTo(fx - baseHalf * 0.08, peakY + fujiH * 0.42, fx - baseHalf * 0.22, shore + 10);
+    g.closePath();
+    g.fill();
+
+    // Organic curved snow cap with realistic irregular volcanic gullies
+    const drawSnowCap = (color, xShift, yScale) => {
+      const pts = [
+        [-0.45, 0.30], [-0.40, 0.26], [-0.34, 0.35], [-0.28, 0.23],
+        [-0.22, 0.41], [-0.17, 0.28], [-0.11, 0.44], [-0.07, 0.31],
+        [-0.02, 0.39], [0.03, 0.26], [0.08, 0.43], [0.14, 0.27],
+        [0.19, 0.40], [0.25, 0.24], [0.32, 0.35], [0.39, 0.25], [0.45, 0.31]
+      ];
+      g.fillStyle = color;
+      g.beginPath();
+      g.moveTo(fx - baseHalf, peakY - 14);
+      g.lineTo(fx + baseHalf, peakY - 14);
+      for (let i = pts.length - 1; i >= 0; i--) {
+        const [xf, yf] = pts[i];
+        const px = fx + xf * baseHalf + xShift;
+        const py = peakY + yf * fujiH * yScale;
+        if (i === pts.length - 1) g.lineTo(px, py);
+        else {
+          const [pxf, pyf] = pts[i + 1];
+          const mx = (fx + (xf + pxf) * 0.5 * baseHalf) + xShift;
+          const my = peakY + (yf + pyf) * 0.5 * fujiH * yScale;
+          g.quadraticCurveTo(fx + pxf * baseHalf + xShift, peakY + pyf * fujiH * yScale, mx, my);
+        }
+      }
+      g.closePath();
+      g.fill();
+    };
+    drawSnowCap(theme.snowShade, 10 * s, 1.03);
+    drawSnowCap(theme.snowLit, -3 * s, 0.96);
+
+    // Delicate curved ice-blue gullies sweeping outward along Fuji's concave slope
+    g.strokeStyle = theme.snowShade;
+    g.lineCap = 'round';
+    g.globalAlpha = 0.6;
+    for (const [startX, endX, endY, lw] of [
+      [-0.05, -0.26, 0.42, 2.2], [-0.01, -0.14, 0.46, 1.8],
+      [0.02, 0.05, 0.44, 1.7], [0.05, 0.19, 0.43, 2.1], [0.08, 0.32, 0.38, 1.6]
+    ]) {
+      g.lineWidth = lw * s;
+      g.beginPath();
+      g.moveTo(fx + startX * baseHalf * 0.7, peakY + 6 * s);
+      g.quadraticCurveTo(fx + (startX + endX) * 0.46 * baseHalf, peakY + fujiH * endY * 0.55, fx + endX * baseHalf, peakY + fujiH * endY);
+      g.stroke();
+    }
+    g.globalAlpha = 1;
+
+    // Atmospheric morning haze band softly fading the foot of Fuji
+    const fHaze = g.createLinearGradient(0, shore - fujiH * 0.35, 0, shore);
+    fHaze.addColorStop(0, 'rgba(218, 232, 245, 0)');
+    fHaze.addColorStop(1, mode === 'day' ? 'rgba(218, 230, 244, 0.45)' : 'rgba(66, 62, 102, 0.38)');
+    g.fillStyle = fHaze;
+    g.fillRect(0, shore - fujiH * 0.35, W, fujiH * 0.35);
+    g.restore();
+
+    // 3. Layered foothills sweeping right-to-left (exact silhouette flow from reference!)
+    drawRidgePoly(g, [
+      [0, 0.72], [0.1, 0.65], [0.22, 0.60], [0.34, 0.57], [0.46, 0.63],
+      [0.62, 0.69], [0.78, 0.67], [0.92, 0.62], [1, 0.58]
+    ], theme.farHill, shore);
+
+    drawRidgePoly(g, [
+      [0, 0.74], [0.14, 0.69], [0.28, 0.67], [0.42, 0.68], [0.56, 0.72],
+      [0.72, 0.73], [0.88, 0.69], [1, 0.66]
+    ], theme.midHill, shore);
+
+    // 4. Distant lakeside town (Kawaguchiko-inspired low serene white/blue/terracotta clusters)
+    for (let i = 0; i < 64; i++) {
+      const tx = W * chance(0.28, 0.78);
+      const tw = chance(5, 13) * s;
+      const th = chance(4, 11) * s;
+      g.fillStyle = theme.townPal[Math.floor(chance(0, theme.townPal.length))];
+      g.fillRect(tx, shore - th, tw, th);
+      if (theme.townLight && chance(0, 1) > 0.42) {
+        g.fillStyle = theme.townLight;
+        g.globalAlpha = chance(0.45, 0.9);
+        g.fillRect(tx + tw * 0.25, shore - th * 0.68, Math.max(1.5, tw * 0.28), Math.max(1.5, th * 0.24));
+        g.globalAlpha = 1;
+      }
+    }
+
+    // Left sunlit wooded peninsula jutting softly into the lake
+    g.fillStyle = theme.foothill;
+    g.beginPath();
+    g.moveTo(0, shore + 10 * s);
+    g.lineTo(0, shore - 26 * s);
+    for (let x = 0; x <= W * 0.30; x += 14 * s) {
+      const taper = 1 - Math.pow(x / (W * 0.30), 2.2);
+      g.lineTo(x, shore - (8 + 20 * taper + Math.sin(x * 0.08) * 5) * s);
+    }
+    g.lineTo(W * 0.33, shore + 10 * s);
+    g.closePath();
+    g.fill();
+    // Sunlit green rim along peninsula crest
+    g.fillStyle = theme.foothillLit;
+    g.beginPath();
+    g.moveTo(0, shore - 14 * s);
+    for (let x = 0; x <= W * 0.28; x += 14 * s) {
+      const taper = 1 - Math.pow(x / (W * 0.28), 2.2);
+      g.lineTo(x, shore - (8 + 20 * taper + Math.sin(x * 0.08) * 5) * s);
+    }
+    g.lineTo(W * 0.28, shore - 4 * s);
+    g.closePath();
+    g.fill();
+
+    // 5. Calm mirror lake reflecting sky & snow cap
+    const water = g.createLinearGradient(0, shore, 0, H);
+    water.addColorStop(0, theme.waterTop);
+    water.addColorStop(0.28, theme.waterMid);
+    water.addColorStop(1, theme.waterBot);
+    g.fillStyle = water;
+    g.fillRect(0, shore, W, H - shore);
+
+    // Subtle serene mountain reflection shimmering vertically into water
+    g.save();
+    g.beginPath(); g.rect(0, shore, W, H - shore); g.clip();
+    const reflH = (H - shore) * 0.85;
+    for (let i = 0; i < 28; i++) {
+      const f = i / 28;
+      const ry = shore + 4 + f * reflH;
+      const rw = baseHalf * (0.95 - f * 0.72) * chance(0.82, 1.08);
+      g.globalAlpha = (1 - f) * (mode === 'day' ? 0.14 : 0.18);
+      g.fillStyle = f > 0.38 ? theme.snowLit : theme.fujiLit;
+      g.beginPath(); g.ellipse(fx + chance(-12, 12), ry, rw, 2.5 * s, 0, 0, Math.PI * 2); g.fill();
+    }
+    g.restore();
+
+    // Delicate right-side low rocky sandy promontory anchoring the sakura corner
+    g.fillStyle = theme.shoreDirt;
+    g.beginPath();
+    g.moveTo(W * 0.56, shore + 8 * s);
+    g.quadraticCurveTo(W * 0.68, shore + 18 * s, W * 0.82, shore + 34 * s);
+    g.lineTo(W, shore + 48 * s);
+    g.lineTo(W, shore + 2 * s);
+    g.quadraticCurveTo(W * 0.72, shore - 6 * s, W * 0.56, shore + 8 * s);
+    g.closePath();
+    g.fill();
+    g.fillStyle = theme.shoreGrass;
+    g.beginPath();
+    g.moveTo(W * 0.64, shore + 10 * s);
+    g.quadraticCurveTo(W * 0.82, shore - 6 * s, W, shore - 14 * s);
+    g.lineTo(W, shore + 16 * s);
+    g.quadraticCurveTo(W * 0.82, shore + 22 * s, W * 0.64, shore + 10 * s);
+    g.closePath();
+    g.fill();
+  });
+}
+
+// ---------- FOREGROUND RIGHT SAKURA TREE (ANIME-PAINTED, NATURAL & PROPORTIONATE!) ----------
+function paintBlossomSpray(g, cx, cy, rx, ry, density, layer, u) {
+  const count = Math.round(density);
+  for (let i = 0; i < count; i++) {
+    // Cluster irregularly along an elongated airy spray
+    const a = chance(0, Math.PI * 2);
+    const k = Math.pow(chance(0, 1), 0.7);
+    const bx = cx + Math.cos(a) * rx * k;
+    const by = cy + Math.sin(a) * ry * k;
+    const sz = chance(5.2, 11.5) * u;
+
+    // Shade naturally: deeper crimson undersides → vibrant pink mids → sunlit blush tips!
+    let col;
+    if (layer === 'back') {
+      col = chance(0, 1) > 0.35 ? theme.sakuraDeep : theme.sakuraMid;
+    } else {
+      const topBias = clamp((cy + ry - by) / (ry * 2.1), 0, 1);
+      const r = chance(0, 1) + topBias * 0.35;
+      col = r > 0.92 ? theme.sakuraTip : (r > 0.52 ? theme.sakuraLight : theme.sakuraMid);
+    }
+    const center = sz > 8.5 * u && chance(0, 1) > 0.55 ? theme.sakuraDeep : null;
+    drawBlossom(g, bx, by, sz, chance(0, Math.PI * 2), col, center);
+  }
+}
+
+function buildSakuraTree() {
+  reseed(77);
+  blossomSpawnPoints = [];
+  const u = clamp(Math.min(W / 1280, H / 720), 0.6, 1.35);
+
+  const branches = [];
+  const sprays = [];
+
+  // Sweeping sculptural Japanese cherry trunk anchored at right foreground
+  const addB = (x0, y0, cx, cy, x1, y1, w0, w1, lit = 0) => {
+    branches.push({
+      x0: W * x0, y0: H * y0,
+      cx: W * cx, cy: H * cy,
+      x1: W * x1, y1: H * y1,
+      w0: w0 * u, w1: w1 * u,
+      lit
+    });
+  };
+
+  // Main gnarled S-curved trunk overlapped smoothly (zero hairline join gaps!)
+  addB(0.955, 1.08, 0.87, 0.78, 0.855, 0.50, 44, 27, 0.95);
+  addB(0.856, 0.54, 0.83, 0.38, 0.902, 0.235, 28, 19, 0.85);
+  addB(0.896, 0.265, 0.94, 0.14, 0.88, -0.02, 19, 10, 0.72);
+
+  // Iconic sweeping upper bough arcing cleanly ABOVE Mt. Fuji's summit (never touching snow peak!)
+  addB(0.895, 0.24, 0.69, 0.10, 0.42, 0.06, 15, 6.0, 0.65);
+  addB(0.43, 0.062, 0.31, 0.035, 0.19, 0.01, 6.0, 2.2, 0.25);
+  addB(0.56, 0.095, 0.48, 0.135, 0.38, 0.18, 6.8, 2.0, 0.28);
+  addB(0.71, 0.125, 0.61, 0.035, 0.48, -0.02, 7.8, 2.4, 0.25);
+
+  // Graceful secondary upper-right bough (stays well right of Fuji peak!)
+  addB(0.868, 0.37, 0.79, 0.25, 0.70, 0.21, 10.5, 2.8, 0.45);
+  addB(0.80, 0.27, 0.76, 0.30, 0.72, 0.32, 4.8, 1.6, 0.1);
+
+  // Delicate nestled twigs inside blossom canopy
+  addB(0.61, 0.12, 0.58, 0.165, 0.54, 0.19, 2.8, 0.9, 0);
+  addB(0.47, 0.07, 0.44, 0.115, 0.41, 0.145, 2.4, 0.8, 0);
+  addB(0.90, 0.23, 0.98, 0.19, 1.04, 0.14, 9.5, 3.2, 0.3);
+  addB(0.865, 0.57, 0.96, 0.52, 1.03, 0.46, 10.5, 3.2, 0.3);
+  // Lower foreground framing branch entering bottom-right corner
+  addB(0.925, 0.87, 0.83, 0.82, 0.75, 0.90, 9.0, 2.4, 0.2);
+
+  // Airy, lush blossom sprays framing Mt. Fuji while leaving the peak 100% pure & unobstructed!
+  const addSpray = (x, y, rx, ry, density) => {
+    const sx = W * x, sy = H * y;
+    sprays.push({ x: sx, y: sy, rx: rx * u, ry: ry * u, density });
+    blossomSpawnPoints.push({ x: sx, y: sy, r: rx * u * 0.8 });
+  };
+
+  addSpray(0.24, 0.025, 76, 36, 48);
+  addSpray(0.36, 0.075, 74, 42, 54);
+  addSpray(0.43, 0.15, 62, 34, 42);
+  addSpray(0.51, 0.045, 82, 42, 60);
+  addSpray(0.61, 0.11, 86, 46, 66);
+  addSpray(0.71, 0.055, 96, 52, 80);
+  addSpray(0.79, 0.14, 90, 56, 82);
+  addSpray(0.89, 0.08, 106, 64, 94);
+  addSpray(0.96, 0.17, 88, 64, 78);
+  // Right-side sprays framing trunk without intruding on Fuji's snow peak
+  addSpray(0.75, 0.23, 62, 36, 46);
+  addSpray(0.84, 0.29, 68, 42, 54);
+  addSpray(0.96, 0.39, 78, 54, 66);
+  // Lower right foreground framing sprays
+  addSpray(0.95, 0.56, 70, 48, 54);
+  addSpray(0.82, 0.86, 80, 52, 64);
+  addSpray(0.94, 0.90, 90, 58, 76);
+  addSpray(0.76, 0.96, 64, 38, 44);
+
+  // Layer 1: Deep rose back blossoms BEHIND branches for real 3D foliage depth!
+  treeBack = sheet(W, H, g => {
+    for (const sp of sprays) {
+      paintBlossomSpray(g, sp.x, sp.y + 4 * u, sp.rx * 1.04, sp.ry * 1.04, sp.density * 0.72, 'back', u);
+    }
+  });
+
+  // Layer 2: Crisp dark silhouette gnarled trunk & fine twigs WITH sunlit amber bark patches!
+  treeWood = sheet(W, H, g => {
+    for (const b of branches) {
+      drawBranchRibbon(g, b, theme.bark, theme.barkLight, b.lit);
+    }
+  });
+
+  // Layer 3: Sunlit vivid pink & blush-white front blossoms weaving around twigs!
+  treeFront = sheet(W, H, g => {
+    for (const sp of sprays) {
+      paintBlossomSpray(g, sp.x - 4 * u, sp.y - 3 * u, sp.rx * 0.9, sp.ry * 0.86, sp.density * 0.58, 'front', u);
+    }
+  });
+}
+
+function resize() {
+  dpr = Math.min(window.devicePixelRatio || 1, 2);
+  W = innerWidth; H = innerHeight;
+  shore = H * 0.785;
+  s = clamp(Math.min(W / 1280, H / 720), 0.56, 1.32);
+  canvas.width = Math.ceil(W * dpr);
+  canvas.height = Math.ceil(H * dpr);
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  buildLand();
+  buildSakuraTree();
+}
+addEventListener('resize', resize);
+
+// ---------- PETALS & GENTLE LAKE RIPPLES ----------
+function newPetal(x, y) {
+  return {
+    x, y,
+    vx: rand(-26, -6), vy: rand(12, 26),
+    a: rand(0, Math.PI * 2), spin: rand(-1.9, 1.9),
+    p: rand(0, Math.PI * 2), freq: rand(1.4, 2.5), tiltP: rand(0, Math.PI * 2),
+    size: rand(3.6, 6.2) * s,
+    color: pick(theme.petalColors),
+    endY: rand(shore + 8, H - 6),
+    down: false
+  };
+}
+function spawnFromTree() {
+  if (!blossomSpawnPoints.length) return;
+  const sp = pick(blossomSpawnPoints);
+  petals.push(newPetal(sp.x + rand(-sp.r, sp.r), Math.max(4, sp.y + rand(-18, 22))));
+  if (petals.length > MAX_PETALS) petals.shift();
+}
+function seedInitialPetals() {
+  for (let i = 0; i < 24; i++) {
+    petals.push(newPetal(rand(W * 0.08, W * 0.92), rand(H * 0.06, shore - 10)));
+  }
+  for (let i = 0; i < 18; i++) {
+    const p = newPetal(rand(W * 0.08, W * 0.88), rand(shore + 8, H - 8));
+    p.down = true; p.endY = p.y; p.vx = 0; p.vy = 0;
+    petals.push(p);
+  }
+}
+
+addEventListener('pointermove', e => {
+  const first = !pointer.active;
+  pointer.prevX = first ? e.clientX : pointer.x;
+  pointer.prevY = first ? e.clientY : pointer.y;
+  pointer.x = e.clientX; pointer.y = e.clientY; pointer.active = true;
+  if (first) return;
+
+  const dx = e.clientX - pointer.prevX, dy = e.clientY - pointer.prevY;
+  const spd = Math.hypot(dx, dy);
+  if (spd < 3) return;
+
+  // Calm gentle brush on drifting petals
+  for (const p of petals) {
+    const d = Math.hypot(p.x - pointer.x, p.y - pointer.y);
+    if (d > SWEEP_RADIUS) continue;
+    const f = (1 - d / SWEEP_RADIUS) * Math.min(spd / 26, 1);
+    p.vx += clamp(dx, -20, 20) * f * 0.9;
+    p.vy -= f * rand(8, 18);
+    p.spin = clamp(p.spin + rand(-1.5, 1.5), -3.5, 3.5);
+    if (spd > 10) p.down = false;
+  }
+
+  // Smooth faint ripples on the open lake surface
+  const now = performance.now();
+  if (pointer.y > shore + 8 && now - lastRippleTime > 260 && spd > 4) {
+    lastRippleTime = now;
+    ripples.push({ x: pointer.x, y: pointer.y, size: 28 * s, age: 0 });
+  }
+});
+const leave = () => { pointer.active = false; pointer.x = pointer.y = -999; };
+addEventListener('pointercancel', leave);
+addEventListener('pointerup', e => { if (e.pointerType !== 'mouse') leave(); });
+document.addEventListener('pointerleave', leave);
+
+// ---------- UNIFIED DOCK ----------
 function refreshDock() {
-  $('mode').innerHTML = theme === THEMES.night ? ICONS.night : ICONS.day;
+  document.body.classList.toggle('night', mode === 'night');
+  $('mode').innerHTML = mode === 'night' ? ICONS.night : ICONS.day;
   $('fall').innerHTML = falling ? ICONS.petalOn : ICONS.petalOff;
   $('fall').classList.toggle('active', falling);
   $('fall').classList.toggle('off', !falling);
 }
+function toggleMode() { mode = mode === 'day' ? 'night' : 'day'; theme = THEMES[mode]; buildLand(); buildSakuraTree(); refreshDock(); }
+function toggleFall() { falling = !falling; refreshDock(); }
 $('dockToggle').onclick = e => { e.stopPropagation(); $('dock').classList.toggle('open'); };
 addEventListener('pointerdown', e => { if (!$('dock').contains(e.target)) $('dock').classList.remove('open'); });
-$('mode').onclick = () => {
-  const night = theme === THEMES.day;
-  theme = night ? THEMES.night : THEMES.day;
-  document.body.classList.toggle('night', night);
-  buildLand(); buildTree(); refreshDock();
-};
-$('fall').onclick = () => { falling = !falling; refreshDock(); };
-$('reset').onclick = () => { petals.length = 0; };
-refreshDock();
+$('mode').onclick = toggleMode;
+$('fall').onclick = toggleFall;
+$('reset').onclick = () => { petals.length = 0; ripples.length = 0; seedInitialPetals(); };
+addEventListener('keydown', e => {
+  const k = e.key.toLowerCase();
+  if (k === '1') { mode = 'day'; theme = THEMES.day; buildLand(); buildSakuraTree(); refreshDock(); }
+  else if (k === '2') { mode = 'night'; theme = THEMES.night; buildLand(); buildSakuraTree(); refreshDock(); }
+  else if (k === 'p') toggleFall();
+  else if (k === 'r') { petals.length = 0; ripples.length = 0; seedInitialPetals(); }
+});
 
-let due = 0;
+// ---------- UPDATE & DRAW ----------
 function update(dt, t) {
   if (falling) due += FALL_RATE * dt;
-  while (due >= 1) { due--; const c = pick(clumps); add(newPetal(c.x + rand(-c.r, c.r), c.y + rand(0, c.r))); }
-  const breeze = 16 + Math.sin(t * 0.3) * 16;
-  for (const c of clumps) c.shake = Math.max(0, c.shake - dt * 0.6);
+  while (due >= 1) { due--; spawnFromTree(); }
+
+  const breeze = -18 + Math.sin(t * 0.35) * 14;
   for (const p of petals) {
-    if (p.down) {                                  // petals on the lake drift slowly
-      if (p.y < bankTop(p.x)) { p.x += (3 + Math.sin(t * 0.7 + p.p) * 4) * dt; if (p.x > W) p.x = 0; }
+    if (p.down) {
+      p.x += (-4 + Math.sin(t * 0.8 + p.p) * 3) * dt;
+      if (p.x < -10) p.x = W + 10;
       continue;
     }
-    p.vy += (120 - p.vy * 3) * dt;
-    p.vx += ((breeze + Math.sin(t * 2 + p.p) * 36) - p.vx) * 1.2 * dt;
-    p.x += p.vx * dt; p.y += p.vy * dt; p.a += p.spin * dt;
-    if (p.x < 0) p.x = W; if (p.x > W) p.x = 0;
-    if (p.vy > 0 && p.y >= p.end) {
-      p.y = p.end; p.down = true; p.vx = p.vy = 0;
-      if (p.y < bankTop(p.x) && Math.random() < 0.15) ripple(p.x, p.y, 9);
+    p.vx += ((breeze + Math.sin(t * p.freq + p.p) * 28) - p.vx) * 1.3 * dt;
+    p.vy += (32 - p.vy) * 2.2 * dt;
+    p.x += p.vx * dt;
+    p.y += p.vy * dt;
+    p.a += p.spin * dt;
+    p.tiltP += dt * 2.2;
+    if (p.x < -14) p.x = W + 10;
+    if (p.x > W + 14) p.x = -10;
+    if (p.vy > 0 && p.y >= p.endY) {
+      p.y = p.endY; p.down = true; p.vx = p.vy = 0;
+      if (Math.random() < 0.22) ripples.push({ x: p.x, y: p.y, size: 14 * s, age: 0 });
     }
   }
-  for (let i = ripples.length - 1; i >= 0; i--) { ripples[i].age += dt; if (ripples[i].age > 2) ripples.splice(i, 1); }
+  for (let i = ripples.length - 1; i >= 0; i--) {
+    ripples[i].age += dt;
+    if (ripples[i].age > 1.9) ripples.splice(i, 1);
+  }
 }
 
 function draw(t) {
-  ctx.drawImage(back, 0, 0, W, H);
+  ctx.drawImage(backLayer, 0, 0, W, H);
+
+  // Night stars & soft moon
+  if (theme.stars > 0) {
+    for (const st of stars) {
+      const tw = 0.45 + 0.55 * Math.sin(t * st.speed + st.phase);
+      ctx.fillStyle = `rgba(248, 246, 255, ${theme.stars * tw * 0.78})`;
+      ctx.beginPath(); ctx.arc(st.x, st.y, st.r, 0, Math.PI * 2); ctx.fill();
+    }
+  }
+  if (theme.moonAlpha > 0) {
+    const mx = W * 0.24, my = H * 0.22, mr = 22 * s;
+    const mg = ctx.createRadialGradient(mx, my, 0, mx, my, mr * 4.2);
+    mg.addColorStop(0, `rgba(232, 224, 248, ${theme.moonAlpha * 0.22})`);
+    mg.addColorStop(1, 'rgba(232, 224, 248, 0)');
+    ctx.fillStyle = mg;
+    ctx.beginPath(); ctx.arc(mx, my, mr * 4.2, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = `rgba(248, 242, 226, ${theme.moonAlpha})`;
+    ctx.beginPath(); ctx.arc(mx, my, mr, 0, Math.PI * 2); ctx.fill();
+  }
+
+  // Calm elliptical lake ripples
   ctx.lineWidth = 1;
-  for (const r of ripples) for (let ring = 0; ring < 2; ring++) {
-    const k = (r.age - ring * 0.35) / 1.5;
-    if (k <= 0 || k >= 1) continue;
-    const size = r.size * (0.25 + Math.sqrt(k));
-    ctx.strokeStyle = `rgba(255,255,255,${(0.45 - ring * 0.15) * (1 - k)})`;
-    ctx.beginPath(); ctx.ellipse(r.x, r.y, size, size * 0.3, 0, 0, 7); ctx.stroke();
+  for (const r of ripples) {
+    for (let ring = 0; ring < 2; ring++) {
+      const k = (r.age - ring * 0.32) / 1.55;
+      if (k <= 0 || k >= 1) continue;
+      const sz = r.size * (0.25 + Math.sqrt(k));
+      ctx.strokeStyle = `rgba(${theme.rippleColor},${(0.36 - ring * 0.14) * (1 - k)})`;
+      ctx.beginPath(); ctx.ellipse(r.x, r.y, sz, sz * 0.26, 0, 0, Math.PI * 2); ctx.stroke();
+    }
   }
-  ctx.drawImage(front, 0, 0, W, H);
-  if (HEADING) {
-    ctx.textAlign = 'center'; ctx.fillStyle = theme.text;
-    ctx.font = Math.min(38, W / 13) + 'px Georgia, serif';
-    ctx.fillText(HEADING, W * 0.62, H * 0.17);
-  }
-  ctx.drawImage(wood, 0, 0, W, H);
-  for (const c of clumps) {
-    const sway = Math.sin(t * 0.8 + c.p) * 1.6 + Math.sin(t * 5) * 5 * c.shake * c.shake;
-    ctx.drawImage(c.image, c.x - c.r * 1.5 + sway, c.y - c.r * 1.5, c.r * 3, c.r * 3);
-  }
+
+  // Floating lake petals behind the sakura foreground
   for (const p of petals) {
+    if (!p.down) continue;
+    ctx.save(); ctx.translate(p.x, p.y); ctx.scale(1, 0.42); ctx.rotate(p.a);
+    drawSakuraPetalShape(ctx, p.size, p.color);
+    ctx.restore();
+  }
+
+  // Optional heading
+  if (HEADING) {
+    ctx.save(); ctx.textAlign = 'center'; ctx.fillStyle = theme.text;
+    ctx.font = `italic ${clamp(W / 24, 24, 42)}px Georgia, serif`;
+    ctx.fillText(HEADING, W * 0.34, H * 0.26); ctx.restore();
+  }
+
+  // Foreground anime-painted sakura tree with whisper-soft breeze sway
+  const sway = Math.sin(t * 0.72) * 2.2;
+  ctx.drawImage(treeBack, sway * 0.85, 0, W, H);
+  ctx.drawImage(treeWood, 0, 0, W, H);
+  ctx.drawImage(treeFront, sway * 1.15, Math.cos(t * 0.65) * 0.8, W, H);
+
+  // Drifting airborne sakura petals in foreground
+  for (const p of petals) {
+    if (p.down) continue;
     ctx.save(); ctx.translate(p.x, p.y);
-    ctx.scale(1, p.down ? 0.5 : 0.55 + 0.45 * Math.abs(Math.cos(p.a * 1.3)));
-    ctx.rotate(p.a); petal(ctx, p.size, p.color); ctx.restore();
+    ctx.scale(1, 0.48 + 0.52 * Math.abs(Math.cos(p.tiltP)));
+    ctx.rotate(p.a);
+    drawSakuraPetalShape(ctx, p.size, p.color);
+    ctx.restore();
   }
 }
 
+refreshDock();
 resize();
-let prev = performance.now();
+seedInitialPetals();
+
+let prev = performance.now(), simTime = 0;
 function frame(now) {
-  const dt = Math.min((now - prev) / 1000, 0.03);
-  prev = now;
-  update(dt, now / 1000);
-  draw(now / 1000);
+  const dt = Math.min((now - prev) / 1000, 0.033);
+  prev = now; simTime += dt;
+  update(dt, simTime);
+  draw(simTime);
   requestAnimationFrame(frame);
 }
 requestAnimationFrame(frame);
