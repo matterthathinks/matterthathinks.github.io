@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flocking Arrows — Matter That Thinks</title>
+<style>
+  html, body {
+    margin: 0; height: 100%; overflow: hidden;
+    background: #14161c;
+    transition: background 0.35s ease;
+    user-select: none; -webkit-user-select: none;
+  }
+  body.light { background: #f3efe8; }
+  canvas { display: block; width: 100%; height: 100%; touch-action: none; }
+
+  /* Unified discreet hover-to-expand control orb */
+  .dock {
+    position: fixed; top: 16px; right: 16px; z-index: 10;
+    display: flex; align-items: center; flex-direction: row-reverse;
+    height: 36px; padding: 0; border-radius: 999px;
+    border: 1px solid rgba(247, 198, 112, 0.22);
+    background: rgba(20, 22, 30, 0.32);
+    backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.16);
+    opacity: 0.32;
+    transition: opacity .35s ease, background .35s ease, border-color .35s ease, box-shadow .35s ease, padding .35s cubic-bezier(.22,1,.36,1);
+  }
+  .dock:hover, .dock:focus-within, .dock.open {
+    opacity: 0.96; padding: 0 4px;
+    background: rgba(22, 24, 34, 0.66);
+    border-color: rgba(247, 198, 112, 0.36);
+    box-shadow: 0 8px 26px rgba(0, 0, 0, 0.26), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  }
+  .dock-toggle {
+    flex: 0 0 36px; width: 36px; height: 36px; border: 0; padding: 0;
+    background: transparent; color: #f4e6cc;
+    display: grid; place-items: center; cursor: pointer; border-radius: 50%;
+    transition: transform .35s cubic-bezier(.22,1,.36,1), opacity .25s ease;
+  }
+  .dock:hover .dock-toggle, .dock:focus-within .dock-toggle, .dock.open .dock-toggle { transform: rotate(90deg); opacity: 0.65; }
+  .dock-items {
+    display: flex; align-items: center; gap: 2px;
+    max-width: 0; opacity: 0; overflow: hidden; pointer-events: none;
+    transition: max-width .42s cubic-bezier(.22,1,.36,1), opacity .26s ease .04s, margin .35s ease;
+  }
+  .dock:hover .dock-items, .dock:focus-within .dock-items, .dock.open .dock-items {
+    max-width: 170px; opacity: 1; pointer-events: auto; margin-right: 2px;
+  }
+  .dock button.item, .dock a.item {
+    width: 32px; height: 32px; padding: 0; border: 0; border-radius: 50%;
+    display: grid; place-items: center; cursor: pointer; text-decoration: none;
+    background: transparent; color: #f4e6cc;
+    transition: background .2s ease, color .2s ease, transform .14s ease, opacity .2s ease;
+  }
+  .dock button.item:hover, .dock a.item:hover { background: rgba(247, 178, 56, 0.16); transform: scale(1.06); }
+  .dock button.item:active { transform: scale(0.92); }
+  .dock button.item.off { opacity: 0.45; }
+  .dock button.item.active { background: rgba(247, 164, 12, 0.24); color: #ffd478; }
+  .dock svg { width: 16px; height: 16px; display: block; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+
+  body.light .dock { background: rgba(248, 244, 236, 0.42); border-color: rgba(40, 32, 22, 0.16); }
+  body.light .dock:hover, body.light .dock:focus-within, body.light .dock.open { background: rgba(252, 248, 242, 0.78); border-color: rgba(40, 32, 22, 0.28); }
+  body.light .dock-toggle, body.light .dock button.item, body.light .dock a.item { color: #2b241b; }
+  body.light .dock button.item:hover, body.light .dock a.item:hover { background: rgba(180, 114, 16, 0.12); }
+  body.light .dock button.item.active { background: rgba(210, 134, 18, 0.2); color: #8c5200; }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+
+<div class="dock" id="dock" aria-label="Controls">
+  <button class="dock-toggle" id="dockToggle" aria-label="Controls" title="Controls">
+    <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.2"/><circle cx="12" cy="12" r="7.5" stroke-dasharray="2.4 4.2"/></svg>
+  </button>
+  <div class="dock-items">
+    <a class="item" href="/seasons/" title="Back to Seasons" aria-label="Back to Seasons">
+      <svg viewBox="0 0 24 24"><path d="M15 6 9 12l6 6"/></svg>
+    </a>
+    <button class="item" id="themeBtn" aria-label="Theme" title="Dark / Light"></button>
+    <button class="item active" id="modeBtn" aria-label="Pointer mode" title="Flee / Follow (F)">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 4v3M12 17v3M4 12h3M17 12h3"/></svg>
+    </button>
+    <button class="item active" id="trailBtn" aria-label="Trails" title="Wake trails (T)">
+      <svg viewBox="0 0 24 24"><path d="M4 17c4-6 8-6 12-10l4 2-2 4c-4 4-8 4-14 4Z"/></svg>
+    </button>
+  </div>
+</div>
+
+<script>
+// ---------- SETTINGS ----------
+const ARROWS = 64;             // flock size (auto-scaled gently on small screens)
+const POINTER_RADIUS = 155;    // radius of flee / follow influence
+const MAX_SPEED = 240;         // top glide speed
+const MIN_SPEED = 78;          // minimum cruise speed
+const TRAIL_LENGTH = 16;       // wake ribbon segments
+// ------------------------------
+
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+const $ = id => document.getElementById(id);
+
+let W = 1, H = 1, dpr = 1;
+let lightMode = false;
+let attractMode = false;       // false = gentle flee, true = graceful follow
+let trailsOn = true;
+let pointerDown = false;
+const pointer = { x: -999, y: -999, active: false };
+
+const rand = (a, b) => a + Math.random() * (b - a);
+const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
+
+let boids = [];
+function initBoids() {
+  const count = Math.round(clamp(ARROWS * Math.min(1.1, Math.max(0.6, (W * H) / (1280 * 720))), 34, 88));
+  boids = Array.from({ length: count }, () => {
+    const a = rand(0, Math.PI * 2);
+    const spd = rand(MIN_SPEED, 165);
+    return {
+      x: rand(40, W - 40), y: rand(40, H - 40),
+      vx: Math.cos(a) * spd, vy: Math.sin(a) * spd,
+      size: rand(0.84, 1.16),
+      hueShift: rand(-10, 14),
+      trail: []
+    };
+  });
+}
+
+function resize() {
+  dpr = Math.min(window.devicePixelRatio || 1, 2);
+  W = innerWidth; H = innerHeight;
+  canvas.width = Math.ceil(W * dpr);
+  canvas.height = Math.ceil(H * dpr);
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  if (!boids.length) initBoids();
+  else for (const b of boids) { b.x = clamp(b.x, 12, W - 12); b.y = clamp(b.y, 12, H - 12); }
+}
+addEventListener('resize', resize);
+
+// ---------- BOIDS FLOCKING WITH SOFT EDGE STEERING ----------
+function update(dt) {
+  const perception = 82;
+  const separation = 28;
+  const edgeMargin = Math.min(120, Math.min(W, H) * 0.16);
+  const edgeTurn = 340;
+  const effectiveAttract = attractMode !== pointerDown; // holding temporarily flips mode!
+
+  for (const b of boids) {
+    let n = 0, ax = 0, ay = 0, cx = 0, cy = 0, sx = 0, sy = 0;
+    for (const o of boids) {
+      if (o === b) continue;
+      const dx = o.x - b.x, dy = o.y - b.y;
+      const d = Math.hypot(dx, dy);
+      if (d > perception || d < 0.001) continue;
+      n++;
+      ax += o.vx; ay += o.vy;
+      cx += dx; cy += dy;
+      if (d < separation) {
+        const inv = (1 - d / separation) / d;
+        sx -= dx * inv; sy -= dy * inv;
+      }
+    }
+    if (n > 0) {
+      const fx = (ax / n - b.vx) * 1.45 + (cx / n) * 0.95 + sx * 320;
+      const fy = (ay / n - b.vy) * 1.45 + (cy / n) * 0.95 + sy * 320;
+      b.vx += fx * dt;
+      b.vy += fy * dt;
+    }
+
+    // Soft curved wall avoidance (never hard abrupt bounce flips!)
+    if (b.x < edgeMargin)     b.vx += ((edgeMargin - b.x) / edgeMargin) * edgeTurn * dt;
+    if (b.x > W - edgeMargin) b.vx -= ((b.x - (W - edgeMargin)) / edgeMargin) * edgeTurn * dt;
+    if (b.y < edgeMargin)     b.vy += ((edgeMargin - b.y) / edgeMargin) * edgeTurn * dt;
+    if (b.y > H - edgeMargin) b.vy -= ((b.y - (H - edgeMargin)) / edgeMargin) * edgeTurn * dt;
+
+    // Gentle pointer flee or graceful follow swirl
+    if (pointer.active) {
+      const dx = b.x - pointer.x, dy = b.y - pointer.y;
+      const d = Math.hypot(dx, dy);
+      if (effectiveAttract) {
+        if (d > 26 && d < 360) {
+          const pull = clamp(d / 180, 0.3, 1) * 280;
+          // Slight tangential orbit so arrows flow gracefully around cursor
+          b.vx += ((-dx / d) * pull + (-dy / d) * 75) * dt;
+          b.vy += ((-dy / d) * pull + (dx / d) * 75) * dt;
+        }
+      } else if (d < POINTER_RADIUS && d > 1) {
+        const push = Math.pow(1 - d / POINTER_RADIUS, 1.35) * 980;
+        b.vx += (dx / d) * push * dt;
+        b.vy += (dy / d) * push * dt;
+      }
+    }
+
+    // Speed clamp + subtle cruise drift
+    const spd = Math.hypot(b.vx, b.vy) || 1;
+    const target = clamp(spd, MIN_SPEED, MAX_SPEED);
+    b.vx = (b.vx / spd) * target;
+    b.vy = (b.vy / spd) * target;
+
+    b.x += b.vx * dt;
+    b.y += b.vy * dt;
+
+    if (trailsOn) {
+      b.trail.push({ x: b.x, y: b.y });
+      if (b.trail.length > TRAIL_LENGTH) b.trail.shift();
+    } else if (b.trail.length) {
+      b.trail.length = 0;
+    }
+  }
+}
+
+function draw() {
+  ctx.clearRect(0, 0, W, H);
+
+  // Subtle ambient cursor halo when interacting
+  if (pointer.active) {
+    const isFollow = attractMode !== pointerDown;
+    const r = isFollow ? 64 : 88;
+    const g = ctx.createRadialGradient(pointer.x, pointer.y, 0, pointer.x, pointer.y, r);
+    const rgb = lightMode ? '186,118,24' : '247,178,56';
+    g.addColorStop(0, `rgba(${rgb},${isFollow ? 0.14 : 0.08})`);
+    g.addColorStop(1, `rgba(${rgb},0)`);
+    ctx.fillStyle = g;
+    ctx.beginPath(); ctx.arc(pointer.x, pointer.y, r, 0, Math.PI * 2); ctx.fill();
+  }
+
+  // Soft wake ribbons
+  if (trailsOn) {
+    ctx.lineCap = 'round';
+    for (const b of boids) {
+      if (b.trail.length < 2) continue;
+      for (let i = 1; i < b.trail.length; i++) {
+        const f = i / b.trail.length;
+        const p0 = b.trail[i - 1], p1 = b.trail[i];
+        ctx.strokeStyle = lightMode
+          ? `rgba(176, 108, 14, ${f * 0.2})`
+          : `rgba(247, 174, 48, ${f * 0.24})`;
+        ctx.lineWidth = f * 2.2 * b.size;
+        ctx.beginPath(); ctx.moveTo(p0.x, p0.y); ctx.lineTo(p1.x, p1.y); ctx.stroke();
+      }
+    }
+  }
+
+  // Sleek tapered notched chevron arrows
+  for (const b of boids) {
+    const spd = Math.hypot(b.vx, b.vy);
+    const heat = clamp((spd - MIN_SPEED) / (MAX_SPEED - MIN_SPEED), 0, 1);
+    const light = lightMode ? (44 - heat * 8) : (52 + heat * 16);
+    const hue = clamp(36 + b.hueShift + heat * 6, 26, 48);
+    ctx.save();
+    ctx.translate(b.x, b.y);
+    ctx.rotate(Math.atan2(b.vy, b.vx));
+    ctx.scale(b.size, b.size);
+    ctx.fillStyle = `hsl(${hue}, 92%, ${light}%)`;
+    ctx.beginPath();
+    ctx.moveTo(12, 0);
+    ctx.lineTo(-9, -6.4);
+    ctx.lineTo(-5.2, 0);
+    ctx.lineTo(-9, 6.4);
+    ctx.closePath();
+    ctx.fill();
+    ctx.restore();
+  }
+}
+
+// ---------- POINTER ----------
+addEventListener('pointermove', e => { pointer.x = e.clientX; pointer.y = e.clientY; pointer.active = true; });
+addEventListener('pointerdown', e => {
+  if ($('dock').contains(e.target)) return;
+  $('dock').classList.remove('open');
+  pointerDown = true; pointer.x = e.clientX; pointer.y = e.clientY; pointer.active = true;
+});
+addEventListener('pointerup', e => { pointerDown = false; if (e.pointerType !== 'mouse') { pointer.active = false; pointer.x = pointer.y = -999; } });
+addEventListener('pointercancel', () => { pointerDown = false; pointer.active = false; pointer.x = pointer.y = -999; });
+document.addEventListener('pointerleave', () => { pointerDown = false; pointer.active = false; pointer.x = pointer.y = -999; });
+
+// ---------- DOCK ----------
+const ICONS = {
+  moon: '<svg viewBox="0 0 24 24"><path d="M19 14.2A7.5 7.5 0 0 1 9.8 5a7.5 7.5 0 1 0 9.2 9.2Z"/></svg>',
+  sun:  '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 3v2.2M12 18.8V21M3 12h2.2M18.8 12H21M5.6 5.6l1.6 1.6M16.8 16.8l1.6 1.6M18.4 5.6l-1.6 1.6M7.2 16.8l-1.6 1.6"/></svg>'
+};
+function syncUI() {
+  document.body.classList.toggle('light', lightMode);
+  $('themeBtn').innerHTML = lightMode ? ICONS.sun : ICONS.moon;
+  $('modeBtn').classList.toggle('active', attractMode);
+  $('modeBtn').classList.toggle('off', !attractMode);
+  $('trailBtn').classList.toggle('active', trailsOn);
+  $('trailBtn').classList.toggle('off', !trailsOn);
+}
+$('dockToggle').onclick = e => { e.stopPropagation(); $('dock').classList.toggle('open'); };
+$('themeBtn').onclick = () => { lightMode = !lightMode; syncUI(); };
+$('modeBtn').onclick = () => { attractMode = !attractMode; syncUI(); };
+$('trailBtn').onclick = () => { trailsOn = !trailsOn; syncUI(); };
+addEventListener('keydown', e => {
+  const k = e.key.toLowerCase();
+  if (k === 'f') { attractMode = !attractMode; syncUI(); }
+  else if (k === 't') { trailsOn = !trailsOn; syncUI(); }
+  else if (k === 'd') { lightMode = !lightMode; syncUI(); }
+});
+
+syncUI();
+resize();
+let prev = performance.now();
+function frame(now) {
+  const dt = Math.min((now - prev) / 1000, 0.033);
+  prev = now;
+  update(dt);
+  draw();
+  requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+</script>
+</body>
+</html>
