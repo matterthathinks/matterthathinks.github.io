@@ -57,7 +57,7 @@
   .dock svg { width: 16px; height: 16px; display: block; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
   body.day .dock { background: rgba(244, 250, 255, 0.36); border-color: rgba(29, 51, 71, 0.16); }
   body.day .dock:hover, body.day .dock:focus-within, body.day .dock.open { background: rgba(248, 252, 255, 0.72); border-color: rgba(29, 51, 71, 0.28); }
-  body.day .dock-toggle, body.day .dock button.item { color: #1d3347; }
+  body.day .dock-toggle, body.day .dock button.item, body.day .dock a.item { color: #1d3347; }
   body.day .dock button.item:hover { background: rgba(29, 51, 71, 0.1); }
   body.day .dock button.item.active { background: rgba(110, 152, 192, 0.22); color: #14283b; }
 </style>
@@ -410,58 +410,6 @@ function tree(x, y, s, t) {
   ctx.globalAlpha = 1; dot(0, -158, 2.8, '#f3d9a4');
   ctx.restore();
 }
-const roof = { snow: 0.45, slide: 0, side: 1 };
-const smoke = [];
-let smokeTimer = 0;
-
-function cabinMetrics() {
-  const s = Math.max(0.66, Math.min(1.22, W / 1320, H / 740));
-  return { x: W * 0.77, y: H - 6, w: 170 * s, h: 92 * s, roofH: 64 * s, s };
-}
-
-function updateRoof(dt, t) {
-  const cm = cabinMetrics();
-  if (roof.slide === 0) {
-    if (snowing) roof.snow = Math.min(1, roof.snow + dt * 0.045);
-    // Brush near the roof or let full snow slide off gently!
-    const nearRoof = pointer.x > cm.x - cm.w * 0.65 && pointer.x < cm.x + cm.w * 0.65 &&
-                     pointer.y > cm.y - cm.h - cm.roofH - 18 && pointer.y < cm.y - cm.h + 16;
-    if (roof.snow >= 0.95 || (nearRoof && roof.snow > 0.28)) {
-      roof.slide = 0.01;
-      roof.side = pointer.x > cm.x ? 1 : (Math.random() < 0.5 ? -1 : 1);
-    }
-  } else {
-    roof.slide += dt * (0.45 + roof.slide * 1.45);
-    if (roof.slide >= 1) {
-      const landX = cm.x + roof.side * cm.w * 0.54;
-      addSnow(ledges[0], landX, Math.max(4, roof.snow * 14), 14);
-      for (let i = 0; i < 16; i++) {
-        puffs.push({ x: landX + rand(-24, 24), y: H - 10, vx: rand(-65, 65), vy: rand(-140, -25), r: rand(1.2, 3.2), life: 1 });
-      }
-      roof.snow = 0;
-      roof.slide = 0;
-    }
-  }
-
-  // Gentle curling chimney smoke
-  smokeTimer -= dt;
-  if (smokeTimer <= 0) {
-    smokeTimer = 0.42;
-    smoke.push({
-      x: cm.x + cm.w * 0.24, y: cm.y - cm.h - cm.roofH * 0.72 - 18 * cm.s,
-      vx: rand(6, 16), vy: rand(-22, -34), r: 5 * cm.s, life: 0, maxLife: rand(3.2, 4.6)
-    });
-  }
-  for (let i = smoke.length - 1; i >= 0; i--) {
-    const p = smoke[i];
-    p.life += dt;
-    p.x += (p.vx + Math.sin(t * 0.9 + i) * 7) * dt;
-    p.y += p.vy * dt;
-    p.r += 7.5 * dt;
-    if (p.life >= p.maxLife) smoke.splice(i, 1);
-  }
-}
-
 function drawHills() {
   const fill = theme === THEMES.day ? '#cbe0ef' : '#1b2232';
   const fillNear = theme === THEMES.day ? '#e2eef6' : '#252e40';
@@ -478,8 +426,8 @@ function drawHills() {
   ctx.lineTo(W, H); ctx.closePath(); ctx.fill();
 }
 
-function drawIgloo(x, y, s) {
-  ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+function drawIgloo(x, y, s, flip = false) {
+  ctx.save(); ctx.translate(x, y); ctx.scale(flip ? -s : s, s);
   shadow(0, -2, 76);
 
   // Main snow dome
@@ -522,129 +470,6 @@ function drawIgloo(x, y, s) {
   ctx.restore();
 }
 
-function drawCabin(t) {
-  const { x, y, w, h, roofH, s } = cabinMetrics();
-
-  // Gentle curling chimney smoke behind roof
-  for (const p of smoke) {
-    const a = (1 - p.life / p.maxLife) * (theme === THEMES.day ? 0.24 : 0.16);
-    ctx.fillStyle = theme === THEMES.day ? `rgba(255,255,255,${a})` : `rgba(210,220,235,${a})`;
-    ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2); ctx.fill();
-  }
-
-  ctx.save(); ctx.translate(x, y);
-  shadow(0, -2, w * 0.62);
-
-  // Stone chimney
-  ctx.fillStyle = theme === THEMES.day ? '#7c7674' : '#3a3c48';
-  ctx.fillRect(w * 0.17, -h - roofH * 0.85, 22 * s, 44 * s);
-  ctx.fillStyle = theme.snow;
-  ctx.beginPath(); ctx.roundRect(w * 0.15, -h - roofH * 0.88, 26 * s, 7 * s, 3); ctx.fill();
-
-  // Warm timber cabin walls
-  const wg = ctx.createLinearGradient(-w * 0.44, 0, w * 0.44, 0);
-  wg.addColorStop(0, theme === THEMES.day ? '#755442' : '#4a352c');
-  wg.addColorStop(1, theme === THEMES.day ? '#5b3f30' : '#32231e');
-  ctx.fillStyle = wg;
-  ctx.fillRect(-w * 0.44, -h, w * 0.88, h);
-
-  // Subtle horizontal log plank lines
-  ctx.strokeStyle = 'rgba(20, 10, 8, 0.22)'; ctx.lineWidth = 1;
-  for (let py = -h + 14 * s; py < 0; py += 14 * s) {
-    ctx.beginPath(); ctx.moveTo(-w * 0.44, py); ctx.lineTo(w * 0.44, py); ctx.stroke();
-  }
-
-  // Arched cozy wooden door
-  ctx.fillStyle = theme === THEMES.day ? '#482e22' : '#261813';
-  ctx.beginPath(); ctx.roundRect(-w * 0.30, -52 * s, 30 * s, 52 * s, [12 * s, 12 * s, 0, 0]); ctx.fill();
-  ctx.fillStyle = '#e5bc66';
-  ctx.beginPath(); ctx.arc(-w * 0.30 + 23 * s, -24 * s, 2.2 * s, 0, Math.PI * 2); ctx.fill();
-
-  // Warm glowing mullioned window spilling soft light onto the snow
-  const wx = w * 0.12, wy = -56 * s, ww = 38 * s, wh = 34 * s;
-  const flicker = 0.94 + 0.06 * Math.sin(t * 2.6);
-  const halo = ctx.createRadialGradient(wx + ww * 0.5, wy + wh * 0.5, 4, wx + ww * 0.5, wy + wh * 0.5, 76 * s);
-  halo.addColorStop(0, `rgba(255, 206, 118, ${0.34 * flicker})`);
-  halo.addColorStop(1, 'rgba(255, 198, 108, 0)');
-  ctx.fillStyle = halo;
-  ctx.beginPath(); ctx.arc(wx + ww * 0.5, wy + wh * 0.5, 76 * s, 0, Math.PI * 2); ctx.fill();
-
-  ctx.fillStyle = '#ffd990';
-  ctx.beginPath(); ctx.roundRect(wx, wy, ww, wh, 3); ctx.fill();
-  ctx.strokeStyle = theme === THEMES.day ? '#4b3328' : '#2a1c17'; ctx.lineWidth = 2.6 * s;
-  ctx.strokeRect(wx, wy, ww, wh);
-  ctx.beginPath();
-  ctx.moveTo(wx + ww * 0.5, wy); ctx.lineTo(wx + ww * 0.5, wy + wh);
-  ctx.moveTo(wx, wy + wh * 0.5); ctx.lineTo(wx + ww, wy + wh * 0.5);
-  ctx.stroke();
-
-  // Steep dark slate pitched roof
-  ctx.fillStyle = theme === THEMES.day ? '#4e5864' : '#252a36';
-  ctx.beginPath();
-  ctx.moveTo(-w * 0.56, -h + 4 * s);
-  ctx.lineTo(0, -h - roofH);
-  ctx.lineTo(w * 0.56, -h + 4 * s);
-  ctx.closePath(); ctx.fill();
-
-  // Accumulating & sliding snow blanket resting along the pitched roof!
-  if (roof.snow > 0.04) {
-    const thick = (3 + roof.snow * 14) * s;
-    const slip = roof.slide * 64 * s;
-    ctx.fillStyle = theme.snow;
-    // Left roof slope
-    ctx.beginPath();
-    ctx.moveTo(-w * 0.57, -h + 4 * s + (roof.side < 0 ? slip : 0));
-    ctx.lineTo(0, -h - roofH - thick * 0.4 + (roof.side < 0 ? slip * 0.65 : 0));
-    ctx.lineTo(0, -h - roofH + 5 * s + (roof.side < 0 ? slip * 0.65 : 0));
-    ctx.lineTo(-w * 0.53, -h + thick * 0.45 + 6 * s + (roof.side < 0 ? slip : 0));
-    ctx.closePath(); ctx.fill();
-    // Right roof slope
-    ctx.beginPath();
-    ctx.moveTo(w * 0.57, -h + 4 * s + (roof.side > 0 ? slip : 0));
-    ctx.lineTo(0, -h - roofH - thick * 0.4 + (roof.side > 0 ? slip * 0.65 : 0));
-    ctx.lineTo(0, -h - roofH + 5 * s + (roof.side > 0 ? slip * 0.65 : 0));
-    ctx.lineTo(w * 0.53, -h + thick * 0.45 + 6 * s + (roof.side > 0 ? slip : 0));
-    ctx.closePath(); ctx.fill();
-  }
-
-  ctx.restore();
-}
-
-function drawCandlestick(x, y, s, t) {
-  ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
-  shadow(0, -1, 18);
-  const fl = Math.sin(t * 7.2) * 0.08 + Math.sin(t * 15.1) * 0.04;
-  // Soft golden aura spilling onto nearby snow
-  const g = ctx.createRadialGradient(0, -38, 2, 0, -38, 48);
-  g.addColorStop(0, `rgba(255, 206, 112, ${0.42 + fl})`);
-  g.addColorStop(1, 'rgba(255, 196, 98, 0)');
-  ctx.fillStyle = g;
-  ctx.beginPath(); ctx.arc(0, -38, 48, 0, Math.PI * 2); ctx.fill();
-
-  // Brass dish & holder
-  ctx.fillStyle = '#c49648';
-  ctx.beginPath(); ctx.ellipse(0, -3, 12, 3.5, 0, 0, Math.PI * 2); ctx.fill();
-  ctx.fillRect(-3, -12, 6, 9);
-  ctx.fillStyle = '#e6be72';
-  ctx.beginPath(); ctx.ellipse(0, -12, 5.5, 2, 0, 0, Math.PI * 2); ctx.fill();
-
-  // Ivory wax taper candle
-  ctx.fillStyle = '#f5eedc';
-  ctx.beginPath(); ctx.roundRect(-3.6, -34, 7.2, 22, 2); ctx.fill();
-  // Wick & flickering teardrop flame
-  ctx.strokeStyle = '#2c1e16'; ctx.lineWidth = 1.2;
-  ctx.beginPath(); ctx.moveTo(0, -34); ctx.lineTo(0, -38); ctx.stroke();
-  ctx.fillStyle = '#ffbc48';
-  ctx.beginPath();
-  ctx.moveTo(0, -36);
-  ctx.bezierCurveTo(4.6, -38, 4, -46, fl * 8, -51);
-  ctx.bezierCurveTo(-4, -46, -4.6, -38, 0, -36);
-  ctx.fill();
-  ctx.fillStyle = '#fff5cf';
-  ctx.beginPath(); ctx.ellipse(0, -40, 1.8, 3.4, 0, 0, Math.PI * 2); ctx.fill();
-  ctx.restore();
-}
-
 function candyCane(x, y, s, tilt) {
   ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.rotate(tilt);
   ctx.lineWidth = 11; ctx.lineCap = 'round';
@@ -665,14 +490,10 @@ function draw(t) {
   ctx.save(); ctx.translate(0, 52); lights(t); ctx.restore();
 
   const s = Math.max(0.58, Math.min(1.22, W / 1380, H / 760));
-  // Mid-ground winter village silhouettes: cozy snow igloo + small snow-sliding cabin
-  drawIgloo(W * 0.31, H - 10, s * 1.05);
-  drawCabin(t);
-
-  // Foreground festive touches: snow-laden fir tree, candy cane, and glowing brass candlestick
+  // Left side: snow-laden fir tree and candy cane; right side: cozy glowing igloo facing inward
   tree(W * 0.11, H - 8, s * 1.46, t);
   candyCane(W * 0.11 + 106 * s, H - 6, s * 1.12, 0.18);
-  drawCandlestick(W * 0.61, H - 6, s * 1.08, t);
+  drawIgloo(Math.min(W * 0.79, W - 76 * s), H - 10, s * 1.12, true);
 
   ledges.forEach(drawPile);
   for (const o of [...rolls].sort((a, b) => level(a) - level(b))) {
@@ -694,7 +515,6 @@ function frame(now) {
   const dt = Math.min((now - prev) / 1000, 0.03);
   prev = now;
   update(dt, now / 1000);
-  updateRoof(dt, now / 1000);
   draw(now / 1000);
   requestAnimationFrame(frame);
 }
