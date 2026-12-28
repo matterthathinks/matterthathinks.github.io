@@ -18,32 +18,34 @@
 <style>
 /* ── TOKENS ── */
 :root {
-  --bg:       #f7f4ef;
-  --bg2:      #ede9e1;
-  --bg3:      #e3ddd2;
-  --ink:      #18160f;
-  --ink2:     #3a3628;
-  --ink3:     #7a7264;
-  --rule:     #d0c9bc;
-  --accent:   #2c4a3e;
-  --accent2:  #4a7c66;
-  --gold:     #a07828;
+  --bg:       #f6f3ee;
+  --bg2:      #fffdfa;
+  --bg3:      #f2ede4;
+  --ink:      #1c2128;
+  --ink2:     #4e5662;
+  --ink3:     #6e7682;
+  --rule:     #e4ded3;
+  --accent:   #1d5c56;
+  --accent2:  #154541;
+  --gold:     #8f6200;
   --serif:    'Cormorant Garamond', Georgia, serif;
   --sans:     'DM Sans', system-ui, sans-serif;
   --mono:     'DM Mono', monospace;
   --t:        0.2s ease;
+  color-scheme: light;
 }
 [data-theme="dark"] {
-  --bg:       #111009;
-  --bg2:      #1a1812;
-  --bg3:      #242018;
-  --ink:      #f0ece2;
-  --ink2:     #c8c2b0;
-  --ink3:     #7a7264;
-  --rule:     #2e2b22;
-  --accent:   #5a9e80;
-  --accent2:  #7bbda0;
-  --gold:     #c09848;
+  --bg:       #101317;
+  --bg2:      #171b21;
+  --bg3:      #1e232b;
+  --ink:      #eae7e1;
+  --ink2:     #b4bbc5;
+  --ink3:     #8b93a0;
+  --rule:     #282e37;
+  --accent:   #79c7bc;
+  --accent2:  #96d4cb;
+  --gold:     #e0b868;
+  color-scheme: dark;
 }
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 html { font-size: 16px; scroll-behavior: smooth; }
@@ -84,6 +86,7 @@ a { color: inherit; text-decoration: none; }
   text-transform: uppercase; color: var(--bg); background: var(--accent);
   padding: 0.4rem 1rem; border-radius: 4px; white-space: nowrap; transition: opacity var(--t);
 }
+[data-theme="dark"] .substack-btn { color: #0c1716; }
 .substack-btn:hover { opacity: 0.8; }
 .theme-toggle {
   width: 34px; height: 34px; border: 1px solid var(--rule); border-radius: 6px;
@@ -361,6 +364,9 @@ a { color: inherit; text-decoration: none; }
   background: #fff; padding: 0.7rem 1.75rem; border-radius: 4px; transition: opacity var(--t);
 }
 .subscribe-cta:hover { opacity: 0.85; }
+[data-theme="dark"] .subscribe-band { background: #1a2d2d; border-top: 1px solid var(--rule); }
+[data-theme="dark"] .subscribe-band p { color: var(--ink2); }
+[data-theme="dark"] .subscribe-cta { background: var(--accent); color: #0c1716; }
 
 /* ── FOOTER ── */
 footer {
@@ -411,9 +417,7 @@ footer {
     <nav class="header-nav">
       <a href="#essays">Essays</a>
       <a href="#archive">Archive</a>
-      <a href="#prep">Prep</a>
       <a href="#tools">Tools</a>
-      <a href="/seasons/">Seasons</a>
       <a href="#about">About</a>
     </nav>
     <div class="header-right">
@@ -691,13 +695,13 @@ footer {
     </div>
   </div><!-- /archive -->
 
-  <!-- TOOLS & EXAM PREP -->
+  <!-- TOOLS -->
   <section class="tools-section" id="tools">
-    <div class="tools-title">Tools, prep &amp; <em>experiments</em></div>
+    <div class="tools-title">Tools &amp; <em>experiments</em></div>
     <p class="tools-sub">Free, browser-based study hubs and small web tools built alongside the writing — no paywall, optional cross-device sync.</p>
 
     <div class="tools-group" id="prep">
-      <div class="tools-group-label">Exam Preparation &nbsp;·&nbsp; CAT · XAT · SNAP · SBI</div>
+      <div class="tools-group-label">Exam Preparation &nbsp;·&nbsp; MBA &amp; Banking</div>
       <div class="tools-grid">
         <a href="/mock-tests/" class="tool-card">
           <span class="tool-cat">20 Papers &nbsp;·&nbsp; 1,703 Qs</span>
@@ -807,9 +811,7 @@ footer {
   <nav class="footer-nav">
     <a href="#essays">Essays</a>
     <a href="#archive">Archive</a>
-    <a href="#prep">Prep</a>
     <a href="#tools">Tools</a>
-    <a href="/seasons/">Seasons</a>
     <a href="#about">About</a>
     <a href="https://matterthathinks.substack.com" target="_blank">Substack</a>
   </nav>
@@ -830,7 +832,14 @@ function applyTheme(dark) {
 }
 (function(){
   var saved = null;
-  try { saved = localStorage.getItem('mtt-theme'); } catch(e){}
+  try {
+    saved = localStorage.getItem('mtt-theme')
+         || localStorage.getItem('english.theme')
+         || localStorage.getItem('quants.theme')
+         || localStorage.getItem('reasoning.theme')
+         || localStorage.getItem('mockTestThemeV1');
+    if (saved) saved = saved.replace(/"/g, '').trim();
+  } catch(e){}
   applyTheme(saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches);
 })();
 btn.addEventListener('click', function() {

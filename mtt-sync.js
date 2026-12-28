@@ -57,6 +57,10 @@
     "reasoning.theme", "reasoning.scale",
     "wordTrainer.theme"
   ]);
+  const THEME_KEYS = new Set([
+    "mtt-theme", "mockTestThemeV1", "english.theme",
+    "quants.theme", "reasoning.theme", "wordTrainer.theme"
+  ]);
 
   const SYNC_KEYS = [
     // Root
@@ -370,8 +374,21 @@
   }
 
   /* ---------- Debounced localStorage watcher ---------- */
+  let mirroringTheme = false;
   Storage.prototype.setItem = function (k, v) {
     origSetItem.apply(this, arguments);
+    if (this === localStorage && !isApplyingRemote && !mirroringTheme && THEME_KEYS.has(k)) {
+      const norm = String(v || "").replace(/"/g, "").trim();
+      if (norm === "dark" || norm === "light") {
+        mirroringTheme = true;
+        try {
+          THEME_KEYS.forEach(tk => { if (tk !== k) origSetItem.call(localStorage, tk, norm); });
+          if (currentUser) dirtyKeys.add("mtt-theme");
+        } finally {
+          mirroringTheme = false;
+        }
+      }
+    }
     if (this === localStorage && !isApplyingRemote && currentUser && SYNC_KEY_SET.has(k)) {
       dirtyKeys.add(k);
       clearTimeout(pushTimer);
