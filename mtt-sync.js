@@ -88,6 +88,7 @@
   const SYNC_KEY_SET = new Set(SYNC_KEYS);
 
   const origSetItem = Storage.prototype.setItem;
+  const origRemoveItem = Storage.prototype.removeItem;
   let sbClient = null;
   let sdkPromise = null;
   let currentUser = null;
@@ -95,6 +96,7 @@
   let syncStatus = "idle"; // idle | syncing | ok | err
   let lastError = "";
   let dirtyKeys = new Set();
+  let dirtyDeletes = new Set();
   let pushTimer = null;
 
   /* ---------- Safe localStorage helpers ---------- */
@@ -150,16 +152,41 @@
     return false;
   }
 
+  function loadDeletedAttempts() {
+    try {
+      const raw = JSON.parse(localStorage.getItem("mtt.sync.deletedAttempts") || "[]");
+      return new Set(Array.isArray(raw) ? raw : []);
+    } catch (e) { return new Set(); }
+  }
+  window.mttRecordDeletedAttempt = function (testId, ts) {
+    if (!testId || !ts) return;
+    try {
+      const s = loadDeletedAttempts();
+      s.add(`${testId}::${ts}`);
+      origSetItem.call(localStorage, "mtt.sync.deletedAttempts", JSON.stringify([...s].slice(-200)));
+      if (currentUser) {
+        dirtyKeys.add("mockTestHistoryV1");
+        clearTimeout(pushTimer);
+        pushTimer = setTimeout(flushDirtyKeys, 400);
+      }
+    } catch (e) {}
+  };
+
   /* ---------- Merge Logic ---------- */
   function mergeMockHistory(localVal, cloudVal) {
     const out = {};
     const l = (localVal && typeof localVal === "object") ? localVal : {};
     const c = (cloudVal && typeof cloudVal === "object") ? cloudVal : {};
+    const tomb = loadDeletedAttempts();
     const ids = new Set([...Object.keys(l), ...Object.keys(c)]);
     ids.forEach(tid => {
       const map = new Map();
-      (Array.isArray(c[tid]) ? c[tid] : []).forEach(a => { if (a && a.timestamp) map.set(a.timestamp, a); });
-      (Array.isArray(l[tid]) ? l[tid] : []).forEach(a => { if (a && a.timestamp) map.set(a.timestamp, a); });
+      (Array.isArray(c[tid]) ? c[tid] : []).forEach(a => {
+        if (a && a.timestamp && !tomb.has(`${tid}::${a.timestamp}`)) map.set(a.timestamp, a);
+      });
+      (Array.isArray(l[tid]) ? l[tid] : []).forEach(a => {
+        if (a && a.timestamp && !tomb.has(`${tid}::${a.timestamp}`)) map.set(a.timestamp, a);
+      });
       const arr = [...map.values()].sort((a, b) => (a.timestamp || 0) - (b.timestamp || 0));
       if (arr.length) out[tid] = arr;
     });
@@ -304,6 +331,7 @@
       (rows || []).forEach(r => { if (SYNC_KEY_SET.has(r.key)) cloudMap[r.key] = r.value; });
 
       const upserts = [];
+      const deletes = [];
       let pulled = 0;
 
       for (const k of SYNC_KEYS) {
@@ -313,13 +341,28 @@
 
         if (mode === "push") {
           if (loc.exists) upserts.push({ user_id: uid, key: k, value: loc.val, updated_at: nowIso });
+          else if (hasCloud) deletes.push(k);
         } else if (mode === "pull") {
           if (hasCloud) { writeKeyFromCloud(k, cld); pulled++; }
         } else {
+          // If user intentionally removed a key locally (e.g., discarded autosave), delete in cloud instead of resurrecting!
+          if (!loc.exists && dirtyDeletes.has(k)) {
+            if (hasCloud) deletes.push(k);
+            continue;
+          }
           // Smart merge
           if (loc.exists && !hasCloud) {
             upserts.push({ user_id: uid, key: k, value: loc.val, updated_at: nowIso });
           } else if (!loc.exists && hasCloud) {
+            // Respect persistent discard tombstone for mockTestAutosaveV1
+            if (k === "mockTestAutosaveV1" && Number(localStorage.getItem("mtt.sync.autosaveClearedAt") || 0) > 0) {
+              const cloudSavedAt = Number((cld && cld.savedAt) || 0);
+              const clearedAt = Number(localStorage.getItem("mtt.sync.autosaveClearedAt") || 0);
+              if (!cloudSavedAt || clearedAt >= cloudSavedAt) {
+                if (hasCloud) deletes.push(k);
+                continue;
+              }
+            }
             writeKeyFromCloud(k, cld);
             pulled++;
           } else if (loc.exists && hasCloud) {
@@ -339,10 +382,19 @@
           .upsert(upserts, { onConflict: "user_id,key" });
         if (upErr) throw upErr;
       }
+      if (deletes.length) {
+        const { error: delErr } = await sbClient
+          .from("user_state")
+          .delete()
+          .eq("user_id", uid)
+          .in("key", deletes);
+        if (delErr) throw delErr;
+      }
 
       isApplyingRemote = true;
       try { origSetItem.call(localStorage, LAST_SYNC_KEY, String(Date.now())); } finally { isApplyingRemote = false; }
       dirtyKeys.clear();
+      dirtyDeletes.clear();
       setStatus("ok", "");
       if (pulled > 0 && mode !== "push") {
         // Trigger subtle notice so user knows fresh data pulled in
@@ -355,9 +407,11 @@
   }
 
   async function flushDirtyKeys() {
-    if (!currentUser || !sbClient || !dirtyKeys.size) return;
+    if (!currentUser || !sbClient || (!dirtyKeys.size && !dirtyDeletes.size)) return;
     const keys = [...dirtyKeys];
+    const delKeys = [...dirtyDeletes];
     dirtyKeys.clear();
+    dirtyDeletes.clear();
     const uid = currentUser.id;
     const nowIso = new Date().toISOString();
     const upserts = [];
@@ -365,16 +419,23 @@
       const loc = readKeyForCloud(k);
       if (loc.exists) upserts.push({ user_id: uid, key: k, value: loc.val, updated_at: nowIso });
     }
-    if (!upserts.length) return;
+    if (!upserts.length && !delKeys.length) return;
     setStatus("syncing", "");
     try {
-      const { error } = await sbClient.from("user_state").upsert(upserts, { onConflict: "user_id,key" });
-      if (error) throw error;
+      if (upserts.length) {
+        const { error } = await sbClient.from("user_state").upsert(upserts, { onConflict: "user_id,key" });
+        if (error) throw error;
+      }
+      if (delKeys.length) {
+        const { error: delErr } = await sbClient.from("user_state").delete().eq("user_id", uid).in("key", delKeys);
+        if (delErr) throw delErr;
+      }
       isApplyingRemote = true;
       try { origSetItem.call(localStorage, LAST_SYNC_KEY, String(Date.now())); } finally { isApplyingRemote = false; }
       setStatus("ok", "");
     } catch (e) {
       keys.forEach(k => dirtyKeys.add(k));
+      delKeys.forEach(k => dirtyDeletes.add(k));
       setStatus("err", e.message || String(e));
     }
   }
@@ -395,14 +456,34 @@
         }
       }
     }
-    if (this === localStorage && !isApplyingRemote && currentUser && SYNC_KEY_SET.has(k)) {
-      dirtyKeys.add(k);
-      clearTimeout(pushTimer);
-      pushTimer = setTimeout(flushDirtyKeys, 4000);
+    if (this === localStorage && !isApplyingRemote && SYNC_KEY_SET.has(k)) {
+      if (k === "mockTestAutosaveV1") {
+        try { origRemoveItem.call(localStorage, "mtt.sync.autosaveClearedAt"); } catch (e) {}
+      }
+      dirtyDeletes.delete(k);
+      if (currentUser) {
+        dirtyKeys.add(k);
+        clearTimeout(pushTimer);
+        pushTimer = setTimeout(flushDirtyKeys, 4000);
+      }
+    }
+  };
+  Storage.prototype.removeItem = function (k) {
+    origRemoveItem.apply(this, arguments);
+    if (this === localStorage && !isApplyingRemote && SYNC_KEY_SET.has(k)) {
+      if (k === "mockTestAutosaveV1") {
+        try { origSetItem.call(localStorage, "mtt.sync.autosaveClearedAt", String(Date.now())); } catch (e) {}
+      }
+      dirtyKeys.delete(k);
+      if (currentUser) {
+        dirtyDeletes.add(k);
+        clearTimeout(pushTimer);
+        pushTimer = setTimeout(flushDirtyKeys, k === "mockTestAutosaveV1" ? 400 : 2000);
+      }
     }
   };
   document.addEventListener("visibilitychange", () => {
-    if (document.visibilityState === "hidden" && dirtyKeys.size) flushDirtyKeys();
+    if (document.visibilityState === "hidden" && (dirtyKeys.size || dirtyDeletes.size)) flushDirtyKeys();
   });
 
   /* ---------- Auth Actions ---------- */

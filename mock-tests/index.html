@@ -2467,7 +2467,10 @@ function deleteCurrentAttempt() {
   if (!confirm(`Delete Attempt #${rev.attemptIdx + 1} permanently?`)) return;
   const hist = loadHistory();
   if (hist[rev.testId]) {
-    hist[rev.testId].splice(rev.attemptIdx, 1);
+    const [removed] = hist[rev.testId].splice(rev.attemptIdx, 1);
+    if (removed && removed.timestamp && window.mttRecordDeletedAttempt) {
+      window.mttRecordDeletedAttempt(rev.testId, removed.timestamp);
+    }
     if (!hist[rev.testId].length) delete hist[rev.testId];
     saveHistory(hist);
   }
