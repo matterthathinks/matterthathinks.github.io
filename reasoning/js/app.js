@@ -963,7 +963,7 @@
         </div>
         <div class="wt-card">
           <h2>More PYQs across exams</h2>
-          <p class="wt-sub">Drill all 1,126 unique CAT, XAT, SNAP, SBI, IBPS RRB &amp; RBI reasoning questions live from the shared Mock Portal — zero duplicates.</p>
+          <p class="wt-sub">Drill all 1,184 unique CAT, XAT, SNAP, SBI, IBPS RRB &amp; RBI reasoning questions live from the shared Mock Portal — zero duplicates.</p>
           <a class="btn" href="../../mock-tests/topic-drill.html?pillar=reasoning">Open Reasoning Topic Drill →</a>
         </div>
         <div class="wt-card">

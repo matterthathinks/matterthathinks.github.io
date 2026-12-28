@@ -964,7 +964,7 @@
         </div>
         <div class="wt-card">
           <h2>More PYQs across exams</h2>
-          <p class="wt-sub">Drill all 518 unique SBI, IBPS RRB, RBI Grade A &amp; XAT GA, GK &amp; Computer Aptitude questions live from the shared Mock Portal — zero duplicates.</p>
+          <p class="wt-sub">Drill all 543 unique SBI, IBPS RRB, RBI Grade A &amp; XAT GA, GK &amp; Computer Aptitude questions live from the shared Mock Portal — zero duplicates.</p>
           <a class="btn" href="../../mock-tests/topic-drill.html?pillar=ga">Open GA / GK Topic Drill →</a>
         </div>
         <div class="wt-card">

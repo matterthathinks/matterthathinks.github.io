@@ -88,7 +88,9 @@
   }
   body.locked-viewport {
     height: 100vh;
+    height: 100dvh;
     overflow: hidden;
+    overflow-x: hidden;
     display: flex;
     flex-direction: column;
   }
@@ -703,18 +705,43 @@
   .modal-head { padding: 14px 18px; border-bottom: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; font-family: var(--serif); font-size: 1.1rem; font-weight: 600; }
   .modal-body { padding: 16px 18px; overflow-y: auto; flex: 1; font-size: calc(0.9rem * var(--q-font-scale)); }
 
+  .mob-hdr-only { display: none; }
+  .menu-font-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    padding: 6px 10px; font-size: 0.8rem; color: var(--text-soft); font-weight: 500;
+  }
+  .btn-tip { position: relative; }
+  .btn-tip::after {
+    content: attr(data-tip);
+    position: absolute; bottom: calc(100% + 7px); right: 0;
+    background: var(--text-main); color: var(--bg-main);
+    font-size: 0.72rem; font-weight: 600; padding: 4px 8px; border-radius: 6px;
+    white-space: nowrap; opacity: 0; pointer-events: none; transform: translateY(3px);
+    transition: opacity .12s ease, transform .12s ease; z-index: 120;
+  }
+  .btn-tip:hover::after, .btn-tip:focus-visible::after { opacity: 0.95; transform: translateY(0); }
+  @media (min-width: 621px) {
+    .btn-reattempt .re-lbl { display: inline; }
+  }
+  @media (max-width: 620px) {
+    .desk-hdr-only { display: none !important; }
+    .mob-hdr-only { display: inline-flex !important; }
+    .btn-reattempt .re-lbl { display: none; }
+    .desk-only-menu { display: none !important; }
+  }
   @media (max-width: 920px) {
     .btn-mobile-palette, .sol-pal-mob-btn { display: inline-flex; }
     .split-area, .sol-split { flex-direction: column; }
     .passage-pane, .sol-passage-pane { width: 100% !important; max-width: 100% !important; height: 36%; border-right: none; border-bottom: 1px solid var(--border); }
     .split-divider, .sol-collapse-btn { display: none; }
-    .exam-sidebar { position: fixed; top: 0; right: -275px; bottom: 0; z-index: 115; transition: right .2s ease; box-shadow: -8px 0 30px rgba(0,0,0,.3); }
-    .exam-sidebar.open { right: 0; }
+    .exam-sidebar { position: fixed; top: 0; right: -290px; bottom: 0; z-index: 115; visibility: hidden; pointer-events: none; transition: right .2s ease, visibility .2s ease; box-shadow: -8px 0 30px rgba(0,0,0,.3); }
+    .exam-sidebar.open { right: 0; visibility: visible; pointer-events: auto; }
     .palette-backdrop.open { display: block; position: fixed; inset: 0; z-index: 110; background: rgba(0,0,0,.4); }
-    .sol-pal-wrap { position: fixed; top: 0; right: -275px; bottom: 0; z-index: 115; transition: right .2s ease; box-shadow: -8px 0 30px rgba(0,0,0,.3); }
-    .sol-pal-wrap.mob-open { right: 0; }
+    .sol-pal-wrap { position: fixed; top: 0; right: -290px; bottom: 0; z-index: 115; visibility: hidden; pointer-events: none; transition: right .2s ease, visibility .2s ease; box-shadow: -8px 0 30px rgba(0,0,0,.3); }
+    .sol-pal-wrap.mob-open { right: 0; visibility: visible; pointer-events: auto; }
     .sol-pal-wrap.collapsed .sol-sidebar { display: flex; }
     .sol-pal-backdrop.mob-open { display: block; position: fixed; inset: 0; z-index: 110; background: rgba(0,0,0,.4); }
+    .sol-q-scroll { overflow-x: hidden; overflow-anchor: none; }
     .sec-bar-row { grid-template-columns: 105px 1fr 85px; font-size: 0.75rem; }
     #calc-panel { right: 12px; top: 62px; }
     .hdr-controls { gap: 4px; }
@@ -768,15 +795,39 @@
     <button class="icon-btn bordered danger hidden" id="btn-discard-live" onclick="discardLiveAttempt()" title="Discard Attempt" aria-label="Discard attempt without saving">
       <svg class="ico" viewBox="0 0 24 24"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/><path d="M10 11v6M14 11v6M9 6V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2"/></svg>
     </button>
-    <span class="font-seg" role="group" aria-label="Text size">
+    <span class="font-seg desk-hdr-only" role="group" aria-label="Text size">
       <button type="button" id="font-dec" onclick="changeFont(-0.1)" title="Decrease text size" aria-label="Decrease text size">A−</button>
       <button type="button" id="font-reset" class="active" onclick="changeFont(0)" title="Reset text size" aria-label="Reset text size">A</button>
       <button type="button" id="font-inc" onclick="changeFont(0.1)" title="Increase text size" aria-label="Increase text size">A+</button>
     </span>
-    <button class="icon-btn bordered hidden" id="btn-home" onclick="goHomeSafe()" title="Test List" aria-label="Back to Test List">
+    <button class="icon-btn bordered desk-hdr-only hidden" id="btn-home" onclick="goHomeSafe()" title="Test List" aria-label="Back to Test List">
       <svg class="ico" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="7" y1="9" x2="17" y2="9"/><line x1="7" y1="13" x2="17" y2="13"/><line x1="7" y1="17" x2="13" y2="17"/></svg>
     </button>
-    <button class="icon-btn bordered" onclick="toggleTheme()" id="btn-theme" title="Toggle theme" aria-label="Toggle dark/light theme"></button>
+    <button class="icon-btn bordered desk-hdr-only" onclick="toggleTheme()" id="btn-theme" title="Toggle theme" aria-label="Toggle dark/light theme"></button>
+    <div class="menu-wrap mob-hdr-only">
+      <button class="icon-btn bordered" id="btn-hdr-more" onclick="toggleMenu('hdr-mob-menu', event)" title="Display &amp; navigation" aria-label="More options">
+        <svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="5" r="1.6" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.6" fill="currentColor" stroke="none"/><circle cx="12" cy="19" r="1.6" fill="currentColor" stroke="none"/></svg>
+      </button>
+      <div class="menu-pop hidden" id="hdr-mob-menu" onclick="event.stopPropagation()">
+        <div class="menu-font-row">
+          <span>Text size</span>
+          <span class="font-seg" role="group" aria-label="Text size">
+            <button type="button" id="font-dec-m" onclick="changeFont(-0.1)" aria-label="Decrease text size">A−</button>
+            <button type="button" id="font-reset-m" class="active" onclick="changeFont(0)" aria-label="Reset text size">A</button>
+            <button type="button" id="font-inc-m" onclick="changeFont(0.1)" aria-label="Increase text size">A+</button>
+          </span>
+        </div>
+        <div class="menu-div"></div>
+        <button class="menu-item hidden" id="btn-home-m" onclick="closeAllMenus();goHomeSafe()">
+          <svg class="ico ico-sm" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="7" y1="9" x2="17" y2="9"/><line x1="7" y1="13" x2="17" y2="13"/><line x1="7" y1="17" x2="13" y2="17"/></svg>
+          All Tests
+        </button>
+        <button class="menu-item" id="btn-theme-m" onclick="toggleTheme();closeAllMenus()">
+          <span id="btn-theme-m-ico" style="display:inline-flex;"></span>
+          <span id="btn-theme-m-lbl">Dark mode</span>
+        </button>
+      </div>
+    </div>
   </div>
 </header>
 
@@ -983,19 +1034,24 @@
       <button class="rev-tab" data-rtab="bookmarks" onclick="switchRevTab('bookmarks')">Saved <span class="cnt-chip" id="rtab-bm-cnt">0</span></button>
     </div>
     <div class="rev-actions">
-      <button class="icon-btn bordered" onclick="reattemptFiltered()" title="Re-attempt filtered set" aria-label="Re-attempt filtered set">
+      <button class="btn btn-sm btn-reattempt btn-tip" data-tip="Re-attempt filtered set" onclick="reattemptFiltered()" title="Re-attempt filtered set" aria-label="Re-attempt filtered set" style="padding:6px 9px;">
         <svg class="ico ico-sm" viewBox="0 0 24 24"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/></svg>
+        <span class="re-lbl">Re-attempt</span>
       </button>
       <div class="menu-wrap">
         <button class="icon-btn bordered" onclick="toggleMenu('rev-more-menu', event)" title="More actions" aria-label="More analysis actions">
-          <svg class="ico" viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.4" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.4" fill="currentColor" stroke="none"/><circle cx="19" cy="12" r="1.4" fill="currentColor" stroke="none"/></svg>
+          <svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="5" r="1.5" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.5" fill="currentColor" stroke="none"/><circle cx="12" cy="19" r="1.5" fill="currentColor" stroke="none"/></svg>
         </button>
         <div class="menu-pop hidden" id="rev-more-menu">
+          <button class="menu-item" onclick="reattemptFiltered();closeAllMenus()">
+            <svg class="ico ico-sm" viewBox="0 0 24 24"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/></svg>
+            Re-attempt Filtered Set
+          </button>
           <button class="menu-item" onclick="switchRevTab('solutions');closeAllMenus()">
             <svg class="ico ico-sm" viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
             Open Solutions
           </button>
-          <button class="menu-item" onclick="printResults();closeAllMenus()">
+          <button class="menu-item desk-only-menu" onclick="printResults();closeAllMenus()">
             <svg class="ico ico-sm" viewBox="0 0 24 24"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
             Print / PDF
           </button>
@@ -1003,8 +1059,8 @@
             <svg class="ico ico-sm" viewBox="0 0 24 24"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
             All Tests
           </button>
-          <div class="menu-div"></div>
-          <button class="menu-item danger" id="btn-del-cur-attempt" onclick="deleteCurrentAttempt();closeAllMenus()">
+          <div class="menu-div desk-only-menu"></div>
+          <button class="menu-item danger desk-only-menu" id="btn-del-cur-attempt" onclick="deleteCurrentAttempt();closeAllMenus()">
             <svg class="ico ico-sm" viewBox="0 0 24 24"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/></svg>
             Delete Attempt
           </button>
@@ -1036,8 +1092,10 @@
         </div>
       </div>
       <div class="kpi-grid" id="rev-kpis"></div>
+      <div id="rev-skip-box" class="hidden" style="margin-top:12px;"></div>
       <div class="insight-grid" id="rev-insights"></div>
     </div>
+    <div id="rev-xat-essay-hook" class="hidden no-print"></div>
     <div class="card">
       <h3 style="margin:0 0 8px;font-family:var(--serif);font-size:1.12rem;">Sections</h3>
       <div style="overflow-x:auto;"><table class="data-tbl" id="rev-sec-table"></table></div>
@@ -1066,6 +1124,11 @@
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;">
       <div class="card" style="margin:0;"><h3 style="margin:0 0 8px;font-family:var(--serif);font-size:1.08rem;">Avg Time</h3><div id="rev-time-bars"></div></div>
       <div class="card" style="margin:0;"><h3 style="margin:0 0 8px;font-family:var(--serif);font-size:1.08rem;">Mistake Tags</h3><div id="rev-tag-breakdown"></div></div>
+    </div>
+    <div class="card" id="rev-set-card" style="display:none;margin-top:14px;">
+      <h3 style="margin:0 0 4px;font-family:var(--serif);font-size:1.08rem;">Time per Set (RC / DM Cases / DI)</h3>
+      <div style="font-size:0.78rem;color:var(--text-muted);margin-bottom:8px;">Grouped by shared passage or caselet — sorted slowest first.</div>
+      <div style="overflow-x:auto;"><table class="data-tbl" id="rev-set-table"></table></div>
     </div>
     <div class="card" style="margin-top:14px;">
       <h3 style="margin:0 0 4px;font-family:var(--serif);font-size:1.08rem;">What-If Simulator</h3>
@@ -1213,6 +1276,7 @@
         <h3 style="margin:0;font-family:var(--serif);font-size:1.12rem;">Saved &amp; Notes</h3>
         <button class="btn btn-primary btn-sm" onclick="jumpSolPreset('bm')">Practice Set</button>
       </div>
+      <div class="sol-pal-chips" id="rev-saved-chips" style="margin-top:10px;"></div>
       <div id="rev-bookmarks-list" style="margin-top:12px;"></div>
     </div>
   </div>
@@ -1352,6 +1416,13 @@ function closeAllMenus() {
 document.addEventListener("click", closeAllMenus);
 
 let currentTheme = "light";
+function syncThemeUI() {
+  const isDark = currentTheme === "dark";
+  $("btn-theme").innerHTML = isDark ? ICO_SUN : ICO_MOON;
+  $("btn-theme").title = isDark ? "Light theme" : "Dark theme";
+  if ($("btn-theme-m-ico")) $("btn-theme-m-ico").innerHTML = isDark ? ICO_SUN : ICO_MOON;
+  if ($("btn-theme-m-lbl")) $("btn-theme-m-lbl").textContent = isDark ? "Light mode" : "Dark mode";
+}
 function initTheme() {
   let saved = null;
   try {
@@ -1360,15 +1431,13 @@ function initTheme() {
   } catch (err) {}
   currentTheme = saved === "dark" ? "dark" : "light";
   document.documentElement.setAttribute("data-theme", currentTheme);
-  $("btn-theme").innerHTML = currentTheme === "dark" ? ICO_SUN : ICO_MOON;
-  $("btn-theme").title = currentTheme === "dark" ? "Light theme" : "Dark theme";
+  syncThemeUI();
 }
 function toggleTheme() {
   currentTheme = currentTheme === "dark" ? "light" : "dark";
   document.documentElement.setAttribute("data-theme", currentTheme);
   safeSet(THEME_KEY, currentTheme);
-  $("btn-theme").innerHTML = currentTheme === "dark" ? ICO_SUN : ICO_MOON;
-  $("btn-theme").title = currentTheme === "dark" ? "Light theme" : "Dark theme";
+  syncThemeUI();
 }
 let memPrefs = null;
 function getPrefs() {
@@ -1384,9 +1453,9 @@ function applyPrefs() {
   p.fontScale = fs;
   document.documentElement.style.setProperty("--q-font-scale", String(fs));
   document.documentElement.style.setProperty("--split-left", Math.min(70, Math.max(25, p.splitLeft || 42)) + "%");
-  if ($("font-dec")) $("font-dec").classList.toggle("active", fs < 0.99);
-  if ($("font-reset")) $("font-reset").classList.toggle("active", Math.abs(fs - 1) <= 0.01);
-  if ($("font-inc")) $("font-inc").classList.toggle("active", fs > 1.01);
+  ["font-dec", "font-dec-m"].forEach(id => { if ($(id)) $(id).classList.toggle("active", fs < 0.99); });
+  ["font-reset", "font-reset-m"].forEach(id => { if ($(id)) $(id).classList.toggle("active", Math.abs(fs - 1) <= 0.01); });
+  ["font-inc", "font-inc-m"].forEach(id => { if ($(id)) $(id).classList.toggle("active", fs > 1.01); });
 }
 function changeFont(d) {
   const p = getPrefs();
@@ -1461,6 +1530,7 @@ function show(id) {
   $("btn-mob-pal").classList.toggle("hidden", !inExam);
   $("btn-discard-live").classList.toggle("hidden", !inExam);
   $("btn-home").classList.toggle("hidden", id === "landing");
+  if ($("btn-home-m")) $("btn-home-m").classList.toggle("hidden", id === "landing");
   if (!inExam) {
     $("calc-panel").classList.add("hidden");
     $("exam-sidebar").classList.remove("open");
@@ -2316,12 +2386,13 @@ function computeSummaryFromResults(sectionResults, skipPenaltyCfg) {
     secStats.push({ id: sr.id, name: sr.name, part: sr.part || 1, autoSubmitted: sr.autoSubmitted, total: sr.questions.length, attempted: sAtt, correct: sC, wrong: sW, skipped: sSk, score: sc, max: sMax, timeMs: sMs, avgMs, secDiff });
   });
   let excessSkips = 0, skipPen = 0;
+  const rawMarks = +totalMarks.toFixed(2);
   if (skipPenaltyCfg && skipPenaltyCfg.penaltyPerSkip) {
     excessSkips = Math.max(0, p1Skipped - (skipPenaltyCfg.freeSkips || 0));
     skipPen = +(excessSkips * skipPenaltyCfg.penaltyPerSkip).toFixed(2);
     totalMarks -= skipPen;
   }
-  return { totalMarks: +totalMarks.toFixed(2), maxMarks, correct, wrong, skipped, attemptedCount, totalMs, excessSkips, skipPen, secStats, overallDiff };
+  return { totalMarks: +totalMarks.toFixed(2), rawMarks, maxMarks, correct, wrong, skipped, p1Skipped, attemptedCount, totalMs, excessSkips, skipPen, secStats, overallDiff };
 }
 
 function getEnrichedFlatQuestions() {
@@ -2340,6 +2411,7 @@ function getEnrichedFlatQuestions() {
       const pid = q.passageId || (liveQ ? liveQ.passageId : null);
       const liveP = (liveSec && pid) ? (liveSec.passages || []).find(p => p.id === pid) : null;
       const pText = q.passageText || (liveP ? liveP.text : null);
+      const pTitle = (liveP && liveP.title) ? liveP.title : null;
       const pImg = q.passageImage || (liveP ? liveP.image : null);
       const qImg = q.image || (liveQ ? liveQ.image : null);
       const timeSec = Math.round((q.timeMs || 0) / 1000);
@@ -2351,6 +2423,7 @@ function getEnrichedFlatQuestions() {
       const bookmarked = !!meta.bookmarks[q.id];
       flat.push({
         gNum, id: q.id, secId: sr.id, secName: sr.name, part: sr.part || 1,
+        passageId: pid || null, passageTitle: pTitle,
         type: isTitaQ(q) ? "tita" : "mcq", isTita: isTitaQ(q),
         correctValue: q.correctValue ?? (liveQ ? (liveQ.correctValue ?? liveQ.answerText ?? null) : null),
         acceptedAnswers: q.acceptedAnswers || (liveQ ? liveQ.acceptedAnswers : null) || null,
@@ -2376,7 +2449,7 @@ function openAttemptReview(testId, attemptIdx) {
   rev = {
     testId, testTitle: a.testTitle || testId, attemptIdx,
     sectionResults: a.sectionResults || [], skipPenalty: a.skipPenalty || null,
-    tab: "overview", viewMode: "focus", secFilter: "ALL", statusFilter: "all",
+    tab: "overview", viewMode: "focus", secFilter: "ALL", statusFilter: "all", savedFilter: "all",
     curQid: null, blind: false, blindPick: null,
     solReveal: { ans: true, hint: false, exp: false },
     listReveal: { ans: true, hint: false, exp: false },
@@ -2501,6 +2574,38 @@ function updateRevOverview() {
     <div class="kpi"><div class="val" style="color:var(--amber);">−${flat.filter(x=>x.isWrong).reduce((a,b)=>a+b.negativeMarks,0).toFixed(2)}</div><div class="lbl">Negatives Lost</div></div>
   `;
 
+  const skipBox = $("rev-skip-box");
+  if (skipBox) {
+    if (rev.skipPenalty && rev.skipPenalty.penaltyPerSkip) {
+      const free = rev.skipPenalty.freeSkips || 0;
+      const penRate = rev.skipPenalty.penaltyPerSkip;
+      skipBox.classList.remove("hidden");
+      skipBox.innerHTML = `<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px;padding:10px 12px;border-radius:12px;background:var(--bg-elevated);border:1px solid var(--border);font-variant-numeric:tabular-nums;">
+        <div><div style="font-size:0.68rem;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);font-weight:600;">Raw Score</div><strong style="font-size:0.98rem;">${sum.rawMarks.toFixed(2)}</strong></div>
+        <div><div style="font-size:0.68rem;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);font-weight:600;">Part-1 Free Skips</div><strong style="font-size:0.98rem;">${Math.min(sum.p1Skipped, free)} / ${free}</strong></div>
+        <div><div style="font-size:0.68rem;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);font-weight:600;">Skip Penalty (−${penRate})</div><strong style="font-size:0.98rem;color:${sum.skipPen>0?'var(--red)':'var(--green)'};">−${sum.skipPen.toFixed(2)}</strong> <small style="color:var(--text-muted);">(${sum.excessSkips} excess)</small></div>
+        <div><div style="font-size:0.68rem;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);font-weight:600;">Net Score</div><strong style="font-size:0.98rem;color:var(--accent);">${sum.totalMarks.toFixed(2)}</strong></div>
+      </div>`;
+    } else {
+      skipBox.classList.add("hidden");
+      skipBox.innerHTML = "";
+    }
+  }
+  const essayHook = $("rev-xat-essay-hook");
+  if (essayHook) {
+    const isXat = /^xat-/i.test(rev.testId || "") || /xat/i.test(rev.testTitle || "");
+    if (isXat) {
+      essayHook.classList.remove("hidden");
+      essayHook.innerHTML = `<a class="mtt-essay-strip" href="../english/descriptive/index.html" style="margin:0 0 14px;">
+        <span><span class="es-meta">XAT Essay Lab</span><span class="es-title">Practice structured 250-word argument essays with live word-band &amp; timer</span></span>
+        <span class="es-cta">Open Lab →</span>
+      </a>`;
+    } else {
+      essayHook.classList.add("hidden");
+      essayHook.innerHTML = "";
+    }
+  }
+
   const slowW = flat.filter(x => x.isWrong && x.isOverTime);
   const negLost = flat.filter(x => x.isWrong).reduce((a, b) => a + b.negativeMarks, 0);
   let leakSec = null, leakVal = -1;
@@ -2560,6 +2665,38 @@ function renderRevAccuracy() {
     const swing = arr.reduce((a, b) => a + (b.isWrong ? b.marks + b.negativeMarks : b.isSkip ? b.marks : 0), 0);
     return `<div style="display:flex;justify-content:space-between;align-items:center;padding:7px 9px;border-radius:7px;background:var(--bg-elevated);border:1px solid var(--border);margin-bottom:6px;cursor:pointer;" onclick="jumpSolPreset('tag:${tg}')"><span><strong>${tg}</strong> <small style="color:var(--text-muted);">(${arr.length})</small></span><span style="color:${arr.length?'var(--red)':'var(--text-muted)'};font-weight:700;font-size:0.81rem;">${arr.length ? `−${swing.toFixed(2)} pts →` : '0'}</span></div>`;
   }).join("") + `<div style="font-size:0.75rem;color:var(--text-muted);margin-top:6px;">Tag mistakes inside Solutions to track your recurring error patterns.</div>`;
+
+  const setCard = $("rev-set-card");
+  if (setCard) {
+    const setMap = {};
+    flat.forEach(x => {
+      if (!x.passageId) return;
+      const key = `${x.secId}::${x.passageId}`;
+      if (!setMap[key]) setMap[key] = { key, secName: x.secName, title: x.passageTitle || `Set (${x.passageId})`, qs: [] };
+      setMap[key].qs.push(x);
+    });
+    const sets = Object.values(setMap).filter(s => s.qs.length >= 2).map(s => {
+      const totSec = s.qs.reduce((a, b) => a + b.timeSec, 0);
+      return { ...s, totSec, avgSec: Math.round(totSec / s.qs.length), c: s.qs.filter(q=>q.isCorr).length, w: s.qs.filter(q=>q.isWrong).length, sk: s.qs.filter(q=>q.isSkip).length, firstQ: s.qs[0] };
+    }).sort((a, b) => b.totSec - a.totSec);
+    if (sets.length) {
+      setCard.style.display = "block";
+      $("rev-set-table").innerHTML = `<thead><tr><th>Set</th><th>Section</th><th>Qs</th><th>Result</th><th>Total Time</th><th>Avg / Q</th></tr></thead><tbody>` +
+        sets.slice(0, 12).map(s => {
+          const shortTitle = stripTags(s.title).slice(0, 52) + (stripTags(s.title).length > 52 ? "…" : "");
+          return `<tr>
+            <td><a href="javascript:void(0)" style="color:var(--accent);font-weight:600;text-decoration:none;" onclick="jumpSolToQ('${escapeHtml(s.firstQ.id)}')">${escapeHtml(shortTitle)} →</a></td>
+            <td>${escapeHtml(s.secName)}</td>
+            <td>${s.qs.length}</td>
+            <td style="white-space:nowrap;"><span style="color:var(--green);">${s.c}✓</span> <span style="color:var(--red);">${s.w}✗</span> <span style="color:var(--text-muted);">${s.sk}—</span></td>
+            <td><strong>${formatSec(s.totSec)}</strong></td>
+            <td>${s.avgSec}s</td>
+          </tr>`;
+        }).join("") + `</tbody>`;
+    } else {
+      setCard.style.display = "none";
+    }
+  }
 
   const slowW = flat.filter(x => x.isWrong && x.isSlow);
   const silly = flat.filter(x => x.isWrong && x.tags.includes("Silly Mistake"));
@@ -2624,7 +2761,59 @@ function solStep(d) {
   let pos = filt.findIndex(x => x.id === rev.curQid); if (pos < 0) pos = 0;
   const nxt = pos + d; if (nxt >= 0 && nxt < filt.length) selectSolQ(filt[nxt].id);
 }
-function toggleSolReveal(k) { rev.solReveal[k] = !rev.solReveal[k]; renderSolFocus(); }
+function toggleSolReveal(k) {
+  rev.solReveal[k] = !rev.solReveal[k];
+  const sc = $("sol-q-scroll");
+  const prevTop = sc ? sc.scrollTop : 0;
+  syncSolRevealOnly();
+  if (sc) sc.scrollTop = prevTop;
+  if (rev.solReveal[k]) {
+    const target = k === "exp" ? $("sol-exp-box") : k === "hint" ? $("sol-hint-box") : $("sol-ans-box");
+    if (target && !target.classList.contains("hidden") && sc) {
+      const tRect = target.getBoundingClientRect();
+      const sRect = sc.getBoundingClientRect();
+      if (tRect.bottom > sRect.bottom) target.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    }
+  }
+}
+function syncSolRevealOnly() {
+  const { flat } = getEnrichedFlatQuestions();
+  const secItems = rev.secFilter === "ALL" ? flat : flat.filter(x => x.secId === rev.secFilter);
+  const filtered = secItems.filter(x => matchSolFilter(x, rev.statusFilter));
+  const cur = filtered.find(x => x.id === rev.curQid);
+  if (!cur) return renderSolFocus();
+  const hideTruth = rev.blind && rev.blindPick === null;
+  // Refresh option highlights only (never touch palette DOM or passage pane)
+  if (cur.isTita && !hideTruth) {
+    const cmp = rev.blind && rev.blindPick !== null ? rev.blindPick : cur.given;
+    const cmpOk = cmp !== undefined && cmp !== null && String(cmp).trim() !== "" && checkTitaAnswer(cur, cmp);
+    const hasCmp = cmp !== undefined && cmp !== null && String(cmp).trim() !== "";
+    $("sol-q-opts").innerHTML = `
+      <div class="tita-wrap">
+        <div class="opt-item ${hasCmp ? (cmpOk ? 'correct' : 'wrong') : ''}" style="cursor:default;justify-content:space-between;">
+          <span><strong>${rev.blind ? 'Your Retry' : 'Your Answer'}:</strong> ${hasCmp ? escapeHtml(String(cmp)) : '<em>Unattempted</em>'}</span>
+          ${hasCmp ? (cmpOk ? '<span class="tita-badge-ok">✓</span>' : '<span class="tita-badge-no">✗</span>') : ''}
+        </div>
+        ${(rev.solReveal.ans || (rev.blind && rev.blindPick !== null)) ? `<div class="opt-item correct" style="cursor:default;justify-content:space-between;"><span><strong>Correct Answer:</strong> ${escapeHtml(titaDisplay(cur))}</span><span class="tita-badge-ok">✓</span></div>` : ''}
+      </div>`;
+  } else if (!cur.isTita && !hideTruth) {
+    const cmp = rev.blind && rev.blindPick !== null ? rev.blindPick : cur.given;
+    $("sol-q-opts").innerHTML = cur.options.map((o, i) => {
+      const L = LETTERS[i] || (i + 1);
+      let cls = "", tag = "";
+      if ((rev.solReveal.ans || (rev.blind && rev.blindPick !== null)) && i === cur.correctIndex) { cls = "correct"; tag = " ✓ Correct"; }
+      if (cmp === i && i !== cur.correctIndex) { cls = "wrong"; tag = rev.blind ? " ✗ Your Retry" : " ✗ Your Choice"; }
+      if (cmp === i && i === cur.correctIndex) { cls = "correct"; tag = rev.blind ? " ✓ Retry Correct!" : " ✓ Your Choice"; }
+      return `<div class="opt-item ${cls}" style="cursor:default;"><span class="opt-key">${L}</span><span style="flex:1;">${renderText(o)}</span><strong style="font-size:0.78rem;">${tag}</strong></div>`;
+    }).join("");
+  }
+  $("sol-ans-box").classList.toggle("hidden", !(rev.solReveal.ans && !hideTruth));
+  $("sol-hint-box").classList.toggle("hidden", !(rev.solReveal.hint && cur.shortcut));
+  $("sol-exp-box").classList.toggle("hidden", !rev.solReveal.exp);
+  $("btn-sol-view-exp").textContent = rev.solReveal.exp ? "Hide Solution" : "Solution";
+  $("btn-sol-view-hint").textContent = rev.solReveal.hint ? "Hide Hint" : "Hint";
+  $("btn-sol-view-ans").textContent = rev.solReveal.ans ? "Hide Answer" : "Answer";
+}
 function toggleSolBlind() { rev.blind = !rev.blind; rev.blindPick = null; rev.solReveal = rev.blind ? { ans: false, hint: false, exp: false } : { ...rev.solReveal, ans: true }; renderSolFocus(); }
 function pickSolBlindOpt(i) { if (!rev.blind) return; rev.blindPick = i; renderSolFocus(); }
 function submitSolBlindTita() {
@@ -2845,10 +3034,27 @@ function renderRevCards() {
 function resetRevFilters() { $("f-section").value="ALL"; $("f-status").value="all"; $("f-diff").value="all"; $("f-tag").value="all"; $("f-sort").value="order"; renderRevCards(); }
 function toggleRevAll(k) { rev.listReveal[k] = !rev.listReveal[k]; renderRevCards(); }
 
+function setSavedFilter(k) { rev.savedFilter = k; renderRevBookmarks(); }
 function renderRevBookmarks() {
   const { flat } = getEnrichedFlatQuestions();
-  const items = flat.filter(x => x.bookmarked || x.tags.length || x.note);
-  $("rtab-bm-cnt").textContent = items.length;
+  const allSaved = flat.filter(x => x.bookmarked || x.tags.length || x.note);
+  const cBm = allSaved.filter(x => x.bookmarked).length;
+  const cTag = allSaved.filter(x => x.tags.length).length;
+  const cNote = allSaved.filter(x => !!x.note).length;
+  $("rtab-bm-cnt").textContent = allSaved.length;
+  const sf = rev.savedFilter || "all";
+  const chips = $("rev-saved-chips");
+  if (chips) {
+    chips.innerHTML = [
+      ["all", `All (${allSaved.length})`],
+      ["bm", `★ Bookmarked (${cBm})`],
+      ["tag", `# Tagged (${cTag})`],
+      ["note", `✎ Noted (${cNote})`],
+    ].map(([k, l]) => `<button class="pal-chip ${sf===k?'active':''}" onclick="setSavedFilter('${k}')">${l}</button>`).join("");
+  }
+  const items = allSaved.filter(x =>
+    sf === "bm" ? x.bookmarked : sf === "tag" ? x.tags.length > 0 : sf === "note" ? !!x.note : true
+  );
   $("rev-bookmarks-list").innerHTML = items.length ? items.map(x => `
     <div style="padding:11px 13px;border-radius:9px;background:var(--bg-elevated);border:1px solid var(--border);margin-bottom:9px;display:flex;justify-content:space-between;gap:12px;align-items:flex-start;flex-wrap:wrap;">
       <div style="flex:1;min-width:220px;">
@@ -2865,8 +3071,33 @@ function renderRevBookmarks() {
         <button class="btn btn-sm btn-primary" onclick="jumpSolToQ('${escapeHtml(x.id)}')">Open in Solutions</button>
         <button class="btn btn-sm" onclick="toggleBookmark('${escapeHtml(x.id)}')">${x.bookmarked?'Unstar':'Star'}</button>
       </div>
-    </div>`).join("") : `<div style="padding:18px;text-align:center;color:var(--text-muted);background:var(--bg-elevated);border-radius:8px;">No bookmarked, tagged, or noted questions yet. Open <strong>Solutions</strong> and press <code>B</code> to star any question.</div>`;
+    </div>`).join("") : `<div style="padding:18px;text-align:center;color:var(--text-muted);background:var(--bg-elevated);border-radius:8px;">${allSaved.length ? "No items in this category." : "No bookmarked, tagged, or noted questions yet. Open <strong>Solutions</strong> and press <code>B</code> to star any question."}</div>`;
 }
+
+// Touch swipe left/right in Solutions (works uniformly on mobile, tablet & touch laptops)
+(function bindSolSwipe() {
+  const el = document.getElementById("sol-q-scroll");
+  if (!el) return;
+  let sx = 0, sy = 0, st = 0, blocked = false;
+  el.addEventListener("touchstart", e => {
+    if (!e.touches || e.touches.length !== 1) { blocked = true; return; }
+    const tgt = e.target;
+    blocked = !!(tgt && tgt.closest && tgt.closest(".table-wrap, .diagram-wrap, table, svg, input, textarea, button, a, summary"));
+    sx = e.touches[0].clientX;
+    sy = e.touches[0].clientY;
+    st = Date.now();
+  }, { passive: true });
+  el.addEventListener("touchend", e => {
+    if (blocked || !e.changedTouches || e.changedTouches.length !== 1) return;
+    if (activeView !== "results" || rev.tab !== "solutions" || rev.viewMode !== "focus") return;
+    const dx = e.changedTouches[0].clientX - sx;
+    const dy = e.changedTouches[0].clientY - sy;
+    const dt = Date.now() - st;
+    if (dt < 600 && Math.abs(dx) > 64 && Math.abs(dx) > Math.abs(dy) * 1.8) {
+      solStep(dx < 0 ? 1 : -1);
+    }
+  }, { passive: true });
+})();
 
 function reattemptFiltered() {
   const { flat } = getEnrichedFlatQuestions();

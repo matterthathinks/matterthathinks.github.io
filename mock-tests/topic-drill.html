@@ -8,7 +8,7 @@
   <link rel="canonical" href="https://matterthathinks.github.io/mock-tests/topic-drill.html" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Cross-Paper Topic Drill — Matter That Thinks" />
-  <meta property="og:description" content="Practice topic-wise PYQs across all 20 mock papers (1,703 Qs) with filters, timers, passages, and instant explanations." />
+  <meta property="og:description" content="Practice topic-wise PYQs across all 52 mock papers (3,691 unique Qs) with filters, timers, passages, and instant explanations." />
   <meta property="og:url" content="https://matterthathinks.github.io/mock-tests/topic-drill.html" />
   <meta name="twitter:card" content="summary" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -594,7 +594,7 @@ function finishDrill() {
   if (shareBtn) {
     shareBtn.textContent = "Share score";
     shareBtn.onclick = () => {
-      const txt = `I just scored ${ok}/${drill.items.length} (${acc}% accuracy) on a Topic Drill on Matter That Thinks — free 3,490 Q mock & drill portal: https://matterthathinks.github.io/mock-tests/topic-drill.html`;
+      const txt = `I just scored ${ok}/${drill.items.length} (${acc}% accuracy) on a Topic Drill on Matter That Thinks — free 3,691 Q mock & drill portal: https://matterthathinks.github.io/mock-tests/topic-drill.html`;
       const done = () => { shareBtn.textContent = "Copied!"; setTimeout(() => { shareBtn.textContent = "Share score"; }, 1800); };
       if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(done).catch(() => done());
       else done();

@@ -64,14 +64,14 @@
       <section id="setupView">
         <div class="book-intro">
           <h1>Concept Sprint</h1>
-          <p>Timed checks across ${totalPool} offline drill questions — or launch the full 1,126-Q exam PYQ pool below.</p>
+          <p>Timed checks across ${totalPool} offline drill questions — or launch the full 1,184-Q exam PYQ pool below.</p>
         </div>
 
         <div class="preset-grid">
           <button class="preset" data-n="5" data-s="60"><strong>5 questions</strong><span>5 min · warm-up</span></button>
           <button class="preset" data-n="10" data-s="60"><strong>10 questions</strong><span>10 min · mixed sprint</span></button>
           <button class="preset" data-n="${totalPool}" data-s="75"><strong>All ${totalPool} questions</strong><span>Full concept deck</span></button>
-          <a class="preset" href="../mock-tests/topic-drill.html?pillar=reasoning" style="border-color:var(--accent);background:var(--accent-soft);"><strong>1,126 Exam PYQs →</strong><span>CAT, XAT, SNAP, SBI, RRB &amp; RBI</span></a>
+          <a class="preset" href="../mock-tests/topic-drill.html?pillar=reasoning" style="border-color:var(--accent);background:var(--accent-soft);"><strong>1,184 Exam PYQs →</strong><span>CAT, XAT, SNAP, SBI, RRB &amp; RBI</span></a>
         </div>
 
         <details class="chapter">
@@ -208,7 +208,7 @@
       <div class="wt-row" style="margin-top:14px;">
         <button class="btn btn-primary" id="rAgain">New sprint</button>
         <button class="btn" id="rShare">Share score</button>
-        <a class="btn" href="../mock-tests/topic-drill.html?pillar=reasoning">Drill 1,126 PYQs →</a>
+        <a class="btn" href="../mock-tests/topic-drill.html?pillar=reasoning">Drill 1,184 PYQs →</a>
       </div>
     </div>
     <div class="mtt-sub-card">
