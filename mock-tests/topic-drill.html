@@ -394,6 +394,36 @@ function findQuestion(paper, qid) {
   return null;
 }
 
+let drillRestoringHistory = false;
+function pushDrillState(view, replace) {
+  if (drillRestoringHistory) return;
+  try {
+    const payload = { mttDrillNav: 1, view };
+    if (replace) history.replaceState(payload, "", window.location.href);
+    else if (!history.state || history.state.view !== view) history.pushState(payload, "", window.location.href);
+  } catch (e) {}
+}
+window.addEventListener("popstate", e => {
+  clearInterval(timerId);
+  const v = (e.state && e.state.mttDrillNav && e.state.view) || "setup";
+  drillRestoringHistory = true;
+  if (v === "drill" && drill) {
+    $("setupView").classList.add("hidden");
+    $("summaryView").classList.add("hidden");
+    $("drillView").classList.remove("hidden");
+    renderQ();
+  } else if (v === "summary" && drill) {
+    $("setupView").classList.add("hidden");
+    $("drillView").classList.add("hidden");
+    $("summaryView").classList.remove("hidden");
+  } else {
+    $("drillView").classList.add("hidden");
+    $("summaryView").classList.add("hidden");
+    $("setupView").classList.remove("hidden");
+  }
+  drillRestoringHistory = false;
+});
+
 async function startDrillFromRefs(refs, perQSec) {
   if (!refs.length) { alert("No questions match those filters."); return; }
   $("btnStart").disabled = true; $("btnStart").textContent = "Loading…";
@@ -410,6 +440,7 @@ async function startDrillFromRefs(refs, perQSec) {
     $("setupView").classList.add("hidden");
     $("summaryView").classList.add("hidden");
     $("drillView").classList.remove("hidden");
+    pushDrillState("drill");
     renderQ();
   } catch (e) {
     alert("Error loading papers: " + e.message);
@@ -545,6 +576,7 @@ function finishDrill() {
   const att = ok + wrong, acc = att ? Math.round((ok / att) * 100) : 0;
   $("drillView").classList.add("hidden");
   $("summaryView").classList.remove("hidden");
+  pushDrillState("summary");
   $("sumKpis").innerHTML = `
     <div class="kpi"><strong>${ok}</strong><span>Correct</span></div>
     <div class="kpi"><strong>${wrong}</strong><span>Wrong</span></div>
@@ -562,7 +594,7 @@ function finishDrill() {
   if (shareBtn) {
     shareBtn.textContent = "Share score";
     shareBtn.onclick = () => {
-      const txt = `I just scored ${ok}/${drill.items.length} (${acc}% accuracy) on a Topic Drill on Matter That Thinks — free 1,703 Q mock & drill portal: https://matterthathinks.github.io/mock-tests/topic-drill.html`;
+      const txt = `I just scored ${ok}/${drill.items.length} (${acc}% accuracy) on a Topic Drill on Matter That Thinks — free 3,490 Q mock & drill portal: https://matterthathinks.github.io/mock-tests/topic-drill.html`;
       const done = () => { shareBtn.textContent = "Copied!"; setTimeout(() => { shareBtn.textContent = "Share score"; }, 1800); };
       if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(done).catch(() => done());
       else done();
@@ -570,10 +602,15 @@ function finishDrill() {
   }
 }
 $("btnBackSetup").onclick = () => {
-  $("summaryView").classList.add("hidden");
-  $("setupView").classList.remove("hidden");
+  if (history.state && history.state.mttDrillNav && history.state.view !== "setup") history.back();
+  else {
+    $("summaryView").classList.add("hidden");
+    $("setupView").classList.remove("hidden");
+    pushDrillState("setup", true);
+  }
 };
 
+pushDrillState("setup", true);
 init();
 </script>
 <script src="../mtt-sync.js" defer></script>

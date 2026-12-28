@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Quants Practice Hub — CAT, XAT, SNAP, MBA &amp; Banking | Matter That Thinks</title>
-  <meta name="description" content="Free Quantitative Aptitude hub for CAT, XAT, SNAP, MBA and banking exams: 238 offline HTML formulas, 30 guided sessions across Arithmetic, Algebra, Geometry, Number System &amp; Modern Maths, daily Speed Maths, and timed mixed tests." />
+  <meta name="description" content="Free Quantitative Aptitude hub for CAT, XAT, SNAP, MBA and banking exams: 242+ offline HTML formulas, 36 guided sessions across Arithmetic, Algebra, Geometry, Number System, Modern Maths &amp; Data Interpretation, daily Speed Maths, and timed mixed tests." />
   <link rel="canonical" href="https://matterthathinks.github.io/quants/" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Quants Practice Hub — CAT, XAT, SNAP, MBA &amp; Banking" />
@@ -37,7 +37,7 @@
   <main class="page hub-page">
     <p class="eyebrow">MBA &amp; Banking</p>
     <h1 class="hub-h1">Quants</h1>
-    <p class="hub-sub">Five focused chapters, daily speed maths, and mixed timed tests.</p>
+    <p class="hub-sub">Six focused chapters, daily speed maths, and mixed timed tests.</p>
 
     <a class="hub-card" href="speed-maths/index.html">
       <div>
@@ -104,12 +104,23 @@
       </div>
     </a>
 
+    <a class="hub-card" href="data-interpretation/index.html">
+      <div>
+        <h2>Data Interpretation</h2>
+        <p>Worked SVG lessons: tables, line/bar/combo, pies, caselets &amp; radar</p>
+      </div>
+      <div class="hub-meta">
+        <div id="stDi">0 / 12</div>
+        <div class="hub-bar"><i id="barDi" style="width:0%"></i></div>
+      </div>
+    </a>
+
     <div class="hub-divider">Mixed Practice</div>
 
     <a class="hub-card accent" href="mock.html">
       <div>
         <h2>Mock Tests</h2>
-        <p>Timed tests pulled live from all five chapters</p>
+        <p>Timed tests pulled live from all six chapters</p>
       </div>
       <div class="hub-meta">
         <div id="stMocks">0 done</div>
@@ -119,14 +130,14 @@
     <a class="hub-card" href="../mock-tests/topic-drill.html?pillar=quants">
       <div>
         <h2>Exam PYQ Drill</h2>
-        <p>CAT, XAT, SNAP &amp; SBI Quant/DI questions from Mock Portal</p>
+        <p>1,140 unique CAT, XAT, SNAP, SBI, IBPS RRB &amp; RBI Quant/DI PYQs</p>
       </div>
       <div class="hub-meta">
         <div id="stPortalQa">Topic Drill →</div>
       </div>
     </a>
 
-    <a class="mtt-essay-strip" href="https://matterthathinks.substack.com/p/the-street-level-casino?utm_source=mtt_quants&utm_medium=curated_link" target="_blank" rel="noopener">
+    <a class="mtt-essay-strip" data-mtt-essay="quants" href="https://matterthathinks.substack.com/p/the-street-level-casino?utm_source=mtt_quants&utm_medium=curated_link" target="_blank" rel="noopener">
       <span><span class="es-meta">Read this week · Economics &amp; Data</span><span class="es-title">The Street-Level Casino</span></span>
       <span class="es-cta">Read ↗</span>
     </a>
@@ -160,7 +171,7 @@
         <button class="btn btn-sm btn-quiet" id="bkClose">Close</button>
       </div>
       <div class="modal-body">
-        <p style="font-size:13px; color:var(--muted); margin-bottom:12px;">Includes all 5 Quant chapters, notes, mock history, daily checklist, theme, and text size.</p>
+        <p style="font-size:13px; color:var(--muted); margin-bottom:12px;">Includes all 6 Quant chapters, notes, mock history, daily checklist, theme, and text size.</p>
         <textarea id="bkText" class="note-area bk-area" style="min-height:110px; margin-bottom:12px;"></textarea>
         <div style="display:flex; gap:10px; flex-wrap:wrap;">
           <button class="btn btn-primary" id="bkCopy">Copy</button>
@@ -181,6 +192,7 @@
   <script src="geometry/data/questions.js"></script>
   <script src="number-system/data/questions.js"></script>
   <script src="modern-maths/data/questions.js"></script>
+  <script src="data-interpretation/data/questions.js"></script>
   <script>
     const THEME_KEY = "quants.theme";
     const SCALE_KEY = "quants.scale";
@@ -190,6 +202,7 @@
       "quants.geometry.v1",
       "quants.number-system.v1",
       "quants.modern-maths.v1",
+      "quants.data-interpretation.v1",
       "quantsMock.v1",
       "quants.daily",
       "quants.theme",
@@ -261,6 +274,7 @@
       readChapter("quants.geometry.v1", window.GEOMETRY_QUESTIONS || [], "stGe", "barGe");
       readChapter("quants.number-system.v1", window.NUMBER_SYSTEM_QUESTIONS || [], "stNs", "barNs");
       readChapter("quants.modern-maths.v1", window.MODERN_MATHS_QUESTIONS || [], "stMm", "barMm");
+      readChapter("quants.data-interpretation.v1", window.DI_QUESTIONS || [], "stDi", "barDi");
       try {
         const ex = JSON.parse(localStorage.getItem("quantsMock.v1") || "{}");
         document.getElementById("stMocks").textContent = `${(ex.examHistory || []).length} done`;

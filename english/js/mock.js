@@ -267,10 +267,30 @@
     document.body.appendChild(s);
   })();
 
+  let mockHistGuard = false;
+  function pushMockState(v, replace) {
+    if (mockHistGuard) return;
+    try {
+      const st = { mttEngMock: 1, view: v };
+      if (replace) history.replaceState(st, "", window.location.href);
+      else if (!history.state || history.state.view !== v) history.pushState(st, "", window.location.href);
+    } catch (e) {}
+  }
+  window.addEventListener("popstate", e => {
+    const v = (e.state && e.state.mttEngMock && e.state.view) || "setup";
+    if (v === "setup" && ses) {
+      mockHistGuard = true;
+      ses = null; render();
+      mockHistGuard = false;
+    }
+  });
+  pushMockState("setup", true);
+
   function start(label, qs, dur) {
     if (!qs.length) return toast("No questions available");
     optCache = {}; elim = {}; paused = false; palTab = "all";
     ses = { label, qs, answers: {}, rev: {}, idx: 0, dur, rem: dur, elapsed: 0, done: false };
+    pushMockState("exam");
     render();
   }
 

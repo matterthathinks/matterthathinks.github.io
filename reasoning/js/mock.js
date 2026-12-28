@@ -64,14 +64,14 @@
       <section id="setupView">
         <div class="book-intro">
           <h1>Concept Sprint</h1>
-          <p>Timed checks across ${totalPool} offline drill questions — or launch the full 592-Q exam PYQ pool below.</p>
+          <p>Timed checks across ${totalPool} offline drill questions — or launch the full 1,126-Q exam PYQ pool below.</p>
         </div>
 
         <div class="preset-grid">
           <button class="preset" data-n="5" data-s="60"><strong>5 questions</strong><span>5 min · warm-up</span></button>
           <button class="preset" data-n="10" data-s="60"><strong>10 questions</strong><span>10 min · mixed sprint</span></button>
           <button class="preset" data-n="${totalPool}" data-s="75"><strong>All ${totalPool} questions</strong><span>Full concept deck</span></button>
-          <a class="preset" href="../mock-tests/topic-drill.html?pillar=reasoning" style="border-color:var(--accent);background:var(--accent-soft);"><strong>592 Exam PYQs →</strong><span>SBI, SNAP &amp; XAT live pool</span></a>
+          <a class="preset" href="../mock-tests/topic-drill.html?pillar=reasoning" style="border-color:var(--accent);background:var(--accent-soft);"><strong>1,126 Exam PYQs →</strong><span>CAT, XAT, SNAP, SBI, RRB &amp; RBI</span></a>
         </div>
 
         <details class="chapter">
@@ -145,12 +145,35 @@
     document.getElementById("histModal").classList.add("open");
   };
 
+  let mockHistGuard = false;
+  function pushMockState(v, replace) {
+    if (mockHistGuard) return;
+    try {
+      const st = { mttPillarMock: 1, view: v };
+      if (replace) history.replaceState(st, "", window.location.href);
+      else if (!history.state || history.state.view !== v) history.pushState(st, "", window.location.href);
+    } catch (e) {}
+  }
+  window.addEventListener("popstate", e => {
+    const v = (e.state && e.state.mttPillarMock && e.state.view) || "setup";
+    mockHistGuard = true;
+    if (v === "setup") {
+      document.getElementById("examView").style.display = "none";
+      document.getElementById("resultView").style.display = "none";
+      document.getElementById("setupView").style.display = "";
+      ses = null;
+    }
+    mockHistGuard = false;
+  });
+  pushMockState("setup", true);
+
   function startMock(qs, secPerQ, scope) {
     if (!qs.length) return toast("No questions selected");
     ses = { qs, ans: {}, idx: 0, left: secPerQ ? qs.length * secPerQ : 0, untimed: !secPerQ, scope };
     document.getElementById("setupView").style.display = "none";
     document.getElementById("resultView").style.display = "none";
     document.getElementById("examView").style.display = "";
+    pushMockState("exam");
     renderExam();
   }
   function renderExam() {
@@ -185,7 +208,7 @@
       <div class="wt-row" style="margin-top:14px;">
         <button class="btn btn-primary" id="rAgain">New sprint</button>
         <button class="btn" id="rShare">Share score</button>
-        <a class="btn" href="../mock-tests/topic-drill.html?pillar=reasoning">Drill 592 PYQs →</a>
+        <a class="btn" href="../mock-tests/topic-drill.html?pillar=reasoning">Drill 1,126 PYQs →</a>
       </div>
     </div>
     <div class="mtt-sub-card">
@@ -205,7 +228,10 @@
       if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(done).catch(done);
       else done();
     };
-    document.getElementById("rAgain").onclick = () => { rv.style.display = "none"; document.getElementById("setupView").style.display = ""; ses = null; };
+    document.getElementById("rAgain").onclick = () => {
+      if (history.state && history.state.mttPillarMock && history.state.view !== "setup") history.back();
+      else { rv.style.display = "none"; document.getElementById("setupView").style.display = ""; ses = null; pushMockState("setup", true); }
+    };
   }
 
   document.querySelectorAll("button[data-n]").forEach(b => b.onclick = () => {

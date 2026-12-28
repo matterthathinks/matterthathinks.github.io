@@ -1,5 +1,5 @@
 /* Quants Mock — Mixed Timed Test pulling live from all 5 chapters
- * Ready for CAT 2025 QA Slots 1–3 MCQs & TITAs in Step 3.
+ * Pulls live from all 6 Quant chapters (incl. Data Interpretation).
  */
 (function () {
   const THEME_KEY = "quants.theme";
@@ -46,7 +46,8 @@
     algebra: window.ALGEBRA_QUESTIONS || [],
     geometry: window.GEOMETRY_QUESTIONS || [],
     numberSystem: window.NUMBER_SYSTEM_QUESTIONS || [],
-    modernMaths: window.MODERN_MATHS_QUESTIONS || []
+    modernMaths: window.MODERN_MATHS_QUESTIONS || [],
+    dataInterpretation: window.DI_QUESTIONS || []
   };
   const totalPool = Object.values(pools).reduce((s, a) => s + a.length, 0);
   let ses = null, paused = false;
@@ -67,13 +68,13 @@
       <section id="setupView">
         <div class="book-intro">
           <h1>Mock Tests</h1>
-          <p id="poolSub">${totalPool ? `Mixed timed tests across ${totalPool} questions from all five chapters` : "Timed mixed Quant tests pulled live from all five chapters"}</p>
+          <p id="poolSub">${totalPool ? `Mixed timed tests across ${totalPool} questions from all six chapters` : "Timed mixed Quant tests pulled live from all six chapters"}</p>
         </div>
 
         ${totalPool === 0 ? `
           <div class="wt-card">
             <h2>Question bank ready for CAT 2025 QA</h2>
-            <p class="wt-sub">All 238 formulas and 30 quick tricks are live inside the chapter sessions. Once CAT 2025 Slots 1–3 QA questions are added in Step 3, timed sectional &amp; full Quant mocks will automatically turn on right here.</p>
+            <p class="wt-sub">All formulas, tricks, and worked lessons are live inside the chapter sessions. Reload once question files finish loading to start a timed Quant mock.</p>
             <div class="wt-row">
               <a class="btn btn-primary" href="arithmetic/index.html">Open Arithmetic</a>
               <a class="btn" href="index.html">Back to overview</a>
@@ -95,6 +96,7 @@
                 <label class="chk"><input type="checkbox" id="cGe" checked /> Geometry (${pools.geometry.length})</label>
                 <label class="chk"><input type="checkbox" id="cNs" checked /> Number System (${pools.numberSystem.length})</label>
                 <label class="chk"><input type="checkbox" id="cMm" checked /> Modern Maths (${pools.modernMaths.length})</label>
+                <label class="chk"><input type="checkbox" id="cDi" checked /> Data Interpretation (${pools.dataInterpretation.length})</label>
               </div>
               <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom:12px;">
                 <select id="exN" class="select"><option value="10">10 Qs</option><option value="15" selected>15 Qs</option><option value="22">22 Qs</option><option value="30">30 Qs</option></select>
@@ -112,6 +114,7 @@
           <a href="geometry/index.html">Geometry →</a>
           <a href="number-system/index.html">Number System →</a>
           <a href="modern-maths/index.html">Modern Maths →</a>
+          <a href="data-interpretation/index.html">Data Interpretation →</a>
         </div>
 
         <div style="margin-top:24px;">
@@ -164,12 +167,35 @@
     return Number(val) === Number(q.answer);
   }
 
+  let mockHistGuard = false;
+  function pushMockState(v, replace) {
+    if (mockHistGuard) return;
+    try {
+      const st = { mttPillarMock: 1, view: v };
+      if (replace) history.replaceState(st, "", window.location.href);
+      else if (!history.state || history.state.view !== v) history.pushState(st, "", window.location.href);
+    } catch (e) {}
+  }
+  window.addEventListener("popstate", e => {
+    const v = (e.state && e.state.mttPillarMock && e.state.view) || "setup";
+    mockHistGuard = true;
+    if (v === "setup") {
+      document.getElementById("examView").style.display = "none";
+      document.getElementById("resultView").style.display = "none";
+      document.getElementById("setupView").style.display = "";
+      ses = null;
+    }
+    mockHistGuard = false;
+  });
+  pushMockState("setup", true);
+
   function startMock(qs, secPerQ, scope) {
     if (!qs.length) return toast("No questions selected");
     ses = { qs, ans: {}, idx: 0, left: secPerQ ? qs.length * secPerQ : 0, untimed: !secPerQ, scope };
     document.getElementById("setupView").style.display = "none";
     document.getElementById("resultView").style.display = "none";
     document.getElementById("examView").style.display = "";
+    pushMockState("exam");
     renderExam();
   }
 
@@ -230,11 +256,14 @@
       if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(done).catch(done);
       else done();
     };
-    document.getElementById("rAgain").onclick = () => { rv.style.display = "none"; document.getElementById("setupView").style.display = ""; ses = null; };
+    document.getElementById("rAgain").onclick = () => {
+      if (history.state && history.state.mttPillarMock && history.state.view !== "setup") history.back();
+      else { rv.style.display = "none"; document.getElementById("setupView").style.display = ""; ses = null; pushMockState("setup", true); }
+    };
   }
 
   document.querySelectorAll("[data-n]").forEach(b => b.onclick = () => {
-    const all = [].concat(pools.arithmetic, pools.algebra, pools.geometry, pools.numberSystem, pools.modernMaths);
+    const all = [].concat(pools.arithmetic, pools.algebra, pools.geometry, pools.numberSystem, pools.modernMaths, pools.dataInterpretation);
     startMock(shuffle(all).slice(0, Number(b.dataset.n)), Number(b.dataset.s), `Mixed ${b.dataset.n}Q`);
   });
   const bc = document.getElementById("btnStartCustom");
@@ -245,6 +274,7 @@
     if (document.getElementById("cGe").checked) pick = pick.concat(pools.geometry);
     if (document.getElementById("cNs").checked) pick = pick.concat(pools.numberSystem);
     if (document.getElementById("cMm").checked) pick = pick.concat(pools.modernMaths);
+    if (document.getElementById("cDi") && document.getElementById("cDi").checked) pick = pick.concat(pools.dataInterpretation);
     const n = Number(document.getElementById("exN").value);
     const t = Number(document.getElementById("exT").value);
     startMock(shuffle(pick).slice(0, n), t, `Custom ${Math.min(n, pick.length)}Q`);

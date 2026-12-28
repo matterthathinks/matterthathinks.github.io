@@ -1,4 +1,4 @@
-// Static GK & XAT — 3 canonical topics (static-gk, awards-sports, books-authors)
+// Static GK & XAT — 3 canonical topics with Domain & Family Fact Sweeps (Parks, Dams, Nuclear, Capitals/Currencies)
 window.SITE_RULES = [
   {
     "id": 1,
@@ -22,6 +22,21 @@ window.SITE_RULES = [
       {
         "label": "History & Culture Rapid Anchor (XAT Favorite)",
         "html": "<strong>Modern India sequence:</strong> Partition of Bengal (1905) → Lucknow Pact (1916) → Non-Cooperation (1920) → Civil Disobedience / Dandi (1930) → Quit India (1942) → Cabinet Mission (1946).<br><strong>8 Classical Dances:</strong> Bharatanatyam (TN), Kathak (North), Kathakali &amp; Mohiniyattam (KL), Kuchipudi (AP), Odissi (OD), Manipuri (MN), Sattriya (AS)."
+      },
+      {
+        "label": "National Parks, Tiger & Biosphere Reserves (Region Sweep)",
+        "wide": true,
+        "html": "<div class=\"gk-table-wrap\"><table class=\"gk-tbl\"><thead><tr><th>Region / State</th><th>Standout Parks / Reserves &amp; Key Hook</th></tr></thead><tbody><tr><td><strong>North (UK / HP / J&amp;K / RJ)</strong></td><td>Jim Corbett (UK, 1st NP 1936, Ramganga) · Valley of Flowers &amp; Nanda Devi (UK) · Hemis (Ladakh, largest NP) · Dachigam (J&amp;K, Hangul) · Ranthambore &amp; Sariska (RJ)</td></tr><tr><td><strong>Central (MP / CG / MH)</strong></td><td>Kanha, Bandhavgarh, Pench, Satpura, Panna, Kuno (MP — Cheetah) · <strong>Pachmarhi Biosphere</strong> (MP) · Tadoba (MH) · Indravati (CG)</td></tr><tr><td><strong>East &amp; NE (AS / MN / WB / OD / BR)</strong></td><td>Kaziranga (AS, one-horned rhino) · Manas (AS) · <strong>Keibul Lamjao</strong> (MN, world's only floating NP, Loktak Lake, Sangai) · Sundarbans (WB) · Simlipal &amp; Bhitarkanika (OD) · Valmiki (BR) · <strong>Udaipur Jheel Ramsar</strong> (West Champaran, BR)</td></tr><tr><td><strong>West &amp; South (GJ / KA / KL / TN / AP)</strong></td><td>Gir (GJ, Asiatic lion) · Bandipur, Nagarhole, Kudremukh (KA) · Periyar, Silent Valley, Eravikulam (KL) · Mudumalai, Guindy (TN) · Papikonda (AP) · South Button (A&amp;N, smallest NP)</td></tr></tbody></table></div>"
+      },
+      {
+        "label": "Major Dams, Rivers & Power Plants Sweep",
+        "wide": true,
+        "html": "<div class=\"gk-table-wrap\"><table class=\"gk-tbl\"><thead><tr><th>Facility</th><th>River / Type</th><th>State</th></tr></thead><tbody><tr><td><strong>Tehri Dam</strong> (tallest in India)</td><td>Bhagirathi</td><td>Uttarakhand</td></tr><tr><td><strong>Hirakud Dam</strong> (longest earthen)</td><td>Mahanadi</td><td>Odisha</td></tr><tr><td><strong>Bhakra Nangal</strong></td><td>Sutlej</td><td>Himachal Pradesh / Punjab</td></tr><tr><td><strong>Sardar Sarovar</strong></td><td>Narmada</td><td>Gujarat</td></tr><tr><td><strong>Nagarjuna Sagar / Srisailam</strong></td><td>Krishna</td><td>Telangana / Andhra Pradesh</td></tr><tr><td><strong>Nuclear Plants (NPCIL)</strong></td><td>Tarapur (MH, 1st) · Rawatbhata (RJ) · Kalpakkam &amp; Kudankulam (TN) · Kaiga (KA) · Kakrapar (GJ) · Narora (UP)</td><td>Multi-state</td></tr><tr><td><strong>Chenab Bridge / Atal Setu</strong></td><td>World's highest rail arch bridge (USBRL) / Longest sea bridge (21.8 km)</td><td>J&amp;K / Maharashtra (Mumbai)</td></tr></tbody></table></div>"
+      },
+      {
+        "label": "Countries, Capitals & Currencies Rapid Table",
+        "wide": true,
+        "html": "<div class=\"gk-table-wrap\"><table class=\"gk-tbl\"><thead><tr><th>Country</th><th>Capital</th><th>Currency</th><th>Country</th><th>Capital</th><th>Currency</th></tr></thead><tbody><tr><td>Japan</td><td>Tokyo</td><td>Yen (JPY)</td><td>China</td><td>Beijing</td><td>Renminbi / Yuan</td></tr><tr><td>United Kingdom</td><td>London</td><td>Pound Sterling</td><td>Russia</td><td>Moscow</td><td>Ruble</td></tr><tr><td>Bangladesh</td><td>Dhaka</td><td>Taka</td><td>Sri Lanka</td><td>Sri Jayawardenepura / Colombo</td><td>LKR Rupee</td></tr><tr><td>Thailand</td><td>Bangkok</td><td>Baht</td><td>Vietnam</td><td>Hanoi</td><td>Dong</td></tr><tr><td>Indonesia</td><td>Jakarta (Nusantara)</td><td>Rupiah</td><td>South Korea</td><td>Seoul</td><td>Won</td></tr><tr><td>Switzerland</td><td>Bern</td><td>Swiss Franc</td><td>UAE / Saudi Arabia</td><td>Abu Dhabi / Riyadh</td><td>Dirham / Riyal</td></tr></tbody></table></div>"
       }
     ]
   },

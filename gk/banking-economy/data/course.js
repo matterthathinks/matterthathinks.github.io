@@ -21,8 +21,8 @@ window.SITE_COURSE = (function () {
     return { id, title, summary, steps };
   }
   const defs = [
-    [1, "Banking & Finance", "Regulators, Basel III, NPAs, EBLR, ELSS & NPCI rails", "banking-finance", 159],
-    [2, "Economy & RBI Policy", "MPC, Repo/SDF/CRR/SLR, deficits, CPI vs WPI & reports", "economy-rbi", 126]
+    [1, "Banking & Finance", "Regulators, Basel III, NPAs, EBLR, ELSS & NPCI rails", "banking-finance", 194],
+    [2, "Economy & RBI Policy", "MPC, Repo/SDF/CRR/SLR, deficits, CPI vs WPI & reports", "economy-rbi", 160]
   ];
   return {
     intro: [{
@@ -31,7 +31,7 @@ window.SITE_COURSE = (function () {
       sections: [
         ["How to study Banking Awareness", "Never memorize isolated facts. Group every institution by <strong>Act · HQ · Mandate</strong> and every payment rail by <strong>Settlement · Hours · Limit</strong>."],
         ["Active recall", "Tap <strong>Test recall (blur)</strong> inside any session or Concept Sheet to hide values and test yourself before flipping."],
-        ["Live PYQ pool", "Both topics link directly into <strong>Mock Portal → Topic Drill</strong> (285 topic-tagged Banking/Economy refs, zero duplicated copies)."]
+        ["Live PYQ pool", "Both topics link directly into <strong>Mock Portal → Topic Drill</strong> (354 topic-tagged Banking/Economy refs, zero duplicated copies)."]
       ]
     }],
     chapters: [["Banking, Finance & RBI", 1, 2]],

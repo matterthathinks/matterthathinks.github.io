@@ -21,10 +21,10 @@ window.SITE_COURSE = (function () {
     return { id, title, summary, steps };
   }
   const defs = [
-    [1, "Current Affairs — National", "Defence orgs, NeVA/PAI acronyms, surveys & ministries", "current-affairs-national", 195],
-    [2, "Current Affairs — International", "Global HQ map, Fair Trade vs FTA & summit checklist", "current-affairs-intl", 61],
-    [3, "Government Schemes", "PM-* differentiators, small savings & financial inclusion", "govt-schemes", 44],
-    [4, "Science & Technology", "Indian supercomputers, ISRO launchers & frontier tech", "science-tech", 41]
+    [1, "Current Affairs — National", "Defence orgs, NeVA/PAI acronyms, surveys & ministries", "current-affairs-national", 237],
+    [2, "Current Affairs — International", "Global HQ map, Fair Trade vs FTA & summit checklist", "current-affairs-intl", 71],
+    [3, "Government Schemes", "PM-* differentiators, small savings & financial inclusion", "govt-schemes", 62],
+    [4, "Science & Technology", "Indian supercomputers, ISRO launchers & frontier tech", "science-tech", 49]
   ];
   return {
     intro: [{
@@ -32,7 +32,7 @@ window.SITE_COURSE = (function () {
       title: "Start here",
       sections: [
         ["Why concept sheets beat raw news dumps", "Current affairs questions repeat the same <em>structural frames</em>: Acronym expansion, Nodal Ministry, Scheme differentiator, and Multilateral HQ."],
-        ["How to keep it fresh", "Use this chapter for durable anchors, then jump straight into <strong>Mock Portal → Topic Drill</strong> (341 topic-tagged refs across SBI Clerk &amp; XAT)."]
+        ["How to keep it fresh", "Use this chapter for durable anchors, then jump straight into <strong>Mock Portal → Topic Drill</strong> (419 topic-tagged refs across SBI Clerk, IBPS RRB, RBI Grade A &amp; XAT)."]
       ]
     }],
     chapters: [["National, Global, Schemes & Tech", 1, 4]],

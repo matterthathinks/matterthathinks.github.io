@@ -18,7 +18,7 @@ window.SITE_COURSE = (function () {
       sections: [
         ["Draw first, formula second", "A rough sketch immediately reveals right angles, symmetry, similar triangles, and common tangents before you write a single symbol."],
         ["Active recall", "Use <strong>Test recall (blur)</strong> on each formula card deck to lock in the 81 formulas cleanly."],
-        ["CAT 2025 QA next", "Step 3 slots all CAT 2025 Geometry &amp; Mensuration questions right into these sessions and Practice."]
+        ["Exam PYQs live", "CAT 2025 Geometry &amp; Mensuration questions are live inside these sessions — plus more in <strong>Mock Portal → Topic Drill</strong>."]
       ]
     }],
     chapters: [

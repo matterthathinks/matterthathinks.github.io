@@ -1,0 +1,1105 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Descriptive Writing Lab — SBI PO, IBPS PO &amp; RBI | Matter That Thinks</title>
+  <meta name="description" content="Free offline descriptive writing lab for SBI PO, IBPS PO, and RBI Grade A/B: Email, Situation Analysis, Report, and Précis blueprints, 5 full practice sets (20 prompts), live word counter, countdown timer, and self-check rubric." />
+  <link rel="canonical" href="https://matterthathinks.github.io/english/descriptive/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Descriptive Writing Lab — Banking PO &amp; Regulatory Exams" />
+  <meta property="og:description" content="Email, Situation Analysis, Report, and Précis templates plus 5 full SBI PO descriptive sets with live word counter, timer, and auto-saved local drafts." />
+  <meta property="og:url" content="https://matterthathinks.github.io/english/descriptive/" />
+  <meta name="twitter:card" content="summary" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" /></noscript>
+  <link rel="stylesheet" href="../css/style.css" />
+  <script data-goatcounter="https://ashutoshnayak.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+  <style>
+    .desc-page { max-width: 780px; margin: 0 auto; padding: 20px 18px 112px; }
+    .desc-hero { margin-bottom: 18px; }
+    .desc-hero h1 { font-family: var(--serif); font-size: clamp(1.75rem, 3.6vw, 2.25rem); font-weight: 600; line-height: 1.2; letter-spacing: -.015em; margin: 4px 0 8px; }
+    .desc-hero p { font-size: 0.92rem; color: var(--ink-soft); max-width: 62ch; }
+    .desc-stats { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; align-items: center; }
+    .desc-chip { display: inline-flex; align-items: center; gap: 6px; padding: 4px 11px; border-radius: 99px; background: var(--accent-soft); color: var(--accent); font-size: 0.78rem; font-weight: 600; }
+    .desc-chip.muted { background: var(--subtle); color: var(--ink-soft); font-weight: 500; }
+
+    .bp-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+    @media (max-width: 640px) { .bp-grid { grid-template-columns: 1fr; } }
+    .bp-card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px; box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 10px; }
+    .bp-card h2 { font-family: var(--serif); font-size: 1.2rem; font-weight: 600; line-height: 1.25; }
+    .bp-meta { font-size: 0.76rem; color: var(--accent); font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
+    .bp-list { padding-left: 18px; font-size: 0.86rem; color: var(--ink-soft); display: flex; flex-direction: column; gap: 4px; }
+    .bp-list strong { color: var(--ink); }
+    .bp-skel { background: var(--subtle); border: 1px solid var(--line); border-radius: 10px; padding: 11px 13px; font-family: var(--mono); font-size: 0.76rem; line-height: 1.55; color: var(--ink-soft); white-space: pre-wrap; }
+    .bp-do { border-left: 3px solid var(--accent); padding: 7px 11px; background: var(--accent-soft); border-radius: 0 8px 8px 0; font-size: 0.82rem; color: var(--ink); }
+
+    .set-tabs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+    .set-tab { border: 1px solid var(--line); background: var(--card); color: var(--ink-soft); padding: 6px 13px; border-radius: 99px; font-size: 0.82rem; font-weight: 600; cursor: pointer; transition: all .14s; }
+    .set-tab:hover { border-color: var(--accent); color: var(--ink); }
+    .set-tab.active { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+
+    .prompt-card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px; margin-bottom: 14px; box-shadow: var(--shadow); }
+    .prompt-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-bottom: 8px; }
+    .prompt-tags { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+    .kind-pill { font-size: 0.72rem; font-weight: 600; text-transform: uppercase; letter-spacing: .05em; padding: 3px 9px; border-radius: 99px; background: var(--subtle); color: var(--ink-soft); }
+    .kind-pill.email { background: var(--accent-soft); color: var(--accent); }
+    .kind-pill.situation { background: var(--warn-soft); color: var(--warn); }
+    .kind-pill.report { background: var(--rev-soft); color: var(--rev); }
+    .kind-pill.precis { background: var(--ok-soft); color: var(--ok); }
+    .done-dot { font-size: 0.72rem; font-weight: 600; color: var(--ok); background: var(--ok-soft); padding: 3px 8px; border-radius: 99px; }
+    .draft-dot { font-size: 0.72rem; font-weight: 500; color: var(--muted); background: var(--subtle); padding: 3px 8px; border-radius: 99px; }
+    .prompt-txt { font-size: 0.94rem; color: var(--ink); line-height: 1.55; margin-bottom: 10px; }
+    .passage-box { background: var(--subtle); border: 1px solid var(--line); border-radius: 11px; padding: 13px 15px; font-size: 0.87rem; line-height: 1.68; color: var(--ink-soft); margin: 10px 0 12px; }
+    .passage-box p { margin-bottom: 10px; }
+    .passage-box p:last-child { margin-bottom: 0; }
+    .passage-meta { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px; font-size: 0.76rem; color: var(--muted); font-family: var(--mono); margin-bottom: 8px; padding-bottom: 7px; border-bottom: 1px solid var(--line); }
+
+    details.hint-box { border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px; background: var(--bg); margin: 8px 0 10px; }
+    details.hint-box summary { cursor: pointer; font-size: 0.82rem; font-weight: 600; color: var(--accent); list-style: none; }
+    details.hint-box summary::-webkit-details-marker { display: none; }
+    details.hint-box[open] summary { margin-bottom: 8px; }
+    .hint-list { padding-left: 18px; font-size: 0.84rem; color: var(--ink-soft); display: flex; flex-direction: column; gap: 4px; }
+    .hint-title { font-size: 0.83rem; font-weight: 600; color: var(--ink); margin-bottom: 6px; }
+    .prompt-actions { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-top: 8px; }
+
+    /* Write Pad */
+    .pad-bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+    .pad-select { flex: 1; min-width: 240px; }
+    .pad-timer-row { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+    .pad-clock { font-family: var(--mono); font-size: 1rem; font-weight: 600; min-width: 58px; text-align: center; padding: 5px 10px; border-radius: 8px; background: var(--subtle); border: 1px solid var(--line); color: var(--ink); }
+    .pad-clock.warn { color: var(--warn); border-color: var(--warn); background: var(--warn-soft); }
+    .pad-clock.danger { color: var(--no); border-color: var(--no); background: var(--no-soft); }
+    .pad-card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px; box-shadow: var(--shadow); margin-bottom: 14px; }
+    .pad-title-row { display: flex; gap: 8px; align-items: center; margin-bottom: 10px; flex-wrap: wrap; }
+    .pad-title-inp { width: 100%; background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 9px 12px; font-size: 0.9rem; outline: none; margin-bottom: 10px; }
+    .pad-title-inp:focus { border-color: var(--accent); }
+    .pad-area { width: 100%; min-height: 290px; resize: vertical; background: var(--bg); border: 1px solid var(--line); border-radius: 12px; padding: 14px 15px; font-size: 0.94rem; line-height: 1.7; outline: none; color: var(--ink); }
+    .pad-area:focus { border-color: var(--accent); }
+    .pad-meter { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; margin-top: 10px; font-size: 0.82rem; font-variant-numeric: tabular-nums; }
+    .wc-badge { font-family: var(--mono); font-weight: 600; padding: 3px 10px; border-radius: 99px; background: var(--subtle); color: var(--ink-soft); }
+    .wc-badge.under { background: var(--warn-soft); color: var(--warn); }
+    .wc-badge.good { background: var(--ok-soft); color: var(--ok); }
+    .wc-badge.over { background: var(--no-soft); color: var(--no); }
+    .pad-status { font-size: 0.78rem; color: var(--muted); }
+    .pad-bar-track { height: 5px; border-radius: 99px; background: var(--line); overflow: hidden; margin-top: 8px; }
+    .pad-bar-track i { display: block; height: 100%; background: var(--accent); transition: width .15s, background .15s; }
+    .pad-bar-track i.good { background: var(--ok); }
+    .pad-bar-track i.over { background: var(--no); }
+
+    .rubric-box { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px 18px; box-shadow: var(--shadow); }
+    .rubric-box h3 { font-family: var(--serif); font-size: 1.05rem; font-weight: 600; margin-bottom: 10px; }
+    .rubric-list { display: flex; flex-direction: column; gap: 8px; }
+    .rubric-item { display: flex; align-items: flex-start; gap: 9px; font-size: 0.86rem; color: var(--ink-soft); cursor: pointer; line-height: 1.45; }
+    .rubric-item input { margin-top: 3px; accent-color: var(--accent); width: 15px; height: 15px; flex-shrink: 0; }
+    .rubric-item.checked { color: var(--ink); }
+
+    .tbl-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; margin-top: 14px; }
+    table.desc-tbl { width: 100%; border-collapse: collapse; font-size: 0.84rem; background: var(--card); }
+    table.desc-tbl th, table.desc-tbl td { padding: 9px 11px; text-align: left; border-bottom: 1px solid var(--line); vertical-align: top; }
+    table.desc-tbl th { font-size: 0.74rem; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); background: var(--subtle); font-weight: 600; }
+    table.desc-tbl tr:last-child td { border-bottom: none; }
+
+    .view-pane { display: none; }
+    .view-pane.active { display: block; }
+    .mini-note { font-size: 0.8rem; color: var(--muted); margin-top: 10px; line-height: 1.5; }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="top-left">
+      <a class="icon-btn round" href="../../" title="Matter That Thinks Home" aria-label="Matter That Thinks Home" style="width:36px;height:36px;">
+        <svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h5v-6h4v6h5V9.5"/></svg>
+      </a>
+      <a class="back-link" href="../index.html" aria-label="Back to English Hub">
+        <svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg><span>English</span>
+      </a>
+    </div>
+    <div class="top-center">
+      <a class="brand" href="index.html">Descriptive Lab</a>
+    </div>
+    <div class="top-right">
+      <button class="icon-btn round" id="btnTheme" type="button" aria-label="Toggle theme" style="width:36px;height:36px;"></button>
+    </div>
+  </header>
+
+  <main class="desc-page">
+    <div class="desc-hero">
+      <p class="eyebrow">SBI PO · IBPS PO · RBI Grade A/B</p>
+      <h1>Descriptive Writing Lab</h1>
+      <p>Communication blueprints, 5 full practice sets (20 prompts with verbatim précis passages), and an offline drafting pad with live word-band checking and self-review rubrics.</p>
+      <div class="desc-stats">
+        <span class="desc-chip" id="chipDone">0 / 20 practised</span>
+        <span class="desc-chip muted" id="chipDrafts">0 drafts saved</span>
+        <span class="desc-chip muted">Target: 25–30 min / exam paper</span>
+      </div>
+      <div class="wt-bar" style="margin:12px 0 0;"><i id="progBar" style="width:0%"></i></div>
+    </div>
+
+    <!-- VIEW 1: BLUEPRINTS -->
+    <section id="viewBlueprints" class="view-pane active">
+      <div class="bp-grid">
+        <article class="bp-card">
+          <div>
+            <div class="bp-meta">Format 1 · 150–180 words · ~7 min</div>
+            <h2>Formal Email</h2>
+          </div>
+          <ul class="bp-list">
+            <li><strong>Header:</strong> Concise <em>Subject</em> line + role-based salutation (Dear Mr./Ms. [Name] or Dear [Team/Sir/Madam]).</li>
+            <li><strong>Para 1 (Purpose):</strong> State the issue, request, or announcement in 1–2 direct lines.</li>
+            <li><strong>Para 2 (Details &amp; Action):</strong> Exact facts, timeline, ownership, or next steps — zero blame language.</li>
+            <li><strong>Para 3 (Close):</strong> Reassurance, SLA/contact channel, and polite sign-off (Regards / Sincerely + Designation).</li>
+          </ul>
+          <div class="bp-skel">Subject: [Action] — [Ref / Topic]
+
+Dear [Recipient / Designation],
+
+[1-line purpose + context]
+
+[2–3 lines: facts, action taken, exact timeline / next step]
+
+[1-line closing reassurance + contact option]
+
+Regards,
+[Name], [Designation]
+[Branch / Dept]</div>
+          <div class="bp-do"><strong>Scoring hook:</strong> Match register to audience — empathetic for customers, crisp/accountable for vendors, concise with handover cover for managers.</div>
+        </article>
+
+        <article class="bp-card">
+          <div>
+            <div class="bp-meta">Format 2 · 150–200 words · ~8 min</div>
+            <h2>Situation Analysis</h2>
+          </div>
+          <ul class="bp-list">
+            <li><strong>1. Stakeholders &amp; Impact:</strong> Name who is affected (customers, elderly, staff, regulator, bank reputation).</li>
+            <li><strong>2. Core Risk / Root Cause:</strong> Operational, financial, cyber/data, compliance, or morale exposure.</li>
+            <li><strong>3. Immediate Actions (0–24 hrs):</strong> Stabilize the situation right now (triage, freeze, de-escalate, communicate).</li>
+            <li><strong>4. Preventive Safeguards:</strong> Policy, training, audit, or system fix so it does not recur.</li>
+          </ul>
+          <div class="bp-skel">Situation &amp; Risks:
+• [Primary stakeholder impact + root cause]
+• [Compliance / security / reputational risk]
+
+Immediate Steps (Today):
+1. [Containment / customer relief]
+2. [Clear communication / escalation]
+
+Long-Term Prevention:
+• [Control, training, or SOP upgrade]</div>
+          <div class="bp-do"><strong>Scoring hook:</strong> Balance <em>empathy</em> with <em>policy discipline</em> — never punish blindly and never skip security/compliance escalation.</div>
+        </article>
+
+        <article class="bp-card">
+          <div>
+            <div class="bp-meta">Format 3 · 200–250 words · ~10 min</div>
+            <h2>Branch / Audit Report</h2>
+          </div>
+          <ul class="bp-list">
+            <li><strong>Header Block:</strong> Title, <em>To</em>, <em>From</em>, <em>Date</em>, and crisp <em>Subject</em>.</li>
+            <li><strong>Executive Summary:</strong> 2-line purpose, period covered, and headline finding.</li>
+            <li><strong>Key Findings:</strong> Objective, third-person points with concrete metrics/trends (no emotional adjectives).</li>
+            <li><strong>Recommendations:</strong> Actionable next steps tied to owner + timeline.</li>
+          </ul>
+          <div class="bp-skel">REPORT: [Topic]
+To: [Head Office / Regional Manager]
+From: [Branch Manager / Audit Officer]
+Date: [DD Month YYYY]
+
+1. Objective &amp; Scope: [Period + focus]
+2. Key Findings:
+   • [Trend / metric / gap 1]
+   • [Trend / metric / gap 2]
+3. Challenges Observed: [Field / process barriers]
+4. Recommendations: [Owner + timeline]</div>
+          <div class="bp-do"><strong>Scoring hook:</strong> Stick to neutral past tense for observed facts and <em>should / recommended to</em> for corrective actions.</div>
+        </article>
+
+        <article class="bp-card">
+          <div>
+            <div class="bp-meta">Format 4 · 1/3 Passage + Title · ~10 min</div>
+            <h2>Précis Writing</h2>
+          </div>
+          <ul class="bp-list">
+            <li><strong>Title (Mandatory):</strong> Short (3–6 words), captures the central theme — never a full sentence.</li>
+            <li><strong>Word Band:</strong> Count total words N → target <strong>N ÷ 3</strong> (stay strictly within <strong>±10%</strong>).</li>
+            <li><strong>Own Words &amp; 3rd Person:</strong> Paraphrase core ideas; drop examples, anecdotes, repetitions, and direct quotes.</li>
+            <li><strong>Single Flowing Paragraph:</strong> Keep the author's tone — never insert your own opinions or outside facts.</li>
+          </ul>
+          <div class="bp-skel">Title: [3–6 Word Theme]
+
+[Single cohesive paragraph in indirect / third-person
+voice summarizing thesis → key arguments → challenges
+→ conclusion. Zero quotes, zero new opinions.]
+
+Word Check: [Original N] ÷ 3 = [Target] (±10% band)</div>
+          <div class="bp-do"><strong>Scoring hook:</strong> Drop adjectives and lists of 4–5 items (compress to 1 umbrella noun, e.g., <em>"digital channels"</em> instead of listing every app).</div>
+        </article>
+      </div>
+
+      <div class="tbl-wrap">
+        <table class="desc-tbl">
+          <thead>
+            <tr>
+              <th>Task</th>
+              <th>Tone / Voice</th>
+              <th>Ideal Length</th>
+              <th>Top Disqualifier</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Email</strong></td>
+              <td>Polite, direct, audience-fit</td>
+              <td>150–180 words</td>
+              <td>Missing Subject / sign-off or blaming the customer</td>
+            </tr>
+            <tr>
+              <td><strong>Situation Analysis</strong></td>
+              <td>Balanced, calm, policy-aware</td>
+              <td>150–200 words</td>
+              <td>Listing vague advice without immediate vs. preventive split</td>
+            </tr>
+            <tr>
+              <td><strong>Report</strong></td>
+              <td>Formal, neutral, 3rd person</td>
+              <td>200–250 words</td>
+              <td>Missing To/From/Date block or sounding like an essay</td>
+            </tr>
+            <tr>
+              <td><strong>Précis</strong></td>
+              <td>Objective, indirect, paraphrased</td>
+              <td>N ÷ 3 (±10%)</td>
+              <td>Missing title, copying whole sentences, or adding opinions</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="mini-note"><strong>Time split tip for a 30-minute descriptive section:</strong> Spend 2 min planning keywords + 24 min drafting + 4 min proofreading for tense shifts, articles, subject-verb agreement, and word-count band. Note: RBI Grade A/B Descriptive English typically uses Essay + Précis + Reading Comprehension — use the Précis and Report blueprints here directly, and see <a href="../reading/index.html" style="color:var(--accent);text-decoration:underline;">Reading &amp; Logic</a> for RC/summary tactics.</p>
+    </section>
+
+    <!-- VIEW 2: 5 PET SETS -->
+    <section id="viewSets" class="view-pane">
+      <div class="set-tabs" id="setTabs" role="tablist" aria-label="Practice Sets"></div>
+      <div id="setCards"></div>
+    </section>
+
+    <!-- VIEW 3: WRITE PAD -->
+    <section id="viewPad" class="view-pane">
+      <div class="pad-bar">
+        <select id="padSelect" class="select pad-select" aria-label="Select prompt"></select>
+        <div class="pad-timer-row">
+          <span class="pad-clock" id="padClock">30:00</span>
+          <button type="button" class="btn btn-sm" id="padTimerToggle">Start</button>
+          <button type="button" class="btn btn-sm btn-quiet" id="padTimerReset">Reset</button>
+          <select id="padTimerPreset" class="select" style="min-width:86px;flex:0;" aria-label="Timer duration">
+            <option value="600">10m</option>
+            <option value="900">15m</option>
+            <option value="1800" selected>30m</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="pad-card" id="padPromptCard"></div>
+
+      <div class="pad-card">
+        <div class="pad-title-row" id="padTitleRow" style="display:none;">
+          <input type="text" id="padTitleInp" class="pad-title-inp" placeholder="Write your précis title or email subject line here…" />
+        </div>
+        <textarea id="padArea" class="pad-area" placeholder="Draft your response here. Your work auto-saves locally in your browser…"></textarea>
+        <div class="pad-bar-track"><i id="padWcFill" style="width:0%"></i></div>
+        <div class="pad-meter">
+          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+            <span class="wc-badge" id="padWc">0 words</span>
+            <span id="padBand" style="color:var(--muted);font-size:0.8rem;"></span>
+          </div>
+          <span class="pad-status" id="padStatus">Auto-saves locally</span>
+        </div>
+        <div class="prompt-actions" style="margin-top:12px;">
+          <label class="chk" style="margin-right:auto;">
+            <input type="checkbox" id="padDoneChk" /> Mark prompt as practised
+          </label>
+          <button type="button" class="btn btn-sm" id="padCopy">Copy</button>
+          <button type="button" class="btn btn-sm" id="padExport">Export .txt</button>
+          <button type="button" class="btn btn-sm btn-quiet" id="padClear">Clear draft</button>
+        </div>
+      </div>
+
+      <div class="rubric-box">
+        <h3>Self-Check Rubric</h3>
+        <div class="rubric-list" id="padRubric"></div>
+      </div>
+    </section>
+  </main>
+
+  <nav class="bottom-tabs" id="descTabs" aria-label="Descriptive Lab navigation">
+    <button type="button" data-view="blueprints" class="on">Blueprints</button>
+    <button type="button" data-view="sets">5 Sets</button>
+    <button type="button" data-view="pad">Write Pad</button>
+  </nav>
+
+  <div class="toast-wrap" id="toasts"></div>
+
+  <script>
+  (function () {
+    "use strict";
+    const THEME_KEY = "english.theme";
+    const LEGACY_THEME_KEY = "wordTrainer.theme";
+    const SCALE_KEY = "english.scale";
+    const STORE_KEY = "english.descriptive.v1";
+    const SUN = '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></svg>';
+    const MOON = '<svg viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 019.5 4a8 8 0 1010.5 10.5z"/></svg>';
+
+    const RUBRICS = {
+      email: [
+        "Clear Subject line reflecting the exact action or topic",
+        "Appropriate salutation and polite, audience-matched tone",
+        "Purpose stated cleanly in the first 1–2 lines",
+        "Specific resolution, timeline, or handover detail included",
+        "Closing reassurance, contact channel, and formal sign-off"
+      ],
+      situation: [
+        "Named all affected stakeholders and immediate impact",
+        "Separated core/immediate risk from root cause",
+        "Actionable immediate steps (0–24 hours) clearly sequenced",
+        "Preventive policy, SOP, or training fix proposed",
+        "Balanced empathy with regulatory/compliance discipline"
+      ],
+      report: [
+        "Complete header block (Title, To, From, Date)",
+        "Brief objective / scope / period covered at the top",
+        "Objective, neutral third-person findings (zero emotional fluff)",
+        "Actionable recommendations linked to owners or timelines",
+        "Logical headings/bullets within 200–250 words"
+      ],
+      precis: [
+        "Concise 3–6 word title capturing the central thesis",
+        "Strictly within the ±10% band around one-third of original words",
+        "Written in own words (no copied full sentences)",
+        "Third-person indirect voice; zero personal opinions added",
+        "One cohesive paragraph covering thesis, core points, and conclusion"
+      ]
+    };
+
+    const KIND_LABELS = {
+      email: "Email",
+      situation: "Situation Analysis",
+      report: "Report",
+      precis: "Précis"
+    };
+
+    const DEFAULT_BANDS = {
+      email: [150, 180],
+      situation: [150, 200],
+      report: [200, 250]
+    };
+
+    const SETS = [
+      {
+        set: 1,
+        label: "Set 1",
+        prompts: [
+          {
+            id: "s1-email",
+            kind: "email",
+            text: "Write an email to a long-term customer who has complained about a technical error that caused their EMI to be debited twice in a single month. Apologize and explain the resolution process.",
+            titleHint: "Subject: Duplicate EMI Debit — Immediate Reversal & Apology",
+            points: [
+              "Acknowledge their long-standing relationship and apologize sincerely without shifting blame.",
+              "Confirm the duplicate transaction reference and reassure them the excess amount is safe.",
+              "Specify the auto-reversal timeline (e.g., T+1 / 3–5 working days) and zero penalty/interest impact.",
+              "Provide a direct branch/grievance desk contact for real-time tracking."
+            ]
+          },
+          {
+            id: "s1-sit",
+            kind: "situation",
+            text: "A local festival has resulted in a 300% increase in branch footfall. Older customers are complaining about the long wait times and lack of seating. Analyze the situation and propose immediate management steps.",
+            points: [
+              "Stakeholders: senior citizens (health/comfort risk), regular queue, overstretched tellers, branch reputation.",
+              "Immediate triage: dedicated senior-citizen/priority counter, extra chairs/water/shade, token system.",
+              "Load shifting: guide routine cash/passbook/UPI queries to digital kiosk, ATM/CDM, or mobile app.",
+              "Follow-up: schedule extra staff/rosters before future peak festivals and display peak-hour advisories."
+            ]
+          },
+          {
+            id: "s1-rep",
+            kind: "report",
+            text: "Write a report to the Head Office analyzing the growth of UPI and Net Banking usage among rural customers in your district over the last six months.",
+            points: [
+              "Header: To Head Office (Digital Banking Dept), From Branch Manager, Date, Subject.",
+              "Scope: 6-month review of rural accounts, UPI handles, merchant QRs, and Net Banking logins.",
+              "Findings: growth drivers (literacy camps, BC network, DBT withdrawals, local-language prompts).",
+              "Challenges: intermittent connectivity, smartphone gaps, fear of phishing/wrong transfers.",
+              "Recommendations: more Business Correspondents, voice/vernacular demos, cyber-safety pamphlets."
+            ]
+          },
+          {
+            id: "s1-precis",
+            kind: "precis",
+            text: "Write a suitable title and summarize the following passage in one-third of the total words.",
+            suggestedTitle: "AI in Modern Banking: Benefits and Challenges",
+            passage: [
+              "Artificial Intelligence (AI) has emerged as one of the most transformative technologies in the banking sector. With the increasing adoption of digital banking, banks are using AI to enhance operational efficiency, improve customer experience, strengthen security, and make better business decisions. AI enables machines to analyse large volumes of data, identify patterns, and perform tasks that traditionally required human intelligence.",
+              "One of the most visible applications of AI in banking is customer service. AI-powered chatbots and virtual assistants provide quick responses to customer queries related to account balances, transactions, loan applications, and banking services. These tools are available round the clock, reducing waiting time and improving customer satisfaction. AI also helps banks offer personalised services by analysing customer behaviour and recommending suitable financial products.",
+              "AI plays a crucial role in preventing financial fraud and enhancing cybersecurity. By continuously monitoring transactions, AI systems can detect unusual patterns and identify potentially fraudulent activities in real time. This helps banks prevent unauthorised transactions and protect customers from cyber threats such as phishing and identity theft.",
+              "Another important application of AI is in lending and credit assessment. Traditional loan approval processes often involve lengthy documentation and manual verification. AI-based systems can analyse credit history, income patterns, and other relevant data to assess creditworthiness faster and more accurately. This enables banks to make informed lending decisions while reducing risks.",
+              "AI is also improving internal banking operations. Automated systems help in document verification, compliance monitoring, data analysis, and processing routine tasks. This allows bank employees to focus more on complex activities requiring human judgement and relationship management.",
+              "However, the adoption of AI also brings certain challenges. Issues related to data privacy, cybersecurity risks, algorithmic bias, and the need for employee training must be carefully addressed. Banks must ensure that AI is used responsibly while maintaining transparency and customer trust."
+            ],
+            points: [
+              "Core thesis: AI is transforming banking operations, efficiency, security, and decisions.",
+              "4 applications: 24/7 personalised customer service, real-time fraud detection, faster credit assessment, back-office automation.",
+              "Key caveat: privacy, cyber risks, algorithmic bias, and staff training demand responsible, transparent governance."
+            ]
+          }
+        ]
+      },
+      {
+        set: 2,
+        label: "Set 2",
+        prompts: [
+          {
+            id: "s2-email",
+            kind: "email",
+            text: "Write an email to your Regional Manager requesting a one-week leave to attend to a medical emergency in your family, ensuring you mention the colleague who will handle your urgent tasks.",
+            titleHint: "Subject: Emergency Leave Request (7 Days) — [Dates] & Work Handover",
+            points: [
+              "Lead with exact dates, total days, and concise reason (family medical emergency).",
+              "Explicitly name your covering colleague, designation, and which critical tasks they will handle.",
+              "Mention handover completion (pending files, dual-control keys/approvals, escalation matrix).",
+              "Confirm limited phone/email reachability for true emergencies."
+            ]
+          },
+          {
+            id: "s2-sit",
+            kind: "situation",
+            text: "A staff member is caught sharing their login credentials with a colleague to \"speed up work\" during peak hours. Analyze the potential risks and outline the necessary disciplinary actions.",
+            points: [
+              "Risks: breach of IT/RBI cybersecurity policy, broken audit trail (non-repudiation), internal fraud, unauthorised access.",
+              "Immediate containment: reset passwords, revoke/review active sessions, audit all transactions executed under that ID.",
+              "Disciplinary path: document incident, issue show-cause notice per HR policy, proportionate warning/retraining or escalation.",
+              "Preventive fix: peak-hour teller backup, maker-checker reminders, role-based access refreshers."
+            ]
+          },
+          {
+            id: "s2-rep",
+            kind: "report",
+            text: "Prepare a report summarizing the findings of a recent internal audit regarding \"Delayed Coming of staff members\" to the branch and suggest corrective measures.",
+            points: [
+              "Header: To Regional Office / Branch Head, From Internal Audit Officer, Date, Subject.",
+              "Findings: biometric/register attendance stats, frequency of delays, departments/shifts most affected.",
+              "Operational impact: delayed branch opening, longer early-morning queues, customer complaints.",
+              "Root causes: commute bottlenecks, weak morning monitoring, absence of clear escalation rules.",
+              "Corrective measures: automated biometric tracking, staggered duties where viable, accountability reviews."
+            ]
+          },
+          {
+            id: "s2-precis",
+            kind: "precis",
+            text: "Write a suitable title and summarize the following passage in one-third of the total words.",
+            suggestedTitle: "IBC 2016: Impact and Challenges in NPA Resolution",
+            passage: [
+              "The issue of Non-Performing Assets (NPAs) has been one of the biggest challenges faced by the Indian banking sector. Rising NPAs affected the profitability, lending capacity, and overall financial stability of banks. To address this problem and establish a time-bound mechanism for insolvency resolution, the Government of India introduced the Insolvency and Bankruptcy Code (IBC) in 2016.",
+              "The IBC brought a significant transformation in the process of dealing with stressed assets by creating a unified legal framework for insolvency resolution. Before the introduction of the IBC, recovery mechanisms were often slow due to multiple laws and prolonged legal procedures. The IBC established a structured process under which creditors could initiate insolvency proceedings against defaulting companies, with the objective of maximising asset value and ensuring faster resolution.",
+              "One of the major impacts of the IBC has been the improvement in recovery prospects for banks. The Code strengthened the position of financial creditors by giving them a greater role in the resolution process through the Committee of Creditors. It encouraged borrowers to settle defaults early due to the possibility of losing control over their businesses. This change created greater accountability among corporate borrowers and improved credit discipline.",
+              "The IBC has also helped banks recover substantial amounts from stressed accounts and reduce the burden of NPAs. Several large corporate insolvency cases have been resolved through this mechanism, enabling banks to clean their balance sheets and restart lending activities. The fear of insolvency proceedings has also encouraged companies to become more responsible in managing their financial obligations.",
+              "However, the implementation of the IBC has faced certain challenges. Delays due to litigation, shortage of insolvency professionals, and capacity constraints of the National Company Law Tribunal (NCLT) have affected the objective of time-bound resolution. Additionally, recovery rates in some cases have been lower than expected due to deterioration in asset value during prolonged proceedings.",
+              "In conclusion, the Insolvency and Bankruptcy Code has been a landmark reform in improving the recovery framework for NPAs in India. Although challenges remain, the IBC has strengthened the credit ecosystem, enhanced financial discipline, and provided banks with an effective tool for resolving stressed assets. Continuous reforms and efficient implementation will further increase its effectiveness in strengthening the Indian banking system."
+            ],
+            points: [
+              "Problem & reform: rising NPAs harmed banks → IBC 2016 created a unified, time-bound resolution law.",
+              "Impact: empowered creditors via CoC, encouraged early settlement, improved credit discipline and balance sheets.",
+              "Challenges: litigation delays, IP shortage, NCLT capacity limits, asset value erosion.",
+              "Conclusion: landmark reform needing continued implementation improvements."
+            ]
+          }
+        ]
+      },
+      {
+        set: 3,
+        label: "Set 3",
+        prompts: [
+          {
+            id: "s3-email",
+            kind: "email",
+            text: "Draft an email to an IT service provider regarding a delay in the installation of new biometric systems at your branch. Demand a revised timeline and mention potential penalties.",
+            titleHint: "Subject: Escalation — Delay in Branch Biometric Installation (PO Ref.)",
+            points: [
+              "Cite the agreed installation deadline, purchase order/SLA reference, and elapsed delay.",
+              "Explain branch operational/security impact briefly without aggressive language.",
+              "Request a firm, written revised schedule and single point of contact within 48 hours.",
+              "Reference liquidated damages / SLA penalty clause politely but unambiguously."
+            ]
+          },
+          {
+            id: "s3-sit",
+            kind: "situation",
+            text: "The bank's mobile app goes offline for six hours on the first day of the month. Analyze the impact on different customer segments and suggest a communication strategy to mitigate reputational damage.",
+            points: [
+              "Segment impacts: salaried (EMI/rent/bill debits), MSMEs/merchants (vendor payouts), pensioners/elderly (panic/branch rush), travellers/urgent transfers.",
+              "Alternate channels: immediately highlight Net Banking, UPI/ATM/branch, and SMS banking.",
+              "Communication strategy: proactive multi-channel notice (SMS, email, social media, branch desk), transparent ETA updates every 60 min, post-restoration apology & fee-waiver notice if late charges hit.",
+              "Prevention: avoid peak-day patches, strengthen failover/DR testing, publish status page."
+            ]
+          },
+          {
+            id: "s3-rep",
+            kind: "report",
+            text: "Draft a report evaluating the success of the \"Digital Literacy\" drive initiated by the branch, including targets achieved and challenges faced in the field.",
+            points: [
+              "Header: To Regional Manager, From Branch Manager, Date, Subject.",
+              "Scope & targets: workshops held, rural/senior participants trained, UPI/mobile activations vs. target.",
+              "Qualitative outcome: confidence gains, drop in routine passbook/cash-desk queues.",
+              "Field challenges: connectivity dropouts, language barriers, scam anxiety, repeat hand-holding needs.",
+              "Next steps: local-language guides, BC-led monthly clinics, cyber-safety refresher modules."
+            ]
+          },
+          {
+            id: "s3-precis",
+            kind: "precis",
+            text: "Write a suitable title and summarize the following passage in one-third of the total words.",
+            suggestedTitle: "Bridging the Digital Banking Divide in India",
+            passage: [
+              "Digital banking has transformed the way financial services are delivered in India. Services such as mobile banking, internet banking, UPI, and digital payments have made banking faster, more convenient, and accessible. However, ensuring that elderly citizens and rural populations effectively adopt digital banking remains a significant challenge. Digital literacy, technological barriers, and trust issues often prevent these sections of society from fully benefiting from modern banking facilities.",
+              "One of the major challenges is the lack of familiarity with digital devices and applications. Many elderly customers find smartphones, mobile applications, and online transactions difficult to understand due to limited exposure to technology. Fear of making mistakes, losing money, or becoming victims of fraud often discourages them from using digital banking services independently.",
+              "Rural populations face additional challenges due to limited digital infrastructure. In many remote areas, unstable internet connectivity, lack of smartphone access, and inadequate digital facilities restrict the use of online banking services. Moreover, people with limited educational backgrounds may find complex banking terminology and digital procedures difficult to understand.",
+              "Cybersecurity concerns are another major obstacle. Increasing incidents of online fraud, phishing calls, and fake payment links have created fear among customers, particularly those who are less aware of safe digital practices. Building confidence among elderly and rural users requires continuous awareness programmes on cyber safety and responsible digital behaviour.",
+              "Banks have an important role to play in overcoming these challenges. Regular financial and digital literacy camps should be organised in villages and local communities. Bank employees and Business Correspondents can provide hands-on demonstrations, helping customers learn how to use mobile banking applications, UPI payments, and other digital services. Simple instructions in local languages and user-friendly banking interfaces can further encourage adoption.",
+              "In conclusion, digital banking can become a powerful tool for financial inclusion only when every section of society is able to use it confidently. Bridging the digital divide among elderly and rural populations requires a combination of technology, education, awareness, and personalised support. By empowering customers with digital skills, banks can ensure that the benefits of digital transformation reach the last mile of the economy."
+            ],
+            points: [
+              "Thesis: despite digital banking growth, elderly and rural users face adoption gaps.",
+              "Barriers: low device familiarity & mistake anxiety, weak rural connectivity/infrastructure, complex terms, cyber-fraud fears.",
+              "Role of banks: literacy camps, BC hands-on demos, local-language UI, continuous cyber-safety education.",
+              "Conclusion: true financial inclusion needs technology plus education, awareness, and human support."
+            ]
+          }
+        ]
+      },
+      {
+        set: 4,
+        label: "Set 4",
+        prompts: [
+          {
+            id: "s4-email",
+            kind: "email",
+            text: "Draft a formal email to be sent to high-net-worth individuals (HNIs) introducing the bank's new \"Premium Savings Account\" and its exclusive benefits.",
+            titleHint: "Subject: Introducing Our New Premium Savings Account — Exclusive Privileges",
+            points: [
+              "Refined, executive tone — avoid loud retail-spam exclamation marks.",
+              "Summarize 3–4 differentiated benefits (dedicated RM, priority servicing, wealth/fee waivers, global card perks).",
+              "Add one clear, effortless call-to-action (schedule a private callback or branch briefing).",
+              "Avoid inventing unverified interest rates or misleading fine print."
+            ]
+          },
+          {
+            id: "s4-sit",
+            kind: "situation",
+            text: "A customer is verbally abusing a junior cashier due to a disagreement over a check clearance. As the Branch Manager, analyze how to de-escalate the situation while maintaining staff morale.",
+            points: [
+              "Immediate de-escalation: step in calmly, move the customer aside from the public queue, listen without matching their volume.",
+              "Clear boundary: affirm zero tolerance for abusive language while offering a transparent explanation of cheque-clearing rules/status.",
+              "Staff protection & morale: relieve the junior cashier briefly, validate them privately afterwards, document the incident if escalated.",
+              "Process fix: display clearing timelines clearly and train frontline staff in conflict scripts."
+            ]
+          },
+          {
+            id: "s4-rep",
+            kind: "report",
+            text: "Based on a month-long feedback survey, write a report detailing the top three reasons for customer dissatisfaction at the \"Help Desk\" and provide recommendations.",
+            points: [
+              "Header: To Branch Head / Regional Office, From Customer Service Manager, Date, Subject.",
+              "Scope: 30-day survey period, channels collected (drop-box, QR, SMS).",
+              "Top 3 structured reasons (e.g., long queues/understaffing, incomplete/conflicting guidance, repeated counter redirections).",
+              "Recommendations: FAQ desk cards, dedicated triage token, fortnightly staff briefings, KPI tracking next month."
+            ]
+          },
+          {
+            id: "s4-precis",
+            kind: "precis",
+            text: "Write a suitable title and summarize the following passage in one-third of the total words.",
+            suggestedTitle: "Digital-Only vs. Phygital Banking: The Hybrid Future",
+            passage: [
+              "The banking sector has undergone a remarkable transformation with the rapid growth of digital technologies. Customers today expect faster, convenient, and personalised banking services available anytime and anywhere. This has led to the emergence of digital-only banking models, where services are provided entirely through online platforms. At the same time, many banks continue to adopt the phygital model, which combines physical branches with digital banking tools to provide a balanced customer experience.",
+              "Digital-only banking offers several advantages. It reduces operational costs by eliminating the need for extensive branch networks and enables customers to access services through mobile applications and internet platforms. Account opening, fund transfers, loan applications, and investment services can be completed quickly without visiting a branch. Digital-only banking also uses technologies such as Artificial Intelligence, data analytics, and automation to provide personalised services and improve efficiency.",
+              "However, digital-only banking faces certain limitations. Not all customers possess adequate digital literacy or access to reliable internet services. Elderly citizens, rural populations, and customers requiring personalised guidance may find complete dependence on digital platforms challenging. Concerns regarding cybersecurity, data privacy, and online fraud also influence customer confidence in fully digital banking systems.",
+              "The phygital model addresses many of these limitations by combining the convenience of digital banking with the trust and support provided by physical branches. Customers can use mobile banking, ATMs, and online services for routine transactions while approaching branches for complex requirements such as financial advice, loan consultation, grievance resolution, and specialised services. This approach is particularly relevant in countries like India, where diverse customer segments have varying levels of digital adoption.",
+              "The future of banking is likely to be shaped by a hybrid approach rather than a complete shift towards either model. Digital tools will continue to improve efficiency, while physical branches will evolve into advisory and relationship management centres. Banks must focus on creating seamless integration between digital platforms and branch services.",
+              "In conclusion, digital-only banking represents innovation and efficiency, while the phygital model ensures inclusiveness and customer trust. The ideal banking system will be one that uses technology to enhance services without losing the human connection that remains essential in financial relationships."
+            ],
+            points: [
+              "Contrast: digital-only brings speed, lower cost, AI personalisation — but faces literacy, internet, and cyber-trust limits.",
+              "Phygital advantage: pairs digital routine convenience with branch advisory/grievance trust (crucial in diverse India).",
+              "Conclusion: hybrid future where seamless tech supports human advisory relationships."
+            ]
+          }
+        ]
+      },
+      {
+        set: 5,
+        label: "Set 5",
+        prompts: [
+          {
+            id: "s5-email",
+            kind: "email",
+            text: "Write an email to the Loan Processing Department inquiring about the status of a pending home loan application for a priority client that has exceeded the standard processing time.",
+            titleHint: "Subject: Status Escalation — Delayed Home Loan Application [Ref #]",
+            points: [
+              "Reference application ID, submission date, standard TAT, and days overdue.",
+              "Flag priority-client status and retention risk politely without pressuring credit due diligence.",
+              "Ask for exact stage/blocker (legal, valuation, income verification) and updated sanction ETA.",
+              "Offer prompt branch support to furnish any pending client documents."
+            ]
+          },
+          {
+            id: "s5-sit",
+            kind: "situation",
+            text: "An automated system flags a series of suspicious international transactions on a student's debit card. Analyze the steps to verify the fraud while ensuring the genuine user is not unduly inconvenienced.",
+            points: [
+              "Immediate safeguard: place temporary international-txn block/hold (avoid locking domestic essentials if unnecessary).",
+              "Out-of-band verification: contact the student via registered SMS/app/call; verify recent travel/subscriptions — never ask for PIN/OTP.",
+              "Two outcomes: if genuine → lift block immediately & whitelist; if fraud → hotlist card, initiate chargeback/dispute, reissue card.",
+              "Support & prevention: clear student guidance on international toggles, spending limits, and instant app controls."
+            ]
+          },
+          {
+            id: "s5-rep",
+            kind: "report",
+            text: "Write a formal report regarding a minor electrical short-circuit in the server room. Detail the damage, the response time, and future safety precautions.",
+            points: [
+              "Header: To Regional Office / IT Infrastructure Head, From Branch Manager, Date, Subject.",
+              "Incident summary: date/time, root trigger (if preliminary, label 'pending electrical audit'), immediate power shut-off.",
+              "Response time: minutes to isolate mains, alert fire/IT teams, switch to backup UPS/failover.",
+              "Damage & continuity: hardware/cable status, data integrity confirmed, service downtime (if any).",
+              "Precautions: certified electrician audit, thermal checks, CO2/clean-agent extinguisher readiness, housekeeping & UPS servicing."
+            ]
+          },
+          {
+            id: "s5-precis",
+            kind: "precis",
+            text: "Write a suitable title and summarize the following passage in one-third of the total words.",
+            suggestedTitle: "Cyber Threats and Security in Digital Banking",
+            passage: [
+              "The rapid growth of digital banking has transformed the financial landscape by making banking services faster, more convenient, and accessible. Mobile banking, internet banking, and digital payment platforms have enabled customers to conduct transactions anytime and anywhere. However, increasing dependence on technology has also exposed the banking sector to various cyber threats. Among these, phishing, ransomware, and identity theft are three of the most serious challenges affecting modern digital banking.",
+              "Phishing is one of the most common forms of cyber fraud in which criminals deceive customers by sending fake emails, messages, or making fraudulent calls to obtain sensitive information such as passwords, OTPs, and banking details. Fraudsters often impersonate banks or government agencies to gain the trust of customers. Lack of awareness and careless sharing of confidential information make individuals vulnerable to such attacks. Banks regularly conduct awareness campaigns to educate customers about safe digital practices.",
+              "Ransomware is another major threat that targets the computer systems and networks of individuals, businesses, and financial institutions. In ransomware attacks, malicious software blocks access to important data and demands payment for restoring access. For banks, such attacks can disrupt operations, compromise sensitive information, and damage customer confidence. Strong cybersecurity frameworks, regular system updates, data backups, and employee awareness are essential to prevent ransomware attacks.",
+              "Identity theft occurs when criminals misuse personal information such as Aadhaar details, account credentials, or other identification data to conduct fraudulent activities. With increasing digital footprints, protecting customer identity has become a major priority for financial institutions. Advanced technologies such as biometric authentication, artificial intelligence-based fraud detection, and multi-factor authentication are helping banks strengthen security measures.",
+              "Cybersecurity in banking is not only the responsibility of financial institutions but also requires active participation from customers. Customers must avoid sharing OTPs and passwords, verify suspicious communications, and use secure banking practices.",
+              "In conclusion, while digital banking has brought enormous benefits, it has also created new risks. Phishing, ransomware, and identity theft pose significant threats to the safety and reliability of digital financial services. A combination of advanced technology, robust security systems, regulatory measures, and customer awareness is essential to build a secure and trustworthy digital banking ecosystem."
+            ],
+            points: [
+              "Thesis: digital banking convenience brings three major cyber threats — phishing, ransomware, identity theft.",
+              "Definitions in brief: phishing (deceit for credentials/OTPs), ransomware (locks data for extortion), identity theft (misuse of personal IDs).",
+              "Shared defense: bank tech/backups/updates/biometrics/MFA/AI + active customer vigilance + regulation."
+            ]
+          }
+        ]
+      }
+    ];
+
+    const ALL_PROMPTS = [];
+    SETS.forEach(s => s.prompts.forEach(p => {
+      const passageWords = p.passage ? countWords(p.passage.join(" ")) : 0;
+      const target = p.passage ? Math.round(passageWords / 3) : null;
+      const band = p.passage
+        ? [Math.round(target * 0.9), Math.round(target * 1.1)]
+        : DEFAULT_BANDS[p.kind];
+      ALL_PROMPTS.push({ ...p, set: s.set, setLabel: s.label, passageWords, target, band });
+    }));
+    const BY_ID = Object.fromEntries(ALL_PROMPTS.map(p => [p.id, p]));
+
+    function countWords(str) {
+      const clean = String(str || "").trim();
+      return clean ? clean.split(/\s+/).length : 0;
+    }
+
+    function esc(s) {
+      return String(s == null ? "" : s)
+        .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    function toast(msg) {
+      const w = document.getElementById("toasts");
+      const el = document.createElement("div"); el.className = "toast"; el.textContent = msg; w.appendChild(el);
+      setTimeout(() => { el.style.opacity = "0"; el.style.transition = "opacity .25s"; setTimeout(() => el.remove(), 260); }, 1800);
+    }
+
+    // Theme + Scale sync
+    function applyTheme(t) {
+      document.documentElement.dataset.theme = t;
+      document.getElementById("btnTheme").innerHTML = t === "dark" ? SUN : MOON;
+    }
+    const initTheme = (() => {
+      try {
+        const t = localStorage.getItem(THEME_KEY) || localStorage.getItem(LEGACY_THEME_KEY);
+        if (t === "dark" || t === "light") return t;
+      } catch (e) {}
+      return "light";
+    })();
+    applyTheme(initTheme);
+    document.getElementById("btnTheme").onclick = () => {
+      const nx = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+      applyTheme(nx);
+      try { localStorage.setItem(THEME_KEY, nx); localStorage.setItem(LEGACY_THEME_KEY, nx); } catch (e) {}
+    };
+    try {
+      const sc = localStorage.getItem(SCALE_KEY);
+      if (sc === "sm" || sc === "md" || sc === "lg") document.documentElement.dataset.scale = sc;
+    } catch (e) {}
+    window.addEventListener("storage", e => {
+      if (e.key === THEME_KEY || e.key === LEGACY_THEME_KEY) {
+        try { const t = localStorage.getItem(THEME_KEY) || localStorage.getItem(LEGACY_THEME_KEY); if (t === "dark" || t === "light") applyTheme(t); } catch (err) {}
+      } else if (e.key === SCALE_KEY) {
+        try { const s = localStorage.getItem(SCALE_KEY); if (s === "sm" || s === "md" || s === "lg") document.documentElement.dataset.scale = s; } catch (err) {}
+      }
+    });
+
+    // Local State
+    let state = { drafts: {}, titles: {}, done: {}, rubrics: {}, activeSet: 1, activePrompt: "s1-email", activeView: "blueprints" };
+    try {
+      const saved = JSON.parse(localStorage.getItem(STORE_KEY) || "null");
+      if (saved && typeof saved === "object") {
+        state = {
+          drafts: saved.drafts || {},
+          titles: saved.titles || {},
+          done: saved.done || {},
+          rubrics: saved.rubrics || {},
+          activeSet: Number(saved.activeSet) || 1,
+          activePrompt: saved.activePrompt && BY_ID[saved.activePrompt] ? saved.activePrompt : "s1-email",
+          activeView: ["blueprints", "sets", "pad"].includes(saved.activeView) ? saved.activeView : "blueprints"
+        };
+      }
+    } catch (e) {}
+
+    let saveTimer = null;
+    function persist(now) {
+      const go = () => { try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch (e) {} };
+      if (saveTimer) clearTimeout(saveTimer);
+      if (now) go(); else saveTimer = setTimeout(go, 250);
+    }
+
+    function updateProgressHeader() {
+      const doneCnt = ALL_PROMPTS.filter(p => !!state.done[p.id]).length;
+      const draftCnt = ALL_PROMPTS.filter(p => (state.drafts[p.id] || "").trim().length > 0).length;
+      document.getElementById("chipDone").textContent = `${doneCnt} / ${ALL_PROMPTS.length} practised`;
+      document.getElementById("chipDrafts").textContent = `${draftCnt} draft${draftCnt === 1 ? "" : "s"} saved`;
+      document.getElementById("progBar").style.width = `${Math.round((doneCnt / ALL_PROMPTS.length) * 100)}%`;
+    }
+
+    let descRestoringHistory = false;
+    function pushDescHistory(v, replace) {
+      if (descRestoringHistory) return;
+      try {
+        const st = { mttDescNav: 1, view: v, set: state.activeSet, prompt: state.activePrompt };
+        if (replace) history.replaceState(st, "", window.location.href);
+        else {
+          const cur = history.state;
+          if (cur && cur.mttDescNav && cur.view === v && cur.set === state.activeSet && cur.prompt === state.activePrompt) return;
+          history.pushState(st, "", window.location.href);
+        }
+      } catch (e) {}
+    }
+    window.addEventListener("popstate", e => {
+      const st = e.state;
+      descRestoringHistory = true;
+      if (st && st.mttDescNav) {
+        if (st.set) state.activeSet = st.set;
+        if (st.prompt && BY_ID[st.prompt]) state.activePrompt = st.prompt;
+        switchView(st.view || "blueprints", true);
+      } else {
+        switchView("blueprints", true);
+      }
+      descRestoringHistory = false;
+    });
+
+    function switchView(v, skipHist) {
+      state.activeView = v;
+      persist(false);
+      document.querySelectorAll("#descTabs button").forEach(b => b.classList.toggle("on", b.dataset.view === v));
+      document.getElementById("viewBlueprints").classList.toggle("active", v === "blueprints");
+      document.getElementById("viewSets").classList.toggle("active", v === "sets");
+      document.getElementById("viewPad").classList.toggle("active", v === "pad");
+      if (v === "sets") renderSets();
+      if (v === "pad") renderPad();
+      if (!skipHist) pushDescHistory(v, false);
+      window.scrollTo({ top: 0, behavior: "instant" });
+    }
+
+    document.querySelectorAll("#descTabs button").forEach(b => b.onclick = () => switchView(b.dataset.view));
+
+    function renderSets() {
+      const tabWrap = document.getElementById("setTabs");
+      tabWrap.innerHTML = SETS.map(s => {
+        const doneInSet = s.prompts.filter(p => !!state.done[p.id]).length;
+        return `<button type="button" class="set-tab ${s.set === state.activeSet ? "active" : ""}" data-set="${s.set}">${s.label} (${doneInSet}/4)</button>`;
+      }).join("");
+      tabWrap.querySelectorAll("button").forEach(b => b.onclick = () => {
+        state.activeSet = Number(b.dataset.set);
+        persist(false);
+        renderSets();
+      });
+
+      const curSet = SETS.find(s => s.set === state.activeSet) || SETS[0];
+      const cards = curSet.prompts.map((raw, i) => {
+        const p = BY_ID[raw.id];
+        const hasDraft = (state.drafts[p.id] || "").trim().length > 0;
+        const isDone = !!state.done[p.id];
+        const bandTxt = p.passage
+          ? `${p.passageWords} words → target ~${p.target} words (${p.band[0]}–${p.band[1]})`
+          : `Target ${p.band[0]}–${p.band[1]} words`;
+        return `
+          <article class="prompt-card">
+            <div class="prompt-head">
+              <div class="prompt-tags">
+                <span class="kind-pill ${p.kind}">Q${i + 1} · ${KIND_LABELS[p.kind]}</span>
+                <span class="draft-dot">${bandTxt}</span>
+                ${isDone ? `<span class="done-dot">Practised</span>` : hasDraft ? `<span class="draft-dot">Draft saved</span>` : ""}
+              </div>
+            </div>
+            <p class="prompt-txt">${esc(p.text)}</p>
+            ${p.passage ? `
+              <div class="passage-box">
+                <div class="passage-meta"><span>Source passage (${p.passageWords} words)</span><span>1/3 target: ${p.target} words</span></div>
+                ${p.passage.map(para => `<p>${esc(para)}</p>`).join("")}
+              </div>` : ""}
+            <details class="hint-box">
+              <summary>Show structure hints &amp; key points</summary>
+              ${p.titleHint ? `<div class="hint-title">${esc(p.titleHint)}</div>` : ""}
+              ${p.suggestedTitle ? `<div class="hint-title">Suggested title: ${esc(p.suggestedTitle)}</div>` : ""}
+              <ul class="hint-list">${p.points.map(pt => `<li>${esc(pt)}</li>`).join("")}</ul>
+            </details>
+            <div class="prompt-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open="${p.id}">${hasDraft ? "Continue draft" : "Write in Pad"}</button>
+              <button type="button" class="btn btn-sm btn-quiet" data-toggle-done="${p.id}">${isDone ? "Unmark done" : "Mark practised"}</button>
+            </div>
+          </article>`;
+      }).join("");
+      document.getElementById("setCards").innerHTML = cards;
+      document.querySelectorAll("[data-open]").forEach(b => b.onclick = () => {
+        state.activePrompt = b.dataset.open;
+        persist(false);
+        switchView("pad");
+      });
+      document.querySelectorAll("[data-toggle-done]").forEach(b => b.onclick = () => {
+        const id = b.dataset.toggleDone;
+        state.done[id] = !state.done[id];
+        persist(true);
+        updateProgressHeader();
+        renderSets();
+      });
+    }
+
+    // Write Pad
+    const padSelect = document.getElementById("padSelect");
+    SETS.forEach(s => {
+      const og = document.createElement("optgroup");
+      og.label = s.label;
+      s.prompts.forEach((raw, i) => {
+        const opt = document.createElement("option");
+        opt.value = raw.id;
+        opt.textContent = `${s.label} Q${i + 1} · ${KIND_LABELS[raw.kind]} — ${raw.text.slice(0, 48)}…`;
+        og.appendChild(opt);
+      });
+      padSelect.appendChild(og);
+    });
+    padSelect.onchange = () => {
+      state.activePrompt = padSelect.value;
+      persist(false);
+      renderPad();
+    };
+
+    const padArea = document.getElementById("padArea");
+    const padTitleInp = document.getElementById("padTitleInp");
+    const padTitleRow = document.getElementById("padTitleRow");
+    const padDoneChk = document.getElementById("padDoneChk");
+
+    function updateWcUI(p) {
+      const wc = countWords(padArea.value);
+      const [lo, hi] = p.band;
+      const badge = document.getElementById("padWc");
+      const bandEl = document.getElementById("padBand");
+      const fill = document.getElementById("padWcFill");
+      badge.textContent = `${wc} word${wc === 1 ? "" : "s"}`;
+      badge.className = "wc-badge";
+      fill.className = "";
+      if (wc === 0) {
+        bandEl.textContent = p.passage ? `Target ~${p.target} words (band ${lo}–${hi})` : `Target ${lo}–${hi} words`;
+        fill.style.width = "0%";
+      } else if (wc < lo) {
+        badge.classList.add("under");
+        bandEl.textContent = `${lo - wc} more to reach ${lo}–${hi}`;
+        fill.style.width = `${Math.min(100, Math.round((wc / hi) * 100))}%`;
+      } else if (wc <= hi) {
+        badge.classList.add("good");
+        bandEl.textContent = `Inside target band (${lo}–${hi})`;
+        fill.classList.add("good");
+        fill.style.width = `${Math.min(100, Math.round((wc / hi) * 100))}%`;
+      } else {
+        badge.classList.add("over");
+        bandEl.textContent = `${wc - hi} over target (${lo}–${hi})`;
+        fill.classList.add("over");
+        fill.style.width = "100%";
+      }
+    }
+
+    function renderPad() {
+      const p = BY_ID[state.activePrompt] || ALL_PROMPTS[0];
+      state.activePrompt = p.id;
+      padSelect.value = p.id;
+
+      document.getElementById("padPromptCard").innerHTML = `
+        <div class="prompt-head">
+          <div class="prompt-tags">
+            <span class="kind-pill ${p.kind}">${p.setLabel} · ${KIND_LABELS[p.kind]}</span>
+            <span class="draft-dot">${p.passage ? `${p.passageWords}w → ~${p.target}w (${p.band[0]}–${p.band[1]})` : `Target ${p.band[0]}–${p.band[1]} words`}</span>
+          </div>
+        </div>
+        <p class="prompt-txt" style="margin-bottom:${p.passage ? 8 : 6}px;">${esc(p.text)}</p>
+        ${p.passage ? `
+          <details class="hint-box" open>
+            <summary>Toggle source passage (${p.passageWords} words)</summary>
+            <div class="passage-box" style="margin:6px 0 0;">
+              ${p.passage.map(para => `<p>${esc(para)}</p>`).join("")}
+            </div>
+          </details>` : ""}
+        <details class="hint-box">
+          <summary>Key points &amp; hints</summary>
+          ${p.titleHint ? `<div class="hint-title">${esc(p.titleHint)}</div>` : ""}
+          ${p.suggestedTitle ? `<div class="hint-title">Suggested title: ${esc(p.suggestedTitle)}</div>` : ""}
+          <ul class="hint-list">${p.points.map(pt => `<li>${esc(pt)}</li>`).join("")}</ul>
+        </details>`;
+
+      const showTitle = p.kind === "email" || p.kind === "precis";
+      padTitleRow.style.display = showTitle ? "flex" : "none";
+      padTitleInp.placeholder = p.kind === "precis" ? "Précis Title (3–6 words)…" : "Email Subject Line…";
+      padTitleInp.value = state.titles[p.id] || "";
+
+      padArea.value = state.drafts[p.id] || "";
+      padDoneChk.checked = !!state.done[p.id];
+      document.getElementById("padStatus").textContent = padArea.value ? "Saved locally" : "Auto-saves locally";
+      updateWcUI(p);
+
+      // Rubric
+      const checks = state.rubrics[p.id] || {};
+      const items = RUBRICS[p.kind];
+      document.getElementById("padRubric").innerHTML = items.map((txt, idx) => `
+        <label class="rubric-item ${checks[idx] ? "checked" : ""}">
+          <input type="checkbox" data-ridx="${idx}" ${checks[idx] ? "checked" : ""} />
+          <span>${esc(txt)}</span>
+        </label>`).join("");
+      document.querySelectorAll("[data-ridx]").forEach(cb => cb.onchange = () => {
+        if (!state.rubrics[p.id]) state.rubrics[p.id] = {};
+        state.rubrics[p.id][cb.dataset.ridx] = cb.checked;
+        cb.closest("label").classList.toggle("checked", cb.checked);
+        persist(false);
+      });
+    }
+
+    padArea.oninput = () => {
+      const p = BY_ID[state.activePrompt];
+      state.drafts[p.id] = padArea.value;
+      updateWcUI(p);
+      document.getElementById("padStatus").textContent = "Saving…";
+      persist(false);
+      setTimeout(() => {
+        document.getElementById("padStatus").textContent = "Saved locally";
+        updateProgressHeader();
+      }, 280);
+    };
+    padTitleInp.oninput = () => {
+      const p = BY_ID[state.activePrompt];
+      state.titles[p.id] = padTitleInp.value;
+      persist(false);
+    };
+    padDoneChk.onchange = () => {
+      state.done[state.activePrompt] = padDoneChk.checked;
+      persist(true);
+      updateProgressHeader();
+    };
+
+    document.getElementById("padCopy").onclick = () => {
+      const p = BY_ID[state.activePrompt];
+      const head = (state.titles[p.id] || "").trim();
+      const out = (head ? head + "\n\n" : "") + (padArea.value || "");
+      if (!out.trim()) { toast("Nothing to copy yet"); return; }
+      if (navigator.clipboard) navigator.clipboard.writeText(out).then(() => toast("Copied draft"), () => toast("Select text to copy"));
+      else toast("Select text to copy");
+    };
+    document.getElementById("padExport").onclick = () => {
+      const p = BY_ID[state.activePrompt];
+      const head = (state.titles[p.id] || "").trim();
+      const txt = `${p.setLabel} — ${KIND_LABELS[p.kind]}\nPrompt: ${p.text}\n\n${head ? head + "\n\n" : ""}${padArea.value || ""}\n\n[Word count: ${countWords(padArea.value)}]\n`;
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(new Blob([txt], { type: "text/plain" }));
+      a.download = `descriptive-${p.id}.txt`;
+      a.click();
+      URL.revokeObjectURL(a.href);
+      toast("Exported .txt");
+    };
+    document.getElementById("padClear").onclick = () => {
+      const p = BY_ID[state.activePrompt];
+      if (!padArea.value && !(state.titles[p.id] || "")) return;
+      if (!confirm("Clear this draft? Your other prompts remain saved.")) return;
+      padArea.value = "";
+      padTitleInp.value = "";
+      delete state.drafts[p.id];
+      delete state.titles[p.id];
+      persist(true);
+      updateWcUI(p);
+      updateProgressHeader();
+      toast("Draft cleared");
+    };
+
+    // Countdown Timer
+    let timerSec = 1800;
+    let timerInt = null;
+    const clockEl = document.getElementById("padClock");
+    const toggleBtn = document.getElementById("padTimerToggle");
+    const presetSel = document.getElementById("padTimerPreset");
+
+    function drawClock() {
+      const m = Math.floor(Math.max(0, timerSec) / 60);
+      const s = Math.max(0, timerSec) % 60;
+      clockEl.textContent = `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+      clockEl.className = "pad-clock";
+      if (timerSec <= 60) clockEl.classList.add("danger");
+      else if (timerSec <= 300) clockEl.classList.add("warn");
+    }
+    function stopTimer() {
+      if (timerInt) { clearInterval(timerInt); timerInt = null; }
+      toggleBtn.textContent = "Start";
+    }
+    toggleBtn.onclick = () => {
+      if (timerInt) { stopTimer(); return; }
+      if (timerSec <= 0) timerSec = Number(presetSel.value) || 1800;
+      toggleBtn.textContent = "Pause";
+      timerInt = setInterval(() => {
+        timerSec = Math.max(0, timerSec - 1);
+        drawClock();
+        if (timerSec === 0) { stopTimer(); toast("Time up! Wrap up and self-check."); }
+      }, 1000);
+    };
+    document.getElementById("padTimerReset").onclick = () => {
+      stopTimer();
+      timerSec = Number(presetSel.value) || 1800;
+      drawClock();
+    };
+    presetSel.onchange = () => {
+      stopTimer();
+      timerSec = Number(presetSel.value) || 1800;
+      drawClock();
+    };
+
+    // Init
+    drawClock();
+    updateProgressHeader();
+    switchView(state.activeView, true);
+    pushDescHistory(state.activeView, true);
+  })();
+  </script>
+  <script src="../../mtt-sync.js" defer></script>
+</body>
+</html>

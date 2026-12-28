@@ -354,6 +354,36 @@
       document.getElementById("confirmModal").classList.add("open");
     }
 
+    let isRestoringHistory = false, histDepth = 0;
+    function pushViewHistory(v, replace) {
+      if (isRestoringHistory) return;
+      try {
+        const st = { mttAppNav: 1, key: cfg.key, view: v, session: S.ui.lastSession, guidePage: S.ui.guidePage, topic: S.ui.topic, drillActive };
+        if (replace) history.replaceState(st, "", window.location.href);
+        else {
+          const cur = history.state;
+          if (cur && cur.mttAppNav && cur.key === cfg.key && cur.view === st.view && cur.session === st.session && cur.guidePage === st.guidePage) return;
+          history.pushState(st, "", window.location.href);
+          histDepth++;
+        }
+      } catch (e) {}
+    }
+    window.addEventListener("popstate", e => {
+      if (histDepth > 0) histDepth--;
+      const st = e.state;
+      isRestoringHistory = true;
+      if (!st || !st.mttAppNav || st.key !== cfg.key) {
+        if (S.ui.view !== "home") { S.ui.view = "home"; navStack = []; save(); render(); window.scrollTo(0, 0); }
+      } else {
+        S.ui.view = st.view || "home";
+        if (st.session !== undefined) S.ui.lastSession = st.session;
+        if (st.guidePage !== undefined) S.ui.guidePage = st.guidePage;
+        save(); render(); window.scrollTo(0, 0);
+      }
+      isRestoringHistory = false;
+    });
+    pushViewHistory(S.ui.view || "home", true);
+
     function goView(v, opts = {}) {
       if (opts.push) navStack.push({ view: S.ui.view, session: S.ui.lastSession, guidePage: S.ui.guidePage });
       if (opts.tab) navStack = [];
@@ -363,9 +393,14 @@
       revealedSet.clear();
       save();
       render();
+      pushViewHistory(v, !!opts.replace);
       window.scrollTo(0, 0);
     }
     function goBack() {
+      if (histDepth > 0 && history.state && history.state.mttAppNav && history.state.key === cfg.key && history.state.view !== "home") {
+        history.back();
+        return;
+      }
       if (navStack.length) {
         const prev = navStack.pop();
         S.ui.view = prev.view;
@@ -885,7 +920,7 @@
             <p>Missed questions, saved items, and topic-filtered drills.</p>
           </div>
           <div class="wt-card">
-            <h2>Practice questions coming next</h2>
+            <h2>Open Guided Sessions</h2>
             <p class="wt-sub">All ${totalFormulas} formulas and quick tricks are live in <strong>Sessions</strong> and <strong>Formulas</strong>. In the next step, CAT 2025 QA Slots 1–3 MCQs &amp; TITAs will populate right here automatically.</p>
             <div class="wt-row">
               <button class="btn btn-primary" id="rvGoRecall">Blur &amp; recall formulas</button>
@@ -1091,7 +1126,7 @@
       if (!q) {
         document.getElementById("uPos").textContent = "0 / 0";
         document.getElementById("uTopic").textContent = "";
-        qBody.innerHTML = `<div class="empty"><h3>No questions in this view</h3><p>Add CAT 2025 QA questions in Step 3 or reset filters.</p><button class="btn btn-primary" id="empSessions">Open sessions</button></div>`;
+        qBody.innerHTML = `<div class="empty"><h3>No questions in this view</h3><p>Try resetting filters or open the shared Mock Portal Topic Drill for more PYQs.</p><button class="btn btn-primary" id="empSessions">Open sessions</button></div>`;
         qNav.style.display = "none";
         fc.classList.remove("show");
         document.getElementById("empSessions").onclick = () => goView("topics", { tab: true });

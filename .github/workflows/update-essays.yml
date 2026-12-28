@@ -1,0 +1,90 @@
+name: Update Featured Substack Essay
+
+on:
+  schedule:
+    # Runs daily at 04:00 UTC (09:30 IST)
+    - cron: "0 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-featured:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Fetch latest Substack RSS entry and update mtt-featured.json
+        run: |
+          python3 - <<'PY'
+          import html, json, re, urllib.request, xml.etree.ElementTree as ET
+          from datetime import datetime, timezone
+          from email.utils import parsedate_to_datetime
+
+          FEED_URL = "https://matterthathinks.substack.com/feed"
+          JSON_PATH = "mtt-featured.json"
+
+          req = urllib.request.Request(FEED_URL, headers={"User-Agent": "mtt-featured-updater/1.0"})
+          with urllib.request.urlopen(req, timeout=20) as resp:
+              xml_bytes = resp.read()
+
+          root = ET.fromstring(xml_bytes)
+          item = root.find("./channel/item")
+          if item is None:
+              raise SystemExit("No RSS items found.")
+
+          title = (item.findtext("title") or "").strip()
+          link = (item.findtext("link") or "").split("?")[0].strip()
+          raw_desc = html.unescape(item.findtext("description") or "")
+          subtitle = re.sub(r"<[^>]+>", " ", raw_desc)
+          subtitle = re.sub(r"\s+", " ", subtitle).strip()
+          if len(subtitle) > 120:
+              subtitle = subtitle[:117].rsplit(" ", 1)[0] + "…"
+
+          pub_raw = (item.findtext("pubDate") or "").strip()
+          try:
+              pub_date = parsedate_to_datetime(pub_raw).strftime("%Y-%m-%d")
+          except Exception:
+              pub_date = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+
+          if not title or not link:
+              raise SystemExit("Missing title or link in latest RSS item.")
+
+          with open(JSON_PATH, "r", encoding="utf-8") as f:
+              data = json.load(f)
+
+          prev = data.get("latest", {})
+          if prev.get("url") == link and prev.get("title") == title:
+              print("Already up to date:", title)
+              raise SystemExit(0)
+
+          data["updatedAt"] = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+          data["latest"] = {
+              "url": link,
+              "title": title,
+              "subtitle": subtitle,
+              "meta": "Read this week",
+              "cta": "Read essay ↗",
+              "pubDate": pub_date,
+          }
+
+          with open(JSON_PATH, "w", encoding="utf-8") as f:
+              json.dump(data, f, ensure_ascii=False, indent=2)
+              f.write("\n")
+
+          print("Updated latest essay to:", title, "|", link)
+          PY
+
+      - name: Commit updated mtt-featured.json if changed
+        run: |
+          if git diff --quiet mtt-featured.json; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add mtt-featured.json
+          git commit -m "chore: auto-update latest Substack essay in mtt-featured.json"
+          git push

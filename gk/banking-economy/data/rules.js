@@ -1,4 +1,4 @@
-// Banking & Economy — 2 canonical topics (banking-finance, economy-rbi) — concise concept anchors & memory hooks
+// Banking & Economy — 2 canonical topics (banking-finance, economy-rbi) with Statutory Limits & Committees sweeps
 window.SITE_RULES = [
   {
     "id": 1,
@@ -31,6 +31,15 @@ window.SITE_RULES = [
       {
         "label": "Bank Codes & Cheque Anatomy",
         "html": "<strong>IFSC:</strong> 11 chars — 4 bank + <code>0</code> + 6 branch.<br><strong>MICR:</strong> 9 digits — 3 City + 3 Bank + 3 Branch (iron-oxide magnetic ink).<br><strong>SWIFT / BIC:</strong> 8 or 11 chars for cross-border wires."
+      },
+      {
+        "label": "Statutory Limits & Thresholds (Banking & Payments)",
+        "wide": true,
+        "html": "<div class=\"gk-table-wrap\"><table class=\"gk-tbl\"><thead><tr><th>Parameter</th><th>Current / Recent Limit</th><th>Key Note</th></tr></thead><tbody><tr><td><strong>Bulk Fixed Deposits</strong></td><td>₹3 crore &amp; above (SCBs excl. RRBs/SFBs)</td><td>RRBs &amp; Local Area Banks: ₹1 crore</td></tr><tr><td><strong>UPI Lite</strong></td><td>₹1,000 / txn · ₹5,000 wallet cap</td><td>Raised from ₹500 / ₹2,000 (Oct 2024)</td></tr><tr><td><strong>UPI 123Pay &amp; High-Value</strong></td><td>₹10,000 / txn · High-value ₹5 lakh</td><td>₹5L for tax, hospitals, education</td></tr><tr><td><strong>SCSS &amp; NPS Employer</strong></td><td>SCSS max ₹30L · NPS 14% (New Regime)</td><td>SCSS spouse joint has no age floor</td></tr><tr><td><strong>MSME Micro Definition</strong></td><td>Inv. ≤ ₹1 Cr · Turnover ≤ ₹5 Cr</td><td>Composite criteria [Verify Budget revisions]</td></tr><tr><td><strong>ITR-1 (Sahaj) Cap</strong></td><td>Total income ≤ ₹50 lakh / FY</td><td>Resident individuals (salary, 1 house)</td></tr><tr><td><strong>DRI Scheme &amp; Skill Loan</strong></td><td>DRI: ₹15k @ 4% · Model Skill: ₹7.5L</td><td>75% guarantee cover on Skill Loan</td></tr></tbody></table></div>"
+      },
+      {
+        "label": "Banking Technology Bodies (City Trap Buster!)",
+        "html": "<strong>IDRBT</strong> (est. 1996): <strong>Hyderabad</strong> · <strong>ReBIT</strong>: <strong>Mumbai</strong> · <strong>RBIH</strong> (RBI Innovation Hub): <strong>Bengaluru</strong> · <strong>DICGC</strong>: Mumbai (₹5 lakh cover) · <strong>NPCI</strong> (PSS Act, 2007; est. 2008): Mumbai."
       }
     ]
   },
@@ -63,6 +72,11 @@ window.SITE_RULES = [
       {
         "label": "Key Global Reports & Publishers",
         "html": "<strong>IMF:</strong> World Economic Outlook, GFSR · <strong>World Bank:</strong> Global Economic Prospects, Logistics Performance Index · <strong>WEF:</strong> Global Risks, Gender Gap · <strong>RBI:</strong> Financial Stability Report (FSR), Trend &amp; Progress of Banking."
+      },
+      {
+        "label": "High-Yield Banking & Financial Committees",
+        "wide": true,
+        "html": "<div class=\"gk-table-wrap\"><table class=\"gk-tbl\"><thead><tr><th>Committee</th><th>Core Recommendation / Body Created</th></tr></thead><tbody><tr><td><strong>Hilton Young (1926)</strong></td><td>Establishment of <strong>RBI</strong> (RBI Act, 1934; Apr 1, 1935)</td></tr><tr><td><strong>B. Shivaraman (1979)</strong></td><td>Establishment of <strong>NABARD</strong> (July 12, 1982)</td></tr><tr><td><strong>Narasimham I &amp; II (1991/98)</strong></td><td>Banking sector reforms, RRBs (1975 working group), CRAR &amp; NPA norms</td></tr><tr><td><strong>Nachiket Mor (2013)</strong></td><td>Financial inclusion → <strong>Payments Banks &amp; Small Finance Banks</strong></td></tr><tr><td><strong>Urjit Patel (2014)</strong></td><td>Inflation-targeting framework (4% ± 2% CPI) &amp; <strong>MPC</strong></td></tr><tr><td><strong>P.J. Nayak (2014)</strong></td><td>PSB governance reforms → Bank Boards Bureau (now FSIB)</td></tr><tr><td><strong>FSLRC (Srikrishna)</strong></td><td>Financial Sector Legislative Reforms / Unified regulator debate</td></tr><tr><td><strong>Deepak Mohanty / Base Rate</strong></td><td>Base Rate (2010) methodology before MCLR (2016) &amp; EBLR (2019)</td></tr></tbody></table></div>"
       }
     ]
   }

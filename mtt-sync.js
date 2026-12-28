@@ -70,11 +70,11 @@
     // Mock Tests Portal
     "mockTestHistoryV1", "mockTestMetaV1", "mockTestAutosaveV1", "mockTestThemeV1", "mockTestPrefsV1",
     // English
-    "wordTrainer.v1", "grammar.v1", "idioms.v1", "reading.v1", "englishMock.v1",
+    "wordTrainer.v1", "grammar.v1", "idioms.v1", "reading.v1", "english.descriptive.v1", "englishMock.v1",
     "english.daily", "english.theme", "english.scale",
     // Quants
     "quants.arithmetic.v1", "quants.algebra.v1", "quants.geometry.v1", "quants.number-system.v1",
-    "quants.modern-maths.v1", "quantsMock.v1", "quants.daily", "quants.theme", "quants.scale",
+    "quants.modern-maths.v1", "quants.data-interpretation.v1", "quantsMock.v1", "quants.daily", "quants.theme", "quants.scale",
     "numberLedgerState_v3",
     // Reasoning
     "reasoning.puzzles-seating.v1", "reasoning.verbal-logic.v1", "reasoning.analytical-lr.v1",
@@ -188,7 +188,7 @@
     if (localVal && cloudVal && typeof localVal === "object" && typeof cloudVal === "object" && !Array.isArray(localVal) && !Array.isArray(cloudVal)) {
       // For pillar progress objects, union answers/history/bookmarks/notes/cards cleanly
       const out = { ...cloudVal, ...localVal };
-      ["answers", "history", "bookmarks", "guesses", "notes", "cards", "readTopics", "course", "days", "p"].forEach(sub => {
+      ["answers", "history", "bookmarks", "guesses", "notes", "cards", "readTopics", "course", "days", "p", "drafts", "titles", "done", "rubrics"].forEach(sub => {
         if (cloudVal[sub] && typeof cloudVal[sub] === "object" && localVal[sub] && typeof localVal[sub] === "object") {
           out[sub] = { ...cloudVal[sub], ...localVal[sub] };
         } else if (cloudVal[sub] && !localVal[sub]) {
@@ -695,8 +695,47 @@
     document.getElementById("mtt-sync-overlay").classList.remove("open");
   }
 
+  function hydrateFeaturedEssays() {
+    const strips = document.querySelectorAll(".mtt-essay-strip[data-mtt-essay]");
+    if (!strips.length) return;
+    let jsonUrl = "/mtt-featured.json";
+    try {
+      const sc = document.querySelector('script[src*="mtt-sync.js"]');
+      if (sc && sc.src) jsonUrl = new URL("mtt-featured.json", sc.src).href;
+    } catch (e) {}
+    fetch(jsonUrl, { cache: "no-store" })
+      .then(r => r.ok ? r.json() : null)
+      .then(cfg => {
+        if (!cfg || typeof cfg !== "object") return;
+        const latest = cfg.latest || {};
+        const slots = cfg.slots || {};
+        strips.forEach(el => {
+          const key = el.dataset.mttEssay;
+          const slot = slots[key] || {};
+          const useLatest = slot.useLatest === true || !slot.url;
+          const url = useLatest ? latest.url : slot.url;
+          if (!url) return;
+          const utm = slot.utm || getUtmSource();
+          const sep = url.includes("?") ? "&" : "?";
+          el.setAttribute("href", `${url}${sep}utm_source=${encodeURIComponent(utm)}&utm_medium=curated_link`);
+          const metaEl = el.querySelector(".es-meta");
+          const titleEl = el.querySelector(".es-title");
+          const ctaEl = el.querySelector(".es-cta");
+          const metaTxt = slot.meta || latest.meta;
+          const ctaTxt = slot.cta || latest.cta;
+          let titleTxt = useLatest ? latest.title : slot.title;
+          if (useLatest && latest.subtitle && key === "mocks") titleTxt = `${latest.title} — ${latest.subtitle}`;
+          if (metaEl && metaTxt) metaEl.textContent = metaTxt;
+          if (titleEl && titleTxt) titleEl.textContent = titleTxt;
+          if (ctaEl && ctaTxt) ctaEl.textContent = ctaTxt;
+        });
+      })
+      .catch(() => {});
+  }
+
   function mount() {
     injectStyles();
+    hydrateFeaturedEssays();
     if (!document.getElementById("mtt-sync-fab")) {
       const fab = document.createElement("button");
       fab.type = "button";

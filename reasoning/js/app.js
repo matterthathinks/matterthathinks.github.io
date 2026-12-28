@@ -354,6 +354,36 @@
       document.getElementById("confirmModal").classList.add("open");
     }
 
+    let isRestoringHistory = false, histDepth = 0;
+    function pushViewHistory(v, replace) {
+      if (isRestoringHistory) return;
+      try {
+        const st = { mttAppNav: 1, key: cfg.key, view: v, session: S.ui.lastSession, guidePage: S.ui.guidePage, topic: S.ui.topic, drillActive };
+        if (replace) history.replaceState(st, "", window.location.href);
+        else {
+          const cur = history.state;
+          if (cur && cur.mttAppNav && cur.key === cfg.key && cur.view === st.view && cur.session === st.session && cur.guidePage === st.guidePage) return;
+          history.pushState(st, "", window.location.href);
+          histDepth++;
+        }
+      } catch (e) {}
+    }
+    window.addEventListener("popstate", e => {
+      if (histDepth > 0) histDepth--;
+      const st = e.state;
+      isRestoringHistory = true;
+      if (!st || !st.mttAppNav || st.key !== cfg.key) {
+        if (S.ui.view !== "home") { S.ui.view = "home"; navStack = []; save(); render(); window.scrollTo(0, 0); }
+      } else {
+        S.ui.view = st.view || "home";
+        if (st.session !== undefined) S.ui.lastSession = st.session;
+        if (st.guidePage !== undefined) S.ui.guidePage = st.guidePage;
+        save(); render(); window.scrollTo(0, 0);
+      }
+      isRestoringHistory = false;
+    });
+    pushViewHistory(S.ui.view || "home", true);
+
     function goView(v, opts = {}) {
       if (opts.push) navStack.push({ view: S.ui.view, session: S.ui.lastSession, guidePage: S.ui.guidePage });
       if (opts.tab) navStack = [];
@@ -363,9 +393,14 @@
       revealedSet.clear();
       save();
       render();
+      pushViewHistory(v, !!opts.replace);
       window.scrollTo(0, 0);
     }
     function goBack() {
+      if (histDepth > 0 && history.state && history.state.mttAppNav && history.state.key === cfg.key && history.state.view !== "home") {
+        history.back();
+        return;
+      }
       if (navStack.length) {
         const prev = navStack.pop();
         S.ui.view = prev.view;
@@ -928,8 +963,8 @@
         </div>
         <div class="wt-card">
           <h2>More PYQs across exams</h2>
-          <p class="wt-sub">Drill every XAT, SBI, and future SNAP/CAT Quant &amp; DI question live from the shared Mock Portal — zero duplicates.</p>
-          <a class="btn" href="../../mock-tests/topic-drill.html?pillar=reasoning">Open Quant Topic Drill →</a>
+          <p class="wt-sub">Drill all 1,126 unique CAT, XAT, SNAP, SBI, IBPS RRB &amp; RBI reasoning questions live from the shared Mock Portal — zero duplicates.</p>
+          <a class="btn" href="../../mock-tests/topic-drill.html?pillar=reasoning">Open Reasoning Topic Drill →</a>
         </div>
         <div class="wt-card">
           <h2>Missed questions${missed.length ? ` (${missed.length})` : ""}</h2>

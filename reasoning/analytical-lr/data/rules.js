@@ -21,6 +21,14 @@ window.SITE_RULES = [
       {
         "label": "Truth-teller / liar sets",
         "html": "Pick the pair with directly contradictory statements—exactly one is true!"
+      },
+      {
+        "label": "Eligibility decision-tree matrix (Banking)",
+        "html": "Make a row checklist: <code>(i) (ii) (iii) (iv) (v) | Exc A | Exc B</code>. Mark <strong>?</strong> immediately if department/date is missing → check if <em>Data Inadequate</em> applies before assuming ‘No’."
+      },
+      {
+        "label": "4×4 card / suit elimination grid",
+        "html": "When 4 players each hold all 4 ranks &amp; all 4 suits, lock fixed clues first and eliminate by row/column uniqueness — the final player fills automatically."
       }
     ]
   },

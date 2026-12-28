@@ -18,7 +18,7 @@ window.SITE_COURSE = (function () {
       sections: [
         ["Why short sessions", "Arithmetic makes up the largest chunk of both CAT QA and banking quant. Learning one tight formula group with its mental shortcut beats scanning a wall of text."],
         ["Active recall built in", "Inside any formula card step (or the Formulas tab), tap <strong>Test recall (blur)</strong> to hide every expression and test yourself before revealing."],
-        ["Real PYQs coming next", "In Step 3, all CAT 2025 Slots 1–3 Arithmetic questions with official options, TITA values, and solutions slot straight into these sessions and the Practice engine."]
+        ["Exam PYQs live", "CAT 2025 Slots 1–3 Arithmetic MCQs and TITA questions are live inside these sessions — and hundreds more SBI, IBPS RRB &amp; XAT PYQs sit in <strong>Mock Portal → Topic Drill</strong>."]
       ]
     }],
     chapters: [

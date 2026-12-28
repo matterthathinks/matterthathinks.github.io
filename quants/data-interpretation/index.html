@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Data Interpretation — Worked Lessons, SVG Charts &amp; Shortcuts | Matter That Thinks</title>
+  <meta name="description" content="Guided Data Interpretation chapter built from banking &amp; MBA training patterns: missing tables, line/bar/combo graphs, variable pie charts, tiered bulk-bundle caselets, and radar charts." />
+  <link rel="canonical" href="https://matterthathinks.github.io/quants/data-interpretation/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Data Interpretation — Worked Lessons &amp; Shortcuts" />
+  <meta property="og:description" content="6 worked DI lessons with offline SVG charts, mental-math shortcuts, 12 concept checks, and deep-links to 396 unique DI PYQs." />
+  <meta property="og:url" content="https://matterthathinks.github.io/quants/data-interpretation/" />
+  <meta name="twitter:card" content="summary" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <script data-goatcounter="https://ashutoshnayak.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body>
+  <div id="app"></div>
+  <script src="data/rules.js"></script>
+  <script src="data/questions.js"></script>
+  <script src="data/course.js"></script>
+  <script src="../js/app.js"></script>
+  <script>
+    startQuantSite({
+      key: "quants.data-interpretation.v1",
+      title: "Data Interpretation",
+      chapterLabel: "Chapter 06",
+      homeUrl: "../index.html",
+      questions: window.DI_QUESTIONS,
+      rules: window.SITE_RULES,
+      course: window.SITE_COURSE,
+      ruleMap: Object.fromEntries(window.SITE_RULES.map(r => [r.title, [r.id]]))
+    });
+  </script>
+  <script src="../../mtt-sync.js" defer></script>
+</body>
+</html>

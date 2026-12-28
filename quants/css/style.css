@@ -1013,3 +1013,13 @@ a { color: inherit; text-decoration: none; }
 .mtt-sub-card p { font-size: 0.84rem; color: var(--ink-soft); line-height: 1.5; margin: 0; }
 .mtt-sub-embed { width: 100%; height: 150px; border: 1px solid var(--line); background: #fff; border-radius: 10px; color-scheme: light; display: block; }
 @media print { .mtt-sub-card, .mtt-essay-strip { display: none !important; } }
+
+/* ===== DI TABLES & WORKED WALKTHROUGHS ===== */
+.table-wrap { overflow-x: auto; margin: 10px 0; -webkit-overflow-scrolling: touch; }
+.di-tbl { width: 100%; border-collapse: collapse; font-size: 13px; background: var(--card); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+.di-tbl th, .di-tbl td { padding: 7px 10px; border-bottom: 1px solid var(--line); text-align: center; }
+.di-tbl th { background: var(--subtle); font-weight: 600; font-size: 12px; color: var(--ink); white-space: nowrap; }
+.di-tbl td:first-child, .di-tbl th:first-child { text-align: left; }
+.di-tbl tr:last-child td { border-bottom: none; }
+.di-walk { margin-top: 8px; padding: 10px 12px; border-left: 3px solid var(--accent); background: var(--subtle); border-radius: 0 8px 8px 0; font-size: 13px; line-height: 1.55; }
+.di-walk p { margin: 4px 0; }

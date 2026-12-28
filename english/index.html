@@ -37,7 +37,7 @@
   <main class="page hub-page">
     <p class="eyebrow">MBA &amp; Banking</p>
     <h1 class="hub-h1">English</h1>
-    <p class="hub-sub">Four focused sites, plus mixed timed tests.</p>
+    <p class="hub-sub">Five focused tools, plus mixed timed tests.</p>
 
     <a class="hub-card" href="vocabulary/index.html">
       <div>
@@ -83,6 +83,17 @@
       </div>
     </a>
 
+    <a class="hub-card" href="descriptive/index.html">
+      <div>
+        <h2>Descriptive Lab</h2>
+        <p>Email, situation, report, précis — 5 sets + timer pad</p>
+      </div>
+      <div class="hub-meta">
+        <div id="stDesc">0 / 20</div>
+        <div class="hub-bar"><i id="barDesc" style="width:0%"></i></div>
+      </div>
+    </a>
+
     <div class="hub-divider">Mixed Practice</div>
 
     <a class="hub-card accent" href="mock.html">
@@ -98,14 +109,14 @@
     <a class="hub-card" href="../mock-tests/topic-drill.html?pillar=english">
       <div>
         <h2>Exam PYQ Drill</h2>
-        <p>CAT, XAT, SNAP &amp; SBI English questions from Mock Portal</p>
+        <p>741 unique CAT, XAT, SNAP, SBI &amp; RBI English PYQs in Mock Portal</p>
       </div>
       <div class="hub-meta">
         <div id="stPortalEn">Topic Drill →</div>
       </div>
     </a>
 
-    <a class="mtt-essay-strip" href="https://matterthathinks.substack.com/p/the-intellectual-as-enemy?utm_source=mtt_english&utm_medium=curated_link" target="_blank" rel="noopener">
+    <a class="mtt-essay-strip" data-mtt-essay="english" href="https://matterthathinks.substack.com/p/the-intellectual-as-enemy?utm_source=mtt_english&utm_medium=curated_link" target="_blank" rel="noopener">
       <span><span class="es-meta">Read this week · Great for RC</span><span class="es-title">The Intellectual as Enemy — How Orwell's own publishers proved his point</span></span>
       <span class="es-cta">Read ↗</span>
     </a>
@@ -161,7 +172,7 @@
   <script>
     const THEME_KEY = "english.theme";
     const SCALE_KEY = "english.scale";
-    const SITE_KEYS = ["wordTrainer.v1", "grammar.v1", "idioms.v1", "reading.v1", "englishMock.v1", "english.daily", "english.theme", "english.scale"];
+    const SITE_KEYS = ["wordTrainer.v1", "grammar.v1", "idioms.v1", "reading.v1", "english.descriptive.v1", "englishMock.v1", "english.daily", "english.theme", "english.scale"];
     const SUN = '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></svg>';
     const MOON = '<svg viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 019.5 4a8 8 0 1010.5 10.5z"/></svg>';
 
@@ -238,6 +249,13 @@
         const seen = Object.values(wt.p || {}).filter(p => p.seen > 0).length;
         document.getElementById("stWords").textContent = seen ? `${seen} / 685` : "685 words";
         document.getElementById("barWords").style.width = `${(seen / 685) * 100}%`;
+      } catch (e) {}
+      try {
+        const desc = JSON.parse(localStorage.getItem("english.descriptive.v1") || "{}");
+        const dc = Object.values(desc.done || {}).filter(Boolean).length;
+        const dr = Object.values(desc.drafts || {}).filter(v => String(v || "").trim().length > 0).length;
+        document.getElementById("stDesc").textContent = dc ? `${dc} / 20` : (dr ? `${dr} draft${dr === 1 ? "" : "s"}` : "0 / 20");
+        document.getElementById("barDesc").style.width = `${Math.min(100, (dc / 20) * 100)}%`;
       } catch (e) {}
       try {
         const raw = localStorage.getItem("englishMock.v1") || localStorage.getItem("varc_hub_exam");

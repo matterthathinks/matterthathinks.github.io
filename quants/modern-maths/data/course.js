@@ -18,7 +18,7 @@ window.SITE_COURSE = (function () {
       sections: [
         ["Count carefully, not blindly", "Modern Maths rewards calm casework over formula-hunting. Always decide whether order matters and check for identical items."],
         ["Active recall", "Tap <strong>Test recall (blur)</strong> inside any session or Formula Sheet to test yourself cleanly."],
-        ["CAT 2025 QA next", "Step 3 slots all CAT 2025 P&amp;C, Probability &amp; Set Theory questions straight into these sessions and Practice."]
+        ["Exam PYQs live", "CAT 2025 P&amp;C, Probability &amp; Set Theory questions are live here — plus more in <strong>Mock Portal → Topic Drill</strong>."]
       ]
     }],
     chapters: [["Counting, Chance & Sets", 1, 3]],

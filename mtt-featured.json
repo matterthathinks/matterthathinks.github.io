@@ -1,0 +1,48 @@
+{
+  "updatedAt": "2026-12-28",
+  "latest": {
+    "url": "https://matterthathinks.substack.com/p/the-cost-of-having-an-exit",
+    "title": "The Cost of Having an Exit",
+    "subtitle": "Why escaping failing public institutions makes them harder to fix",
+    "meta": "Read this week",
+    "cta": "Read essay ↗",
+    "pubDate": "2026-12-07"
+  },
+  "slots": {
+    "mocks": {
+      "useLatest": true,
+      "meta": "Read this week",
+      "utm": "mtt_mocks"
+    },
+    "english": {
+      "useLatest": false,
+      "url": "https://matterthathinks.substack.com/p/the-intellectual-as-enemy",
+      "title": "The Intellectual as Enemy — How Orwell's own publishers proved his point",
+      "meta": "Read this week · Great for RC",
+      "cta": "Read ↗",
+      "utm": "mtt_english"
+    },
+    "quants": {
+      "useLatest": false,
+      "url": "https://matterthathinks.substack.com/p/the-street-level-casino",
+      "title": "The Street-Level Casino",
+      "meta": "Read this week · Economics & Data",
+      "cta": "Read ↗",
+      "utm": "mtt_quants"
+    },
+    "reasoning": {
+      "useLatest": false,
+      "url": "https://matterthathinks.substack.com/p/the-price-of-trust",
+      "title": "The Price of Trust",
+      "meta": "Read this week · Decision Making & Ethics",
+      "cta": "Read ↗",
+      "utm": "mtt_reasoning"
+    },
+    "gk": {
+      "useLatest": true,
+      "meta": "Read this week · Policy & Governance",
+      "cta": "Read ↗",
+      "utm": "mtt_gk"
+    }
+  }
+}

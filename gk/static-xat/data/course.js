@@ -21,9 +21,9 @@ window.SITE_COURSE = (function () {
     return { id, title, summary, steps };
   }
   const defs = [
-    [1, "Static GK", "Polity articles, schedules, rivers, history & classical dances", "static-gk", 140],
-    [2, "Awards & Sports", "Civilian/global prizes, Grand Slams & sports terminology", "awards-sports", 24],
-    [3, "Books & Authors", "Economics/policy classics, Indian staples & match elimination", "books-authors", 19]
+    [1, "Static GK", "Polity articles, schedules, parks, dams, capitals & dances", "static-gk", 161],
+    [2, "Awards & Sports", "Civilian/global prizes, Grand Slams & sports terminology", "awards-sports", 35],
+    [3, "Books & Authors", "Economics/policy classics, Indian staples & match elimination", "books-authors", 21]
   ];
   return {
     intro: [{
@@ -31,7 +31,7 @@ window.SITE_COURSE = (function () {
       title: "Start here",
       sections: [
         ["XAT GK strategy", "XAT GK lives in Part 2 (not counted in the main percentile cutoff, critical for XLRI PI/calls) and carries <strong>zero negative marking</strong> — attempt all 20 questions."],
-        ["Live PYQ pool", "Every topic connects straight into <strong>Mock Portal → Topic Drill</strong> (183 topic-tagged Static/Awards/Books refs across XAT &amp; SBI Clerk)."]
+        ["Live PYQ pool", "Every topic connects straight into <strong>Mock Portal → Topic Drill</strong> (217 topic-tagged Static/Awards/Books refs across XAT, SBI Clerk, IBPS RRB &amp; RBI Grade A)."]
       ]
     }],
     chapters: [["Polity, Culture, Awards & Books", 1, 3]],

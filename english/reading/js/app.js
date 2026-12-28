@@ -374,6 +374,48 @@
       });
     }
 
+    let isRestoringHistory = false, histDepth = 0;
+    function pushViewHistory(v, replace) {
+      if (isRestoringHistory) return;
+      try {
+        const st = { mttAppNav: 1, key: cfg.key, view: v, lessonTopic: S.ui.lessonTopic, lastSession: S.ui.lastSession, guidePage: S.ui.guidePage, topic: S.ui.topic, drillActive };
+        if (replace) history.replaceState(st, "", window.location.href);
+        else {
+          const cur = history.state;
+          if (cur && cur.mttAppNav && cur.key === cfg.key && cur.view === st.view && cur.lessonTopic === st.lessonTopic && cur.lastSession === st.lastSession && cur.guidePage === st.guidePage) return;
+          history.pushState(st, "", window.location.href);
+          histDepth++;
+        }
+      } catch (e) {}
+    }
+    window.addEventListener("popstate", e => {
+      if (histDepth > 0) histDepth--;
+      const st = e.state;
+      if (!st || !st.mttAppNav || st.key !== cfg.key) {
+        if (S.ui.view === "home") return;
+        isRestoringHistory = true;
+        drillActive = false; S.ui.view = "home"; navStack = [];
+        save(); render(); window.scrollTo(0, 0);
+        isRestoringHistory = false;
+        return;
+      }
+      isRestoringHistory = true;
+      S.ui.view = st.view || "home";
+      if (st.lessonTopic !== undefined) S.ui.lessonTopic = st.lessonTopic;
+      if (st.lastSession !== undefined) S.ui.lastSession = st.lastSession;
+      if (st.guidePage !== undefined) S.ui.guidePage = st.guidePage;
+      if (S.ui.view === "practice") {
+        S.ui.topic = st.topic || S.ui.topic;
+        drillActive = !!st.drillActive;
+        rebuildList(true);
+      } else {
+        drillActive = false;
+      }
+      save(); render(); window.scrollTo(0, 0);
+      isRestoringHistory = false;
+    });
+    pushViewHistory(S.ui.view || "home", true);
+
     function goView(v, opts = {}) {
       const cur = S.ui.view;
       if (opts.tab) {
@@ -388,10 +430,15 @@
       S.ui.view = v;
       save();
       render();
+      pushViewHistory(v, !!opts.replace);
       window.scrollTo(0, 0);
     }
 
     function goBack() {
+      if (histDepth > 0 && history.state && history.state.mttAppNav && history.state.key === cfg.key && history.state.view !== "home") {
+        history.back();
+        return;
+      }
       if (navStack.length) {
         const prev = navStack.pop();
         S.ui.view = prev.view;

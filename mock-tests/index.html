@@ -805,7 +805,7 @@
     <p class="landing-stats" id="landing-stats">Loading catalog…</p>
   </div>
 
-  <a class="mtt-essay-strip no-print" href="https://matterthathinks.substack.com/p/the-cost-of-having-an-exit?utm_source=mtt_mocks&utm_medium=curated_link" target="_blank" rel="noopener">
+  <a class="mtt-essay-strip no-print" data-mtt-essay="mocks" href="https://matterthathinks.substack.com/p/the-cost-of-having-an-exit?utm_source=mtt_mocks&utm_medium=curated_link" target="_blank" rel="noopener">
     <span><span class="es-meta">Read this week</span><span class="es-title">The Cost of Having an Exit — Why escaping failing public institutions makes them harder to fix</span></span>
     <span class="es-cta">Read essay ↗</span>
   </a>
@@ -1467,6 +1467,57 @@ function show(id) {
     $("palette-backdrop").classList.remove("open");
   }
 }
+/* ---------- Browser History (Mobile Back Button Support) ---------- */
+let isRestoringHistory = false;
+function pushNavState(st, replace) {
+  if (isRestoringHistory) return;
+  try {
+    const payload = Object.assign({ mttMockNav: 1 }, st);
+    if (replace) history.replaceState(payload, "", window.location.href);
+    else {
+      const cur = history.state;
+      if (cur && cur.mttMockNav && cur.mttView === payload.mttView && cur.folder === payload.folder && cur.testId === payload.testId && cur.attemptIdx === payload.attemptIdx) return;
+      history.pushState(payload, "", window.location.href);
+    }
+  } catch (e) {}
+}
+window.addEventListener("popstate", e => {
+  const st = e.state;
+  if (activeView === "exam") {
+    try { saveAutosave(); } catch (err) {}
+    clearInterval(state.timerInterval);
+  }
+  if (!st || !st.mttMockNav) {
+    isRestoringHistory = true;
+    activeFolder = null; activeStageFilter = "all";
+    show("landing"); $("hdr-badge").textContent = "Banking & MBA";
+    checkAutosaveBanner(); renderTestList();
+    isRestoringHistory = false;
+    return;
+  }
+  isRestoringHistory = true;
+  try {
+    if (st.mttView === "landing") {
+      activeFolder = st.folder || null;
+      activeStageFilter = st.stage || "all";
+      show("landing"); $("hdr-badge").textContent = "Banking & MBA";
+      checkAutosaveBanner(); renderTestList();
+    } else if (st.mttView === "instructions" && st.testId && testsById[st.testId]) {
+      activeFolder = st.folder || activeFolder;
+      openInstructions(testsById[st.testId]);
+    } else if (st.mttView === "results" && st.testId && st.attemptIdx >= 0) {
+      activeFolder = st.folder || activeFolder;
+      openAttemptReview(st.testId, st.attemptIdx);
+    } else {
+      activeFolder = st.folder || null;
+      show("landing"); $("hdr-badge").textContent = "Banking & MBA";
+      checkAutosaveBanner(); renderTestList();
+    }
+  } finally {
+    isRestoringHistory = false;
+  }
+});
+
 function goHomeSafe() {
   if (activeView === "exam") {
     saveAutosave();
@@ -1476,6 +1527,7 @@ function goHomeSafe() {
   $("hdr-badge").textContent = "Banking & MBA";
   checkAutosaveBanner();
   renderTestList();
+  pushNavState({ mttView: "landing", folder: activeFolder, stage: activeStageFilter });
 }
 
 /* ---------- Landing (Lazy Catalog + Folder Hub) ---------- */
@@ -1703,7 +1755,10 @@ function renderTestList() {
         <button class="tab ${activeStageFilter==='Set'?'active':''}" data-st="Set">Sets / Drills</button>
       </div>` : ""}`;
     listEl.appendChild(head);
-    head.querySelector("#btn-folder-back").onclick = () => { activeFolder = null; activeStageFilter = "all"; renderTestList(); };
+    head.querySelector("#btn-folder-back").onclick = () => {
+      if (history.state && history.state.mttMockNav && history.state.folder) history.back();
+      else { activeFolder = null; activeStageFilter = "all"; renderTestList(); pushNavState({ mttView: "landing", folder: null, stage: "all" }); }
+    };
     head.querySelectorAll("[data-st]").forEach(b => {
       b.onclick = () => { activeStageFilter = b.dataset.st; renderTestList(); };
     });
@@ -1735,7 +1790,7 @@ function renderTestList() {
         <span>${done} / ${items.length} done</span>
         <div class="hub-bar"><i style="width:${pct}%"></i></div>
       </div>`;
-    card.onclick = () => { activeFolder = cat; activeStageFilter = "all"; renderTestList(); };
+    card.onclick = () => { activeFolder = cat; activeStageFilter = "all"; renderTestList(); pushNavState({ mttView: "landing", folder: cat, stage: "all" }); };
     hubGrid.appendChild(card);
   });
   listEl.appendChild(hubGrid);
@@ -1813,8 +1868,12 @@ function openInstructions(test) {
   $("prac-sec").innerHTML = `<option value="ALL">All Sections (${test.sections.reduce((a,s)=>a+s.questions.length,0)} Qs)</option>` +
     test.sections.map(s => `<option value="${escapeHtml(s.id)}">${escapeHtml(s.name)} (${s.questions.length} Qs)</option>`).join("");
   show("instructions");
+  pushNavState({ mttView: "instructions", folder: activeFolder, testId: test.id });
 }
-$("backBtn").onclick = () => { show("landing"); $("hdr-badge").textContent = "Banking & MBA"; };
+$("backBtn").onclick = () => {
+  if (history.state && history.state.mttMockNav && history.state.mttView === "instructions") history.back();
+  else { show("landing"); $("hdr-badge").textContent = "Banking & MBA"; }
+};
 $("startBtn").onclick = () => beginSession(selectedTest, "mock", selectedTest.sections, "section", 60, false);
 
 function startPracticeFromInstructions() {
@@ -1848,6 +1907,7 @@ function beginSession(test, mode, sections, timerMode, perQSec, isSubset) {
   $("btn-pause").classList.remove("warn");
   $("hdr-badge").textContent = mode === "mock" ? "Mock" : "Practice";
   show("exam"); runTimer(); renderQuestion(); renderNav(); saveAutosave();
+  pushNavState({ mttView: "exam", folder: activeFolder, testId: test.id });
 }
 
 /* ---------- Exam / Practice Engine ---------- */
@@ -2327,6 +2387,7 @@ function openAttemptReview(testId, attemptIdx) {
   $("f-section").innerHTML = `<option value="ALL">All Sections</option>` + rev.sectionResults.map(sr => `<option value="${escapeHtml(sr.id)}">${escapeHtml(sr.name)}</option>`).join("");
   show("results");
   switchRevTab("overview");
+  pushNavState({ mttView: "results", folder: activeFolder, testId, attemptIdx });
 }
 function deleteCurrentAttempt() {
   if (!rev.testId || rev.attemptIdx < 0) return;
@@ -2882,7 +2943,11 @@ function calcMem(m) { const v = parseFloat(calcState.cur) || 0; if (m === "MC") 
   head.addEventListener("pointerup", () => { on = false; });
 })();
 
-$("restartBtn").onclick = () => { closeAllMenus(); show("landing"); $("hdr-badge").textContent = "Banking & MBA"; renderTestList(); };
+$("restartBtn").onclick = () => {
+  closeAllMenus();
+  show("landing"); $("hdr-badge").textContent = "Banking & MBA"; renderTestList();
+  pushNavState({ mttView: "landing", folder: activeFolder, stage: activeStageFilter });
+};
 
 /* ---------- Keyboard Shortcuts ---------- */
 document.addEventListener("keydown", e => {
@@ -2914,6 +2979,7 @@ document.addEventListener("keydown", e => {
 initTheme();
 applyPrefs();
 show("landing");
+pushNavState({ mttView: "landing", folder: null, stage: "all" }, true);
 loadTests();
 </script>
 <script src="../mtt-sync.js" defer></script>

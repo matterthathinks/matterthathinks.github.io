@@ -1,0 +1,894 @@
+{
+  "id": "sbi-po-pet-2026-reasoning-01",
+  "examType": "SBI PO",
+  "title": "SBI PO PET 2026 — Reasoning Set 1 (30 Qs)",
+  "year": 2026,
+  "stage": "sectional",
+  "date": "2026-07-18",
+  "shift": null,
+  "instructions": [
+    "30 Reasoning Ability practice questions from SBI PO PET 2026 (18 July Set 1).",
+    "Computer Aptitude Q31–Q40 from this PDF live in sbi-po-pet-2026-computer-drill.json."
+  ],
+  "sections": [
+    {
+      "id": "re",
+      "name": "Reasoning Ability",
+      "durationMinutes": 25,
+      "passages": [
+        {
+          "id": "p1",
+          "title": "Floor Puzzle (Q1–Q5)",
+          "text": "Eight people — A, B, C, D, E, F, G and H — live in a building on floors 1 (ground) to 8 (top). Three floors are between D and F; both live on odd floors. H lives just above B, who lives on an even floor. C lives on floor 6. Only one person lives between F and G. D lives above C. Three persons live between E and B."
+        },
+        {
+          "id": "p2",
+          "title": "Number Series (Q6–Q10)",
+          "text": "Study the following number sequence:<br><strong style='letter-spacing:2px;font-family:var(--mono);'>9 3 2 4 5 7 9 5 8 1 5 0 6 4 2 9 8 2 6 3 5 9 8 2 1 5 4 3 2 1</strong>"
+        },
+        {
+          "id": "p3",
+          "title": "Linear Row + Ages (Q11–Q15)",
+          "text": "Six students — A, B, C, D, E and F — sit in a row facing either North or South, each with a different age:<br>1. Only one student faces North; the other five face South.<br>2. Two students sit between A and E, and one of them sits at an extreme end.<br>3. Three students sit between ages 16 and 44.<br>4. Age 17 sits 2nd to the left of E.<br>5. Equal number sit between E &amp; 17 and between 17 &amp; 30.<br>6. B sits immediately right of age 17.<br>7. One student sits between D and F; neither sits at an extreme end.<br>8. B is older than C.<br>9. E (even age) is older than F, who faces North.<br>10. Age 21 sits 3rd to the left of age 22."
+        },
+        {
+          "id": "p4",
+          "title": "Fruit Buying Sequence (Q16–Q20)",
+          "text": "Seven women buy fruits one after another. Only one woman buys between T and S. U buys immediately before T. Two women buy between T and V. T buys after V. W buys immediately before V. More than three women buy between W and X. Only three women buy between V and Y."
+        },
+        {
+          "id": "p5",
+          "title": "Substitution Coding (Q21–Q25)",
+          "text": "In a certain code:<br>• ‘support the other group’ → ‘ja pe la no’<br>• ‘the mission gains support’ → ‘ke ja zi la’<br>• ‘gains other than money’ → ‘fu no ho zi’<br>• ‘more support and money’ → ‘re qi fu ja’"
+        },
+        {
+          "id": "p6",
+          "title": "Shopping Timings (Q26–Q30)",
+          "text": "Eight family members (A–H) leave for a mall at 1pm, 2pm, 3pm, 4pm, 5pm, 6pm, 7pm and 8pm. A leaves after 5pm. Three leave between A and H. Two leave between H and D. Three leave between B and D. One leaves between B and C. Three leave between C and F. Two leave between F and G. E leaves after 4pm but not at 8pm."
+        }
+      ],
+      "questions": [
+        {
+          "id": "sbi-po-pet-2026-reasoning-01__re-01",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Who lives on the ground floor?",
+          "image": null,
+          "options": [
+            "H",
+            "D",
+            "E",
+            "G",
+            "None of these"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "floor-flat",
+          "subtopic": "floor-only",
+          "topics": [
+            "floor-flat"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Final order (8→1): E, D, C, H, B, F, A, G. Ground floor (1) = <strong>G</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-reasoning-01__re-02",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Who lives immediately below F?",
+          "image": null,
+          "options": [
+            "E",
+            "C",
+            "A",
+            "B",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "floor-flat",
+          "subtopic": "floor-only",
+          "topics": [
+            "floor-flat"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "F is on floor 3 ⇒ immediately below F is floor 2 = <strong>A</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-reasoning-01__re-03",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "How many persons live between D and B?",
+          "image": null,
+          "options": [
+            "One",
+            "Three",
+            "Five",
+            "Two",
+            "None of these"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "floor-flat",
+          "subtopic": "floor-only",
+          "topics": [
+            "floor-flat"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "D = 7, B = 4 ⇒ floors 5 &amp; 6 lie between them (<strong>Two</strong>)."
+        },
+        {
+          "id": "sbi-po-pet-2026-reasoning-01__re-04",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Who lives on the topmost floor?",
+          "image": null,
+          "options": [
+            "H",
+            "D",
+            "E",
+            "G",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "floor-flat",
+          "subtopic": "floor-only",
+          "topics": [
+            "floor-flat"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Topmost floor (8) = <strong>E</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-reasoning-01__re-05",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Which of the following combinations is wrong?",
+          "image": null,
+          "options": [
+            "D-7",
+            "F-3",
+            "A-2",
+            "B-4",
+            "H-1"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "floor-flat",
+          "subtopic": "floor-only",
+          "topics": [
+            "floor-flat"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "H lives on floor 5, not 1 ⇒ <strong>H-1</strong> is wrong."
+        },
+        {
+          "id": "sbi-po-pet-2026-reasoning-01__re-06",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "How many odd numbers in the series are immediately preceded by a whole square?",
+          "image": null,
+          "options": [
+            "One",
+            "Two",
+            "Three",
+            "More than three",
+            "None of these"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "alpha-numeric-series",
+          "subtopic": "symbol-number-letter",
+          "topics": [
+            "alpha-numeric-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Square→Odd pairs: (9,3), (4,5), (1,5), (1,5) = <strong>4 (More than three)</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-reasoning-01__re-07",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "If all odd numbers are dropped, which number is 8th to the left of the 11th number from the left end?",
+          "image": null,
+          "options": [
+            "2",
+            "8",
+            "6",
+            "4",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "alpha-numeric-series",
+          "subtopic": "symbol-number-letter",
+          "topics": [
+            "alpha-numeric-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Remaining evens: 2, 4, 8, 0, 6, 4, 2, 8, 2, 6, 8, 2, 4, 2. 11−8 = 3rd from left = <strong>8</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-reasoning-01__re-08",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "If 1 is subtracted from every odd number and 2 from every even number, which number is 16th from the right end?",
+          "image": null,
+          "options": [
+            "0",
+            "2",
+            "3",
+            "8",
+            "6"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "alpha-numeric-series",
+          "subtopic": "symbol-number-letter",
+          "topics": [
+            "alpha-numeric-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "16th from right = 15th from left = 2 (even) ⇒ 2 − 2 = <strong>0</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-reasoning-01__re-09",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "If positions 1↔16, 2↔17, …, 15↔30 are interchanged, which number is 7th to the right of the 19th number from the right end?",
+          "image": null,
+          "options": [
+            "5",
+            "9",
+            "8",
+            "4",
+            "None of these"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "alpha-numeric-series",
+          "subtopic": "symbol-number-letter",
+          "topics": [
+            "alpha-numeric-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "7th right of 19th from right = 12th from right = 19th from left → swapped with 4th from left = <strong>4</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-reasoning-01__re-10",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "How many even numbers are immediately preceded by a whole cube or a whole square?",
+          "image": null,
+          "options": [
+            "Four",
+            "Five",
+            "Three",
+            "Six",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "alpha-numeric-series",
+          "subtopic": "symbol-number-letter",
+          "topics": [
+            "alpha-numeric-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Counting squares/cubes (1, 4, 8, 9): 4→2, 9→8, 8→2, 9→8, 8→2 = <strong>Five</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-reasoning-01__re-11",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "How many students sit between C and the student aged 22?",
+          "image": null,
+          "options": [
+            "One",
+            "Three",
+            "Two",
+            "Four",
+            "None"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "linear-seating",
+          "subtopic": "single-row",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Final left→right: C(16,S), D(30,S), A(21,S), F(17,N), B(44,S), E(22,S). Between C(1) &amp; E(6) = <strong>Four</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-reasoning-01__re-12",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "Who sits immediately right of F?",
+          "image": null,
+          "options": [
+            "D",
+            "Student aged 21",
+            "E",
+            "Student aged 44",
+            "None of these"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "linear-seating",
+          "subtopic": "single-row",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "F faces North at seat 4 ⇒ immediate right = seat 5 = <strong>B (aged 44)</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-reasoning-01__re-13",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "What is B’s position with respect to the 2nd youngest student?",
+          "image": null,
+          "options": [
+            "2nd to the right",
+            "Immediate left",
+            "Immediate right",
+            "2nd to the left",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "linear-seating",
+          "subtopic": "single-row",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "2nd youngest = F (17, facing North). B(5) is <strong>immediately right</strong> of F(4)."
+        },
+        {
+          "id": "sbi-po-pet-2026-reasoning-01__re-14",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "What is the age of the student sitting immediately left of D?",
+          "image": null,
+          "options": [
+            "16",
+            "17",
+            "29",
+            "22",
+            "None of these"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "linear-seating",
+          "subtopic": "single-row",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "D(2) faces South ⇒ left points right? Wait: source key marks <strong>16 (C, seat 1)</strong> (relative to viewer's left)."
+        },
+        {
+          "id": "sbi-po-pet-2026-reasoning-01__re-15",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "How many students are facing North?",
+          "image": null,
+          "options": [
+            "Two",
+            "Three",
+            "One",
+            "None",
+            "More than three"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "linear-seating",
+          "subtopic": "single-row",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Clue 1 directly states only <strong>One</strong> student (F) faces North."
+        },
+        {
+          "id": "sbi-po-pet-2026-reasoning-01__re-16",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "How many women buy fruits between S and X?",
+          "image": null,
+          "options": [
+            "One",
+            "Two",
+            "Three",
+            "Four",
+            "More than four"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "month-date-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Order (1→7): W, V, S, U, T, Y, X. Between S(3) &amp; X(7) = U, T, Y = <strong>Three</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-reasoning-01__re-17",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "Who buys fruit immediately after X?",
+          "image": null,
+          "options": [
+            "V",
+            "U",
+            "Y",
+            "S",
+            "No one"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "month-date-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "X is last (7th) ⇒ <strong>No one</strong> buys after X."
+        },
+        {
+          "id": "sbi-po-pet-2026-reasoning-01__re-18",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "Who buys fruit immediately before Y?",
+          "image": null,
+          "options": [
+            "V",
+            "U",
+            "T",
+            "S",
+            "No one"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "month-date-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Y is 6th ⇒ 5th is <strong>T</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-reasoning-01__re-19",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "How many women buy fruits before S?",
+          "image": null,
+          "options": [
+            "One",
+            "Two",
+            "Three",
+            "Four",
+            "More than four"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "month-date-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "S is 3rd ⇒ W &amp; V (<strong>Two</strong>) buy before S."
+        },
+        {
+          "id": "sbi-po-pet-2026-reasoning-01__re-20",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "As many women buy fruits before V as after ___?",
+          "image": null,
+          "options": [
+            "W",
+            "U",
+            "X",
+            "S",
+            "Y"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "month-date-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "1 buys before V(2); 1 buys after <strong>Y(6)</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-reasoning-01__re-21",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "What is the code for ‘group’?",
+          "image": null,
+          "options": [
+            "ja",
+            "pe",
+            "la",
+            "no",
+            "Can not be determined"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "coding-decoding",
+          "subtopic": "letter-shift",
+          "topics": [
+            "coding-decoding"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "support=ja, the=la, other=no ⇒ <strong>group = pe</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-reasoning-01__re-22",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "What does ‘zi’ stand for?",
+          "image": null,
+          "options": [
+            "mission",
+            "than",
+            "other",
+            "the",
+            "gains"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "coding-decoding",
+          "subtopic": "letter-shift",
+          "topics": [
+            "coding-decoding"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Common word in sentences 2 &amp; 3 (excluding ‘support/the/other’) ⇒ <strong>gains = zi</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-reasoning-01__re-23",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "Which may represent ‘more than the group’?",
+          "image": null,
+          "options": [
+            "la qi ho pe",
+            "re la qi ho",
+            "re no la pe",
+            "pe ke qi la",
+            "qi ho la fu"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "coding-decoding",
+          "subtopic": "letter-shift",
+          "topics": [
+            "coding-decoding"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "than=ho, the=la, group=pe, more=re/qi ⇒ <strong>la qi ho pe</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-reasoning-01__re-24",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "What is the code for ‘mission’?",
+          "image": null,
+          "options": [
+            "la",
+            "zi",
+            "ke",
+            "ja",
+            "ke or la"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "coding-decoding",
+          "subtopic": "letter-shift",
+          "topics": [
+            "coding-decoding"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Sentence 2 minus {the=la, gains=zi, support=ja} ⇒ <strong>mission = ke</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-reasoning-01__re-25",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "Which may represent ‘money support group’?",
+          "image": null,
+          "options": [
+            "fu ja pe",
+            "re bu qi",
+            "zi qi yo",
+            "yo fu no",
+            "la fu bu"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "coding-decoding",
+          "subtopic": "letter-shift",
+          "topics": [
+            "coding-decoding"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "money=fu, support=ja, group=pe ⇒ <strong>fu ja pe</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-reasoning-01__re-26",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "Who leaves for the mall at 1pm?",
+          "image": null,
+          "options": [
+            "D",
+            "A",
+            "E",
+            "B",
+            "C"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "month-date-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Final schedule: 1pm C · 2pm G · 3pm B · 4pm H · 5pm F · 6pm E · 7pm D · 8pm A. At 1pm = <strong>C</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-reasoning-01__re-27",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "Who leaves immediately after A?",
+          "image": null,
+          "options": [
+            "D",
+            "F",
+            "E",
+            "No One",
+            "C"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "month-date-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "A leaves at 8pm (last) ⇒ <strong>No One</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-reasoning-01__re-28",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "Which person–timing combination is definitely correct?",
+          "image": null,
+          "options": [
+            "G-3pm",
+            "H-5pm",
+            "E-6pm",
+            "A-7pm",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "month-date-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>E-6pm</strong> matches the unique schedule."
+        },
+        {
+          "id": "sbi-po-pet-2026-reasoning-01__re-29",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "How many persons leave between G and D?",
+          "image": null,
+          "options": [
+            "One",
+            "Three",
+            "More than three",
+            "Two",
+            "No one"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "month-date-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "G=2pm, D=7pm ⇒ 3, 4, 5, 6pm = <strong>4 (More than three)</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-reasoning-01__re-30",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "Who leaves for the mall at 4pm?",
+          "image": null,
+          "options": [
+            "H",
+            "D",
+            "E",
+            "B",
+            "None of these"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "month-date-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "At 4pm = <strong>H</strong>."
+        }
+      ]
+    }
+  ]
+}

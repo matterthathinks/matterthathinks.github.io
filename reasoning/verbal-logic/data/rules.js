@@ -117,6 +117,14 @@ window.SITE_RULES = [
       {
         "label": "Mains new-pattern coding",
         "html": "Always test: (1) letter count, (2) 1st/last vowel-consonant symbol, (3) letter shift from 1st/last letter."
+      },
+      {
+        "label": "Conditional symbol-table coding (SBI/IBPS)",
+        "html": "Check <strong>ALL conditions (i)–(v)</strong> before substituting symbols. Watch for priority lines like <em>‘if only ONE condition applies…’</em> and exact positions (2nd vs 2nd-last)."
+      },
+      {
+        "label": "Fixed-middle half-reversal pattern",
+        "html": "Odd-length words often lock the middle letter and permute both halves identically (e.g., <code>1-2-3-4-5 → 5-4-1-3-2</code> in <em>GERMINATION → IMGRENNOAIT</em>)."
       }
     ]
   },
@@ -140,7 +148,7 @@ window.SITE_RULES = [
       },
       {
         "label": "Letter-pair gap check",
-        "html": "Count forward AND backward unless the question states ‘only forward’."
+        "html": "Count forward AND backward unless the question states ‘only forward’. Fast check: <strong>|pos(j) − pos(i)| = |j − i|</strong> (e.g., <em>PLANTS</em> → PT, LN, TS)."
       }
     ]
   },

@@ -18,7 +18,7 @@ window.SITE_COURSE = (function () {
       sections: [
         ["Patterns over brute force", "Algebra questions almost always collapse once you spot the structure: Vieta’s root sums, change-of-base logs, or the discriminant condition for range."],
         ["Active recall", "Tap <strong>Test recall (blur)</strong> on any formula deck to test yourself before peeking."],
-        ["CAT 2025 QA next", "All CAT 2025 Slots 1–3 Algebra MCQs and TITA questions will drop right into these sessions in Step 3."]
+        ["Exam PYQs live", "CAT 2025 Slots 1–3 Algebra MCQs and TITA questions are live here — plus more bank &amp; MBA PYQs in <strong>Mock Portal → Topic Drill</strong>."]
       ]
     }],
     chapters: [

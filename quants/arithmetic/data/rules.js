@@ -49,7 +49,8 @@ window.SITE_RULES = [
       { label: "Discount", html: "Discount = MP − SP" },
       { label: "Discount percentage", html: "Discount% = <span class=\"frac\"><span>Discount</span><span>MP</span></span> × 100" },
       { label: "Same SP, +X% and −X% → net loss", html: "Net loss = <span class=\"frac\"><span>X<sup>2</sup></span><span>100</span></span>%" },
-      { label: "MP–CP–discount–profit master relation", html: "<span class=\"frac\"><span>MP</span><span>CP</span></span> = <span class=\"frac\"><span>100 + Profit%</span><span>100 − Discount%</span></span>" }
+      { label: "MP–CP–discount–profit master relation", html: "<span class=\"frac\"><span>MP</span><span>CP</span></span> = <span class=\"frac\"><span>100 + Profit%</span><span>100 − Discount%</span></span>" },
+      { label: "Tiered bulk bundle — minimum avg. price", html: "Min Avg = <span class=\"frac\"><span>min(∑ bundle costs) + rem × MRP</span><span>N</span></span>&emsp;(compare all splits: e.g. 30 = 24+6 vs 2×12+6)" }
     ]
   },
   {

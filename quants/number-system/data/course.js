@@ -18,7 +18,7 @@ window.SITE_COURSE = (function () {
       sections: [
         ["Prime factorise first", "Almost every Number System problem unlocks the instant you write N as prime powers."],
         ["Active recall", "Tap <strong>Test recall (blur)</strong> to drill all 21 factor, totient, and remainder formulas."],
-        ["CAT 2025 QA next", "Step 3 slots all CAT 2025 Number System questions straight into these sessions and Practice."]
+        ["Exam PYQs live", "CAT 2025 Number System questions are live inside these sessions — plus more in <strong>Mock Portal → Topic Drill</strong>."]
       ]
     }],
     chapters: [["Core Number Theory", 1, 3]],
