@@ -303,15 +303,34 @@ a { color: inherit; text-decoration: none; }
 /* ── TOOLS ── */
 .tools-section { padding: 3rem 0; border-top: 1px solid var(--rule); margin-bottom: 1rem; }
 .tools-title { font-family: var(--serif); font-size: 2rem; font-style: italic; font-weight: 300; color: var(--ink2); line-height: 1.2; margin-bottom: 0.5rem; }
-.tools-sub { font-family: var(--serif); font-style: italic; font-size: 0.95rem; color: var(--ink3); margin-bottom: 2rem; max-width: 560px; }
+.tools-sub { font-family: var(--serif); font-style: italic; font-size: 0.95rem; color: var(--ink3); margin-bottom: 2.25rem; max-width: 580px; }
+.tools-group { margin-bottom: 2.25rem; }
+.tools-group:last-child { margin-bottom: 0; }
+.tools-group-label {
+  font-family: var(--mono); font-size: 0.56rem; letter-spacing: 0.16em;
+  text-transform: uppercase; color: var(--accent2);
+  margin-bottom: 0.85rem; display: flex; align-items: center; gap: 0.75rem;
+}
+.tools-group-label::after { content: ''; flex: 1; height: 1px; background: var(--rule); }
 .tools-grid {
   display: grid; grid-template-columns: repeat(2, 1fr);
   gap: 1px; background: var(--rule); border: 1px solid var(--rule);
   transition: background var(--t), border-color var(--t);
 }
+.tools-grid.cols-3 { grid-template-columns: repeat(3, 1fr); }
+.tools-quick-links {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1.25rem;
+  margin-top: 0.9rem; font-family: var(--mono); font-size: 0.55rem;
+  letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink3);
+}
+.tools-quick-links a {
+  color: var(--accent2); border-bottom: 1px solid var(--rule);
+  padding-bottom: 1px; transition: color var(--t), border-color var(--t);
+}
+.tools-quick-links a:hover { color: var(--accent); border-color: var(--accent); }
 .tool-card {
   background: var(--bg); padding: 1.75rem; transition: background var(--t);
-  position: relative; overflow: hidden;
+  position: relative; overflow: hidden; display: block;
 }
 .tool-card::after {
   content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 2px;
@@ -327,7 +346,8 @@ a { color: inherit; text-decoration: none; }
 .tool-title { font-family: var(--serif); font-size: 1.1rem; font-weight: 400; color: var(--ink); margin-bottom: 0.55rem; }
 .tool-title:hover { color: var(--accent2); }
 .tool-desc { font-size: 0.81rem; color: var(--ink3); line-height: 1.6; font-weight: 300; }
-@media (max-width: 640px) { .tools-grid { grid-template-columns: 1fr; } }
+@media (max-width: 920px) { .tools-grid.cols-3 { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 640px) { .tools-grid, .tools-grid.cols-3 { grid-template-columns: 1fr; } }
 
 /* ── SUBSCRIBE ── */
 .subscribe-band {
@@ -391,6 +411,7 @@ footer {
     <nav class="header-nav">
       <a href="#essays">Essays</a>
       <a href="#archive">Archive</a>
+      <a href="#prep">Prep</a>
       <a href="#tools">Tools</a>
       <a href="/seasons/">Seasons</a>
       <a href="#about">About</a>
@@ -414,16 +435,16 @@ footer {
 <!-- ── HERO ── -->
 <section class="latest-hero">
   <article>
-    <div class="hero-eyebrow">Latest Essay &nbsp;·&nbsp; Society &amp; Culture</div>
+    <div class="hero-eyebrow">Latest Essay &nbsp;·&nbsp; Politics &amp; Governance</div>
     <h2 class="hero-title">
-      <a href="https://matterthathinks.substack.com/p/the-intellectual-as-enemy" target="_blank">
-        The Intellectual as <em>Enemy</em>
+      <a href="https://matterthathinks.substack.com/p/the-cost-of-having-an-exit" target="_blank">
+        The Cost of Having an <em>Exit</em>
       </a>
     </h2>
-    <p class="hero-dek">How Orwell's own publishers proved his point.</p>
+    <p class="hero-dek">Why the ability to escape failing public institutions makes them even harder to fix.</p>
     <div class="hero-meta">
-      <a href="https://matterthathinks.substack.com/p/the-intellectual-as-enemy" target="_blank" class="read-link">Read essay</a>
-      <span class="meta-date">Jun 1, 2026</span>
+      <a href="https://matterthathinks.substack.com/p/the-cost-of-having-an-exit" target="_blank" class="read-link">Read essay</a>
+      <span class="meta-date">Dec 7, 2026</span>
     </div>
   </article>
 
@@ -433,24 +454,24 @@ footer {
     <div class="sidebar-label">Recently published</div>
 
     <div class="sidebar-item">
-      <div class="sidebar-cat">Society &amp; Culture</div>
-      <a href="https://matterthathinks.substack.com/p/the-revolution-that-ate-itself" target="_blank" class="sidebar-title">The Revolution That Ate Itself</a>
-      <p class="sidebar-dek">A review of Animal Farm — on how revolutions fail not from outside, but from within.</p>
-      <span class="sidebar-date">May 26</span>
+      <div class="sidebar-cat">Stories &amp; Reflections</div>
+      <a href="https://matterthathinks.substack.com/p/roommates" target="_blank" class="sidebar-title">Roommates</a>
+      <p class="sidebar-dek">On learning to live in a room that isn&rsquo;t entirely mine.</p>
+      <span class="sidebar-date">Oct 26, 2026</span>
     </div>
 
     <div class="sidebar-item">
       <div class="sidebar-cat">Society &amp; Culture</div>
-      <a href="https://matterthathinks.substack.com/p/the-man-with-the-rifle" target="_blank" class="sidebar-title">The Man With the Rifle</a>
-      <p class="sidebar-dek">On Shooting an Elephant, role imprisonment, and the masks we grow into.</p>
-      <span class="sidebar-date">May 21</span>
+      <a href="https://matterthathinks.substack.com/p/dobaara-212" target="_blank" class="sidebar-title">Dobaara (2:12)</a>
+      <p class="sidebar-dek">About a time-bending sci-fi thriller that flopped at the box office, and why I&rsquo;d still tell you to watch it.</p>
+      <span class="sidebar-date">Oct 3, 2026</span>
     </div>
 
     <div class="sidebar-item">
-      <div class="sidebar-cat">Society &amp; Culture</div>
-      <a href="https://matterthathinks.substack.com/p/blair-and-orwell" target="_blank" class="sidebar-title">Blair and Orwell</a>
-      <p class="sidebar-dek">What it costs to become who you want to be.</p>
-      <span class="sidebar-date">May 16</span>
+      <div class="sidebar-cat">Stories &amp; Reflections</div>
+      <a href="https://matterthathinks.substack.com/p/the-hand-that-fed" target="_blank" class="sidebar-title">The Hand That Fed</a>
+      <p class="sidebar-dek">On hunger, giving, and the quiet, uncomfortable wish to be seen.</p>
+      <span class="sidebar-date">Aug 21, 2026</span>
     </div>
   </aside>
 </section>
@@ -479,52 +500,52 @@ footer {
 
   <div class="essays-grid" id="essayGrid">
 
-    <article class="essay-card" data-cat="society">
-      <div class="card-n">017</div>
-      <div class="card-cat">Society &amp; Culture</div>
-      <h3 class="card-title"><a href="https://matterthathinks.substack.com/p/the-intellectual-as-enemy" target="_blank">The Intellectual as Enemy</a></h3>
-      <p class="card-blurb">How Orwell's own publishers proved his point.</p>
-      <div class="card-foot"><span class="card-date">Jun 1, 2026</span><a href="https://matterthathinks.substack.com/p/the-intellectual-as-enemy" target="_blank" class="read-link">Read</a></div>
-    </article>
-
-    <article class="essay-card" data-cat="books">
-      <div class="card-n">016</div>
-      <div class="card-cat">Books &amp; Reading</div>
-      <h3 class="card-title"><a href="https://matterthathinks.substack.com/p/the-revolution-that-ate-itself" target="_blank">The Revolution That Ate Itself</a></h3>
-      <p class="card-blurb">A review of Animal Farm — on how revolutions fail not from outside, but from within.</p>
-      <div class="card-foot"><span class="card-date">May 26, 2026</span><a href="https://matterthathinks.substack.com/p/the-revolution-that-ate-itself" target="_blank" class="read-link">Read</a></div>
-    </article>
-
-    <article class="essay-card" data-cat="society">
-      <div class="card-n">015</div>
-      <div class="card-cat">Society &amp; Culture</div>
-      <h3 class="card-title"><a href="https://matterthathinks.substack.com/p/the-man-with-the-rifle" target="_blank">The Man With the Rifle</a></h3>
-      <p class="card-blurb">On Shooting an Elephant, role imprisonment, and the masks we grow into.</p>
-      <div class="card-foot"><span class="card-date">May 21, 2026</span><a href="https://matterthathinks.substack.com/p/the-man-with-the-rifle" target="_blank" class="read-link">Read</a></div>
+    <article class="essay-card" data-cat="politics">
+      <div class="card-n">026</div>
+      <div class="card-cat">Politics &amp; Governance</div>
+      <h3 class="card-title"><a href="https://matterthathinks.substack.com/p/the-cost-of-having-an-exit" target="_blank">The Cost of Having an Exit</a></h3>
+      <p class="card-blurb">Why the ability to escape failing public institutions makes them even harder to fix.</p>
+      <div class="card-foot"><span class="card-date">Dec 7, 2026</span><a href="https://matterthathinks.substack.com/p/the-cost-of-having-an-exit" target="_blank" class="read-link">Read</a></div>
     </article>
 
     <article class="essay-card" data-cat="stories">
-      <div class="card-n">014</div>
+      <div class="card-n">025</div>
       <div class="card-cat">Stories &amp; Reflections</div>
-      <h3 class="card-title"><a href="https://matterthathinks.substack.com/p/blair-and-orwell" target="_blank">Blair and Orwell</a></h3>
-      <p class="card-blurb">What it costs to become who you want to be.</p>
-      <div class="card-foot"><span class="card-date">May 16, 2026</span><a href="https://matterthathinks.substack.com/p/blair-and-orwell" target="_blank" class="read-link">Read</a></div>
+      <h3 class="card-title"><a href="https://matterthathinks.substack.com/p/roommates" target="_blank">Roommates</a></h3>
+      <p class="card-blurb">On learning to live in a room that isn&rsquo;t entirely mine.</p>
+      <div class="card-foot"><span class="card-date">Oct 26, 2026</span><a href="https://matterthathinks.substack.com/p/roommates" target="_blank" class="read-link">Read</a></div>
     </article>
 
-    <article class="essay-card" data-cat="economics">
-      <div class="card-n">013</div>
-      <div class="card-cat">Economics &amp; Finance</div>
-      <h3 class="card-title"><a href="https://matterthathinks.substack.com/p/the-price-of-trust" target="_blank">The Price of Trust</a></h3>
-      <p class="card-blurb">Why Ponzi schemes don't just steal money — they leave behind a system people no longer believe in.</p>
-      <div class="card-foot"><span class="card-date">May 7, 2026</span><a href="https://matterthathinks.substack.com/p/the-price-of-trust" target="_blank" class="read-link">Read</a></div>
+    <article class="essay-card" data-cat="society">
+      <div class="card-n">024</div>
+      <div class="card-cat">Society &amp; Culture</div>
+      <h3 class="card-title"><a href="https://matterthathinks.substack.com/p/dobaara-212" target="_blank">Dobaara (2:12)</a></h3>
+      <p class="card-blurb">About a time-bending sci-fi thriller that flopped at the box office, and why I&rsquo;d still tell you to watch it.</p>
+      <div class="card-foot"><span class="card-date">Oct 3, 2026</span><a href="https://matterthathinks.substack.com/p/dobaara-212" target="_blank" class="read-link">Read</a></div>
     </article>
 
     <article class="essay-card" data-cat="stories">
-      <div class="card-n">012</div>
+      <div class="card-n">023</div>
       <div class="card-cat">Stories &amp; Reflections</div>
-      <h3 class="card-title"><a href="https://matterthathinks.substack.com/p/the-weight-that-spreads" target="_blank">The Weight That Spreads</a></h3>
-      <p class="card-blurb">On the pain that belongs to many.</p>
-      <div class="card-foot"><span class="card-date">May 1, 2026</span><a href="https://matterthathinks.substack.com/p/the-weight-that-spreads" target="_blank" class="read-link">Read</a></div>
+      <h3 class="card-title"><a href="https://matterthathinks.substack.com/p/the-hand-that-fed" target="_blank">The Hand That Fed</a></h3>
+      <p class="card-blurb">On hunger, giving, and the quiet, uncomfortable wish to be seen.</p>
+      <div class="card-foot"><span class="card-date">Aug 21, 2026</span><a href="https://matterthathinks.substack.com/p/the-hand-that-fed" target="_blank" class="read-link">Read</a></div>
+    </article>
+
+    <article class="essay-card" data-cat="society">
+      <div class="card-n">022</div>
+      <div class="card-cat">Society &amp; Culture</div>
+      <h3 class="card-title"><a href="https://matterthathinks.substack.com/p/faith" target="_blank">Faith</a></h3>
+      <p class="card-blurb">When institutions speak for God.</p>
+      <div class="card-foot"><span class="card-date">Aug 1, 2026</span><a href="https://matterthathinks.substack.com/p/faith" target="_blank" class="read-link">Read</a></div>
+    </article>
+
+    <article class="essay-card" data-cat="society">
+      <div class="card-n">021</div>
+      <div class="card-cat">Society &amp; Culture</div>
+      <h3 class="card-title"><a href="https://matterthathinks.substack.com/p/the-hope-machine" target="_blank">The Hope Machine</a></h3>
+      <p class="card-blurb">Why India&rsquo;s greatest engines of mobility also preserve its inequalities.</p>
+      <div class="card-foot"><span class="card-date">Jul 26, 2026</span><a href="https://matterthathinks.substack.com/p/the-hope-machine" target="_blank" class="read-link">Read</a></div>
     </article>
 
   </div><!-- /essays-grid -->
@@ -538,128 +559,216 @@ footer {
   <!-- FULL ARCHIVE -->
   <div class="section-label" id="archive">Full Archive</div>
   <div class="archive-list">
-    <div class="archive-item">
+    <div class="archive-item" data-cat="politics">
+      <span class="a-n">026</span>
+      <div><a href="https://matterthathinks.substack.com/p/the-cost-of-having-an-exit" target="_blank" class="a-title">The Cost of Having an Exit</a><span class="a-sub">Politics &amp; Governance</span></div>
+      <span class="a-date">Dec 7, 2026</span>
+    </div>
+    <div class="archive-item" data-cat="stories">
+      <span class="a-n">025</span>
+      <div><a href="https://matterthathinks.substack.com/p/roommates" target="_blank" class="a-title">Roommates</a><span class="a-sub">Stories &amp; Reflections</span></div>
+      <span class="a-date">Oct 26, 2026</span>
+    </div>
+    <div class="archive-item" data-cat="society">
+      <span class="a-n">024</span>
+      <div><a href="https://matterthathinks.substack.com/p/dobaara-212" target="_blank" class="a-title">Dobaara (2:12)</a><span class="a-sub">Society &amp; Culture</span></div>
+      <span class="a-date">Oct 3, 2026</span>
+    </div>
+    <div class="archive-item" data-cat="stories">
+      <span class="a-n">023</span>
+      <div><a href="https://matterthathinks.substack.com/p/the-hand-that-fed" target="_blank" class="a-title">The Hand That Fed</a><span class="a-sub">Stories &amp; Reflections</span></div>
+      <span class="a-date">Aug 21, 2026</span>
+    </div>
+    <div class="archive-item" data-cat="society">
+      <span class="a-n">022</span>
+      <div><a href="https://matterthathinks.substack.com/p/faith" target="_blank" class="a-title">Faith</a><span class="a-sub">Society &amp; Culture</span></div>
+      <span class="a-date">Aug 1, 2026</span>
+    </div>
+    <div class="archive-item" data-cat="society">
+      <span class="a-n">021</span>
+      <div><a href="https://matterthathinks.substack.com/p/the-hope-machine" target="_blank" class="a-title">The Hope Machine</a><span class="a-sub">Society &amp; Culture</span></div>
+      <span class="a-date">Jul 26, 2026</span>
+    </div>
+    <div class="archive-item" data-cat="economics">
+      <span class="a-n">020</span>
+      <div><a href="https://matterthathinks.substack.com/p/the-city-that-got-a-metro-it-didnt" target="_blank" class="a-title">The City That Got a Metro It Didn&rsquo;t Need</a><span class="a-sub">Economics &amp; Finance</span></div>
+      <span class="a-date">Jun 28, 2026</span>
+    </div>
+    <div class="archive-item" data-cat="economics">
+      <span class="a-n">019</span>
+      <div><a href="https://matterthathinks.substack.com/p/the-bus-that-never-made-money" target="_blank" class="a-title">The Bus That Never Made Money</a><span class="a-sub">Economics &amp; Finance</span></div>
+      <span class="a-date">Jun 20, 2026</span>
+    </div>
+    <div class="archive-item" data-cat="stories">
+      <span class="a-n">018</span>
+      <div><a href="https://matterthathinks.substack.com/p/the-shape-of-forgiveness" target="_blank" class="a-title">The Shape of Forgiveness</a><span class="a-sub">Stories &amp; Reflections</span></div>
+      <span class="a-date">Jun 6, 2026</span>
+    </div>
+    <div class="archive-item" data-cat="society">
       <span class="a-n">017</span>
       <div><a href="https://matterthathinks.substack.com/p/the-intellectual-as-enemy" target="_blank" class="a-title">The Intellectual as Enemy</a><span class="a-sub">Society &amp; Culture</span></div>
-      <span class="a-date">Jun 1, 2026</span>
+      <span class="a-date">Jun 2, 2026</span>
     </div>
-    <div class="archive-item">
+    <div class="archive-item" data-cat="books">
       <span class="a-n">016</span>
       <div><a href="https://matterthathinks.substack.com/p/the-revolution-that-ate-itself" target="_blank" class="a-title">The Revolution That Ate Itself</a><span class="a-sub">Books &amp; Reading</span></div>
       <span class="a-date">May 26, 2026</span>
     </div>
-    <div class="archive-item">
+    <div class="archive-item" data-cat="society">
       <span class="a-n">015</span>
       <div><a href="https://matterthathinks.substack.com/p/the-man-with-the-rifle" target="_blank" class="a-title">The Man With the Rifle</a><span class="a-sub">Society &amp; Culture</span></div>
       <span class="a-date">May 21, 2026</span>
     </div>
-    <div class="archive-item">
+    <div class="archive-item" data-cat="stories">
       <span class="a-n">014</span>
       <div><a href="https://matterthathinks.substack.com/p/blair-and-orwell" target="_blank" class="a-title">Blair and Orwell</a><span class="a-sub">Stories &amp; Reflections</span></div>
       <span class="a-date">May 16, 2026</span>
     </div>
-    <div class="archive-item">
+    <div class="archive-item" data-cat="economics">
       <span class="a-n">013</span>
       <div><a href="https://matterthathinks.substack.com/p/the-price-of-trust" target="_blank" class="a-title">The Price of Trust</a><span class="a-sub">Economics &amp; Finance</span></div>
       <span class="a-date">May 7, 2026</span>
     </div>
-    <div class="archive-item">
+    <div class="archive-item" data-cat="stories">
       <span class="a-n">012</span>
       <div><a href="https://matterthathinks.substack.com/p/the-weight-that-spreads" target="_blank" class="a-title">The Weight That Spreads</a><span class="a-sub">Stories &amp; Reflections</span></div>
       <span class="a-date">May 1, 2026</span>
     </div>
-    <div class="archive-item">
+    <div class="archive-item" data-cat="economics">
       <span class="a-n">011</span>
       <div><a href="https://matterthathinks.substack.com/p/the-broken-ladder" target="_blank" class="a-title">The Broken Ladder</a><span class="a-sub">Economics &amp; Finance</span></div>
-      <span class="a-date">Apr 25</span>
+      <span class="a-date">Apr 25, 2026</span>
     </div>
-    <div class="archive-item">
+    <div class="archive-item" data-cat="stories">
       <span class="a-n">010</span>
       <div><a href="https://matterthathinks.substack.com/p/a-question-of-mercy" target="_blank" class="a-title">A Question of Mercy</a><span class="a-sub">Stories &amp; Reflections</span></div>
-      <span class="a-date">Apr 22</span>
+      <span class="a-date">Apr 22, 2026</span>
     </div>
-    <div class="archive-item">
+    <div class="archive-item" data-cat="science">
       <span class="a-n">009</span>
       <div><a href="https://matterthathinks.substack.com/p/the-day-mass-went-missing" target="_blank" class="a-title">The Day Mass Went Missing</a><span class="a-sub">Science &amp; Technology</span></div>
-      <span class="a-date">Apr 18</span>
+      <span class="a-date">Apr 18, 2026</span>
     </div>
-    <div class="archive-item">
+    <div class="archive-item" data-cat="society">
       <span class="a-n">008</span>
       <div><a href="https://matterthathinks.substack.com/p/the-price-of-a-cigarette" target="_blank" class="a-title">The Price of a Cigarette</a><span class="a-sub">Society &amp; Culture</span></div>
-      <span class="a-date">Apr 15</span>
+      <span class="a-date">Apr 15, 2026</span>
     </div>
-    <div class="archive-item">
+    <div class="archive-item" data-cat="economics">
       <span class="a-n">007</span>
       <div><a href="https://matterthathinks.substack.com/p/the-street-level-casino" target="_blank" class="a-title">The Street-Level Casino</a><span class="a-sub">Economics &amp; Finance</span></div>
-      <span class="a-date">Apr 13</span>
+      <span class="a-date">Apr 13, 2026</span>
     </div>
-    <div class="archive-item">
+    <div class="archive-item" data-cat="science">
       <span class="a-n">006</span>
       <div><a href="https://matterthathinks.substack.com/p/the-most-important-company-youve" target="_blank" class="a-title">The Most Important Company You've Never Heard Of</a><span class="a-sub">Science &amp; Technology</span></div>
-      <span class="a-date">Apr 11</span>
+      <span class="a-date">Apr 11, 2026</span>
     </div>
-    <div class="archive-item">
+    <div class="archive-item" data-cat="stories">
       <span class="a-n">005</span>
       <div><a href="https://matterthathinks.substack.com/p/what-i-learned-about-monsters" target="_blank" class="a-title">What I Learned About Monsters</a><span class="a-sub">Stories &amp; Reflections</span></div>
-      <span class="a-date">Apr 7</span>
+      <span class="a-date">Apr 7, 2026</span>
     </div>
-    <div class="archive-item">
+    <div class="archive-item" data-cat="politics">
       <span class="a-n">004</span>
       <div><a href="https://matterthathinks.substack.com/p/the-business-of-the-presidency" target="_blank" class="a-title">The Business of the Presidency</a><span class="a-sub">Politics &amp; Governance</span></div>
-      <span class="a-date">Apr 5</span>
+      <span class="a-date">Apr 5, 2026</span>
     </div>
-    <div class="archive-item">
+    <div class="archive-item" data-cat="society">
       <span class="a-n">003</span>
       <div><a href="https://matterthathinks.substack.com/p/who-does-the-law-actually-protect" target="_blank" class="a-title">Who Does the Law Actually Protect?</a><span class="a-sub">Society &amp; Culture</span></div>
-      <span class="a-date">Apr 3</span>
+      <span class="a-date">Apr 3, 2026</span>
     </div>
-    <div class="archive-item">
+    <div class="archive-item" data-cat="economics">
       <span class="a-n">002</span>
       <div><a href="https://matterthathinks.substack.com/p/what-is-seen-and-what-is-not-seen" target="_blank" class="a-title">What Is Seen and What Is Not Seen</a><span class="a-sub">Economics &amp; Finance</span></div>
-      <span class="a-date">Apr 1</span>
+      <span class="a-date">Apr 1, 2026</span>
     </div>
-    <div class="archive-item">
+    <div class="archive-item" data-cat="stories">
       <span class="a-n">001</span>
       <div><a href="https://matterthathinks.substack.com/p/hi" target="_blank" class="a-title">Hi!</a><span class="a-sub">Stories &amp; Reflections</span></div>
-      <span class="a-date">Apr 1</span>
+      <span class="a-date">Apr 1, 2026</span>
     </div>
   </div><!-- /archive -->
 
-  <!-- TOOLS -->
+  <!-- TOOLS & EXAM PREP -->
   <section class="tools-section" id="tools">
-    <div class="tools-title">Tools &amp; <em>experiments</em></div>
-    <p class="tools-sub">Small web tools built alongside the writing — mostly finance and data, made to understand something by building it.</p>
-    <div class="tools-grid">
-      <a href="/india-vs-china/" class="tool-card">
-        <span class="tool-cat">Data Visualization</span>
-        <p class="tool-title">The Development Divergence</p>
-        <p class="tool-desc">India and China started at near-identical economic positions. An interactive look at what happened, and what changed.</p>
-      </a>
-      <a href="/option-strategy-visualizer/" class="tool-card">
-        <span class="tool-cat">Finance &amp; Trading</span>
-        <p class="tool-title">Option Strategy Visualiser</p>
-        <p class="tool-desc">Build and visualise options strategies — payoff diagrams, breakeven points, and P&amp;L at expiry.</p>
-      </a>
-      <a href="/day-of-the-week-effect/" class="tool-card">
-        <span class="tool-cat">Finance &amp; Data</span>
-        <p class="tool-title">The Day-of-Week Effect</p>
-        <p class="tool-desc">Does Tuesday really boost your SIP? Testing day-of-week market seasonality against real data.</p>
-      </a>
-      <a href="/print-my-calendar/" class="tool-card">
-        <span class="tool-cat">Productivity</span>
-        <p class="tool-title">Print My Calendar</p>
-        <p class="tool-desc">Pick a date range, add a goal day, and get an elegant printable countdown calendar.</p>
-      </a>
-      <a href="/seasons/" class="tool-card">
-        <span class="tool-cat">Visual Studies</span>
-        <p class="tool-title">Seasons &amp; Light</p>
-        <p class="tool-desc">Six quiet, self-contained interactive canvas worlds — Spring, Summer, Monsoon, Autumn, Diwali, and Snow.</p>
-      </a>
-      <a href="/seasons/arrows.html" class="tool-card">
-        <span class="tool-cat">Interactive Simulation</span>
-        <p class="tool-title">Flocking Arrows</p>
-        <p class="tool-desc">Minimalist boids flocking experiment with tapered wake ribbons, soft edge steering, and flee/follow modes.</p>
-      </a>
+    <div class="tools-title">Tools, prep &amp; <em>experiments</em></div>
+    <p class="tools-sub">Free, browser-based study hubs and small web tools built alongside the writing — no paywall, optional cross-device sync.</p>
+
+    <div class="tools-group" id="prep">
+      <div class="tools-group-label">Exam Preparation &nbsp;·&nbsp; CAT · XAT · SNAP · SBI</div>
+      <div class="tools-grid">
+        <a href="/mock-tests/" class="tool-card">
+          <span class="tool-cat">20 Papers &nbsp;·&nbsp; 1,703 Qs</span>
+          <p class="tool-title">Mock Test Portal</p>
+          <p class="tool-desc">Timed TCS iON-style mocks with sectional timers, split-pane analysis, Blind Retry, What-If score simulator, and mistake notes.</p>
+        </a>
+        <a href="/english/" class="tool-card">
+          <span class="tool-cat">1,456 Practice Items</span>
+          <p class="tool-title">English Hub</p>
+          <p class="tool-desc">Root-based vocabulary (685 words), grammar rules, idioms &amp; collocations, reading &amp; logic, and timed mixed tests.</p>
+        </a>
+        <a href="/quants/" class="tool-card">
+          <span class="tool-cat">30 Sessions &nbsp;·&nbsp; 238 Formulas</span>
+          <p class="tool-title">Quants Hub</p>
+          <p class="tool-desc">Guided practice and active-recall formula sheets across Arithmetic, Algebra, Geometry, Number System &amp; Modern Maths.</p>
+        </a>
+        <a href="/reasoning/" class="tool-card">
+          <span class="tool-cat">5 Chapters &nbsp;·&nbsp; 592 PYQs</span>
+          <p class="tool-title">Reasoning Hub</p>
+          <p class="tool-desc">Structured frameworks for puzzles, seating, banking logic, analytical LR/DS, critical reasoning, and XAT decision making.</p>
+        </a>
+      </div>
+      <div class="tools-quick-links">
+        <span>Direct drills:</span>
+        <a href="/mock-tests/topic-drill.html">Cross-Paper Topic Drill →</a>
+        <a href="/quants/speed-maths/">Speed Maths Trainer →</a>
+        <a href="/english/reading/">Reading &amp; RC →</a>
+        <a href="/english/vocabulary/">Vocabulary Roots →</a>
+      </div>
+    </div>
+
+    <div class="tools-group">
+      <div class="tools-group-label">Finance &amp; Data</div>
+      <div class="tools-grid cols-3">
+        <a href="/india-vs-china/" class="tool-card">
+          <span class="tool-cat">Data Visualization</span>
+          <p class="tool-title">The Development Divergence</p>
+          <p class="tool-desc">India and China started at near-identical economic positions. An interactive look at what happened, and what changed.</p>
+        </a>
+        <a href="/option-strategy-visualizer/" class="tool-card">
+          <span class="tool-cat">Finance &amp; Trading</span>
+          <p class="tool-title">Option Strategy Visualiser</p>
+          <p class="tool-desc">Build and visualise options strategies — payoff diagrams, breakeven points, and P&amp;L at expiry.</p>
+        </a>
+        <a href="/day-of-the-week-effect/" class="tool-card">
+          <span class="tool-cat">Finance &amp; Data</span>
+          <p class="tool-title">The Day-of-Week Effect</p>
+          <p class="tool-desc">Does Tuesday really boost your SIP? Testing day-of-week market seasonality against real data.</p>
+        </a>
+      </div>
+    </div>
+
+    <div class="tools-group">
+      <div class="tools-group-label">Utilities &amp; Visual Studies</div>
+      <div class="tools-grid cols-3">
+        <a href="/print-my-calendar/" class="tool-card">
+          <span class="tool-cat">Productivity</span>
+          <p class="tool-title">Print My Calendar</p>
+          <p class="tool-desc">Pick a date range, add a goal day, and get an elegant printable countdown calendar.</p>
+        </a>
+        <a href="/seasons/" class="tool-card">
+          <span class="tool-cat">Visual Studies</span>
+          <p class="tool-title">Seasons &amp; Light</p>
+          <p class="tool-desc">Six quiet, self-contained interactive canvas worlds — Spring, Summer, Monsoon, Autumn, Diwali, and Snow.</p>
+        </a>
+        <a href="/seasons/arrows.html" class="tool-card">
+          <span class="tool-cat">Interactive Simulation</span>
+          <p class="tool-title">Flocking Arrows</p>
+          <p class="tool-desc">Minimalist boids flocking experiment with tapered wake ribbons, soft edge steering, and flee/follow modes.</p>
+        </a>
+      </div>
     </div>
   </section>
 
@@ -698,6 +807,7 @@ footer {
   <nav class="footer-nav">
     <a href="#essays">Essays</a>
     <a href="#archive">Archive</a>
+    <a href="#prep">Prep</a>
     <a href="#tools">Tools</a>
     <a href="/seasons/">Seasons</a>
     <a href="#about">About</a>
@@ -733,8 +843,15 @@ document.querySelectorAll('.cat-tab').forEach(function(tab) {
     var cat = this.dataset.cat;
     document.querySelectorAll('.cat-tab').forEach(function(t){ t.classList.remove('active'); });
     this.classList.add('active');
+    var shownCards = 0;
     document.querySelectorAll('.essay-card').forEach(function(card) {
-      card.style.display = (cat === 'all' || card.dataset.cat === cat) ? '' : 'none';
+      var show = (cat === 'all' || card.dataset.cat === cat);
+      card.style.display = show ? '' : 'none';
+      if (show) shownCards++;
+    });
+    document.getElementById('essayGrid').style.display = (shownCards || cat === 'all') ? '' : 'none';
+    document.querySelectorAll('.archive-item').forEach(function(item) {
+      item.style.display = (cat === 'all' || item.dataset.cat === cat) ? '' : 'none';
     });
   });
 });
