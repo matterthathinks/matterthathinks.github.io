@@ -4,6 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Spring by Fuji</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%2379b2e5'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23ffaec8'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Spring by Fuji — Matter That Thinks">
+<meta property="og:description" content="Cherry blossoms framing a calm view of Mt. Fuji with drifting petals and lake ripples.">
+<script data-goatcounter="https://ashutoshnayak.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <style>
   html, body {
     margin: 0; height: 100%; overflow: hidden;
@@ -22,7 +27,7 @@
     background: rgba(255, 248, 250, 0.36);
     backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
     box-shadow: 0 4px 18px rgba(42, 26, 42, 0.14);
-    opacity: 0.34;
+    opacity: 0.56;
     transition: opacity .35s ease, background .35s ease, border-color .35s ease, box-shadow .35s ease, padding .35s cubic-bezier(.22,1,.36,1);
   }
   .dock:hover, .dock:focus-within, .dock.open {
@@ -43,14 +48,14 @@
     max-width: 0; opacity: 0; overflow: hidden; pointer-events: none;
     transition: max-width .42s cubic-bezier(.22,1,.36,1), opacity .26s ease .04s, margin .35s ease;
   }
-  .dock:hover .dock-items, .dock:focus-within .dock-items, .dock.open .dock-items { max-width: 140px; opacity: 1; pointer-events: auto; margin-right: 2px; }
-  .dock button.item {
+  .dock:hover .dock-items, .dock:focus-within .dock-items, .dock.open .dock-items { max-width: 180px; opacity: 1; pointer-events: auto; margin-right: 2px; }
+  .dock button.item, .dock a.item {
     width: 32px; height: 32px; padding: 0; border: 0; border-radius: 50%;
-    display: grid; place-items: center; cursor: pointer;
+    display: grid; place-items: center; cursor: pointer; text-decoration: none;
     background: transparent; color: #3a2432;
     transition: background .2s ease, color .2s ease, transform .14s ease, opacity .2s ease;
   }
-  .dock button.item:hover { background: rgba(208, 108, 144, 0.16); transform: scale(1.06); }
+  .dock button.item:hover, .dock a.item:hover { background: rgba(208, 108, 144, 0.16); transform: scale(1.06); }
   .dock button.item:active { transform: scale(0.92); }
   .dock button.item.off { opacity: 0.45; }
   .dock button.item.active { background: rgba(232, 128, 162, 0.24); color: #7a2648; }
@@ -71,6 +76,9 @@
     <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.2"/><circle cx="12" cy="12" r="7.5" stroke-dasharray="2.4 4.2"/></svg>
   </button>
   <div class="dock-items">
+    <a class="item" href="index.html" aria-label="All seasons" title="Back to Seasons">
+      <svg viewBox="0 0 24 24"><path d="M15 6 9 12l6 6"/></svg>
+    </a>
     <button class="item" id="mode" aria-label="Day or Night" title="Day / Night (1, 2)"></button>
     <button class="item active" id="fall" aria-label="Petals" title="Petals (P)"></button>
     <button class="item" id="reset" aria-label="Reset" title="Reset (R)">
@@ -411,15 +419,14 @@ function buildLand() {
 
     g.strokeStyle = theme.snowShade;
     g.lineCap = 'round';
-    g.globalAlpha = 0.55;
+    g.globalAlpha = 0.28;
     for (const [startX, endX, endY, lw] of [
-      [-0.05, -0.25, 0.41, 2.0], [-0.01, -0.13, 0.45, 1.6],
-      [0.02, 0.05, 0.43, 1.5], [0.05, 0.18, 0.42, 1.9], [0.08, 0.30, 0.37, 1.4]
+      [-0.06, -0.24, 0.39, 1.5], [0.02, 0.04, 0.41, 1.2], [0.06, 0.22, 0.38, 1.4]
     ]) {
       g.lineWidth = lw * s;
       g.beginPath();
-      g.moveTo(fx + startX * baseHalf * 0.7, peakY + 6 * s);
-      g.quadraticCurveTo(fx + (startX + endX) * 0.46 * baseHalf, peakY + fujiH * endY * 0.55, fx + endX * baseHalf, peakY + fujiH * endY);
+      g.moveTo(fx + startX * baseHalf * 0.65, peakY + 8 * s);
+      g.quadraticCurveTo(fx + (startX + endX) * 0.42 * baseHalf, peakY + fujiH * endY * 0.56, fx + endX * baseHalf, peakY + fujiH * endY);
       g.stroke();
     }
     g.globalAlpha = 1;
@@ -572,21 +579,23 @@ function buildSakuraTree() {
 
   // Fewer, cleaner, silky-smooth sweeping limbs — ALL mathematically continuous via round-capped stems!
   const stems = [
-    // Continuous graceful S-curved trunk from bottom-right up to upper canopy
-    [0.955, 1.05, 0.865, 0.66, 0.885, 0.24, 38, 18, true],
-    [0.885, 0.24, 0.915, 0.12, 0.88, -0.02, 18, 10, true],
+    // Continuous graceful S-curved trunk from bottom-right up to upper canopy (wider natural base!)
+    [0.955, 1.05, 0.87, 0.68, 0.885, 0.24, 52, 20, true],
+    [0.885, 0.24, 0.915, 0.12, 0.88, -0.02, 20, 10, true],
     // Grand sweeping left bough arching high over Mt. Fuji (one continuous curve!)
-    [0.885, 0.24, 0.64, 0.08, 0.28, 0.04, 15, 3.6, true],
+    [0.885, 0.24, 0.64, 0.08, 0.28, 0.04, 17, 4.0, true],
     // Soft secondary lower-left curve nestled directly inside blossoms
-    [0.64, 0.115, 0.54, 0.15, 0.44, 0.165, 7.2, 2.2, false],
+    [0.64, 0.115, 0.54, 0.15, 0.44, 0.165, 7.6, 2.4, false],
     // Soft upper crown fork
-    [0.74, 0.14, 0.65, 0.05, 0.54, -0.02, 8.2, 2.6, false],
+    [0.74, 0.14, 0.65, 0.05, 0.54, -0.02, 8.6, 2.8, false],
     // Right mid-trunk soft fork framing trunk
-    [0.875, 0.34, 0.81, 0.26, 0.74, 0.22, 9.2, 2.8, false],
+    [0.875, 0.34, 0.81, 0.26, 0.74, 0.22, 9.8, 3.0, false],
+    // Connecting branch straight into mid-right blossom cluster (zero floating blossoms!)
+    [0.892, 0.59, 0.93, 0.56, 0.96, 0.54, 10.5, 4.0, false],
     // Rightward balanced canopy limb
-    [0.885, 0.23, 0.95, 0.20, 1.02, 0.15, 9.5, 3.5, false],
+    [0.885, 0.23, 0.95, 0.20, 1.02, 0.15, 10.5, 3.8, false],
     // Lower foreground framing limb tucked into abundant blossoms
-    [0.925, 0.87, 0.84, 0.83, 0.76, 0.89, 8.5, 2.8, false]
+    [0.925, 0.87, 0.84, 0.83, 0.75, 0.91, 10.5, 3.2, false]
   ];
 
   // Lush, abundant, billowing sakura canopy wrapping seamlessly around every branch joint!

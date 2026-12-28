@@ -4,6 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Late Autumn</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23231c1e'/%3E%3Cpath d='M16 6l3 6 6-1-4 5 2 5-6-3-1 6-1-6-6 3 2-5-4-5 6 1z' fill='%23cf7d3a'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Late Autumn — Matter That Thinks">
+<meta property="og:description" content="A quiet maple tree, warm streetlamp, and gently drifting autumn leaves.">
+<script data-goatcounter="https://ashutoshnayak.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <style>
   html, body {
     margin: 0;
@@ -38,7 +43,7 @@
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
     box-shadow: 0 4px 18px rgba(0, 0, 0, 0.14);
-    opacity: 0.28;
+    opacity: 0.54;
     transition: opacity 0.35s ease, background 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease, padding 0.35s cubic-bezier(0.22, 1, 0.36, 1);
   }
   .dock:hover,
@@ -85,13 +90,13 @@
   .dock:hover .dock-items,
   .dock:focus-within .dock-items,
   .dock.open .dock-items {
-    max-width: 210px;
+    max-width: 245px;
     opacity: 1;
     pointer-events: auto;
     margin-right: 2px;
   }
 
-  .dock button.item {
+  .dock button.item, .dock a.item {
     width: 32px;
     height: 32px;
     padding: 0;
@@ -100,11 +105,12 @@
     display: grid;
     place-items: center;
     cursor: pointer;
+    text-decoration: none;
     background: transparent;
     color: rgba(246, 234, 218, 0.88);
     transition: background 0.2s ease, color 0.2s ease, transform 0.14s ease, opacity 0.2s ease;
   }
-  .dock button.item:hover {
+  .dock button.item:hover, .dock a.item:hover {
     background: rgba(255, 238, 214, 0.14);
     transform: scale(1.06);
   }
@@ -168,6 +174,9 @@
     <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.2"/><circle cx="12" cy="12" r="7.5" stroke-dasharray="2.4 4.2"/></svg>
   </button>
   <div class="dock-items">
+    <a class="item" href="index.html" aria-label="All seasons" title="Back to Seasons">
+      <svg viewBox="0 0 24 24"><path d="M15 6 9 12l6 6"/></svg>
+    </a>
     <button class="item" id="mode" aria-label="Time of day" title="Night / Dusk / Day (1, 2, 3)"></button>
     <button class="item" id="wind" aria-label="Wind" title="Wind: calm / breeze / windy (W)"></button>
     <button class="item" id="fall" aria-label="Leaves" title="Leaves (L)"></button>
@@ -556,31 +565,23 @@ function resetPerchBird() {
 }
 
 // ---------- SMOOTH, SILKY, UNCLIPPED MAPLE TREE ----------
-// Uses continuous filled tapered Bezier polygons (no stepped line segments, no harsh bark scratches!)
+// Seamless continuous tapered branch strokes (eliminates pale branch-joint nicks!)
 function drawSmoothBranch(g, b, fill) {
-  const N = 14;
-  const left = [], right = [];
-  for (let i = 0; i <= N; i++) {
-    const t = i / N;
-    const mt = 1 - t;
+  const steps = 16;
+  g.save();
+  g.lineCap = 'round';
+  g.lineJoin = 'round';
+  g.strokeStyle = fill;
+  let px = b.x0, py = b.y0;
+  for (let i = 1; i <= steps; i++) {
+    const t = i / steps, mt = 1 - t;
     const qx = mt * mt * b.x0 + 2 * mt * t * b.cx + t * t * b.x1;
     const qy = mt * mt * b.y0 + 2 * mt * t * b.cy + t * t * b.y1;
-    const tx = 2 * mt * (b.cx - b.x0) + 2 * t * (b.x1 - b.cx);
-    const ty = 2 * mt * (b.cy - b.y0) + 2 * t * (b.y1 - b.cy);
-    const len = Math.max(1e-4, Math.hypot(tx, ty));
-    const nx = -ty / len, ny = tx / len;
-    const r = (b.width * 0.5) * (1 - 0.58 * Math.pow(t, 0.92));
-    left.push([qx + nx * r, qy + ny * r]);
-    right.push([qx - nx * r, qy - ny * r]);
+    g.lineWidth = b.width * (1 - 0.58 * Math.pow(t, 0.92));
+    g.beginPath(); g.moveTo(px, py); g.lineTo(qx, qy); g.stroke();
+    px = qx; py = qy;
   }
-  g.fillStyle = fill;
-  g.beginPath();
-  g.moveTo(left[0][0], left[0][1]);
-  for (let i = 1; i <= N; i++) g.lineTo(left[i][0], left[i][1]);
-  g.arc(b.x1, b.y1, Math.max(0.8, b.width * 0.21), 0, Math.PI * 2);
-  for (let i = N; i >= 0; i--) g.lineTo(right[i][0], right[i][1]);
-  g.closePath();
-  g.fill();
+  g.restore();
 }
 
 function buildTree() {
@@ -674,13 +675,22 @@ function buildTree() {
     }
     g.restore();
 
-    // 4. Subtle warm bounce light from lamp/orb kissing the right root flare
+    // 4. Subtle seamless right-side warm bounce glow (clipped strictly to trunk curve!)
     g.save();
-    g.globalAlpha = themeKey === 'day' ? 0.16 : 0.22;
-    g.fillStyle = themeKey === 'night' ? '#c9905e' : theme.trunkLight;
     g.beginPath();
-    g.ellipse(x + 28 * u, base - 46 * u, 11 * u, 52 * u, -0.06, 0, Math.PI * 2);
-    g.fill();
+    g.moveTo(x - 132 * u, base + 12);
+    g.bezierCurveTo(x - 82 * u, base + 2, x - 48 * u, base - 16 * u, x - 36 * u, base - 78 * u);
+    g.bezierCurveTo(x - 28 * u, base - 150 * u, x - 32 * u, fork + 76 * u, x - 32 * u, fork + 16 * u);
+    g.quadraticCurveTo(x, fork - 14 * u, x + 32 * u, fork + 16 * u);
+    g.bezierCurveTo(x + 32 * u, fork + 78 * u, x + 28 * u, base - 150 * u, x + 38 * u, base - 78 * u);
+    g.bezierCurveTo(x + 52 * u, base - 16 * u, x + 90 * u, base + 2, x + 150 * u, base + 12);
+    g.closePath();
+    g.clip();
+    const rg = g.createRadialGradient(x + 52 * u, base - 48 * u, 4 * u, x + 46 * u, base - 48 * u, 96 * u);
+    rg.addColorStop(0, themeKey === 'night' ? 'rgba(209,146,88,0.22)' : 'rgba(185,134,92,0.16)');
+    rg.addColorStop(1, 'rgba(209,146,88,0)');
+    g.fillStyle = rg;
+    g.fillRect(x - 50 * u, fork - 20 * u, 210 * u, base - fork + 40 * u);
     g.restore();
   });
 
@@ -824,7 +834,8 @@ function scareBird() {
 
 function triggerGust(ox = -1, oy = -1, strength = 1) {
   gustBoost = Math.max(gustBoost, (58 + rand(15, 38)) * strength);
-  if (ox < 0 || Math.hypot(ox - perchBird.x, oy - perchBird.y) < 160) scareBird();
+  // Only manual/nearby gusts startle the perched sparrow (auto breeze lets it rest!)
+  if (ox >= 0 && Math.hypot(ox - perchBird.x, oy - perchBird.y) < 150) scareBird();
   for (let i = 0; i < 3; i++) {
     wisps.push({
       x: ox >= 0 ? ox - rand(40, 120) : -rand(60, 180),
@@ -1272,14 +1283,13 @@ function drawBackdrop(t) {
   }
 
   if (theme.shaft > 0) {
-    const sGrad = ctx.createLinearGradient(orbX, orbY, W * 0.3, floor);
-    sGrad.addColorStop(0, `rgba(255, 224, 170, ${theme.shaft})`);
-    sGrad.addColorStop(1, 'rgba(255, 224, 170, 0)');
-    ctx.fillStyle = sGrad;
-    ctx.beginPath();
-    ctx.moveTo(orbX - 40, orbY); ctx.lineTo(orbX + 100, orbY);
-    ctx.lineTo(W * 0.42, H); ctx.lineTo(W * 0.12, H);
-    ctx.closePath(); ctx.fill();
+    // Soft feathered atmospheric sunbeam (no sharp polygon edges!)
+    ctx.save();
+    ctx.translate(orbX - W * 0.14, (orbY + floor) * 0.48);
+    ctx.rotate(0.58);
+    ctx.scale(0.32, 1.35);
+    glow(0, 0, H * 0.56, [255, 224, 170], theme.shaft * 0.9);
+    ctx.restore();
   }
 
   drawHillSilhouette(hillsFar, farTrees, theme.hillFar);
@@ -1500,13 +1510,13 @@ function drawFX(t) {
     }
   }
   for (const w of wisps) {
-    const a = Math.sin((w.life / w.maxLife) * Math.PI) * (themeKey === 'day' ? 0.28 : 0.18);
+    const a = Math.sin((w.life / w.maxLife) * Math.PI) * (themeKey === 'day' ? 0.16 : 0.11);
     ctx.strokeStyle = themeKey === 'day' ? `rgba(255, 250, 240, ${a})` : `rgba(232, 220, 210, ${a})`;
-    ctx.lineWidth = 1.4; ctx.lineCap = 'round';
+    ctx.lineWidth = 1.1; ctx.lineCap = 'round';
     ctx.beginPath();
     for (let i = 0; i <= 16; i++) {
       const f = i / 16;
-      const wx = w.x - f * w.len, wy = w.y + Math.sin(f * Math.PI * 2 + w.phase) * w.amp;
+      const wx = w.x - f * w.len, wy = w.y + Math.sin(f * Math.PI + w.phase) * (w.amp * 0.42);
       if (i === 0) ctx.moveTo(wx, wy); else ctx.lineTo(wx, wy);
     }
     ctx.stroke();

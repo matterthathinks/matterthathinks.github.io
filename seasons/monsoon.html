@@ -4,6 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Quiet Monsoon</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23151d27'/%3E%3Cpath d='M16 7c4 6 6 9 6 12a6 6 0 1 1-12 0c0-3 2-6 6-12z' fill='%238cb8c9'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Quiet Monsoon — Matter That Thinks">
+<meta property="og:description" content="First rain over a quiet lotus pond with a drifting paper boat and a croaking frog.">
+<script data-goatcounter="https://ashutoshnayak.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <style>
   html, body { margin: 0; height: 100%; overflow: hidden; background: #141c26; user-select: none; -webkit-user-select: none; }
   canvas { display: block; width: 100%; height: 100%; touch-action: none; }
@@ -17,7 +22,7 @@
     background: rgba(16, 24, 34, 0.28);
     backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
     box-shadow: 0 4px 18px rgba(0, 0, 0, 0.16);
-    opacity: 0.28;
+    opacity: 0.56;
     transition: opacity .35s ease, background .35s ease, border-color .35s ease, box-shadow .35s ease, padding .35s cubic-bezier(.22,1,.36,1);
   }
   .dock:hover, .dock:focus-within, .dock.open {
@@ -38,14 +43,14 @@
     max-width: 0; opacity: 0; overflow: hidden; pointer-events: none;
     transition: max-width .42s cubic-bezier(.22,1,.36,1), opacity .26s ease .04s, margin .35s ease;
   }
-  .dock:hover .dock-items, .dock:focus-within .dock-items, .dock.open .dock-items { max-width: 140px; opacity: 1; pointer-events: auto; margin-right: 2px; }
-  .dock button.item {
+  .dock:hover .dock-items, .dock:focus-within .dock-items, .dock.open .dock-items { max-width: 180px; opacity: 1; pointer-events: auto; margin-right: 2px; }
+  .dock button.item, .dock a.item {
     width: 32px; height: 32px; padding: 0; border: 0; border-radius: 50%;
-    display: grid; place-items: center; cursor: pointer;
+    display: grid; place-items: center; cursor: pointer; text-decoration: none;
     background: transparent; color: rgba(232, 240, 244, 0.88);
     transition: background .2s ease, color .2s ease, transform .14s ease, opacity .2s ease;
   }
-  .dock button.item:hover { background: rgba(224, 238, 246, 0.14); transform: scale(1.06); }
+  .dock button.item:hover, .dock a.item:hover { background: rgba(224, 238, 246, 0.14); transform: scale(1.06); }
   .dock button.item:active { transform: scale(0.92); }
   .dock button.item.off { opacity: 0.45; }
   .dock button.item.active { background: rgba(168, 204, 224, 0.22); color: #e2f2fa; }
@@ -64,8 +69,11 @@
     <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.2"/><circle cx="12" cy="12" r="7.5" stroke-dasharray="2.4 4.2"/></svg>
   </button>
   <div class="dock-items">
+    <a class="item" href="index.html" aria-label="All seasons" title="Back to Seasons">
+      <svg viewBox="0 0 24 24"><path d="M15 6 9 12l6 6"/></svg>
+    </a>
     <button class="item" id="mode" aria-label="Day or Night" title="Night / Day (1, 2)"></button>
-    <button class="item active" id="fall" aria-label="Rain" title="Rain (R)"></button>
+    <button class="item active" id="fall" aria-label="Rain" title="Rain (P)"></button>
     <button class="item off" id="sound" aria-label="Sound" title="Sound (M)"></button>
   </div>
 </div>
@@ -101,12 +109,19 @@ const lotuses = [[0.08, 0.62, true], [0.17, 0.85, false], [0.25, 0.3, true], [0.
       { from: [40, 10], edge: [62, 13], down: 27 }
     ].map(path => ({ ...path, water: rand(0, 0.8), slide: 0 })) }));
 
+let prevW = 0, prevH = 0;
 function resize() {
-  const d = window.devicePixelRatio || 1;
+  const d = Math.min(window.devicePixelRatio || 1, 2);
   W = innerWidth; H = innerHeight; shore = H * 0.62;
-  canvas.width = W * d; canvas.height = H * d;
+  canvas.width = Math.ceil(W * d); canvas.height = Math.ceil(H * d);
   ctx.setTransform(d, 0, 0, d, 0, 0);
-  boat.x = W * 0.45; boat.y = shore + (H - shore) * 0.45;
+  if (prevW > 0 && prevH > 0) {
+    boat.x = Math.max(45, Math.min(W - 45, (boat.x / prevW) * W));
+    boat.y = Math.max(shore + 30, Math.min(H - 30, shore + ((boat.y - prevH * 0.62) / Math.max(1, prevH * 0.38)) * (H - shore)));
+  } else {
+    boat.x = W * 0.45; boat.y = shore + (H - shore) * 0.45;
+  }
+  prevW = W; prevH = H;
 }
 addEventListener('resize', resize);
 resize();
@@ -176,10 +191,7 @@ $('sound').onclick = () => {
   syncRainGain(); refreshDock();
 };
 refreshDock();
-// if you upload a recording called frog.mp3 next to this page, it is used instead
-const recording = new Audio('frog.mp3');
-let hasRecording = false;
-recording.addEventListener('canplaythrough', () => { hasRecording = true; });
+// Pure Web Audio synthesized croak (removed missing frog.mp3 404 reference)
 
 // one short rattling note: pitch in Hz, rattles per second, loudness
 function note(delay, length, from, to, rattle, loud) {
@@ -205,7 +217,6 @@ function note(delay, length, from, to, rattle, loud) {
 let call = 0;
 function croak() {
   if (!soundOn || !audio) return;
-  if (hasRecording) { recording.currentTime = 0; recording.play().catch(() => {}); return; }
   const p = rand(0.92, 1.08);                        // never quite the same twice
   const calls = [
     () => { note(0, 0.16, 130 * p, 170 * p, 38, 0.9); note(0.22, 0.28, 150 * p, 230 * p, 45, 1); },     // rib-bit
@@ -437,21 +448,25 @@ function paperBoat(t) {
   shape('#d9d4c8', [[-42, -16], [0, -7], [-24, 4]]);
   ctx.restore();
 }
-// soft smooth reeds swaying gently and bowing slightly when brushed
+// soft smooth reeds swaying gently and scaling cleanly on narrow phone screens
 const reedBend = new Array(14).fill(0);
 function reeds(x, side, t, offset) {
+  const compact = W < 620;
+  const count = compact ? 4 : 7;
+  const gap = compact ? 10 : 13;
+  const hScale = compact ? 0.68 : 1;
   ctx.lineCap = 'round';
-  for (let i = 0; i < 7; i++) {
+  for (let i = 0; i < count; i++) {
     const idx = offset + i;
-    const height = 90 + (i * 47) % 120, bx = x + side * i * 13;
+    const height = (90 + (i * 47) % 120) * hScale, bx = x + side * i * gap;
     const near = Math.hypot(pointer.x - bx, pointer.y - (H - height * 0.6)) < 75;
     const target = near ? Math.sign(bx - pointer.x || side) * 14 : 0;
     reedBend[idx] += (target - reedBend[idx]) * 0.08;
-    const sway = Math.sin(t * 0.85 + idx) * 4 + side * (i - 2) * 6 + reedBend[idx];
-    ctx.strokeStyle = '#1f3a34'; ctx.lineWidth = 2.5; ctx.beginPath(); ctx.moveTo(bx, H);
+    const sway = Math.sin(t * 0.85 + idx) * 4 + side * (i - 2) * (compact ? 3 : 6) + reedBend[idx];
+    ctx.strokeStyle = '#1f3a34'; ctx.lineWidth = compact ? 2 : 2.5; ctx.beginPath(); ctx.moveTo(bx, H);
     ctx.quadraticCurveTo(bx + sway * 0.3, H - height * 0.55, bx + sway, H - height); ctx.stroke();
     if (i % 2 === 0) {
-      ctx.strokeStyle = '#6b4c3a'; ctx.lineWidth = 7; ctx.beginPath();
+      ctx.strokeStyle = '#6b4c3a'; ctx.lineWidth = compact ? 5.5 : 7; ctx.beginPath();
       ctx.moveTo(bx + sway * 0.82, H - height * 0.9); ctx.lineTo(bx + sway * 0.96, H - height * 0.98 + 4); ctx.stroke();
     }
   }
@@ -473,6 +488,10 @@ function moon(t) {
   glow.addColorStop(0, `rgba(${warm},0.28)`); glow.addColorStop(1, `rgba(${warm},0)`);
   ctx.fillStyle = glow; ctx.beginPath(); ctx.arc(x, y, 120, 0, Math.PI * 2); ctx.fill();
   ctx.fillStyle = `rgb(${warm})`; ctx.beginPath(); ctx.arc(x, y, 30, 0, 7); ctx.fill();
+  ctx.fillStyle = theme === THEMES.night ? 'rgba(135,132,120,0.16)' : 'rgba(195,180,150,0.12)';
+  ctx.beginPath(); ctx.arc(x - 9, y - 6, 7, 0, 7); ctx.fill();
+  ctx.beginPath(); ctx.arc(x + 10, y + 7, 5, 0, 7); ctx.fill();
+  ctx.beginPath(); ctx.arc(x + 4, y - 12, 3.5, 0, 7); ctx.fill();
   // soft feathered water reflection (no harsh horizontal lines)
   for (let i = 0; i < 10; i++) {
     const ry = shore + 16 + i * 16;
@@ -506,10 +525,11 @@ function shape(color, points) {
 }
 function draw(t) {
   ctx.fillStyle = gradient(0, shore, theme.sky); ctx.fillRect(0, 0, W, H);
-  ctx.fillStyle = theme.hill; ctx.beginPath(); ctx.moveTo(0, shore);
-  ctx.bezierCurveTo(W * 0.15, shore - 110, W * 0.32, shore - 90, W * 0.5, shore - 30);
-  ctx.bezierCurveTo(W * 0.68, shore - 120, W * 0.88, shore - 100, W, shore - 40);
-  ctx.lineTo(W, shore); ctx.fill();
+  ctx.fillStyle = theme.hill; ctx.beginPath(); ctx.moveTo(0, shore + 4);
+  ctx.quadraticCurveTo(W * 0.14, shore - 86, W * 0.32, shore - 58);
+  ctx.quadraticCurveTo(W * 0.52, shore - 34, W * 0.68, shore - 78);
+  ctx.quadraticCurveTo(W * 0.86, shore - 112, W, shore - 44);
+  ctx.lineTo(W, shore + 4); ctx.closePath(); ctx.fill();
   ctx.fillStyle = gradient(shore, H, theme.water); ctx.fillRect(0, shore, W, H - shore);
   moon(t);
   ctx.lineWidth = 1;

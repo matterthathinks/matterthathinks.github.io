@@ -4,6 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Settling Snow</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%2312151d'/%3E%3Cpath d='M16 6v20M6 16h20M9 9l14 14M23 9 9 23' stroke='%23e8f0fa' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Settling Snow — Matter That Thinks">
+<meta property="og:description" content="Gentle snowfall that settles, drifts, and rolls into snowballs and snowmen.">
+<script data-goatcounter="https://ashutoshnayak.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <style>
   html, body { margin: 0; height: 100%; overflow: hidden; background: #12151d; user-select: none; -webkit-user-select: none; }
   canvas { display: block; width: 100%; height: 100%; touch-action: none; }
@@ -17,7 +22,7 @@
     background: rgba(18, 22, 32, 0.28);
     backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
     box-shadow: 0 4px 18px rgba(0, 0, 0, 0.16);
-    opacity: 0.28;
+    opacity: 0.56;
     transition: opacity .35s ease, background .35s ease, border-color .35s ease, box-shadow .35s ease, padding .35s cubic-bezier(.22,1,.36,1);
   }
   .dock:hover, .dock:focus-within, .dock.open {
@@ -38,14 +43,14 @@
     max-width: 0; opacity: 0; overflow: hidden; pointer-events: none;
     transition: max-width .42s cubic-bezier(.22,1,.36,1), opacity .26s ease .04s, margin .35s ease;
   }
-  .dock:hover .dock-items, .dock:focus-within .dock-items, .dock.open .dock-items { max-width: 140px; opacity: 1; pointer-events: auto; margin-right: 2px; }
-  .dock button.item {
+  .dock:hover .dock-items, .dock:focus-within .dock-items, .dock.open .dock-items { max-width: 180px; opacity: 1; pointer-events: auto; margin-right: 2px; }
+  .dock button.item, .dock a.item {
     width: 32px; height: 32px; padding: 0; border: 0; border-radius: 50%;
-    display: grid; place-items: center; cursor: pointer;
+    display: grid; place-items: center; cursor: pointer; text-decoration: none;
     background: transparent; color: #e8eaf0;
     transition: background .2s ease, color .2s ease, transform .14s ease, opacity .2s ease;
   }
-  .dock button.item:hover { background: rgba(232, 238, 248, 0.14); transform: scale(1.06); }
+  .dock button.item:hover, .dock a.item:hover { background: rgba(232, 238, 248, 0.14); transform: scale(1.06); }
   .dock button.item:active { transform: scale(0.92); }
   .dock button.item.off { opacity: 0.45; }
   .dock button.item.active { background: rgba(186, 208, 236, 0.22); color: #eef4fc; }
@@ -64,9 +69,12 @@
     <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.2"/><circle cx="12" cy="12" r="7.5" stroke-dasharray="2.4 4.2"/></svg>
   </button>
   <div class="dock-items">
-    <button class="item" id="mode" aria-label="Day or Night" title="Night / Day"></button>
-    <button class="item active" id="fall" aria-label="Snow" title="Snow"></button>
-    <button class="item" id="reset" aria-label="Reset" title="Reset">
+    <a class="item" href="index.html" aria-label="All seasons" title="Back to Seasons">
+      <svg viewBox="0 0 24 24"><path d="M15 6 9 12l6 6"/></svg>
+    </a>
+    <button class="item" id="mode" aria-label="Day or Night" title="Night / Day (1, 2)"></button>
+    <button class="item active" id="fall" aria-label="Snow" title="Snow (S)"></button>
+    <button class="item" id="reset" aria-label="Reset" title="Reset (R)">
       <svg viewBox="0 0 24 24"><path d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3L4.5 8.9"/><path d="M4.5 4.5v4.4h4.4"/></svg>
     </button>
   </div>
@@ -122,15 +130,39 @@ function settle(l) {
   }
 }
 
+function resampleH(oldH, newLen) {
+  if (!oldH || !oldH.length) return new Array(newLen).fill(0);
+  return Array.from({ length: newLen }, (_, i) => {
+    const pos = (i / Math.max(1, newLen - 1)) * (oldH.length - 1);
+    const a = Math.floor(pos), b = Math.min(oldH.length - 1, a + 1), f = pos - a;
+    return oldH[a] * (1 - f) + oldH[b] * f;
+  });
+}
+
 function resize() {
-  const d = window.devicePixelRatio || 1;
+  const d = Math.min(window.devicePixelRatio || 1, 2);
+  const oldCard = card ? { ...card } : null;
+  const oldLedges = ledges.slice();
   W = innerWidth; H = innerHeight;
-  canvas.width = W * d; canvas.height = H * d;
+  canvas.width = Math.ceil(W * d); canvas.height = Math.ceil(H * d);
   ctx.setTransform(d, 0, 0, d, 0, 0);
   const w = Math.min(960, W * 0.9, Math.max(Math.min(560, W * 0.9), W * 0.55));
   card = { x: (W - w) / 2, y: H * 0.5, w, h: 130 };
   ledges = [ledge(card.x, card.y, card.w, EDGE_TAPER), ledge(0, H, W, 0)];
-  rolls.length = 0;
+  if (oldLedges.length === 2) {
+    ledges[0].h = resampleH(oldLedges[0].h, ledges[0].h.length);
+    ledges[1].h = resampleH(oldLedges[1].h, ledges[1].h.length);
+    for (const o of rolls) {
+      const idx = oldLedges.indexOf(o.l);
+      if (idx === 0 && oldCard) {
+        o.x = card.x + Math.max(0, Math.min(1, (o.x - oldCard.x) / Math.max(1, oldCard.w))) * card.w;
+        o.l = ledges[0];
+      } else if (idx === 1) {
+        o.x = (o.x / Math.max(1, oldLedges[1].w)) * W;
+        o.l = ledges[1];
+      }
+    }
+  }
 }
 addEventListener('resize', resize);
 resize();
@@ -241,6 +273,13 @@ $('mode').onclick = () => {
 };
 $('fall').onclick = () => { snowing = !snowing; refreshDock(); };
 $('reset').onclick = () => { ledges.forEach(l => l.h.fill(0)); rolls.length = balls.length = puffs.length = 0; };
+addEventListener('keydown', e => {
+  const k = e.key.toLowerCase();
+  if (k === '1') { theme = THEMES.night; document.body.classList.remove('day'); refreshDock(); }
+  else if (k === '2') { theme = THEMES.day; document.body.classList.add('day'); refreshDock(); }
+  else if (k === 's') { snowing = !snowing; refreshDock(); }
+  else if (k === 'r') { ledges.forEach(l => l.h.fill(0)); rolls.length = balls.length = puffs.length = 0; }
+});
 refreshDock();
 
 // ---------- update ----------
@@ -443,23 +482,26 @@ function draw(t) {
   for (const f of flakes) dot(f.x, f.y, f.r);
   ctx.save(); ctx.translate(0, 52); lights(t); ctx.restore();
 
-  const s = Math.max(0.55, Math.min(1.15, W / 1500, H / 800));
-  tree(W * 0.1, H - 8, s * 1.3, t);
-  candyCane(W * 0.1 + 95 * s, H - 6, s, 0.18);
-  globe(W * 0.88, H - 8, s * 1.15, t);
-  chocolates(W * 0.88 - 140 * s, H - 17, s);
+  const s = Math.max(0.62, Math.min(1.28, W / 1380, H / 760));
+  tree(W * 0.11, H - 8, s * 1.48, t);
+  candyCane(W * 0.11 + 105 * s, H - 6, s * 1.15, 0.18);
+  globe(W * 0.88, H - 8, s * 1.32, t);
+  chocolates(W * 0.88 - 154 * s, H - 17, s * 1.12);
 
   if (HEADING) {
     ctx.textAlign = 'center'; ctx.fillStyle = theme.text;
     ctx.font = Math.min(40, W / 12) + 'px Georgia, serif';
     ctx.fillText(HEADING, W / 2, card.y - 80);
   }
+  // Frosted winter card with subtle window sheen so it never looks like an empty unloaded box
   ctx.fillStyle = theme.box;
   ctx.beginPath(); ctx.roundRect(card.x, card.y, card.w, card.h, 16); ctx.fill();
-  if (PLACEHOLDER) {
-    ctx.fillStyle = theme.muted; ctx.textAlign = 'left'; ctx.font = '16px system-ui, sans-serif';
-    ctx.fillText(PLACEHOLDER, card.x + 20, card.y + 36);
-  }
+  ctx.strokeStyle = theme === THEMES.day ? 'rgba(130, 168, 200, 0.36)' : 'rgba(220, 232, 248, 0.16)';
+  ctx.lineWidth = 1; ctx.stroke();
+  ctx.fillStyle = theme === THEMES.day ? 'rgba(190, 215, 235, 0.25)' : 'rgba(220, 232, 248, 0.04)';
+  ctx.beginPath(); ctx.roundRect(card.x + 12, card.y + 12, card.w - 24, card.h - 24, 10); ctx.fill();
+  ctx.fillStyle = theme.muted; ctx.textAlign = 'center'; ctx.font = 'italic 15px Georgia, serif';
+  ctx.fillText(PLACEHOLDER || 'Brush the snow to roll a snowball', card.x + card.w / 2, card.y + card.h / 2 + 5);
 
   ledges.forEach(drawPile);
   for (const o of [...rolls].sort((a, b) => level(a) - level(b))) {
