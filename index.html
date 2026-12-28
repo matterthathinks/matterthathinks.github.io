@@ -321,6 +321,7 @@ a { color: inherit; text-decoration: none; }
   transition: background var(--t), border-color var(--t);
 }
 .tools-grid.cols-3 { grid-template-columns: repeat(3, 1fr); }
+.tools-grid:not(.cols-3) .tool-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .tools-quick-links {
   display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1.25rem;
   margin-top: 0.9rem; font-family: var(--mono); font-size: 0.55rem;
@@ -723,10 +724,16 @@ footer {
           <p class="tool-title">Reasoning Hub</p>
           <p class="tool-desc">Structured frameworks for puzzles, seating, banking logic, analytical LR/DS, critical reasoning, and XAT decision making.</p>
         </a>
+        <a href="/gk/" class="tool-card">
+          <span class="tool-cat">4 Chapters &nbsp;·&nbsp; 315 PYQs + 40 Computer Qs</span>
+          <p class="tool-title">GA, GK &amp; Computer Hub</p>
+          <p class="tool-desc">Banking/RBI/SEBI frameworks, government schemes, static &amp; XAT GK hooks, and full Computer Aptitude cheat sheet.</p>
+        </a>
       </div>
       <div class="tools-quick-links">
         <span>Direct drills:</span>
         <a href="/mock-tests/topic-drill.html">Cross-Paper Topic Drill →</a>
+        <a href="/gk/computer-aptitude/">Computer Aptitude →</a>
         <a href="/quants/speed-maths/">Speed Maths Trainer →</a>
         <a href="/english/reading/">Reading &amp; RC →</a>
         <a href="/english/vocabulary/">Vocabulary Roots →</a>
@@ -837,6 +844,7 @@ function applyTheme(dark) {
          || localStorage.getItem('english.theme')
          || localStorage.getItem('quants.theme')
          || localStorage.getItem('reasoning.theme')
+         || localStorage.getItem('gk.theme')
          || localStorage.getItem('mockTestThemeV1');
     if (saved) saved = saved.replace(/"/g, '').trim();
   } catch(e){}

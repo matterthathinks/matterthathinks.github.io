@@ -455,7 +455,11 @@ function startTimer() {
 
 function isRight(q, val) {
   if (val === undefined || val === null || val === "") return false;
-  if (q.type === "tita") return normTita(val) === normTita(q.answerText ?? q.answer);
+  if (q.type === "tita") {
+    const g = normTita(val);
+    const cands = [...(Array.isArray(q.acceptedAnswers) ? q.acceptedAnswers : []), q.correctValue ?? q.answerText ?? q.answer];
+    return cands.some(c => c !== undefined && c !== null && normTita(c) === g);
+  }
   return Number(val) === Number(q.correctIndex);
 }
 
@@ -498,7 +502,7 @@ function renderQ() {
   }
 
   if (showAns) {
-    const rightLbl = q.type === "tita" ? esc(q.answerText ?? q.answer) : ("ABCDE"[q.correctIndex] || "?");
+    const rightLbl = q.type === "tita" ? esc(q.correctValue ?? q.answerText ?? q.answer) : ("ABCDE"[q.correctIndex] || "?");
     $("dExp").className = `exp-box ${given === undefined ? "" : (ok ? "ok" : "no")}`;
     $("dExp").classList.remove("hidden");
     $("dExp").innerHTML = `<strong>${given === undefined ? "Answer: " + rightLbl : (ok ? "Correct!" : "Incorrect — Answer: " + rightLbl)}</strong>` +

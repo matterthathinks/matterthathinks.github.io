@@ -31,6 +31,7 @@
     if (p.includes("/english")) return "mtt_english";
     if (p.includes("/quants")) return "mtt_quants";
     if (p.includes("/reasoning")) return "mtt_reasoning";
+    if (p.includes("/gk")) return "mtt_gk";
     return "mtt_site";
   }
 
@@ -55,11 +56,12 @@
     "english.theme", "english.scale",
     "quants.theme", "quants.scale",
     "reasoning.theme", "reasoning.scale",
+    "gk.theme", "gk.scale",
     "wordTrainer.theme"
   ]);
   const THEME_KEYS = new Set([
     "mtt-theme", "mockTestThemeV1", "english.theme",
-    "quants.theme", "reasoning.theme", "wordTrainer.theme"
+    "quants.theme", "reasoning.theme", "gk.theme", "wordTrainer.theme"
   ]);
 
   const SYNC_KEYS = [
@@ -77,7 +79,11 @@
     // Reasoning
     "reasoning.puzzles-seating.v1", "reasoning.verbal-logic.v1", "reasoning.analytical-lr.v1",
     "reasoning.critical-reasoning.v1", "reasoning.decision-making.v1", "reasoningMock.v1",
-    "reasoning.daily", "reasoning.theme", "reasoning.scale"
+    "reasoning.daily", "reasoning.theme", "reasoning.scale",
+    // GA, GK & Computer Aptitude
+    "gk.banking-economy.v1", "gk.current-schemes.v1", "gk.static-xat.v1",
+    "gk.computer-aptitude.v1", "gkMock.v1",
+    "gk.daily", "gk.theme", "gk.scale"
   ];
   const SYNC_KEY_SET = new Set(SYNC_KEYS);
 
@@ -637,7 +643,7 @@
     if (currentUser) {
       box.innerHTML = `${head}
         <div class="ms-pill">${currentUser.email}</div>
-        <p class="ms-sub">${getLastSyncLabel()} · ${countLocalKeys()} local keys tracked across Mock Portal, English, Quants &amp; Reasoning.</p>
+        <p class="ms-sub">${getLastSyncLabel()} · ${countLocalKeys()} local keys tracked across Mock Portal, English, Quants, Reasoning &amp; GA/GK.</p>
         <button class="ms-btn pri" id="ms-sync-now">Sync Now (Merge)</button>
         <div class="ms-row">
           <button class="ms-btn sm" id="ms-push">Push Local → Cloud</button>

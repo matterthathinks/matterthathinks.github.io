@@ -469,6 +469,27 @@
   .opt-item.correct .opt-key { background: var(--green); border-color: var(--green); color: #fff; }
   .opt-item.wrong { border-color: var(--red); background: var(--red-bg); }
   .opt-item.wrong .opt-key { background: var(--red); border-color: var(--red); color: #fff; }
+  .tita-wrap { display: flex; flex-direction: column; gap: 10px; max-width: 360px; }
+  .tita-row { display: flex; gap: 8px; align-items: center; }
+  .tita-input {
+    flex: 1; min-width: 0; padding: 11px 14px; border-radius: 11px;
+    border: 1.5px solid var(--border-strong); background: var(--bg-main);
+    color: var(--text-main); font-family: var(--mono); font-size: calc(1.05rem * var(--q-font-scale));
+    font-weight: 600; outline: none; transition: border-color .12s;
+  }
+  .tita-input:focus { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+  .tita-input.correct { border-color: var(--green); background: var(--green-bg); }
+  .tita-input.wrong { border-color: var(--red); background: var(--red-bg); }
+  .tita-keypad { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; max-width: 260px; }
+  .tita-key {
+    padding: 8px 0; border-radius: 8px; border: 1px solid var(--border);
+    background: var(--bg-main); color: var(--text-main); font-family: var(--mono);
+    font-size: 0.92rem; font-weight: 600; cursor: pointer; transition: background .1s;
+  }
+  .tita-key:hover { background: var(--bg-elevated); border-color: var(--border-strong); }
+  .tita-hint { font-size: 0.78rem; color: var(--text-muted); }
+  .tita-badge-ok { color: var(--green); font-weight: 700; font-size: 0.85rem; }
+  .tita-badge-no { color: var(--red); font-weight: 700; font-size: 0.85rem; }
   .opt-key {
     min-width: 24px; height: 24px; border-radius: 6px;
     background: var(--bg-card); border: 1px solid var(--border-strong); color: var(--text-muted);
@@ -1576,6 +1597,7 @@ function shortPaperTitle(title, cat) {
   else if (cat === "SBI Clerk Mains") s = s.replace(/^SBI Clerk Mains\s*/i, "").replace(/^GA\/FA\s*—\s*/i, "GA · ");
   else if (cat === "SNAP") s = s.replace(/^SNAP\s*/i, "");
   else if (cat === "XAT") s = s.replace(/^XAT\s*/i, "");
+  else if (cat === "CAT") s = s.replace(/^CAT\s*/i, "");
   return s.replace(/^—\s*/, "").trim() || title;
 }
 function stageLabel(st) {
@@ -1902,6 +1924,43 @@ function logTimeForPreviousQuestion() {
   state.questionEnteredAt = Date.now();
 }
 
+function isTitaQ(q) {
+  return !!(q && (q.type === "tita" || q.isTita || (!Array.isArray(q.options) || q.options.length === 0)));
+}
+function normTita(v) {
+  return String(v === undefined || v === null ? "" : v).trim().toLowerCase().replace(/°|deg|degrees?|,|\s+/g, "").replace(/−/g, "-");
+}
+function titaDisplay(q) {
+  if (!q) return "";
+  return String(q.correctValue ?? q.answerText ?? q.answer ?? "");
+}
+function checkTitaAnswer(q, given) {
+  if (given === undefined || given === null || String(given).trim() === "") return false;
+  const g = normTita(given);
+  if (!g) return false;
+  const candidates = [];
+  if (Array.isArray(q.acceptedAnswers)) candidates.push(...q.acceptedAnswers);
+  const primary = titaDisplay(q);
+  if (primary) candidates.push(primary);
+  for (const c of candidates) {
+    const cn = normTita(c);
+    if (!cn) continue;
+    if (g === cn) return true;
+    const gn = parseFloat(g), cnum = parseFloat(cn);
+    if (/^-?\d+(\.\d+)?$/.test(g) && /^-?\d+(\.\d+)?$/.test(cn) && Number.isFinite(gn) && Number.isFinite(cnum) && Math.abs(gn - cnum) < 1e-6) return true;
+  }
+  return false;
+}
+function formatGivenLabel(q, given) {
+  if (given === undefined || given === null || String(given).trim() === "") return "—";
+  if (isTitaQ(q)) return escapeHtml(String(given));
+  return LETTERS[given] || String(Number(given) + 1);
+}
+function formatCorrectLabel(q) {
+  if (isTitaQ(q)) return escapeHtml(titaDisplay(q));
+  return `Option ${LETTERS[q.correctIndex] || (Number(q.correctIndex) + 1)}`;
+}
+
 function renderQuestion() {
   const sec = currentSection();
   const q = currentQuestion();
@@ -1937,7 +1996,7 @@ function renderQuestion() {
   }
 
   $("qHeader").textContent = `Question ${state.qIndex + 1} of ${sec.questions.length} (${sec.name})`;
-  $("qMarksBadge").textContent = `+${q.marks} / −${q.negativeMarks}`;
+  $("qMarksBadge").textContent = isTitaQ(q) ? `TITA · +${q.marks} / 0` : `+${q.marks} / −${q.negativeMarks}`;
   const tb = $("qTopicBadge");
   if (q.topic) { tb.textContent = q.subtopic ? `${q.topic} • ${q.subtopic}` : q.topic; tb.classList.remove("hidden"); }
   else tb.classList.add("hidden");
@@ -1946,12 +2005,27 @@ function renderQuestion() {
   $("qText").innerHTML = renderText(q.text);
   $("qStemScroll").scrollTop = 0;
 
-  $("optList").innerHTML = q.options.map((opt, i) =>
-    `<button class="opt-item ${state.answers[q.id] === i ? 'selected' : ''}" onclick="selectOption(${i})">
-       <span class="opt-key">${LETTERS[i] || (i + 1)}</span>
-       <span>${renderText(opt)}</span>
-     </button>`
-  ).join("");
+  if (isTitaQ(q)) {
+    const curVal = state.answers[q.id] !== undefined ? String(state.answers[q.id]) : "";
+    const isNumeric = /^-?\d+(\.\d+)?°?$/.test(titaDisplay(q).trim());
+    $("optList").innerHTML = `
+      <div class="tita-wrap">
+        <div class="tita-row">
+          <input type="text" id="tita-live-input" class="tita-input" value="${escapeHtml(curVal)}" placeholder="${isNumeric ? 'Type your answer…' : 'Type your answer (e.g. names)…'}" autocomplete="off" oninput="onTitaInput(this.value)" />
+          <button type="button" class="btn btn-sm" onclick="clearResp()">Clear</button>
+        </div>
+        ${isNumeric ? `<div class="tita-keypad">
+          ${["7","8","9","⌫","4","5","6","-","1","2","3",".","0","C"].map(k => `<button type="button" class="tita-key" onclick="titaKey('${k}')"${k==="0"?' style="grid-column:span 2;"':''}${k==="C"?' style="grid-column:span 2;"':''}>${k}</button>`).join("")}
+        </div>` : `<div class="tita-hint">Type-in-the-Answer (no negative marking).</div>`}
+      </div>`;
+  } else {
+    $("optList").innerHTML = q.options.map((opt, i) =>
+      `<button class="opt-item ${state.answers[q.id] === i ? 'selected' : ''}" onclick="selectOption(${i})">
+         <span class="opt-key">${LETTERS[i] || (i + 1)}</span>
+         <span>${renderText(opt)}</span>
+       </button>`
+    ).join("");
+  }
 
   $("prevBtn").disabled = state.qIndex === 0;
   $("palette-sec-label").textContent = sec.name;
@@ -1966,6 +2040,32 @@ function selectOption(i) {
   state.answers[q.id] = i;
   state.status[q.id] = (state.status[q.id] === "marked" || state.status[q.id] === "marked-answered") ? "marked-answered" : "answered";
   renderQuestion();
+}
+function onTitaInput(val) {
+  const q = currentQuestion();
+  const trimmed = String(val || "").trim();
+  if (trimmed === "") {
+    delete state.answers[q.id];
+    state.status[q.id] = (state.status[q.id] === "marked" || state.status[q.id] === "marked-answered") ? "marked" : "not-answered";
+  } else {
+    state.answers[q.id] = trimmed;
+    state.status[q.id] = (state.status[q.id] === "marked" || state.status[q.id] === "marked-answered") ? "marked-answered" : "answered";
+  }
+  renderNav();
+  saveAutosave();
+}
+function titaKey(k) {
+  const inp = $("tita-live-input");
+  if (!inp) return;
+  let v = inp.value || "";
+  if (k === "C") v = "";
+  else if (k === "⌫") v = v.slice(0, -1);
+  else if (k === "-") v = v.startsWith("-") ? v.slice(1) : "-" + v;
+  else if (k === ".") { if (!v.includes(".")) v += "."; }
+  else v += k;
+  inp.value = v;
+  onTitaInput(v);
+  inp.focus();
 }
 function switchLiveSection(i) {
   if (i === state.sectionIndex) return;
@@ -2014,7 +2114,7 @@ function toggleWorkspaceHint() {
 function checkWorkspaceInstant() {
   const q = currentQuestion();
   const b = $("ws-exp-box");
-  b.innerHTML = `<strong>Correct Answer: Option ${LETTERS[q.correctIndex] || (q.correctIndex + 1)}</strong>${q.explanation ? `<br>${renderText(q.explanation)}` : ""}`;
+  b.innerHTML = `<strong>Correct Answer: ${formatCorrectLabel(q)}</strong>${q.explanation ? `<br>${renderText(q.explanation)}` : ""}`;
   b.classList.remove("hidden");
 }
 function renderNav() {
@@ -2054,19 +2154,24 @@ function buildSectionResult(sec, autoSubmitted) {
   return {
     id: sec.id, name: sec.name, part: sec.part || 1, autoSubmitted,
     questions: sec.questions.map(q => {
+      const tita = isTitaQ(q);
       const given = state.answers[q.id];
-      const attempted = given !== undefined;
+      const attempted = given !== undefined && String(given).trim() !== "";
       const p = getPassageFor(sec, q.passageId);
       return {
-        id: q.id, text: q.text, difficulty: q.difficulty || "unspecified",
+        id: q.id, text: q.text, type: tita ? "tita" : "mcq", isTita: tita,
+        difficulty: q.difficulty || "unspecified",
         topic: q.primaryTopic || q.topic || null, subtopic: q.subtopic || null,
         image: q.image || null,
         passageId: q.passageId || null,
         passageText: p ? p.text : null,
         passageImage: p && p.image ? p.image : null,
-        attempted, correct: attempted && given === q.correctIndex,
-        given, correctIndex: q.correctIndex, options: q.options,
-        marks: q.marks, negativeMarks: q.negativeMarks,
+        attempted, correct: attempted && (tita ? checkTitaAnswer(q, given) : given === q.correctIndex),
+        given, correctIndex: q.correctIndex,
+        correctValue: tita ? titaDisplay(q) : null,
+        acceptedAnswers: Array.isArray(q.acceptedAnswers) ? q.acceptedAnswers : null,
+        options: Array.isArray(q.options) ? q.options : [],
+        marks: q.marks, negativeMarks: tita ? 0 : q.negativeMarks,
         timeMs: state.timeSpent[q.id] || 0,
         explanation: q.explanation || null,
         shortcut: q.shortcut || null
@@ -2186,7 +2291,10 @@ function getEnrichedFlatQuestions() {
       const bookmarked = !!meta.bookmarks[q.id];
       flat.push({
         gNum, id: q.id, secId: sr.id, secName: sr.name, part: sr.part || 1,
-        text: q.text, options: q.options, given: q.given, correctIndex: q.correctIndex,
+        type: isTitaQ(q) ? "tita" : "mcq", isTita: isTitaQ(q),
+        correctValue: q.correctValue ?? (liveQ ? (liveQ.correctValue ?? liveQ.answerText ?? null) : null),
+        acceptedAnswers: q.acceptedAnswers || (liveQ ? liveQ.acceptedAnswers : null) || null,
+        text: q.text, options: Array.isArray(q.options) ? q.options : [], given: q.given, correctIndex: q.correctIndex,
         isCorr: q.attempted && q.correct, isWrong: q.attempted && !q.correct, isSkip: !q.attempted,
         difficulty: q.difficulty || "unspecified", topic: q.topic || (liveQ && liveQ.topic) || null,
         marks: q.marks, negativeMarks: q.negativeMarks,
@@ -2458,6 +2566,14 @@ function solStep(d) {
 function toggleSolReveal(k) { rev.solReveal[k] = !rev.solReveal[k]; renderSolFocus(); }
 function toggleSolBlind() { rev.blind = !rev.blind; rev.blindPick = null; rev.solReveal = rev.blind ? { ans: false, hint: false, exp: false } : { ...rev.solReveal, ans: true }; renderSolFocus(); }
 function pickSolBlindOpt(i) { if (!rev.blind) return; rev.blindPick = i; renderSolFocus(); }
+function submitSolBlindTita() {
+  if (!rev.blind) return;
+  const inp = $("sol-blind-tita");
+  const v = inp ? inp.value.trim() : "";
+  if (!v) return;
+  rev.blindPick = v;
+  renderSolFocus();
+}
 function toggleSolPaletteCollapse() { const w = $("sol-pal-wrap"); w.classList.toggle("collapsed"); $("sol-collapse-btn").innerHTML = w.classList.contains("collapsed") ? "&lsaquo;" : "&rsaquo;"; }
 function toggleSolMobilePalette() { $("sol-pal-wrap").classList.toggle("mob-open"); $("sol-pal-backdrop").classList.toggle("mob-open"); }
 
@@ -2545,29 +2661,50 @@ function renderSolFocus() {
     : cur.isCorr ? `<span class="badge" style="color:var(--green);border-color:var(--green);">Correct (+${cur.marks})</span>`
     : cur.isWrong ? `<span class="badge" style="color:var(--red);border-color:var(--red);">Incorrect (−${cur.negativeMarks})</span>`
     : `<span class="badge">Unattempted (0)</span>`;
-  $("sol-q-meta").innerHTML = `<strong>Q${cur.gNum}</strong> <span class="badge">${escapeHtml(cur.secName)}</span> ${cur.topic?`<span class="badge">${escapeHtml(cur.topic)}</span>`:""} ${stBadge} ${!rev.blind?`<span class="badge">Pick: ${cur.given!==undefined?LETTERS[cur.given]:"—"}</span>`:""} <span class="badge" style="font-family:var(--mono);">${cur.timeSec}s <small style="opacity:.75;">/${cur.secAvgSec}s</small></span> ${cur.isOverTime?'<span class="badge" style="color:var(--amber);border-color:var(--amber);">Slow</span>':''}`;
+  $("sol-q-meta").innerHTML = `<strong>Q${cur.gNum}</strong> <span class="badge">${escapeHtml(cur.secName)}</span> ${cur.isTita?'<span class="badge accent">TITA</span>':''} ${cur.topic?`<span class="badge">${escapeHtml(cur.topic)}</span>`:""} ${stBadge} ${!rev.blind?`<span class="badge">Pick: ${formatGivenLabel(cur, cur.given)}</span>`:""} <span class="badge" style="font-family:var(--mono);">${cur.timeSec}s <small style="opacity:.75;">/${cur.secAvgSec}s</small></span> ${cur.isOverTime?'<span class="badge" style="color:var(--amber);border-color:var(--amber);">Slow</span>':''}`;
   $("sol-q-img").innerHTML = cur.image ? `<img class="q-image" src="${cur.image}" alt="question figure">` : "";
   $("sol-q-stem").innerHTML = renderText(cur.text);
 
   const hideTruth = rev.blind && rev.blindPick === null;
-  $("sol-q-opts").innerHTML = cur.options.map((o, i) => {
-    const L = LETTERS[i] || (i + 1);
-    if (hideTruth) return `<button class="opt-item" onclick="pickSolBlindOpt(${i})"><span class="opt-key">${L}</span><span style="flex:1;">${renderText(o)}</span></button>`;
-    const cmp = rev.blind && rev.blindPick !== null ? rev.blindPick : cur.given;
-    let cls = "", tag = "";
-    if ((rev.solReveal.ans || (rev.blind && rev.blindPick !== null)) && i === cur.correctIndex) { cls = "correct"; tag = " ✓ Correct"; }
-    if (cmp === i && i !== cur.correctIndex) { cls = "wrong"; tag = rev.blind ? " ✗ Your Retry" : " ✗ Your Choice"; }
-    if (cmp === i && i === cur.correctIndex) { cls = "correct"; tag = rev.blind ? " ✓ Retry Correct!" : " ✓ Your Choice"; }
-    return `<div class="opt-item ${cls}" style="cursor:default;"><span class="opt-key">${L}</span><span style="flex:1;">${renderText(o)}</span><strong style="font-size:0.78rem;">${tag}</strong></div>`;
-  }).join("");
+  if (cur.isTita) {
+    if (hideTruth) {
+      $("sol-q-opts").innerHTML = `<div class="tita-wrap"><div class="tita-row"><input type="text" id="sol-blind-tita" class="tita-input" placeholder="Type answer to test yourself…" autocomplete="off" onkeydown="if(event.key==='Enter')submitSolBlindTita()" /><button type="button" class="btn btn-primary btn-sm" onclick="submitSolBlindTita()">Check</button></div></div>`;
+    } else {
+      const cmp = rev.blind && rev.blindPick !== null ? rev.blindPick : cur.given;
+      const cmpOk = cmp !== undefined && cmp !== null && String(cmp).trim() !== "" && checkTitaAnswer(cur, cmp);
+      const hasCmp = cmp !== undefined && cmp !== null && String(cmp).trim() !== "";
+      $("sol-q-opts").innerHTML = `
+        <div class="tita-wrap">
+          <div class="opt-item ${hasCmp ? (cmpOk ? 'correct' : 'wrong') : ''}" style="cursor:default;justify-content:space-between;">
+            <span><strong>${rev.blind ? 'Your Retry' : 'Your Answer'}:</strong> ${hasCmp ? escapeHtml(String(cmp)) : '<em>Unattempted</em>'}</span>
+            ${hasCmp ? (cmpOk ? '<span class="tita-badge-ok">✓</span>' : '<span class="tita-badge-no">✗</span>') : ''}
+          </div>
+          ${(rev.solReveal.ans || (rev.blind && rev.blindPick !== null)) ? `<div class="opt-item correct" style="cursor:default;justify-content:space-between;"><span><strong>Correct Answer:</strong> ${escapeHtml(titaDisplay(cur))}</span><span class="tita-badge-ok">✓</span></div>` : ''}
+        </div>`;
+    }
+  } else {
+    $("sol-q-opts").innerHTML = cur.options.map((o, i) => {
+      const L = LETTERS[i] || (i + 1);
+      if (hideTruth) return `<button class="opt-item" onclick="pickSolBlindOpt(${i})"><span class="opt-key">${L}</span><span style="flex:1;">${renderText(o)}</span></button>`;
+      const cmp = rev.blind && rev.blindPick !== null ? rev.blindPick : cur.given;
+      let cls = "", tag = "";
+      if ((rev.solReveal.ans || (rev.blind && rev.blindPick !== null)) && i === cur.correctIndex) { cls = "correct"; tag = " ✓ Correct"; }
+      if (cmp === i && i !== cur.correctIndex) { cls = "wrong"; tag = rev.blind ? " ✗ Your Retry" : " ✗ Your Choice"; }
+      if (cmp === i && i === cur.correctIndex) { cls = "correct"; tag = rev.blind ? " ✓ Retry Correct!" : " ✓ Your Choice"; }
+      return `<div class="opt-item ${cls}" style="cursor:default;"><span class="opt-key">${L}</span><span style="flex:1;">${renderText(o)}</span><strong style="font-size:0.78rem;">${tag}</strong></div>`;
+    }).join("");
+  }
 
   const bm = $("sol-blind-msg");
-  if (rev.blind && rev.blindPick === null) { bm.classList.remove("hidden"); bm.innerHTML = "Click an option above (or press <code>1–5</code>) to test yourself blind first."; }
-  else if (rev.blind && rev.blindPick !== null) { bm.classList.remove("hidden"); bm.innerHTML = rev.blindPick === cur.correctIndex ? `✅ Retry Correct! (Original: ${cur.given!==undefined?LETTERS[cur.given]:'Unattempted'})` : `❌ Retry Wrong (picked ${LETTERS[rev.blindPick]}). Correct: <strong>Option ${LETTERS[cur.correctIndex]}</strong>.`; }
-  else bm.classList.add("hidden");
+  if (rev.blind && rev.blindPick === null) { bm.classList.remove("hidden"); bm.innerHTML = cur.isTita ? "Type your answer above and click Check to test yourself blind first." : "Click an option above (or press <code>1–5</code>) to test yourself blind first."; }
+  else if (rev.blind && rev.blindPick !== null) {
+    bm.classList.remove("hidden");
+    const okRetry = cur.isTita ? checkTitaAnswer(cur, rev.blindPick) : rev.blindPick === cur.correctIndex;
+    bm.innerHTML = okRetry ? `✅ Retry Correct! (Original: ${formatGivenLabel(cur, cur.given)})` : `❌ Retry Wrong (${cur.isTita ? escapeHtml(String(rev.blindPick)) : 'picked ' + LETTERS[rev.blindPick]}). Correct: <strong>${formatCorrectLabel(cur)}</strong>.`;
+  } else bm.classList.add("hidden");
 
   $("sol-ans-box").classList.toggle("hidden", !(rev.solReveal.ans && !hideTruth));
-  $("sol-ans-box").innerHTML = `<strong>Correct Answer:</strong> Option ${LETTERS[cur.correctIndex] || (cur.correctIndex+1)} ${cur.given!==undefined?`(Original: ${LETTERS[cur.given]})`:"(Unattempted)"}`;
+  $("sol-ans-box").innerHTML = `<strong>Correct Answer:</strong> ${formatCorrectLabel(cur)} ${cur.given!==undefined && String(cur.given).trim()!=="" ? `(Original: ${formatGivenLabel(cur, cur.given)})` : "(Unattempted)"}`;
   $("sol-hint-box").classList.toggle("hidden", !(rev.solReveal.hint && cur.shortcut));
   $("sol-hint-box").innerHTML = `<strong>Shortcut:</strong> ${renderText(cur.shortcut || "No shortcut saved for this question yet.")}`;
   $("sol-exp-box").classList.toggle("hidden", !rev.solReveal.exp);
@@ -2620,7 +2757,7 @@ function renderRevCards() {
           <strong>Q${x.gNum} · ${escapeHtml(x.secName)}</strong>
           <span class="badge" style="color:${x.isCorr?'var(--green)':x.isWrong?'var(--red)':'#ca8a04'};">${x.isCorr?'Correct':x.isWrong?'Incorrect':'Skipped'}</span>
           <span class="badge">${escapeHtml(x.difficulty)}</span>
-          <span class="badge">Choice: ${x.given!==undefined?LETTERS[x.given]:"—"}</span>
+          <span class="badge">Choice: ${formatGivenLabel(x, x.given)}</span>
           <span class="badge">${x.timeSec}s <small>(avg ${x.secAvgSec}s)</small></span>
         </div>
         <div class="no-print" style="display:flex;gap:5px;">
@@ -2632,7 +2769,9 @@ function renderRevCards() {
       ${x.image?`<img class="q-image" src="${x.image}" alt="question figure">`:""}
       <div>${renderText(x.text)}</div>
       <div class="opt-list" style="margin-top:9px;">
-        ${x.options.map((o,i)=>{ let cls="",tg=""; if(rev.listReveal.ans&&i===x.correctIndex){cls="correct";tg=" ✓ Correct";} if(x.given===i&&i!==x.correctIndex){cls="wrong";tg=" ✗ Your Choice";} if(x.given===i&&i===x.correctIndex){cls="correct";tg=" ✓ Your Choice";} return `<div class="opt-item ${cls}" style="cursor:default;"><span class="opt-key">${LETTERS[i]||(i+1)}</span><span style="flex:1;">${renderText(o)}</span><strong style="font-size:0.76rem;">${tg}</strong></div>`; }).join("")}
+        ${x.isTita
+          ? `<div class="opt-item ${x.isCorr?'correct':x.isWrong?'wrong':''}" style="cursor:default;"><span><strong>Your Answer:</strong> ${formatGivenLabel(x, x.given)}</span></div>${rev.listReveal.ans?`<div class="opt-item correct" style="cursor:default;"><span><strong>Correct Answer:</strong> ${escapeHtml(titaDisplay(x))} ✓</span></div>`:""}`
+          : x.options.map((o,i)=>{ let cls="",tg=""; if(rev.listReveal.ans&&i===x.correctIndex){cls="correct";tg=" ✓ Correct";} if(x.given===i&&i!==x.correctIndex){cls="wrong";tg=" ✗ Your Choice";} if(x.given===i&&i===x.correctIndex){cls="correct";tg=" ✓ Your Choice";} return `<div class="opt-item ${cls}" style="cursor:default;"><span class="opt-key">${LETTERS[i]||(i+1)}</span><span style="flex:1;">${renderText(o)}</span><strong style="font-size:0.76rem;">${tg}</strong></div>`; }).join("")}
       </div>
       ${x.shortcut?`<div class="box-hint ${rev.listReveal.hint?'':'hidden'}"><strong>Shortcut:</strong> ${renderText(x.shortcut)}</div>`:""}
       ${x.explanation?`<div class="box-exp ${rev.listReveal.exp?'':'hidden'}"><strong>Explanation:</strong> ${renderText(x.explanation)}</div>`:""}
@@ -2688,7 +2827,9 @@ function reattemptItems(items) {
     const secObj = bySec[x.secId];
     const qObj = {
       id: x.id, passageId: x.passageText || x.passageImage ? ("p_" + x.id) : null,
+      type: x.isTita ? "tita" : "mcq", isTita: !!x.isTita,
       text: x.text, image: x.image || null, options: x.options, correctIndex: x.correctIndex,
+      correctValue: x.correctValue ?? null, acceptedAnswers: x.acceptedAnswers || null,
       difficulty: x.difficulty, topic: x.topic, marks: x.marks, negativeMarks: x.negativeMarks,
       explanation: x.explanation, shortcut: x.shortcut
     };
@@ -2762,8 +2903,8 @@ document.addEventListener("keydown", e => {
   }
   if (activeView !== "exam") return;
   const q = currentQuestion();
-  if (["1","2","3","4","5"].includes(k)) { const idx = parseInt(k, 10) - 1; if (idx < q.options.length) selectOption(idx); }
-  else if (LETTERS.includes(k)) { const idx = LETTERS.indexOf(k); if (idx < q.options.length) selectOption(idx); }
+  if (!isTitaQ(q) && ["1","2","3","4","5"].includes(k)) { const idx = parseInt(k, 10) - 1; if (idx < q.options.length) selectOption(idx); }
+  else if (!isTitaQ(q) && LETTERS.includes(k)) { const idx = LETTERS.indexOf(k); if (idx < q.options.length) selectOption(idx); }
   else if (k === "N" || e.key === "ArrowRight") saveNextQ();
   else if (k === "P" || e.key === "ArrowLeft") prevQ();
   else if (k === "M") markReviewNext();
