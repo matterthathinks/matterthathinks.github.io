@@ -251,9 +251,6 @@
     <button class="item" id="modeBtn" aria-label="Flock mode" title="Flee / Follow">
       <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 4v3M12 17v3M4 12h3M17 12h3"/></svg>
     </button>
-    <button class="item" id="trailBtn" aria-label="Trails" title="Wake trails">
-      <svg viewBox="0 0 24 24"><path d="M4 17c4-6 8-6 12-10l4 2-2 4c-4 4-8 4-14 4Z"/></svg>
-    </button>
   </div>
 </div>
 
@@ -304,7 +301,7 @@ const ctx = canvas.getContext('2d');
 const $ = id => document.getElementById(id);
 
 let W = 1, H = 1, dpr = 1;
-let lightMode = false, attractMode = false, trailsOn = true;
+let lightMode = false, attractMode = false;
 const pointer = { x: -999, y: -999, active: false };
 const rand = (a, b) => a + Math.random() * (b - a);
 const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
@@ -314,7 +311,7 @@ function initBoids() {
   const count = Math.round(clamp((W * H) / 22000, 28, 62));
   boids = Array.from({ length: count }, () => {
     const a = rand(0, Math.PI * 2), spd = rand(70, 150);
-    return { x: rand(40, W - 40), y: rand(40, H - 40), vx: Math.cos(a) * spd, vy: Math.sin(a) * spd, size: rand(0.75, 1.08), hue: rand(30, 46), trail: [] };
+    return { x: rand(40, W - 40), y: rand(40, H - 40), vx: Math.cos(a) * spd, vy: Math.sin(a) * spd, size: rand(0.75, 1.08), hue: rand(30, 46) };
   });
 }
 function resize() {
@@ -361,27 +358,11 @@ function update(dt) {
     const target = clamp(spd, 68, 210);
     b.vx = (b.vx / spd) * target; b.vy = (b.vy / spd) * target;
     b.x += b.vx * dt; b.y += b.vy * dt;
-
-    if (trailsOn) {
-      b.trail.push({ x: b.x, y: b.y });
-      if (b.trail.length > 14) b.trail.shift();
-    } else if (b.trail.length) b.trail.length = 0;
   }
 }
 
 function draw() {
   ctx.clearRect(0, 0, W, H);
-  if (trailsOn) {
-    ctx.lineCap = 'round';
-    for (const b of boids) {
-      for (let i = 1; i < b.trail.length; i++) {
-        const f = i / b.trail.length;
-        ctx.strokeStyle = lightMode ? `rgba(176,108,14,${f * 0.14})` : `rgba(247,174,48,${f * 0.16})`;
-        ctx.lineWidth = f * 1.9 * b.size;
-        ctx.beginPath(); ctx.moveTo(b.trail[i - 1].x, b.trail[i - 1].y); ctx.lineTo(b.trail[i].x, b.trail[i].y); ctx.stroke();
-      }
-    }
-  }
   for (const b of boids) {
     ctx.save();
     ctx.translate(b.x, b.y);
@@ -404,7 +385,6 @@ function syncUI() {
   document.body.classList.toggle('light', lightMode);
   $('themeBtn').innerHTML = lightMode ? ICONS.sun : ICONS.moon;
   $('modeBtn').classList.toggle('off', !attractMode);
-  $('trailBtn').classList.toggle('off', !trailsOn);
 }
 try { lightMode = localStorage.getItem('mtt-theme') === 'light'; } catch(e){}
 $('dockToggle').onclick = e => { e.stopPropagation(); $('dock').classList.toggle('open'); };
@@ -415,7 +395,6 @@ $('themeBtn').onclick = () => {
   syncUI();
 };
 $('modeBtn').onclick = () => { attractMode = !attractMode; syncUI(); };
-$('trailBtn').onclick = () => { trailsOn = !trailsOn; syncUI(); };
 
 syncUI(); resize();
 let prev = performance.now();
