@@ -1,0 +1,1401 @@
+{
+  "id": "snap-full-mock-01",
+  "exam": "snap",
+  "examType": "SNAP",
+  "stage": "full",
+  "year": 2025,
+  "title": "SNAP Full Mock Test 1",
+  "partDurations": {
+    "1": 60
+  },
+  "instructions": [
+    "All sections share a single 60-minute timer with free switching across sections.",
+    "Marking: +1 for correct, −0.25 for incorrect, 0 for unattempted."
+  ],
+  "sections": [
+    {
+      "id": "en",
+      "name": "General English",
+      "part": 1,
+      "durationMinutes": 60,
+      "passages": [],
+      "questions": [
+        {
+          "id": "snap-full-mock-01__en-01",
+          "passageId": null,
+          "text": "<p>The following sentence uses a modifier incorrectly. Choose the alternative that uses the modifier correctly in the given context.</p><p><strong>While reading the novel, the lights suddenly went out.</strong></p>",
+          "options": [
+            "The lights suddenly went out while reading the novel.",
+            "While reading the novel, I suddenly lost the lights.",
+            "While I was reading the novel, the lights suddenly went out.",
+            "Reading the novel, the lights went out suddenly."
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "error-spotting",
+          "topic": "error-spotting",
+          "subtopic": "subject-verb",
+          "topics": [
+            "error-spotting"
+          ],
+          "explanation": "'While reading the novel' has no subject, so it wrongly attaches to 'the lights'. C adds the subject: 'While <b>I was</b> reading...'. B also mentions 'I' but changes the meaning ('I lost the lights').",
+          "shortcut": "Ask: who was actually reading? The sentence must name that person."
+        },
+        {
+          "id": "snap-full-mock-01__en-02",
+          "passageId": null,
+          "text": "<p>The following sentence may contain grammatical error(s). If so, spot the error(s).</p><p><strong>He feels that the scissor that he has bought is not very sharp and cannot be used for his tailoring work.</strong></p>",
+          "options": [
+            "scissor",
+            "cannot",
+            "Both 'scissor' and 'cannot' should change",
+            "No error"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "error-spotting",
+          "topic": "error-spotting",
+          "subtopic": "subject-verb",
+          "topics": [
+            "error-spotting"
+          ],
+          "explanation": "The tool is <b>scissors</b> (plural). The full correction is 'the scissors that he has bought <b>are</b> not very sharp'. 'cannot' is correct.",
+          "shortcut": "Think of tools made of two joined parts: trousers, pliers, spectacles."
+        },
+        {
+          "id": "snap-full-mock-01__en-03",
+          "passageId": null,
+          "text": "<p>Convert the voice from active to passive.</p><p><strong>Active: The teacher had been correcting the papers before the power went out.</strong></p>",
+          "options": [
+            "The papers had been corrected by the teacher before the power went out.",
+            "The papers had been being corrected by the teacher before the power went out.",
+            "The papers were being corrected by the teacher before the power went out.",
+            "The papers have been being corrected by the teacher before the power went out."
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "error-spotting",
+          "topic": "error-spotting",
+          "subtopic": "subject-verb",
+          "topics": [
+            "error-spotting"
+          ],
+          "explanation": "Past perfect continuous passive: 'had been being corrected'. A drops the continuous aspect, C changes the tense, D uses 'have'.<br><br><em>⚠ Note: 'Had been being' sounds awkward in real English, but it is what grammar-based exams expect.</em>",
+          "shortcut": "Keep the tense and aspect: had been + V-ing becomes had been being + V3."
+        },
+        {
+          "id": "snap-full-mock-01__en-04",
+          "passageId": null,
+          "text": "<p>Choose the option that correctly completes the blank with <em>who</em>, <em>whom</em>, <em>whoever</em>, or <em>whomever</em>.</p><p><strong>The director asked for a report on the consultant, ________ he was told had already resigned.</strong></p>",
+          "options": [
+            "who",
+            "whom",
+            "whoever",
+            "whomever"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "fill-in-blanks",
+          "topic": "fill-in-blanks",
+          "subtopic": "single-filler",
+          "topics": [
+            "fill-in-blanks"
+          ],
+          "explanation": "'...the consultant, ___ had already resigned.' The blank is the subject of 'had resigned', so <b>who</b>.",
+          "shortcut": "Delete 'he was told' and see what role the blank plays."
+        },
+        {
+          "id": "snap-full-mock-01__en-05",
+          "passageId": null,
+          "text": "<p>Choose the option that correctly completes the blank with <em>who</em>, <em>whom</em>, <em>whoever</em>, or <em>whomever</em>.</p><p><strong>Give the award to ________ you think will use it best.</strong></p>",
+          "options": [
+            "who",
+            "whom",
+            "whoever",
+            "whomever"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "fill-in-blanks",
+          "topic": "fill-in-blanks",
+          "subtopic": "single-filler",
+          "topics": [
+            "fill-in-blanks"
+          ],
+          "explanation": "The clause '___ (you think) will use it best' needs a subject, so <b>whoever</b>. The whole clause is the object of 'to', which does not make the pronoun 'whomever'.",
+          "shortcut": "'you think' is an interruption. What is the subject of 'will use'?"
+        },
+        {
+          "id": "snap-full-mock-01__en-06",
+          "passageId": null,
+          "text": "<p>Identify the figure of speech involved in the following sentence:</p><p><strong>&ldquo;The pen is mightier than the sword&rdquo;</strong></p>",
+          "options": [
+            "Synecdoche",
+            "Metonymy",
+            "Antithesis",
+            "Apostrophe"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "idioms-phrases",
+          "topic": "idioms-phrases",
+          "subtopic": "figure-of-speech",
+          "topics": [
+            "idioms-phrases"
+          ],
+          "explanation": "'Pen' stands for writing and ideas, 'sword' for military force. Substitution by association is <b>metonymy</b>. Synecdoche is part-for-whole.",
+          "shortcut": "One object stands in for something closely associated with it."
+        },
+        {
+          "id": "snap-full-mock-01__en-07",
+          "passageId": null,
+          "text": "<p>Find the opposite (antonym) of: <strong>Apoplectic</strong></p>",
+          "options": [
+            "Calm",
+            "Furious",
+            "Annoyed",
+            "Relaxed"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "synonyms-antonyms",
+          "topic": "synonyms-antonyms",
+          "subtopic": "contextual-synonym",
+          "topics": [
+            "synonyms-antonyms"
+          ],
+          "explanation": "Apoplectic means furious, so the antonym is <b>calm</b>. B and C are near-synonyms. 'Relaxed' is weaker than 'calm' as an opposite of rage.",
+          "shortcut": "Apoplectic = overcome with rage."
+        },
+        {
+          "id": "snap-full-mock-01__en-08",
+          "passageId": null,
+          "text": "<p>Choose the word which best expresses the meaning of the given word.</p><p><strong>Foist</strong></p>",
+          "options": [
+            "Bestow",
+            "Impose / Palm off",
+            "Accept willingly",
+            "Clarify"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "error-spotting",
+          "topic": "error-spotting",
+          "subtopic": "subject-verb",
+          "topics": [
+            "error-spotting"
+          ],
+          "explanation": "To foist is to <b>impose</b> or palm off something unwelcome on another person.",
+          "shortcut": "You foist something unwanted on someone."
+        },
+        {
+          "id": "snap-full-mock-01__en-09",
+          "passageId": null,
+          "text": "<p>Choose the correct meaning of the idiom:</p><p><strong>Cut to the quick</strong></p>",
+          "options": [
+            "To hurt someone deeply in their emotions",
+            "To finish something quickly",
+            "To avoid unnecessary details",
+            "To suffer a minor injury"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "idioms-phrases",
+          "topic": "idioms-phrases",
+          "subtopic": "idioms",
+          "topics": [
+            "idioms-phrases"
+          ],
+          "explanation": "'Cut to the quick' means to hurt someone's feelings deeply.",
+          "shortcut": "The 'quick' is the sensitive flesh under a nail."
+        },
+        {
+          "id": "snap-full-mock-01__en-10",
+          "passageId": null,
+          "text": "<p>Complete the statement logically and grammatically:</p><p><strong>No sooner had we passed the cave than...</strong></p>",
+          "options": [
+            "a sudden roar emerged from within.",
+            "the villagers spoke about its legends.",
+            "we planned our route for the next day.",
+            "the sun had already set behind the hills."
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "error-spotting",
+          "topic": "error-spotting",
+          "subtopic": "subject-verb",
+          "topics": [
+            "error-spotting"
+          ],
+          "explanation": "A sudden roar is an immediate event. 'had already set' (D) puts the second event before the first, and B and C are not immediate.",
+          "shortcut": "'No sooner... than' needs something that happened immediately after."
+        },
+        {
+          "id": "snap-full-mock-01__en-11",
+          "passageId": null,
+          "text": "<p>Choose the option that best expresses the given sentence in Indirect speech:</p><p><strong>&ldquo;He needs to get it fixed else he'll face a lot of trouble soon&rdquo;, I told him.</strong></p>",
+          "options": [
+            "I told him that he needs to get it fixed or he will face a lot of trouble soon",
+            "I told him that he needed to get it fixed or he would face a lot of trouble soon",
+            "I told him he needed to get it fixed otherwise he faces a lot of trouble soon.",
+            "I told him he will face a lot of trouble if he doesn't get it fixed."
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "active-passive-narration",
+          "topic": "active-passive-narration",
+          "subtopic": "voice",
+          "topics": [
+            "active-passive-narration"
+          ],
+          "explanation": "needs → <b>needed</b>, will → <b>would</b>, else → or. A keeps present tense and C has 'faces'.",
+          "shortcut": "The reporting verb 'told' is past, so shift the tenses back."
+        },
+        {
+          "id": "snap-full-mock-01__en-12",
+          "passageId": null,
+          "text": "<p>Complete the statement logically and grammatically:</p><p><strong>I was really determined to get the task done so.....</strong></p>",
+          "options": [
+            "I worked late into the night to complete it.",
+            "I work late into the night to complete it.",
+            "I had worked late into the night to complete it.",
+            "I will work late into the night to complete it"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "error-spotting",
+          "topic": "error-spotting",
+          "subtopic": "subject-verb",
+          "topics": [
+            "error-spotting"
+          ],
+          "explanation": "The result follows in simple past: 'so I <b>worked</b> late into the night'. B is present, D is future, and C wrongly places the work before the determination.",
+          "shortcut": "'was determined' is past. Match it in the result clause."
+        },
+        {
+          "id": "snap-full-mock-01__en-13",
+          "passageId": null,
+          "text": "<p>Spot the grammatical error if any:</p><p><strong>Even when we run the risk of losing our lives, courage make us defend what is right and oppose what is wrong.</strong></p>",
+          "options": [
+            "No error",
+            "make",
+            "oppose",
+            "Both 'make' and 'oppose' should change"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "error-spotting",
+          "topic": "error-spotting",
+          "subtopic": "subject-verb",
+          "topics": [
+            "error-spotting"
+          ],
+          "explanation": "The subject 'courage' is singular, so it must be 'courage <b>makes</b> us'. 'oppose' is correct because it is parallel with 'defend'.",
+          "shortcut": "Find the subject of each verb."
+        },
+        {
+          "id": "snap-full-mock-01__en-14",
+          "passageId": null,
+          "text": "<p>Arrange sentences P, Q, R, S between S1 and S2 into a coherent sequence:</p><p><strong>S1:</strong> For Mao, dialectical materialism was not a static doctrine but a living method of analysis. He saw contradiction as the driving force of all development, both in nature and society.</p><p><strong>P:</strong> Mao's writings, particularly <em>On Contradiction</em> and <em>On Practice</em>, reveal how he applied dialectical materialism to questions of strategy, organization, and ideology.</p><p><strong>Q:</strong> He believed that only by identifying and resolving these contradictions could China advance toward socialism.</p><p><strong>R:</strong> This conviction shaped his insistence that the Chinese Revolution could not simply replicate the Russian path but had to grow out of China's own realities: chiefly, the semi-colonial, semi-feudal structure of its economy and the centrality of the peasantry.</p><p><strong>S:</strong> Through this lens, Mao emphasized the dynamic balance between opposites: theory and practice, leadership and mass line, reform and revolution, centralization and decentralization.</p><p><strong>S2:</strong> Dialectical materialism thus became the cornerstone of Mao's political philosophy, guiding both his revolutionary tactics and his vision of continuous struggle within socialism itself.</p>",
+          "options": [
+            "PRSQ",
+            "SRPQ",
+            "QRSP",
+            "RPSQ"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "error-spotting",
+          "topic": "error-spotting",
+          "subtopic": "subject-verb",
+          "topics": [
+            "error-spotting"
+          ],
+          "explanation": "<b>Q R S P</b>: Q picks up 'these contradictions' from S1. R's 'This conviction' refers to Q's belief. S widens the method ('Through this lens'), and P shows it in his writings before S2 concludes.",
+          "shortcut": "Find the sentence that points back to S1's 'contradiction', then follow 'This conviction'."
+        }
+      ]
+    },
+    {
+      "id": "re",
+      "name": "Analytical & Logical Reasoning",
+      "part": 1,
+      "durationMinutes": 60,
+      "passages": [],
+      "questions": [
+        {
+          "id": "snap-full-mock-01__re-01",
+          "passageId": null,
+          "text": "<p>Find the odd one out in the series: <strong>5, 10, 17, 26, 38, 50</strong></p>",
+          "options": [
+            "10",
+            "26",
+            "38",
+            "50"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "alpha-numeric-series",
+          "topic": "alpha-numeric-series",
+          "subtopic": "letter-series",
+          "topics": [
+            "alpha-numeric-series"
+          ],
+          "explanation": "The pattern is n²+1: 5, 10, 17, 26, <b>37</b>, 50. So 38 is the odd one.",
+          "shortcut": "Compare each term with a perfect square."
+        },
+        {
+          "id": "snap-full-mock-01__re-02",
+          "passageId": null,
+          "text": "<p>Find the missing term in the series: <strong>AZ, CX, FU, ?</strong></p>",
+          "options": [
+            "JQ",
+            "KP",
+            "IR",
+            "JP"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "alpha-numeric-series",
+          "topic": "alpha-numeric-series",
+          "subtopic": "letter-series",
+          "topics": [
+            "alpha-numeric-series"
+          ],
+          "explanation": "First letters: A, C, F, J (+2, +3, +4). Second letters: Z, X, U, Q (−2, −3, −4). Answer: <b>JQ</b>.",
+          "shortcut": "Track the first and second letters separately."
+        },
+        {
+          "id": "snap-full-mock-01__re-03",
+          "passageId": null,
+          "text": "<p>In a row of students, Rohan is 12th from the left end and Sunita is 15th from the right end. If they interchange their positions, Rohan becomes 20th from the left end. How many students are there in the row?</p>",
+          "options": [
+            "34",
+            "35",
+            "33",
+            "36"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "linear-seating",
+          "topic": "linear-seating",
+          "subtopic": "single-row",
+          "topics": [
+            "linear-seating"
+          ],
+          "explanation": "That seat is 20th from the left and 15th from the right. Total = 20 + 15 − 1 = <b>34</b>.",
+          "shortcut": "After swapping, Rohan sits in Sunita's old seat."
+        },
+        {
+          "id": "snap-full-mock-01__re-04",
+          "passageId": null,
+          "text": "<p>A man starts from point A, walks 10 km East, then turns to his right and walks 5 km. He again turns to his right and walks 10 km. Finally, he turns to his left and walks 5 km to reach point B. In which direction is point B from point A?</p>",
+          "options": [
+            "South",
+            "North",
+            "East",
+            "West"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "direction-sense",
+          "topic": "direction-sense",
+          "subtopic": "distance-direction",
+          "topics": [
+            "direction-sense"
+          ],
+          "explanation": "East 10, South 5, West 10, South 5. The east-west moves cancel, leaving 10 km <b>South</b>.",
+          "shortcut": "Sketch it: track east-west and north-south separately."
+        },
+        {
+          "id": "snap-full-mock-01__re-05",
+          "passageId": null,
+          "text": "<p>Each of A, B, C, D, and E belongs to a different profession among — teacher, doctor, lawyer, police-officer, and banker. A is the police-officer. B is neither the doctor nor the lawyer. C is the teacher. D is neither the banker nor the lawyer. Who among them is the banker?</p>",
+          "options": [
+            "E",
+            "B",
+            "B or E",
+            "None of the above"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "arrangements-grouping",
+          "topic": "arrangements-grouping",
+          "subtopic": "matrix-distribution",
+          "topics": [
+            "arrangements-grouping"
+          ],
+          "explanation": "A = police, C = teacher. B is not doctor or lawyer, and police and teacher are taken, so <b>B = banker</b>. Then D = doctor and E = lawyer.",
+          "shortcut": "Fix the given ones, then use B's restrictions."
+        },
+        {
+          "id": "snap-full-mock-01__re-06",
+          "passageId": null,
+          "text": "<p>Arrange the given words in dictionary order:</p><p>1. Juncture &nbsp; 2. Justice &nbsp; 3. Jumbo &nbsp; 4. Junior</p>",
+          "options": [
+            "3, 4, 1, 2",
+            "3, 1, 4, 2",
+            "3, 4, 2, 1",
+            "4, 3, 1, 2"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "arrangements-grouping",
+          "topic": "arrangements-grouping",
+          "subtopic": "matrix-distribution",
+          "topics": [
+            "arrangements-grouping"
+          ],
+          "explanation": "Third letters: Jum, Jun, Jun, Jus. So Jumbo (3), Juncture (1), Junior (4), Justice (2): <b>3, 1, 4, 2</b>.",
+          "shortcut": "Compare letter by letter after 'Ju'."
+        },
+        {
+          "id": "snap-full-mock-01__re-07",
+          "passageId": null,
+          "text": "<p>Seven friends A, B, C, D, E, F, and G are sitting in a straight line facing North.</p><ul><li>C sits third to the right of G.</li><li>G sits at one of the extreme ends of the line.</li><li>A is an immediate neighbor of C.</li><li>B sits second to the left of A.</li><li>Only two people sit between B and F.</li><li>E is not an immediate neighbor of G.</li></ul><p><strong>Who sits at the extreme right end of the line?</strong></p>",
+          "options": [
+            "D",
+            "C",
+            "E",
+            "A"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "linear-seating",
+          "topic": "linear-seating",
+          "subtopic": "single-row",
+          "topics": [
+            "linear-seating"
+          ],
+          "explanation": "G=1, so C=4. If A=3, B would be seat 1 (taken by G), so A=5 and B=3. F=6. E cannot sit next to G, so E=7 and D=2.<br>Order: <b>G D B C A F E</b>. Right end: <b>E</b>.",
+          "shortcut": "Start with G: only one end lets C be third to the right."
+        },
+        {
+          "id": "snap-full-mock-01__re-08",
+          "passageId": null,
+          "text": "<p>Using the seven-person linear seating arrangement (A–G facing North):</p><p><strong>What is the position of E with respect to C?</strong></p>",
+          "options": [
+            "Second to the left",
+            "Immediate right",
+            "Third to the right",
+            "Immediate left"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "linear-seating",
+          "topic": "linear-seating",
+          "subtopic": "single-row",
+          "topics": [
+            "linear-seating"
+          ],
+          "explanation": "C is seat 4 and E is seat 7, so E is <b>third to the right</b> of C.",
+          "shortcut": "Use the arrangement from Q21 (G D B C A F E)."
+        },
+        {
+          "id": "snap-full-mock-01__re-09",
+          "passageId": null,
+          "text": "<p>Using the seven-person linear seating arrangement (A–G facing North):</p><p><strong>Who sits exactly in the middle of the line?</strong></p>",
+          "options": [
+            "B",
+            "A",
+            "C",
+            "F"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "linear-seating",
+          "topic": "linear-seating",
+          "subtopic": "single-row",
+          "topics": [
+            "linear-seating"
+          ],
+          "explanation": "G D B <b>C</b> A F E. The middle person is C.",
+          "shortcut": "In seven seats the middle is seat 4."
+        },
+        {
+          "id": "snap-full-mock-01__re-10",
+          "passageId": null,
+          "text": "<p>In a code language, if <strong>'go to school'</strong> is coded as <strong>'la ta ma'</strong> and <strong>'study in school'</strong> is coded as <strong>'pa sa ma'</strong>, what is the code for <strong>'school'</strong>?</p>",
+          "options": [
+            "la",
+            "ta",
+            "ma",
+            "pa"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "coding-decoding",
+          "topic": "coding-decoding",
+          "subtopic": "letter-shift",
+          "topics": [
+            "coding-decoding"
+          ],
+          "explanation": "'school' is the only common word and 'ma' the only common code.",
+          "shortcut": "Find the common word and the common code."
+        },
+        {
+          "id": "snap-full-mock-01__re-11",
+          "passageId": null,
+          "text": "<p>H is the mother of I. I is the sister of J. J is married to K. K is the only son of L. L is the daughter of M. If L is the mother of N, then how is N related to M?</p>",
+          "options": [
+            "Grandson",
+            "Great-niece",
+            "Grandchild",
+            "Granddaughter"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "blood-relations",
+          "topic": "blood-relations",
+          "subtopic": "family-tree",
+          "topics": [
+            "blood-relations"
+          ],
+          "explanation": "N is the child of L, who is M's daughter, so N is M's <b>grandchild</b>. N's gender is never given.<br><br><em>⚠ Note: N could be K (then a grandson), but the question gives no way to know, so 'Grandchild' is the safe answer.</em>",
+          "shortcut": "Is N's gender stated anywhere?"
+        },
+        {
+          "id": "snap-full-mock-01__re-12",
+          "passageId": null,
+          "text": "<p>A family consists of six members P, Q, R, S, T and U. There are two married couples. Q is a doctor and the father of T. U is grandfather of R and is a contractor. S is grandmother of T and is a housewife. There is one doctor, one contractor, one nurse, one housewife and two students in the family. What is the profession of R's mother?</p>",
+          "options": [
+            "Doctor",
+            "Housewife",
+            "Nurse",
+            "Cannot be determined"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "blood-relations",
+          "topic": "blood-relations",
+          "subtopic": "family-tree",
+          "topics": [
+            "blood-relations"
+          ],
+          "explanation": "Couples are U-S and Q with the sixth member, P. So P is the mother of R and T. Remaining jobs are nurse and two students. R and T are the students, so P is the <b>nurse</b>.",
+          "shortcut": "Count couples first, then fill the leftover professions."
+        },
+        {
+          "id": "snap-full-mock-01__re-13",
+          "passageId": null,
+          "text": "<p>A clock shows 3:00. After how many minutes will the angle between the hands be 60°?</p>",
+          "options": [
+            "16 <span class='frac'><span>4</span><span>11</span></span>",
+            "21 <span class='frac'><span>9</span><span>11</span></span>",
+            "27 <span class='frac'><span>3</span><span>11</span></span>",
+            "32 <span class='frac'><span>8</span><span>11</span></span>"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "routes-networks",
+          "topic": "routes-networks",
+          "subtopic": "clocks-calendar-lr",
+          "topics": [
+            "routes-networks"
+          ],
+          "explanation": "|90 − 5.5t| = 60 gives t = 60/11 = 5 <span class='frac'><span>5</span><span>11</span></span> or t = 300/11 = <b>27 <span class='frac'><span>3</span><span>11</span></span></b>. Only the second is listed.",
+          "shortcut": "Angle = |90 − 5.5t| after 3:00."
+        },
+        {
+          "id": "snap-full-mock-01__re-14",
+          "passageId": null,
+          "text": "<p>If February 29, 2024 falls on a Thursday, on which day will February 29, 2028 fall?</p>",
+          "options": [
+            "Thursday",
+            "Tuesday",
+            "Saturday",
+            "Sunday"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "routes-networks",
+          "topic": "routes-networks",
+          "subtopic": "clocks-calendar-lr",
+          "topics": [
+            "routes-networks"
+          ],
+          "explanation": "There are 365×3 + 366 = 1461 days, and 1461 mod 7 = 5. Thursday + 5 = <b>Tuesday</b>.",
+          "shortcut": "Count the odd days between the two dates."
+        },
+        {
+          "id": "snap-full-mock-01__re-15",
+          "passageId": null,
+          "text": "<p>A clock loses 3 minutes every 2 hours. It shows the correct time at 12:00 noon on Monday. At the actual time of 6:00 PM on Wednesday, what time does the clock show?</p>",
+          "options": [
+            "4:18 PM",
+            "4:41 PM",
+            "5:39 PM",
+            "4:39 PM"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "routes-networks",
+          "topic": "routes-networks",
+          "subtopic": "clocks-calendar-lr",
+          "topics": [
+            "routes-networks"
+          ],
+          "explanation": "Noon Monday to 6 PM Wednesday is 54 h. Loss = 54/2 × 3 = 81 min. 6:00 PM − 1:21 = <b>4:39 PM</b>.",
+          "shortcut": "Find the total hours, then the total loss."
+        },
+        {
+          "id": "snap-full-mock-01__re-16",
+          "passageId": null,
+          "text": "<p><strong>Statements:</strong></p><ul><li>No snake is a bird.</li><li>Some birds are animals.</li><li>All animals need food.</li></ul><p><strong>Conclusions:</strong></p><p>I. Some snakes need food.<br/>II. No bird is a snake.</p>",
+          "options": [
+            "Only I follows",
+            "Only II follows",
+            "Both I and II follow",
+            "Neither I nor II follows"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "syllogism",
+          "topic": "syllogism",
+          "subtopic": "basic-syllogism",
+          "topics": [
+            "syllogism"
+          ],
+          "explanation": "II is the direct converse of 'No snake is a bird', so it follows. Nothing connects snakes to food, so I does not. <b>Only II</b>.",
+          "shortcut": "'No A is B' can always be reversed."
+        },
+        {
+          "id": "snap-full-mock-01__re-17",
+          "passageId": null,
+          "text": "<p><strong>Statements:</strong></p><ul><li>Some toys are pens.</li><li>Some pens are papers.</li><li>Some papers are black.</li></ul><p><strong>Conclusions:</strong></p><p>I. Some toys are black.<br/>II. No pen is black.<br/>III. No toy is black.<br/>IV. Some pens are black.</p>",
+          "options": [
+            "None follows",
+            "Either II or IV",
+            "Either I or III and either II or IV",
+            "All follow"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "syllogism",
+          "topic": "syllogism",
+          "subtopic": "basic-syllogism",
+          "topics": [
+            "syllogism"
+          ],
+          "explanation": "No definite link exists between toys and black, or pens and black. I and III form an either-or pair, and so do II and IV.",
+          "shortcut": "Look for 'some' and 'no' pairs about the same two terms."
+        },
+        {
+          "id": "snap-full-mock-01__re-18",
+          "passageId": null,
+          "text": "<p><strong>Statement I:</strong> The price of vegetables has increased significantly in the last month.</p><p><strong>Statement II:</strong> There were unseasonal heavy rains across the country last month, damaging crops.</p>",
+          "options": [
+            "Statement I is the cause and Statement II is its effect.",
+            "Statement II is the cause and Statement I is its effect.",
+            "Both statements are independent causes.",
+            "Both statements are effects of some common cause."
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "scheduling-box",
+          "topic": "scheduling-box",
+          "subtopic": "month-date-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "explanation": "Heavy rain damaged crops, which cut supply and raised prices. <b>II is the cause, I is the effect.</b>",
+          "shortcut": "Which event happened first and could produce the other?"
+        },
+        {
+          "id": "snap-full-mock-01__re-19",
+          "passageId": null,
+          "text": "<p><strong>Statement:</strong> All scientists are hardworking. Some hardworking people are not well-paid.</p><p><strong>Conclusions:</strong></p><p>I. Some scientists are not well-paid.<br/>II. Some well-paid people are scientists.</p>",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Both I and II follow",
+            "Neither I nor II follows"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "syllogism",
+          "topic": "syllogism",
+          "subtopic": "basic-syllogism",
+          "topics": [
+            "syllogism"
+          ],
+          "explanation": "Scientists are a part of hardworking people, and the not-well-paid group may or may not overlap them. So neither conclusion follows.",
+          "shortcut": "Is the middle term 'hardworking' ever distributed?"
+        },
+        {
+          "id": "snap-full-mock-01__re-20",
+          "passageId": null,
+          "text": "<p><strong>Statement:</strong> To improve the employment rate, the government should provide vocational training to the youth.</p><p><strong>Which of the following, if true, would weaken the argument?</strong></p>",
+          "options": [
+            "A large number of vocations trained youth are already unemployed.",
+            "Vocational training is often expensive for the government to implement.",
+            "Most industries prefer candidates with a traditional academic degree.",
+            "The youth are not interested in vocational training programs."
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "strengthen-weaken",
+          "topic": "strengthen-weaken",
+          "subtopic": "strengthen",
+          "topics": [
+            "strengthen-weaken"
+          ],
+          "explanation": "If many vocationally trained youth are already unemployed, training alone is unlikely to raise employment. C and D are weaker, more indirect objections.",
+          "shortcut": "Which fact shows that training does not lead to jobs?"
+        },
+        {
+          "id": "snap-full-mock-01__re-21",
+          "passageId": null,
+          "text": "<p><strong>Statement:</strong> The company has decided to lay off 20% of its workforce due to economic recession.</p><p><strong>Conclusion:</strong> The company will now be able to overcome its financial crisis.</p>",
+          "options": [
+            "The conclusion definitely follows",
+            "The conclusion probably follows",
+            "The conclusion is irrelevant",
+            "The conclusion definitely does not follow"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "syllogism",
+          "topic": "syllogism",
+          "subtopic": "basic-syllogism",
+          "topics": [
+            "syllogism"
+          ],
+          "explanation": "Layoffs cut costs, so recovery is plausible but not certain: <b>probably follows</b>.<br><br><em>⚠ Note: Debatable. A strict 'statement and conclusion' reading would choose D. 'Definitely does not follow' would mean recovery is impossible, which nothing says, so B fits this four-option scale better.</em>",
+          "shortcut": "Is success guaranteed, ruled out, or merely likely?"
+        },
+        {
+          "id": "snap-full-mock-01__re-22",
+          "passageId": null,
+          "text": "<p><strong>Statement:</strong> The quality of primary education in government schools has been a cause for concern as many students are failing to achieve basic literacy and numeracy skills.</p><p><strong>Assumptions:</strong></p><p>I. Private schools provide better primary education.<br/>II. The government has the resources and capability to improve the quality of education in its schools.</p>",
+          "options": [
+            "Only assumption I is implicit",
+            "Only assumption II is implicit",
+            "Both I and II are implicit",
+            "Neither I nor II is implicit"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "arrangements-grouping",
+          "topic": "arrangements-grouping",
+          "subtopic": "matrix-distribution",
+          "topics": [
+            "arrangements-grouping"
+          ],
+          "explanation": "The statement only reports a concern. It neither compares private schools nor proposes government action, so <b>neither</b> is required.<br><br><em>⚠ Note: Debatable. Many coaching keys choose B by reading 'concern' as a call for government action.</em>",
+          "shortcut": "Negate each assumption. Does the statement still hold?"
+        },
+        {
+          "id": "snap-full-mock-01__re-23",
+          "passageId": null,
+          "text": "<p><strong>Statement:</strong> Despite a significant increase in marketing expenditure, the sales of 'Alpha' brand smartphones have remained stagnant for the last quarter.</p><p><strong>Which of the following, if true, would best explain this phenomenon?</strong></p>",
+          "options": [
+            "The marketing campaign was widely praised for its creativity.",
+            "A major competitor launched a new model with superior features at a lower price during the same quarter.",
+            "The company increased the price of 'Alpha' brand smartphones just before the quarter began.",
+            "The overall smartphone market grew by 10% in the last quarter."
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "arrangements-grouping",
+          "topic": "arrangements-grouping",
+          "subtopic": "matrix-distribution",
+          "topics": [
+            "arrangements-grouping"
+          ],
+          "explanation": "A stronger, cheaper rival launched in the same quarter explains why more marketing did not raise sales. D makes the puzzle bigger.<br><br><em>⚠ Note: C (price rise) is also a reasonable explanation. B is the usual exam choice.</em>",
+          "shortcut": "The fact must offset the effect of extra marketing."
+        },
+        {
+          "id": "snap-full-mock-01__re-24",
+          "passageId": null,
+          "text": "<p>Large national budget deficits do not cause large trade deficits. If they did, countries with the largest budget deficits would also have the largest trade deficits. In fact, when deficit figures are adjusted so that different countries are reliably comparable to each other, there is no such correlation.</p><p><strong>If the statements above are all true, which of the following can properly be inferred on the basis of them?</strong></p>",
+          "options": [
+            "Countries with large national budget deficits tend to restrict foreign trade.",
+            "Reliable comparisons of the deficit figures of one country with those of another are impossible.",
+            "Reducing a country's national budget deficit will not necessarily result in a lowering of any trade deficit that country may have.",
+            "When countries are ordered from largest to smallest in terms of population, the smallest countries generally have the smallest budget and trade deficits."
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "arrangements-grouping",
+          "topic": "arrangements-grouping",
+          "subtopic": "matrix-distribution",
+          "topics": [
+            "arrangements-grouping"
+          ],
+          "explanation": "If one does not cause the other, cutting the budget deficit need not lower the trade deficit. B contradicts 'reliably comparable'.",
+          "shortcut": "The passage says budget deficits do not cause trade deficits."
+        },
+        {
+          "id": "snap-full-mock-01__re-25",
+          "passageId": null,
+          "text": "<p><strong>Statement:</strong> &ldquo;Democracy cannot exist without secularism.&rdquo;</p><p><strong>Which of the following statements, if true, would show that the above statement is false?</strong></p>",
+          "options": [
+            "Libya was democratic and secular but democracy could not survive there",
+            "Britain is democratic but not secular",
+            "Iran is neither democratic nor secular",
+            "North Korea is secular but not democratic"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "arrangements-grouping",
+          "topic": "arrangements-grouping",
+          "subtopic": "matrix-distribution",
+          "topics": [
+            "arrangements-grouping"
+          ],
+          "explanation": "To disprove it, find a democracy that is not secular: <b>Britain</b> (as described in the option).",
+          "shortcut": "The claim means: every democracy is secular."
+        }
+      ]
+    },
+    {
+      "id": "qa",
+      "name": "Quantitative, DI & DS",
+      "part": 1,
+      "durationMinutes": 60,
+      "passages": [],
+      "questions": [
+        {
+          "id": "snap-full-mock-01__qa-01",
+          "passageId": null,
+          "text": "<p>The income of Q is 25% less than the income of R. The income of P is 20% higher than that of Q. What percent less is P's income from R's income?</p>",
+          "options": [
+            "40%",
+            "10%",
+            "12%",
+            "8%"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "percentages",
+          "topic": "percentages",
+          "subtopic": "basic-percent",
+          "topics": [
+            "percentages"
+          ],
+          "explanation": "Q = 75 and P = 75 × 1.2 = 90, so P is <b>10%</b> less than R.",
+          "shortcut": "Take R = 100."
+        },
+        {
+          "id": "snap-full-mock-01__qa-02",
+          "passageId": null,
+          "text": "<p>In how much time (in years), will a sum of money become thrice of itself at the rate of 25% per annum simple interest?</p>",
+          "options": [
+            "6 years",
+            "8 years",
+            "12 years",
+            "10 years"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "si-ci",
+          "topic": "si-ci",
+          "subtopic": "compound-interest",
+          "topics": [
+            "si-ci"
+          ],
+          "explanation": "t = (2P × 100)/(P × 25) = <b>8 years</b>.",
+          "shortcut": "To triple, the interest must equal twice the principal."
+        },
+        {
+          "id": "snap-full-mock-01__qa-03",
+          "passageId": null,
+          "text": "<p>The half of the average value of three numbers is 20. The second number is thrice the third number and first number is twice the second number. What is the sum of smallest and largest number?</p>",
+          "options": [
+            "68",
+            "56",
+            "84",
+            "96"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "averages",
+          "topic": "averages",
+          "subtopic": "simple-average",
+          "topics": [
+            "averages"
+          ],
+          "explanation": "Sum = 3 × 40 = 120. Numbers are 6x, 3x, x, so 10x = 120 and x = 12. Smallest + largest = 12 + 72 = <b>84</b>.",
+          "shortcut": "Half the average is 20. Let the third number be x."
+        },
+        {
+          "id": "snap-full-mock-01__qa-04",
+          "passageId": null,
+          "text": "<p>If a train runs at 50 km/hr, it reaches 60 minutes earlier than its scheduled time at its destination, but if it runs at 8.33 m/s it reaches at its destination 300 minutes late. Find the correct time for the train to complete its journey.</p>",
+          "options": [
+            "10 hours",
+            "6.5 hours",
+            "7.33 hours",
+            "13.3 hours"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "tsd-boats-races",
+          "topic": "tsd-boats-races",
+          "subtopic": "relative-speed",
+          "topics": [
+            "tsd-boats-races"
+          ],
+          "explanation": "D/30 − D/50 = 6, so D = 450 km. At 50 km/h it takes 9 h, which is 1 h early. Scheduled time = <b>10 h</b>.",
+          "shortcut": "8.33 m/s = 30 km/h. The two arrival times differ by 6 h."
+        },
+        {
+          "id": "snap-full-mock-01__qa-05",
+          "passageId": null,
+          "text": "<p>If from a square of side 150 cm, a quarter-circle of radius 14 cm is cut from each of the four corners, find the remaining area.</p>",
+          "options": [
+            "10548",
+            "20872",
+            "21884",
+            "22254"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "circles",
+          "topic": "circles",
+          "subtopic": "chords-arcs",
+          "topics": [
+            "circles"
+          ],
+          "explanation": "150² − (22/7)(14²) = 22500 − 616 = <b>21884 cm²</b>.",
+          "shortcut": "Four quarter-circles make one circle."
+        },
+        {
+          "id": "snap-full-mock-01__qa-06",
+          "passageId": null,
+          "text": "<p>A and B together can complete a task in 12 days. A alone can complete the task in 18 days. In how many days can B alone complete it?</p>",
+          "options": [
+            "24",
+            "36",
+            "30",
+            "20"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "time-work-pipes",
+          "topic": "time-work-pipes",
+          "subtopic": "efficiency",
+          "topics": [
+            "time-work-pipes"
+          ],
+          "explanation": "A+B do 3 units a day and A does 2, so B does 1 and needs <b>36 days</b>.",
+          "shortcut": "Take total work = LCM(12, 18) = 36."
+        },
+        {
+          "id": "snap-full-mock-01__qa-07",
+          "passageId": null,
+          "text": "<p>If x<sup>2</sup> − 7x + 12 = 0, what are the roots?</p>",
+          "options": [
+            "(3, 4)",
+            "(2, 6)",
+            "(4, 5)",
+            "(1, 12)"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "quadratics",
+          "topic": "quadratics",
+          "subtopic": "roots-discriminant",
+          "topics": [
+            "quadratics"
+          ],
+          "explanation": "(x − 3)(x − 4) = 0, so the roots are <b>3 and 4</b>.",
+          "shortcut": "Two numbers with sum 7 and product 12."
+        },
+        {
+          "id": "snap-full-mock-01__qa-08",
+          "passageId": null,
+          "text": "<p>The least number which when divided by 12, 18, and 27 leaves a remainder of 9 is:</p>",
+          "options": [
+            "207",
+            "189",
+            "171",
+            "225"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "factors-lcm-hcf",
+          "topic": "factors-lcm-hcf",
+          "subtopic": "lcm-hcf-apps",
+          "topics": [
+            "factors-lcm-hcf"
+          ],
+          "explanation": "LCM = 108, so the numbers are 117, 225, 333... Among the options only <b>225</b> works.<br><br><em>⚠ Note: The question is flawed: the true least value is 117, which is not an option.</em>",
+          "shortcut": "The number is 9 more than a multiple of LCM(12, 18, 27)."
+        },
+        {
+          "id": "snap-full-mock-01__qa-09",
+          "passageId": null,
+          "text": "<p>The length of a rectangle is increased by 25% and the breadth is decreased by 20%. What is the percentage change in area?</p>",
+          "options": [
+            "0%",
+            "5% decrease",
+            "5% increase",
+            "10% decrease"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "mensuration-2d-3d",
+          "topic": "mensuration-2d-3d",
+          "subtopic": "2d-area-perimeter",
+          "topics": [
+            "mensuration-2d-3d"
+          ],
+          "explanation": "1.25 × 0.80 = 1, so <b>no change</b>.",
+          "shortcut": "Multiply the two factors."
+        },
+        {
+          "id": "snap-full-mock-01__qa-10",
+          "passageId": null,
+          "text": "<p>A sum of ₹12,000 is divided between A, B, and C in the ratio 2 : 3 : 5. How much does B get?</p>",
+          "options": [
+            "₹2,000",
+            "₹3,600",
+            "₹4,000",
+            "₹3,000"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "ratio-proportion",
+          "topic": "ratio-proportion",
+          "subtopic": "ratios",
+          "topics": [
+            "ratio-proportion"
+          ],
+          "explanation": "B gets 3/10 × 12000 = <b>₹3,600</b>.",
+          "shortcut": "Total parts = 10."
+        },
+        {
+          "id": "snap-full-mock-01__qa-11",
+          "passageId": null,
+          "text": "<p>Two dice are thrown. What is the probability of getting a sum of 9?</p>",
+          "options": [
+            "<span class='frac'><span>1</span><span>12</span></span>",
+            "<span class='frac'><span>1</span><span>9</span></span>",
+            "<span class='frac'><span>1</span><span>6</span></span>",
+            "<span class='frac'><span>5</span><span>36</span></span>"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "probability",
+          "topic": "probability",
+          "subtopic": "classical-probability",
+          "topics": [
+            "probability"
+          ],
+          "explanation": "(3,6), (4,5), (5,4), (6,3): 4/36 = <b>1/9</b>.",
+          "shortcut": "List the pairs that add to 9."
+        },
+        {
+          "id": "snap-full-mock-01__qa-12",
+          "passageId": null,
+          "text": "<p>A man covers a distance of 120 km at 40 km/h and returns at 60 km/h. What is his average speed?</p>",
+          "options": [
+            "48 km/h",
+            "50 km/h",
+            "52 km/h",
+            "54 km/h"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "tsd-boats-races",
+          "topic": "tsd-boats-races",
+          "subtopic": "relative-speed",
+          "topics": [
+            "tsd-boats-races"
+          ],
+          "explanation": "2 × 40 × 60 / 100 = <b>48 km/h</b>.",
+          "shortcut": "Equal distances: use 2ab/(a+b)."
+        },
+        {
+          "id": "snap-full-mock-01__qa-13",
+          "passageId": null,
+          "text": "<p>If log<sub>10</sub>(2) = 0.3010 and log<sub>10</sub>(3) = 0.4771, what is log<sub>10</sub>(12)?</p>",
+          "options": [
+            "0.7781",
+            "1.0791",
+            "1.3010",
+            "1.4771"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "logarithms",
+          "topic": "logarithms",
+          "subtopic": "log-laws",
+          "topics": [
+            "logarithms"
+          ],
+          "explanation": "2(0.3010) + 0.4771 = <b>1.0791</b>.",
+          "shortcut": "Write 12 as 2² × 3."
+        },
+        {
+          "id": "snap-full-mock-01__qa-14",
+          "passageId": null,
+          "text": "<p>The sum of three numbers in AP is 27. If 1 is added to the first number, 2 to the second, and 3 to the third, the new numbers are in GP. Find the numbers.</p>",
+          "options": [
+            "6, 9, 12",
+            "5, 9, 13",
+            "10, 9, 8",
+            "4, 9, 14"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "sequences-series",
+          "topic": "sequences-series",
+          "subtopic": "ap",
+          "topics": [
+            "sequences-series"
+          ],
+          "explanation": "Terms 9−d, 9, 9+d give (10−d)(12+d) = 11², so (d+1)² = 0 and d = −1. Numbers: <b>10, 9, 8</b> (new terms 11, 11, 11, a GP with ratio 1).",
+          "shortcut": "Middle term is 9. Or test the options for a GP."
+        },
+        {
+          "id": "snap-full-mock-01__qa-15",
+          "passageId": null,
+          "text": "<p>A container has milk and water in the ratio 5 : 3. 16 liters of mixture is taken out and replaced with water. The ratio becomes 5 : 4. Find the total quantity of mixture in the container.</p>",
+          "options": [
+            "132 L",
+            "140 L",
+            "144 L",
+            "150 L"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "mixtures-alligation",
+          "topic": "mixtures-alligation",
+          "subtopic": "alligation-rule",
+          "topics": [
+            "mixtures-alligation"
+          ],
+          "explanation": "(5/8)(1 − 16/V) = 5/9, so 1 − 16/V = 8/9 and V = <b>144 L</b>.",
+          "shortcut": "Milk is only removed, never added back. Track its fraction."
+        },
+        {
+          "id": "snap-full-mock-01__qa-16",
+          "passageId": null,
+          "text": "<p>The HCF of two numbers is 15 and LCM is 360. If one number is 45, find the other.</p>",
+          "options": [
+            "120",
+            "110",
+            "100",
+            "90"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "factors-lcm-hcf",
+          "topic": "factors-lcm-hcf",
+          "subtopic": "lcm-hcf-apps",
+          "topics": [
+            "factors-lcm-hcf"
+          ],
+          "explanation": "15 × 360 / 45 = <b>120</b>.",
+          "shortcut": "Product of the numbers = HCF × LCM."
+        },
+        {
+          "id": "snap-full-mock-01__qa-17",
+          "passageId": null,
+          "text": "<p>An electric pump can fill a cistern in 6 hours. Because of a leak in the cistern it was taking 9 hrs to fill the cistern. Find the time in which the leak can drain all the water of the cistern when full.</p>",
+          "options": [
+            "18 hours",
+            "21 hours",
+            "24 hours",
+            "27 hours"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "time-work-pipes",
+          "topic": "time-work-pipes",
+          "subtopic": "efficiency",
+          "topics": [
+            "time-work-pipes"
+          ],
+          "explanation": "1/6 − 1/9 = 1/18, so the leak empties it in <b>18 h</b>.",
+          "shortcut": "Leak rate = pump rate − net rate."
+        },
+        {
+          "id": "snap-full-mock-01__qa-18",
+          "passageId": null,
+          "text": "<p>A trader sells 2 articles at the same price. On one he gains 30% and on the other he loses 20%. Find the overall gain/loss percentage.</p>",
+          "options": [
+            "4% gain",
+            "5% loss",
+            "2% gain",
+            "1% loss"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "profit-loss-discount",
+          "topic": "profit-loss-discount",
+          "subtopic": "cp-sp-mp",
+          "topics": [
+            "profit-loss-discount"
+          ],
+          "explanation": "CPs are 400 and 650, total 1050. Total SP is 1040. Loss = 10/1050 = 0.95% ≈ <b>1% loss</b>.",
+          "shortcut": "Same selling price but different cost prices. Take SP = 520 each."
+        },
+        {
+          "id": "snap-full-mock-01__qa-19",
+          "passageId": null,
+          "text": "<p>A train covers a certain distance at 60 km/h. If the speed had been 10 km/h more, it would have taken 30 minutes less. Find the distance.</p>",
+          "options": [
+            "180 km",
+            "200 km",
+            "240 km",
+            "210 km"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "tsd-boats-races",
+          "topic": "tsd-boats-races",
+          "subtopic": "relative-speed",
+          "topics": [
+            "tsd-boats-races"
+          ],
+          "explanation": "D/60 − D/70 = 1/2 gives D/420 = 1/2, so D = <b>210 km</b>.",
+          "shortcut": "Time difference = 1/2 hour."
+        },
+        {
+          "id": "snap-full-mock-01__qa-20",
+          "passageId": null,
+          "text": "<p>A three-digit number is divisible by 3, 5, and 7. What is the largest such number less than 500?</p>",
+          "options": [
+            "420",
+            "455",
+            "490",
+            "495"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "factors-lcm-hcf",
+          "topic": "factors-lcm-hcf",
+          "subtopic": "lcm-hcf-apps",
+          "topics": [
+            "factors-lcm-hcf"
+          ],
+          "explanation": "LCM = 105, and the largest multiple below 500 is <b>420</b>.",
+          "shortcut": "Find LCM(3, 5, 7)."
+        }
+      ]
+    }
+  ]
+}

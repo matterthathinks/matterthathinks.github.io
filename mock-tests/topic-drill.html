@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cross-Paper Topic Drill — Matter That Thinks</title>
+  <meta name="description" content="Practice topic-wise questions across all mock papers with automatic duplicate skipping, filters, timers, passages, and instant explanations." />
+  <link rel="canonical" href="https://matterthathinks.github.io/mock-tests/topic-drill.html" />
+  <script data-goatcounter="https://ashutoshnayak.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+  <style>
+    :root {
+      --bg: #f6f3ee; --card: #fffdfa; --subtle: #f1ece3; --ink: #1c2128; --muted: #6e7682;
+      --line: #e2dcd0; --accent: #1d5c56; --accent-soft: #e3efec; --ok: #1c7a47; --ok-soft: #e7f3ec;
+      --no: #b23b2e; --no-soft: #f9e9e7; --warn: #8f6200; --warn-soft: #f8f0dc;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, system-ui, sans-serif;
+    }
+    [data-theme="dark"] {
+      --bg: #101317; --card: #171b21; --subtle: #1e232b; --ink: #eae7e1; --muted: #8b93a0;
+      --line: #282e37; --accent: #79c7bc; --accent-soft: #1a2d2d; --ok: #6fd39a; --ok-soft: #16291f;
+      --no: #f08a7e; --no-soft: #2e1b18; --warn: #e0b868; --warn-soft: #292214;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background: var(--bg); color: var(--ink); font-family: var(--sans); line-height: 1.55; }
+    header {
+      position: sticky; top: 0; z-index: 20; background: var(--card); border-bottom: 1px solid var(--line);
+      padding: 12px 18px; display: flex; justify-content: space-between; align-items: center; gap: 10px;
+    }
+    .brand { font-weight: 700; font-size: 1rem; color: var(--ink); text-decoration: none; }
+    .container { max-width: 900px; margin: 0 auto; padding: 20px 16px 48px; }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 20px; margin-bottom: 16px; }
+    h1 { font-size: 1.5rem; margin-bottom: 4px; }
+    .sub { color: var(--muted); font-size: 0.9rem; margin-bottom: 14px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 10px; margin-bottom: 14px; }
+    label.fld { display: flex; flex-direction: column; gap: 4px; font-size: 0.78rem; color: var(--muted); font-weight: 600; }
+    select, input[type="text"] {
+      padding: 9px 11px; border-radius: 9px; border: 1px solid var(--line); background: var(--bg);
+      color: var(--ink); font-size: 0.9rem; font-family: inherit;
+    }
+    .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+    .btn {
+      padding: 9px 14px; border-radius: 9px; border: 1px solid var(--line); background: var(--card);
+      color: var(--ink); font-size: 0.86rem; font-weight: 600; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 5px;
+    }
+    .btn:hover { border-color: var(--accent); }
+    .btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+    [data-theme="dark"] .btn-primary { color: #0c1716; }
+    .btn-danger { color: var(--no); border-color: var(--no); }
+    .btn-sm { padding: 6px 11px; font-size: 0.8rem; }
+    .pill { display: inline-block; padding: 2px 9px; border-radius: 99px; font-size: 0.74rem; font-weight: 600; background: var(--subtle); border: 1px solid var(--line); color: var(--muted); }
+    .pill.accent { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+    .passage { background: var(--subtle); border: 1px solid var(--line); border-radius: 10px; padding: 14px; margin-bottom: 14px; max-height: 260px; overflow-y: auto; font-size: 0.92rem; }
+    .q-stem { font-size: 1.02rem; margin-bottom: 14px; line-height: 1.65; }
+    .opt {
+      width: 100%; text-align: left; display: flex; gap: 10px; align-items: flex-start;
+      padding: 11px 13px; border-radius: 10px; border: 1px solid var(--line); background: var(--bg);
+      color: var(--ink); font-size: 0.94rem; cursor: pointer; margin-bottom: 8px;
+    }
+    .opt:hover:not(:disabled) { border-color: var(--accent); background: var(--accent-soft); }
+    .opt.correct { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); font-weight: 600; }
+    .opt.wrong { background: var(--no-soft); border-color: var(--no); color: var(--no); }
+    .opt-k { font-weight: 700; min-width: 20px; }
+    .exp-box { padding: 12px 14px; border-radius: 10px; border-left: 3px solid var(--accent); background: var(--accent-soft); margin-top: 12px; font-size: 0.9rem; }
+    .exp-box.ok { border-color: var(--ok); background: var(--ok-soft); }
+    .exp-box.no { border-color: var(--no); background: var(--no-soft); }
+    .topic-chips { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 10px; }
+    .topic-chip {
+      padding: 6px 11px; border-radius: 99px; border: 1px solid var(--line); background: var(--bg);
+      color: var(--ink); font-size: 0.8rem; cursor: pointer;
+    }
+    .topic-chip:hover, .topic-chip.active { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); font-weight: 600; }
+    .frac { display: inline-flex; flex-direction: column; align-items: center; vertical-align: middle; margin: 0 2px; font-size: 0.9em; line-height: 1.08; }
+    .frac > span:first-child { border-bottom: 1.3px solid currentColor; padding: 0 3px 1px; }
+    .frac > span:last-child { padding: 1px 3px 0; }
+    .hidden { display: none !important; }
+    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; margin: 14px 0; }
+    .kpi { background: var(--subtle); border: 1px solid var(--line); border-radius: 10px; padding: 12px; text-align: center; }
+    .kpi strong { font-size: 1.35rem; display: block; }
+    .kpi span { font-size: 0.76rem; color: var(--muted); }
+    .err { color: var(--no); font-size: 0.88rem; }
+    table { width: 100%; border-collapse: collapse; margin: 8px 0; font-size: 0.88rem; }
+    th, td { border: 1px solid var(--line); padding: 6px 9px; text-align: left; }
+  </style>
+</head>
+<body>
+<header>
+  <div class="row">
+    <a class="btn btn-sm" href="index.html">← Mock Portal</a>
+    <span class="brand">Topic Drill</span>
+  </div>
+  <div class="row">
+    <span class="pill accent" id="poolCountBadge">Loading…</span>
+    <button class="btn btn-sm" id="btnTheme">Dark Mode</button>
+  </div>
+</header>
+
+<main class="container">
+  <section id="setupView">
+    <div class="card">
+      <h1>Cross-Paper Topic Drill</h1>
+      <p class="sub">Practice questions pulled directly from <code>data/topic-index.json</code> across all papers — duplicates skipped automatically.</p>
+      <div id="loadErr" class="err hidden" style="margin-bottom:10px;"></div>
+
+      <div class="grid">
+        <label class="fld">Pillar
+          <select id="fPillar">
+            <option value="ALL">All Pillars</option>
+            <option value="quants">Quants &amp; DI</option>
+            <option value="reasoning">Reasoning &amp; LR</option>
+            <option value="english">English &amp; VALR</option>
+            <option value="ga">GA / GK</option>
+          </select>
+        </label>
+        <label class="fld">Topic
+          <select id="fTopic"><option value="ALL">All Topics</option></select>
+        </label>
+        <label class="fld">Exam
+          <select id="fExam"><option value="ALL">All Exams</option></select>
+        </label>
+        <label class="fld">Difficulty
+          <select id="fDiff">
+            <option value="ALL">All</option>
+            <option value="easy">Easy</option>
+            <option value="medium">Medium</option>
+            <option value="hard">Hard</option>
+          </select>
+        </label>
+        <label class="fld">Count
+          <select id="fCount">
+            <option value="10" selected>10 Qs</option>
+            <option value="20">20 Qs</option>
+            <option value="30">30 Qs</option>
+            <option value="0">All Matching</option>
+          </select>
+        </label>
+        <label class="fld">Timer
+          <select id="fTimer">
+            <option value="0" selected>Untimed</option>
+            <option value="45">45s / Q</option>
+            <option value="60">60s / Q</option>
+            <option value="90">90s / Q</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="row" style="justify-content:space-between;">
+        <div class="row">
+          <label style="font-size:0.84rem;display:flex;gap:6px;align-items:center;cursor:pointer;">
+            <input type="checkbox" id="fSkipDup" checked /> Skip duplicates
+          </label>
+          <label style="font-size:0.84rem;display:flex;gap:6px;align-items:center;cursor:pointer;">
+            <input type="checkbox" id="fShuffle" checked /> Shuffle
+          </label>
+        </div>
+        <button class="btn btn-primary" id="btnStart">Start Drill</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div style="font-weight:700;font-size:0.9rem;margin-bottom:4px;">Quick Topic Picker</div>
+      <div class="sub" style="margin-bottom:6px;">Tap any indexed topic chip to filter instantly.</div>
+      <div class="topic-chips" id="topicChips"></div>
+    </div>
+  </section>
+
+  <section id="drillView" class="hidden">
+    <div class="card">
+      <div class="row" style="justify-content:space-between;margin-bottom:10px;">
+        <div class="row">
+          <strong id="dPos">1 / 10</strong>
+          <span class="pill accent" id="dTopic"></span>
+          <span class="pill" id="dMeta"></span>
+        </div>
+        <div class="row">
+          <span class="pill" id="dTimer">Untimed</span>
+          <button class="btn btn-sm btn-danger" id="btnEnd">Finish</button>
+        </div>
+      </div>
+
+      <div id="dPassage" class="passage hidden"></div>
+      <div id="dStem" class="q-stem"></div>
+      <div id="dOpts"></div>
+      <div id="dTita" class="row hidden">
+        <input type="text" id="titaInp" placeholder="Type exact answer" style="flex:1;min-width:160px;" />
+        <button class="btn btn-primary" id="btnTitaCheck">Check</button>
+      </div>
+      <div id="dExp" class="exp-box hidden"></div>
+
+      <div class="row" style="justify-content:space-between;margin-top:16px;">
+        <button class="btn btn-sm" id="btnPrev">← Previous</button>
+        <div class="row">
+          <button class="btn btn-sm" id="btnReveal">Show Answer</button>
+          <button class="btn btn-primary btn-sm" id="btnNext">Next →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="summaryView" class="hidden">
+    <div class="card">
+      <h1>Drill Complete</h1>
+      <div class="kpi-grid" id="sumKpis"></div>
+      <div class="row">
+        <button class="btn btn-primary" id="btnRetryWrong">Retry Missed</button>
+        <button class="btn" id="btnBackSetup">New Drill</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script>
+const THEME_KEY = "mockTestThemeV1";
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+const fmtTopic = s => String(s || "").split("-").map(w => w ? w[0].toUpperCase() + w.slice(1) : "").join(" ");
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const normTita = v => String(v ?? "").trim().replace(/,/g,"").replace(/\s+/g,"").toLowerCase();
+
+function applyTheme(t) {
+  document.documentElement.dataset.theme = t;
+  $("btnTheme").textContent = t === "dark" ? "Light Mode" : "Dark Mode";
+}
+applyTheme(localStorage.getItem(THEME_KEY) === "dark" ? "dark" : "light");
+$("btnTheme").onclick = () => {
+  const nx = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+  applyTheme(nx); localStorage.setItem(THEME_KEY, nx);
+};
+
+let topicIndex = null;
+const paperCache = {};
+let drill = null, timerId = null, qRem = 0;
+
+async function init() {
+  try {
+    const res = await fetch("data/topic-index.json");
+    if (!res.ok) throw new Error("HTTP " + res.status);
+    topicIndex = await res.json();
+    $("poolCountBadge").textContent = `${topicIndex.uniqueQuestions} unique · ${topicIndex.duplicates} dupes skipped`;
+    const params = new URLSearchParams(window.location.search);
+    const pParam = params.get("pillar");
+    if (pParam && ["quants","reasoning","english","ga"].includes(pParam)) $("fPillar").value = pParam;
+    populateFilters();
+    const tParam = params.get("topic");
+    if (tParam && [...$("fTopic").options].some(o => o.value === tParam)) {
+      $("fTopic").value = tParam;
+      populateFilters();
+    }
+    const eParam = params.get("exam");
+    if (eParam && [...$("fExam").options].some(o => o.value === eParam)) $("fExam").value = eParam;
+    const dParam = params.get("difficulty");
+    if (dParam && ["easy","medium","hard"].includes(dParam)) $("fDiff").value = dParam;
+    if (params.get("autostart") === "1") $("btnStart").click();
+  } catch (e) {
+    $("poolCountBadge").textContent = "Index unavailable";
+    $("loadErr").classList.remove("hidden");
+    $("loadErr").innerHTML = `Could not fetch <code>data/topic-index.json</code>. Open via GitHub Pages or a local server (<code>python -m http.server 8000</code>).`;
+  }
+}
+
+function getAllRefs() {
+  const out = [], seen = new Set();
+  Object.values((topicIndex && topicIndex.topics) || {}).forEach(t => {
+    (t.refs || []).forEach(r => {
+      if (seen.has(r.qid)) return;
+      seen.add(r.qid);
+      out.push({ ...r, pillar: t.pillar, topic: t.slug });
+    });
+  });
+  return out;
+}
+
+function populateFilters() {
+  const topicsObj = topicIndex.topics || {};
+  const pillar = $("fPillar").value;
+  const tList = Object.values(topicsObj).filter(t => pillar === "ALL" || t.pillar === pillar)
+    .sort((a, b) => b.unique - a.unique);
+  const curTopic = $("fTopic").value;
+  $("fTopic").innerHTML = `<option value="ALL">All Topics (${tList.reduce((s,t)=>s+t.unique,0)})</option>` +
+    tList.map(t => `<option value="${esc(t.slug)}">${esc(fmtTopic(t.slug))} (${t.unique})</option>`).join("");
+  if (tList.some(t => t.slug === curTopic)) $("fTopic").value = curTopic;
+
+  const exams = [...new Set(getAllRefs().map(r => r.exam).filter(Boolean))].sort();
+  $("fExam").innerHTML = `<option value="ALL">All Exams</option>` + exams.map(e => `<option value="${esc(e)}">${esc(e.toUpperCase())}</option>`).join("");
+
+  $("topicChips").innerHTML = tList.slice(0, 36).map(t =>
+    `<button class="topic-chip ${$("fTopic").value === t.slug ? "active" : ""}" data-tk="${esc(t.slug)}">${esc(fmtTopic(t.slug))} (${t.unique})</button>`
+  ).join("");
+  $("topicChips").querySelectorAll(".topic-chip").forEach(b => {
+    b.onclick = () => { $("fTopic").value = b.dataset.tk; populateFilters(); };
+  });
+}
+
+$("fPillar").onchange = populateFilters;
+$("fTopic").onchange = populateFilters;
+
+async function loadPaper(file) {
+  if (paperCache[file]) return paperCache[file];
+  const res = await fetch(file);
+  if (!res.ok) throw new Error("Failed loading " + file);
+  const data = await res.json();
+  paperCache[file] = data;
+  return data;
+}
+
+function findQuestion(paper, qid) {
+  for (const s of (paper.sections || [])) {
+    const q = (s.questions || []).find(x => x.id === qid);
+    if (q) {
+      const p = q.passageId ? (s.passages || []).find(pp => pp.id === q.passageId) : null;
+      return { q, p, secName: s.name, paperTitle: paper.title };
+    }
+  }
+  return null;
+}
+
+async function startDrillFromRefs(refs, perQSec) {
+  if (!refs.length) { alert("No questions match those filters."); return; }
+  $("btnStart").disabled = true; $("btnStart").textContent = "Loading…";
+  try {
+    const files = [...new Set(refs.map(r => r.file))];
+    await Promise.all(files.map(loadPaper));
+    const items = [];
+    refs.forEach(r => {
+      const found = findQuestion(paperCache[r.file], r.qid);
+      if (found) items.push({ ref: r, ...found });
+    });
+    if (!items.length) { alert("Could not resolve questions from paper files."); return; }
+    drill = { items, idx: 0, ans: {}, revealed: {}, perQSec: Number(perQSec) || 0 };
+    $("setupView").classList.add("hidden");
+    $("summaryView").classList.add("hidden");
+    $("drillView").classList.remove("hidden");
+    renderQ();
+  } catch (e) {
+    alert("Error loading papers: " + e.message);
+  } finally {
+    $("btnStart").disabled = false; $("btnStart").textContent = "Start Drill";
+  }
+}
+
+$("btnStart").onclick = () => {
+  const pillar = $("fPillar").value;
+  const topic = $("fTopic").value;
+  const exam = $("fExam").value;
+  const diff = $("fDiff").value;
+  const skipDup = $("fSkipDup").checked;
+  const shuf = $("fShuffle").checked;
+  const count = Number($("fCount").value);
+  let refs = getAllRefs().filter(r => {
+    if (pillar !== "ALL" && r.pillar !== pillar) return false;
+    if (topic !== "ALL" && r.topic !== topic) return false;
+    if (exam !== "ALL" && r.exam !== exam) return false;
+    if (diff !== "ALL" && r.difficulty !== diff) return false;
+    if (skipDup && r.duplicateOf) return false;
+    return true;
+  });
+  if (shuf) refs = shuffle(refs);
+  if (count > 0) refs = refs.slice(0, count);
+  startDrillFromRefs(refs, $("fTimer").value);
+};
+
+function startTimer() {
+  clearInterval(timerId);
+  if (!drill || !drill.perQSec) { $("dTimer").textContent = "Untimed"; return; }
+  qRem = drill.perQSec;
+  $("dTimer").textContent = `${qRem}s`;
+  timerId = setInterval(() => {
+    const it = drill.items[drill.idx];
+    if (drill.ans[it.q.id] !== undefined || drill.revealed[it.q.id]) return;
+    qRem--;
+    $("dTimer").textContent = `${Math.max(0, qRem)}s`;
+    if (qRem <= 0) { drill.revealed[it.q.id] = true; clearInterval(timerId); renderQ(); }
+  }, 1000);
+}
+
+function isRight(q, val) {
+  if (val === undefined || val === null || val === "") return false;
+  if (q.type === "tita") return normTita(val) === normTita(q.answerText ?? q.answer);
+  return Number(val) === Number(q.correctIndex);
+}
+
+function renderQ() {
+  const it = drill.items[drill.idx];
+  const q = it.q;
+  const given = drill.ans[q.id];
+  const showAns = given !== undefined || !!drill.revealed[q.id];
+  const ok = given !== undefined && isRight(q, given);
+
+  $("dPos").textContent = `${drill.idx + 1} / ${drill.items.length}`;
+  $("dTopic").textContent = fmtTopic(q.primaryTopic || it.ref.topic);
+  $("dMeta").textContent = `${it.ref.exam.toUpperCase()} ${it.ref.year} · ${q.difficulty || "—"}`;
+
+  if (it.p && it.p.text) {
+    $("dPassage").classList.remove("hidden");
+    $("dPassage").innerHTML = it.p.text;
+  } else $("dPassage").classList.add("hidden");
+
+  $("dStem").innerHTML = q.text;
+
+  if (q.type === "tita") {
+    $("dOpts").innerHTML = "";
+    $("dTita").classList.remove("hidden");
+    $("titaInp").value = given !== undefined ? given : "";
+    $("titaInp").disabled = showAns;
+    $("btnTitaCheck").disabled = showAns;
+  } else {
+    $("dTita").classList.add("hidden");
+    const letters = "ABCDE";
+    $("dOpts").innerHTML = (q.options || []).map((o, i) => {
+      let cls = "opt";
+      if (showAns && i === q.correctIndex) cls += " correct";
+      else if (showAns && given === i && i !== q.correctIndex) cls += " wrong";
+      return `<button class="${cls}" data-oi="${i}" ${showAns ? "disabled" : ""}><span class="opt-k">${letters[i]}.</span><span>${o}</span></button>`;
+    }).join("");
+    $("dOpts").querySelectorAll(".opt").forEach(b => {
+      b.onclick = () => { drill.ans[q.id] = Number(b.dataset.oi); clearInterval(timerId); renderQ(); };
+    });
+  }
+
+  if (showAns) {
+    const rightLbl = q.type === "tita" ? esc(q.answerText ?? q.answer) : ("ABCDE"[q.correctIndex] || "?");
+    $("dExp").className = `exp-box ${given === undefined ? "" : (ok ? "ok" : "no")}`;
+    $("dExp").classList.remove("hidden");
+    $("dExp").innerHTML = `<strong>${given === undefined ? "Answer: " + rightLbl : (ok ? "Correct!" : "Incorrect — Answer: " + rightLbl)}</strong>` +
+      (q.explanation ? `<div style="margin-top:6px;">${q.explanation}</div>` : `<div style="margin-top:4px;color:var(--muted);">No written explanation yet for this question.</div>`) +
+      (q.shortcut ? `<div style="margin-top:6px;"><strong>Shortcut:</strong> ${q.shortcut}</div>` : "");
+  } else $("dExp").classList.add("hidden");
+
+  $("btnPrev").disabled = drill.idx === 0;
+  $("btnNext").textContent = drill.idx === drill.items.length - 1 ? "Finish →" : "Next →";
+  startTimer();
+}
+
+$("btnTitaCheck").onclick = () => {
+  const it = drill.items[drill.idx];
+  const v = $("titaInp").value.trim();
+  if (!v) return;
+  drill.ans[it.q.id] = v; clearInterval(timerId); renderQ();
+};
+$("btnReveal").onclick = () => {
+  const it = drill.items[drill.idx];
+  drill.revealed[it.q.id] = true; clearInterval(timerId); renderQ();
+};
+$("btnPrev").onclick = () => { if (drill.idx > 0) { drill.idx--; renderQ(); } };
+$("btnNext").onclick = () => {
+  if (drill.idx < drill.items.length - 1) { drill.idx++; renderQ(); }
+  else finishDrill();
+};
+$("btnEnd").onclick = finishDrill;
+
+function finishDrill() {
+  clearInterval(timerId);
+  let ok = 0, wrong = 0, skip = 0;
+  const missedRefs = [];
+  drill.items.forEach(it => {
+    const a = drill.ans[it.q.id];
+    if (a === undefined) { skip++; missedRefs.push(it.ref); }
+    else if (isRight(it.q, a)) ok++;
+    else { wrong++; missedRefs.push(it.ref); }
+  });
+  const att = ok + wrong, acc = att ? Math.round((ok / att) * 100) : 0;
+  $("drillView").classList.add("hidden");
+  $("summaryView").classList.remove("hidden");
+  $("sumKpis").innerHTML = `
+    <div class="kpi"><strong>${ok}</strong><span>Correct</span></div>
+    <div class="kpi"><strong>${wrong}</strong><span>Wrong</span></div>
+    <div class="kpi"><strong>${skip}</strong><span>Skipped</span></div>
+    <div class="kpi"><strong>${acc}%</strong><span>Accuracy</span></div>
+  `;
+  $("btnRetryWrong").disabled = !missedRefs.length;
+  $("btnRetryWrong").textContent = missedRefs.length ? `Retry Missed/Skipped (${missedRefs.length})` : "All Correct!";
+  $("btnRetryWrong").onclick = () => startDrillFromRefs(missedRefs, drill.perQSec);
+}
+$("btnBackSetup").onclick = () => {
+  $("summaryView").classList.add("hidden");
+  $("setupView").classList.remove("hidden");
+};
+
+init();
+</script>
+</body>
+</html>

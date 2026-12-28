@@ -1,0 +1,578 @@
+{
+  "id": "snap-qa-2025-pnc-drill-01",
+  "exam": "snap",
+  "examType": "SNAP",
+  "stage": "sectional",
+  "year": 2025,
+  "title": "SNAP P&C & Probability Drill",
+  "partDurations": {
+    "1": 25
+  },
+  "instructions": [
+    "All sections share a single 25-minute timer with free switching across sections.",
+    "Marking: +1 for correct, −0.25 for incorrect, 0 for unattempted."
+  ],
+  "sections": [
+    {
+      "id": "qa",
+      "name": "Quantitative, DI & DS",
+      "part": 1,
+      "durationMinutes": 25,
+      "passages": [],
+      "questions": [
+        {
+          "id": "snap-qa-2025-pnc-drill-01__qa-01",
+          "passageId": null,
+          "text": "A group of 9 people consists of 2 men and 7 women. Four specified people (the 2 men and 2 specific women) must sit together in consecutive seats. If the 2 men cannot sit next to each other, while the remaining 5 people can sit anywhere, in how many ways can all 9 people be arranged in a row?",
+          "options": [
+            "7,200",
+            "8,640",
+            "9,600",
+            "10,080"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "pnc",
+          "topic": "pnc",
+          "subtopic": "selections-combinations",
+          "topics": [
+            "pnc"
+          ],
+          "explanation": "• Inside the 4-person block: Total = 4! = 24. Ways with 2 men together = 3! × 2! = 12.<br>• Valid internal arrangements = 24 − 12 = 12.<br>• Outside the block: 1 block + 5 remaining unrestricted people = 6 units → 6! = 720 ways.<br>• Total arrangements = 12 × 720 = 8,640.",
+          "shortcut": "Solve inside the 4-person block first (Total 4! minus 2 men together). Then treat the block as 1 unit with the remaining 5 people = 6 units."
+        },
+        {
+          "id": "snap-qa-2025-pnc-drill-01__qa-02",
+          "passageId": null,
+          "text": "Five boys and four girls are to be seated in a row such that no two girls sit next to each other. In how many ways can this be done?",
+          "options": [
+            "14,400",
+            "28,800",
+            "43,200",
+            "57,600"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "pnc",
+          "topic": "pnc",
+          "subtopic": "selections-combinations",
+          "topics": [
+            "pnc"
+          ],
+          "explanation": "• Seat the 5 boys in a row: 5! = 120 ways.<br>• They create 6 gaps: _ B _ B _ B _ B _ B _.<br>• Place 4 girls into 4 of the 6 gaps: <sup>6</sup>P<sub>4</sub> = 6 × 5 × 4 × 3 = 360 ways.<br>• Total = 120 × 360 = 43,200.",
+          "shortcut": "Use the Gap Method: seat the 5 boys first to create 6 gaps, then place the 4 girls in those 6 gaps."
+        },
+        {
+          "id": "snap-qa-2025-pnc-drill-01__qa-03",
+          "passageId": null,
+          "text": "Seven distinct people A, B, C, D, E, F, and G stand in a line. A and B must stand together, while C and D must NOT stand together. How many valid arrangements exist?",
+          "options": [
+            "720",
+            "960",
+            "1,200",
+            "1,440"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "linear-equations",
+          "topic": "linear-equations",
+          "subtopic": "word-problems",
+          "topics": [
+            "linear-equations"
+          ],
+          "explanation": "• Glue [AB] as 1 unit → 6 units total → 6! × 2! = 720 × 2 = 1,440.<br>• Glue both [AB] and [CD] → 5 units total → 5! × 2! × 2! = 120 × 4 = 480.<br>• Valid arrangements = 1,440 − 480 = 960.",
+          "shortcut": "Total ways with [AB] together minus ways with BOTH [AB] and [CD] together."
+        },
+        {
+          "id": "snap-qa-2025-pnc-drill-01__qa-04",
+          "passageId": null,
+          "text": "How many 5-letter arrangements can be formed using the letters of the word 'SMART' such that the vowel 'A' and the letter 'S' are never adjacent?",
+          "options": [
+            "48",
+            "60",
+            "72",
+            "96"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "pnc",
+          "topic": "pnc",
+          "subtopic": "selections-combinations",
+          "topics": [
+            "pnc"
+          ],
+          "explanation": "• Total arrangements of SMART = 5! = 120.<br>• Treat [AS] as 1 block → 4 units → 4! × 2! = 24 × 2 = 48.<br>• Valid = 120 − 48 = 72.",
+          "shortcut": "All 5 letters are distinct! Subtract arrangements with [AS] together from 5!."
+        },
+        {
+          "id": "snap-qa-2025-pnc-drill-01__qa-05",
+          "passageId": null,
+          "text": "Eight people sit in a row. Three specific people (X, Y, Z) must sit in consecutive seats, with Y sitting strictly between X and Z. How many arrangements are possible?",
+          "options": [
+            "720",
+            "1,440",
+            "2,880",
+            "4,320"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "pnc",
+          "topic": "pnc",
+          "subtopic": "selections-combinations",
+          "topics": [
+            "pnc"
+          ],
+          "explanation": "• Internal arrangements of block [X, Y, Z] with Y in the middle = 2 (XYZ or ZYX).<br>• Treat the 3-person block as 1 unit + remaining 5 people = 6 units → 6! = 720.<br>• Total = 2 × 720 = 1,440.",
+          "shortcut": "Because Y must be between X and Z, the block can only be X-Y-Z or Z-Y-X (2 ways, not 3!)."
+        },
+        {
+          "id": "snap-qa-2025-pnc-drill-01__qa-06",
+          "passageId": null,
+          "text": "Six distinct books are placed on a shelf. In how many ways can they be arranged so that 2 particular books (Physics and Maths) are never together?",
+          "options": [
+            "240",
+            "360",
+            "480",
+            "600"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "pnc",
+          "topic": "pnc",
+          "subtopic": "selections-combinations",
+          "topics": [
+            "pnc"
+          ],
+          "explanation": "• Total arrangements = 6! = 720.<br>• With Physics & Maths together = 5! × 2! = 120 × 2 = 240.<br>• Never together = 720 − 240 = 480.",
+          "shortcut": "Total 6! minus the 2 books glued together (5! × 2!)."
+        },
+        {
+          "id": "snap-qa-2025-pnc-drill-01__qa-07",
+          "passageId": null,
+          "text": "Eight distinct people sit around a circular table. Rotations count as the same arrangement, but reflections count as different. P and Q must sit together, while R and S must not sit together. How many arrangements are possible?",
+          "options": [
+            "720",
+            "840",
+            "960",
+            "1,440"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "pnc",
+          "topic": "pnc",
+          "subtopic": "selections-combinations",
+          "topics": [
+            "pnc"
+          ],
+          "explanation": "• With [PQ] glued: 7 units in a circle → (7 − 1)! × 2! = 6! × 2 = 1,440.<br>• With both [PQ] and [RS] glued: 6 units in a circle → (6 − 1)! × 2! × 2! = 5! × 4 = 480.<br>• Valid arrangements = 1,440 − 480 = 960.",
+          "shortcut": "Glue [PQ] → (7−1)! × 2! = 1,440. Subtract both [PQ] and [RS] glued → (6−1)! × 2! × 2! = 480."
+        },
+        {
+          "id": "snap-qa-2025-pnc-drill-01__qa-08",
+          "passageId": null,
+          "text": "In how many ways can 7 people sit around a circular table if 2 particular people A and B must NOT sit together?",
+          "options": [
+            "360",
+            "480",
+            "600",
+            "720"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "pnc",
+          "topic": "pnc",
+          "subtopic": "selections-combinations",
+          "topics": [
+            "pnc"
+          ],
+          "explanation": "• Total arrangements of 7 people in a circle = (7 − 1)! = 6! = 720.<br>• With [AB] together = (6 − 1)! × 2! = 5! × 2 = 240.<br>• A and B never together = 720 − 240 = 480.",
+          "shortcut": "Total circular arrangements of 7 is 6! = 720. Subtract [AB] glued together: (6 − 1)! × 2!."
+        },
+        {
+          "id": "snap-qa-2025-pnc-drill-01__qa-09",
+          "passageId": null,
+          "text": "Four men and four women sit around a circular table such that men and women alternate. How many seating arrangements are possible?",
+          "options": [
+            "72",
+            "144",
+            "288",
+            "576"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "pnc",
+          "topic": "pnc",
+          "subtopic": "selections-combinations",
+          "topics": [
+            "pnc"
+          ],
+          "explanation": "• Seat 4 men around the circle: (4 − 1)! = 3! = 6 ways.<br>• Now the table has 4 distinct seats between the men for the 4 women.<br>• Seat 4 women in those 4 seats: 4! = 24 ways.<br>• Total = 6 × 24 = 144.",
+          "shortcut": "Seat the 4 men in a circle first in (4−1)! ways. They fix 4 alternating seats for the 4 women (4!)."
+        },
+        {
+          "id": "snap-qa-2025-pnc-drill-01__qa-10",
+          "passageId": null,
+          "text": "Six distinct beads are strung into a necklace (both rotations and reflections are considered identical). How many distinct necklaces can be formed?",
+          "options": [
+            "60",
+            "120",
+            "360",
+            "720"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "pnc",
+          "topic": "pnc",
+          "subtopic": "selections-combinations",
+          "topics": [
+            "pnc"
+          ],
+          "explanation": "• Circular arrangements with distinct reflections = (6 − 1)! = 5! = 120.<br>• Since flipping a necklace produces the same arrangement, divide by 2.<br>• Total distinct necklaces = 120 / 2 = 60.",
+          "shortcut": "For a necklace/garland where flipping gives the same arrangement, use (n − 1)! / 2."
+        },
+        {
+          "id": "snap-qa-2025-pnc-drill-01__qa-11",
+          "passageId": null,
+          "text": "Six people sit around a circular table. A, B, and C must sit together in consecutive seats. In how many ways can all 6 be seated?",
+          "options": [
+            "18",
+            "24",
+            "36",
+            "48"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "pnc",
+          "topic": "pnc",
+          "subtopic": "selections-combinations",
+          "topics": [
+            "pnc"
+          ],
+          "explanation": "• Treat [ABC] as 1 unit → 1 + 3 = 4 units around the circle.<br>• Arrange 4 units in a circle: (4 − 1)! = 3! = 6 ways.<br>• Arrange A, B, C inside the block: 3! = 6 ways.<br>• Total = 6 × 6 = 36.",
+          "shortcut": "Glue [ABC] as 1 block + 3 other people = 4 units around a circle, times 3! for internal swaps."
+        },
+        {
+          "id": "snap-qa-2025-pnc-drill-01__qa-12",
+          "passageId": null,
+          "text": "Five executives and three interns sit around a round table. If no two interns sit next to each other, how many seating arrangements are possible?",
+          "options": [
+            "1,440",
+            "2,160",
+            "2,880",
+            "4,320"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "pnc",
+          "topic": "pnc",
+          "subtopic": "selections-combinations",
+          "topics": [
+            "pnc"
+          ],
+          "explanation": "• Seat 5 executives around the circle: (5 − 1)! = 4! = 24 ways.<br>• This creates exactly 5 gaps around the circle.<br>• Place 3 interns into 3 of the 5 gaps: <sup>5</sup>P<sub>3</sub> = 5 × 4 × 3 = 60 ways.<br>• Total = 24 × 60 = 1,440.",
+          "shortcut": "Seat the 5 executives in a circle first → (5 − 1)! ways, creating 5 gaps for the 3 interns."
+        },
+        {
+          "id": "snap-qa-2025-pnc-drill-01__qa-13",
+          "passageId": null,
+          "text": "A committee of 3 members is to be formed from 5 men and 4 women. What is the probability that the committee includes at least 2 women?",
+          "options": [
+            "17/42",
+            "6/21",
+            "13/28",
+            "37/84"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "probability",
+          "topic": "probability",
+          "subtopic": "classical-probability",
+          "topics": [
+            "probability"
+          ],
+          "explanation": "• Total ways = <sup>9</sup>C<sub>3</sub> = (9×8×7)/6 = 84.<br>• Case 1 (2W, 1M): <sup>4</sup>C<sub>2</sub> × <sup>5</sup>C<sub>1</sub> = 6 × 5 = 30.<br>• Case 2 (3W, 0M): <sup>4</sup>C<sub>3</sub> × <sup>5</sup>C<sub>0</sub> = 4 × 1 = 4.<br>• Probability = (30 + 4) / 84 = 34/84 = 17/42.",
+          "shortcut": "Remember BOTH cases for 'at least 2 women': (2W, 1M) AND (3W, 0M)."
+        },
+        {
+          "id": "snap-qa-2025-pnc-drill-01__qa-14",
+          "passageId": null,
+          "text": "A box contains 5 red, 4 blue, and 3 green balls. Three balls are drawn simultaneously without replacement. Given that the three balls are not all of the same colour, what is the probability that exactly two are red?",
+          "options": [
+            "7/22",
+            "14/41",
+            "7/20",
+            "10/41"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "probability",
+          "topic": "probability",
+          "subtopic": "classical-probability",
+          "topics": [
+            "probability"
+          ],
+          "explanation": "• Favorable (2 Red, 1 non-Red): <sup>5</sup>C<sub>2</sub> × <sup>7</sup>C<sub>1</sub> = 10 × 7 = 70.<br>• Total draws = <sup>12</sup>C<sub>3</sub> = 220. All same colour = <sup>5</sup>C<sub>3</sub> + <sup>4</sup>C<sub>3</sub> + <sup>3</sup>C<sub>3</sub> = 10 + 4 + 1 = 15.<br>• Restricted sample space = 220 − 15 = 205.<br>• Probability = 70 / 205 = 14/41.",
+          "shortcut": "Find n(Exactly 2 Red) / n(Not all same colour). Denominator is 220 − 15 = 205 = 5 × 41!"
+        },
+        {
+          "id": "snap-qa-2025-pnc-drill-01__qa-15",
+          "passageId": null,
+          "text": "Two fair dice are rolled simultaneously. Given that the sum of the numbers is greater than 9, what is the probability that at least one die shows a 6?",
+          "options": [
+            "1/2",
+            "2/3",
+            "3/4",
+            "5/6"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "probability",
+          "topic": "probability",
+          "subtopic": "classical-probability",
+          "topics": [
+            "probability"
+          ],
+          "explanation": "• Sum = 10: (4,6), (5,5), (6,4) — 3 outcomes.<br>• Sum = 11: (5,6), (6,5) — 2 outcomes.<br>• Sum = 12: (6,6) — 1 outcome. Total restricted = 6 outcomes.<br>• Outcomes with at least one 6: all except (5,5) → 5? Wait: (4,6), (6,4), (5,6), (6,5), (6,6) = 5? Check options—oh! In sum ≥ 10 it's 5/6! Re-check carefully: 5/6 is Option D.",
+          "shortcut": "List the restricted outcomes where sum > 9 (i.e., sum is 10, 11, or 12)."
+        },
+        {
+          "id": "snap-qa-2025-pnc-drill-01__qa-16",
+          "passageId": null,
+          "text": "A bag has 4 white and 6 black balls. Two balls are drawn simultaneously. What is the probability that at least one ball is white?",
+          "options": [
+            "1/3",
+            "2/3",
+            "1/2",
+            "3/5"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "probability",
+          "topic": "probability",
+          "subtopic": "classical-probability",
+          "topics": [
+            "probability"
+          ],
+          "explanation": "• Total ways = <sup>10</sup>C<sub>2</sub> = 45.<br>• Ways to draw both black = <sup>6</sup>C<sub>2</sub> = 15.<br>• P(at least 1 white) = 1 − (15/45) = 1 − 1/3 = 2/3.",
+          "shortcut": "Use complement: 1 − P(both black) is much faster!"
+        },
+        {
+          "id": "snap-qa-2025-pnc-drill-01__qa-17",
+          "passageId": null,
+          "text": "Three fair coins are tossed simultaneously. Given that at least one coin shows a Head, what is the probability that exactly two coins show Heads?",
+          "options": [
+            "3/8",
+            "3/7",
+            "4/7",
+            "1/2"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "probability",
+          "topic": "probability",
+          "subtopic": "classical-probability",
+          "topics": [
+            "probability"
+          ],
+          "explanation": "• Restricted outcomes (at least 1 Head) = 8 − 1 = 7.<br>• Exactly 2 Heads: HHT, HTH, THH = 3 outcomes.<br>• Probability = 3/7.",
+          "shortcut": "Total outcomes = 8. Remove TTT → restricted sample space = 7."
+        },
+        {
+          "id": "snap-qa-2025-pnc-drill-01__qa-18",
+          "passageId": null,
+          "text": "From a standard deck of 52 cards, 2 cards are drawn simultaneously. Given that both cards are red, what is the probability that both are hearts?",
+          "options": [
+            "1/4",
+            "6/25",
+            "12/51",
+            "13/26"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "probability",
+          "topic": "probability",
+          "subtopic": "classical-probability",
+          "topics": [
+            "probability"
+          ],
+          "explanation": "• n(Both Red) = <sup>26</sup>C<sub>2</sub> = (26 × 25) / 2 = 325.<br>• n(Both Hearts) = <sup>13</sup>C<sub>2</sub> = (13 × 12) / 2 = 78.<br>• Probability = 78 / 325 = 6 / 25.",
+          "shortcut": "Both red means choosing 2 from 26 red cards. Both hearts means choosing 2 from 13 hearts."
+        },
+        {
+          "id": "snap-qa-2025-pnc-drill-01__qa-19",
+          "passageId": null,
+          "text": "Box A contains 5 red and 3 blue balls. Box B contains 3 red and 5 blue balls. A random mechanism selects A with probability 2/3 and B with probability 1/3. Two balls are drawn without replacement from the selected box. Given that both balls are red, what is the probability that Box A was selected?",
+          "options": [
+            "10/13",
+            "5/7",
+            "20/23",
+            "2/3"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "probability",
+          "topic": "probability",
+          "subtopic": "classical-probability",
+          "topics": [
+            "probability"
+          ],
+          "explanation": "• Weight for Box A = 2 × <sup>5</sup>C<sub>2</sub> = 2 × 10 = 20.<br>• Weight for Box B = 1 × <sup>3</sup>C<sub>2</sub> = 1 × 3 = 3.<br>• P(Box A | Both Red) = 20 / (20 + 3) = 20/23.",
+          "shortcut": "Drop common denominators! Multiply prior numerator × ways to pick 2 red: A = 2 × <sup>5</sup>C<sub>2</sub>, B = 1 × <sup>3</sup>C<sub>2</sub>."
+        },
+        {
+          "id": "snap-qa-2025-pnc-drill-01__qa-20",
+          "passageId": null,
+          "text": "Factory X produces 60% of a company's phones and 2% of them are defective. Factory Y produces 40% of the phones and 5% of them are defective. If a randomly chosen phone is defective, what is the probability it came from Factory Y?",
+          "options": [
+            "3/8",
+            "1/2",
+            "5/8",
+            "2/3"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "probability",
+          "topic": "probability",
+          "subtopic": "classical-probability",
+          "topics": [
+            "probability"
+          ],
+          "explanation": "• Defective weight from X = 60 × 2 = 120.<br>• Defective weight from Y = 40 × 5 = 200.<br>• P(Y | Defective) = 200 / (120 + 200) = 200 / 320 = 5/8.",
+          "shortcut": "Compute defective weights directly: X = 60 × 2, Y = 40 × 5."
+        },
+        {
+          "id": "snap-qa-2025-pnc-drill-01__qa-21",
+          "passageId": null,
+          "text": "Urn 1 has 4 red and 2 green balls. Urn 2 has 2 red and 4 green balls. Urn 1 is chosen with probability 1/4 and Urn 2 with probability 3/4. One ball is drawn and found to be red. What is the probability it came from Urn 1?",
+          "options": [
+            "2/5",
+            "1/2",
+            "2/3",
+            "4/9"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "probability",
+          "topic": "probability",
+          "subtopic": "classical-probability",
+          "topics": [
+            "probability"
+          ],
+          "explanation": "• Weight for Urn 1 = 1 × 4 = 4.<br>• Weight for Urn 2 = 3 × 2 = 6.<br>• P(Urn 1 | Red) = 4 / (4 + 6) = 4/10 = 2/5.",
+          "shortcut": "Equal total balls (6) and equal prior denominators (4)! Weight 1 = 1 × 4, Weight 2 = 3 × 2."
+        },
+        {
+          "id": "snap-qa-2025-pnc-drill-01__qa-22",
+          "passageId": null,
+          "text": "A student knows the answer to a multiple-choice question (4 options) with probability 3/4 and guesses with probability 1/4. If he guesses, he gets it right with probability 1/4. Given that he answered correctly, what is the probability he actually knew the answer?",
+          "options": [
+            "3/4",
+            "12/13",
+            "9/10",
+            "4/5"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "probability",
+          "topic": "probability",
+          "subtopic": "classical-probability",
+          "topics": [
+            "probability"
+          ],
+          "explanation": "• P(Knew & Right) = (3/4) × 1 = 12/16.<br>• P(Guessed & Right) = (1/4) × (1/4) = 1/16.<br>• P(Knew | Right) = 12 / (12 + 1) = 12/13.",
+          "shortcut": "Weight(Knew & Right) = (3/4) × 1 = 12/16. Weight(Guessed & Right) = (1/4) × (1/4) = 1/16."
+        },
+        {
+          "id": "snap-qa-2025-pnc-drill-01__qa-23",
+          "passageId": null,
+          "text": "Bag A has 3 white and 2 black balls. Bag B has 2 white and 3 black balls. A fair coin is tossed: Heads selects Bag A, Tails selects Bag B. One ball is drawn and it is white. What is the probability that the coin showed Heads?",
+          "options": [
+            "1/2",
+            "3/5",
+            "2/5",
+            "3/4"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "probability",
+          "topic": "probability",
+          "subtopic": "classical-probability",
+          "topics": [
+            "probability"
+          ],
+          "explanation": "• Priors are both 1/2, so they cancel out cleanly.<br>• Bag A white weight = 3; Bag B white weight = 2.<br>• P(Heads / Bag A | White) = 3 / (3 + 2) = 3/5.",
+          "shortcut": "Priors are equal (1/2 and 1/2) and totals are equal (5), so just take 3 / (3 + 2)."
+        },
+        {
+          "id": "snap-qa-2025-pnc-drill-01__qa-24",
+          "passageId": null,
+          "text": "A person speaks the truth 3 out of 4 times. He rolls a fair die and reports that it is a 6. What is the probability that it is actually a 6?",
+          "options": [
+            "1/6",
+            "3/8",
+            "1/2",
+            "3/4"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "probability",
+          "topic": "probability",
+          "subtopic": "classical-probability",
+          "topics": [
+            "probability"
+          ],
+          "explanation": "• Drop the common denominator (6 × 4 = 24).<br>• Weight(Actual 6 & Truth) = 1 × 3 = 3.<br>• Weight(Not 6 & Lie) = 5 × 1 = 5.<br>• P(Actual 6 | Reports 6) = 3 / (3 + 5) = 3/8.",
+          "shortcut": "Weight(Actually 6 & says 6) = (1/6) × (3/4). Weight(Not 6 & lies saying 6) = (5/6) × (1/4)."
+        }
+      ]
+    }
+  ]
+}

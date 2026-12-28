@@ -1,0 +1,1443 @@
+{
+  "id": "snap-full-2024-set-2",
+  "exam": "snap",
+  "examType": "SNAP",
+  "stage": "full",
+  "year": 2024,
+  "title": "SNAP 2024 Question Paper — Set 2",
+  "partDurations": {
+    "1": 60
+  },
+  "instructions": [
+    "All sections share a single 60-minute timer with free switching across sections.",
+    "Marking: +1 for correct, −0.25 for incorrect, 0 for unattempted."
+  ],
+  "sections": [
+    {
+      "id": "en",
+      "name": "General English",
+      "part": 1,
+      "durationMinutes": 60,
+      "passages": [],
+      "questions": [
+        {
+          "id": "snap-full-2024-set-2__en-01",
+          "passageId": null,
+          "text": "<p>The following sentence has been split into four segments. Identify the segment that contains an inappropriately used preposition.</p><p class=\"quote-line\">The hiker stumbled upon a beautiful waterfall / at the end of the trail / and marvelled on its majestic beauty / for several minutes.</p>",
+          "options": [
+            "The hiker stumbled upon a beautiful waterfall",
+            "at the end of the trail",
+            "and marvelled on its majestic beauty",
+            "for several minutes"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "error-spotting",
+          "topic": "error-spotting",
+          "subtopic": "subject-verb",
+          "topics": [
+            "error-spotting"
+          ],
+          "explanation": "The correct preposition with 'marvel' is 'at' ('and marvelled at its majestic beauty'), making segment C incorrect.",
+          "shortcut": "Check fixed prepositions with verbs of wonder/admiration: 'marvel at', not 'marvel on'."
+        },
+        {
+          "id": "snap-full-2024-set-2__en-02",
+          "passageId": null,
+          "text": "<p>Select the grammatically incorrect sentences:</p><div class=\"stmt-box\"><div><strong>A)</strong> The thing the Time Traveller held in his hand was a glittering metallic framework, scarcely larger than a small clock, and very delicately made.</div><div><strong>B)</strong> There was ivory in it, and some transparent crystalline substance.</div><div><strong>C)</strong> And now I must be explicit, for this that follows &mdash; unless his explanation is to be accepted an absolutely unaccountable thing.</div><div><strong>D)</strong> Taking one of the small octagonal tables that were scattered about the room, and setting it in front of the fire, with two legs on the hearthrug.</div><div><strong>E)</strong> On this table he placed the mechanism.</div></div>",
+          "options": [
+            "AC",
+            "BD",
+            "BE",
+            "CD"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "error-spotting",
+          "topic": "error-spotting",
+          "subtopic": "subject-verb",
+          "topics": [
+            "error-spotting"
+          ],
+          "explanation": "In sentence C, removing the parenthetical clause leaves 'for this that follows an absolutely unaccountable thing'—missing the finite verb 'is'. Sentence D consists only of participial clauses ('Taking... and setting...') with no main clause or subject (dangling modifier). Hence C and D are incorrect.",
+          "shortcut": "Strip parenthetical dashes in C ('this that follows an absolutely unaccountable thing' lacks a main verb 'is'), and check if D has a finite main verb."
+        },
+        {
+          "id": "snap-full-2024-set-2__en-03",
+          "passageId": null,
+          "text": "<p>Select the option that represents the given sentence in the passive voice:</p><p class=\"quote-line\">The reforms could have affected a large number of marginal workers.</p>",
+          "options": [
+            "A large number of marginal workers were affected by the reforms.",
+            "A large number of marginal workers could have been affected by the reforms.",
+            "A large number of marginal workers could have affected the reforms.",
+            "A large number of marginal workers can be affected by the reforms."
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "active-passive-narration",
+          "topic": "active-passive-narration",
+          "subtopic": "voice",
+          "topics": [
+            "active-passive-narration"
+          ],
+          "explanation": "The active modal perfect 'could have affected' becomes 'could have been affected' in passive voice while preserving the hypothetical sense (b).",
+          "shortcut": "Modal perfect active ('could have + V3') converts to passive as 'could have been + V3'."
+        },
+        {
+          "id": "snap-full-2024-set-2__en-04",
+          "passageId": null,
+          "text": "<p>Fill in the blank with an appropriate word:</p><p class=\"quote-line\">Pakistan has approached the United Nations after India ________ to revoke the Indus water treaty.</p>",
+          "options": [
+            "told",
+            "call",
+            "threatened",
+            "talked"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "fill-in-blanks",
+          "topic": "fill-in-blanks",
+          "subtopic": "single-filler",
+          "topics": [
+            "fill-in-blanks"
+          ],
+          "explanation": "'Threatened to revoke' fits both grammatically (past tense followed by to-infinitive) and contextually (c).",
+          "shortcut": "Only one verb takes a direct infinitive ('to revoke') in past tense here."
+        },
+        {
+          "id": "snap-full-2024-set-2__en-05",
+          "passageId": null,
+          "text": "<p>Choose the option that would fit <strong>both</strong> the given blanks:</p><div class=\"stmt-box\"><div>1. The jury failed to grasp the full ________ of her testimony.</div><div>2. You have to pay duties on goods that you ________ into the country.</div></div>",
+          "options": [
+            "extent",
+            "meaning",
+            "import",
+            "bring"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "error-spotting",
+          "topic": "error-spotting",
+          "subtopic": "subject-verb",
+          "topics": [
+            "error-spotting"
+          ],
+          "explanation": "'Import' means significance/meaning in the first sentence ('full import of her testimony') and bringing foreign goods into a country in the second (c).",
+          "shortcut": "Look for a homonym meaning both 'significance/implication' and 'bring goods in from abroad'."
+        },
+        {
+          "id": "snap-full-2024-set-2__en-06",
+          "passageId": null,
+          "text": "<p>Identify the figure of speech in the below-given sentence:</p><p class=\"quote-line\">I am feeling awfully good today.</p>",
+          "options": [
+            "Oxymoron",
+            "Synecdoche",
+            "Anti-Climax",
+            "Euphemism"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "idioms-phrases",
+          "topic": "idioms-phrases",
+          "subtopic": "figure-of-speech",
+          "topics": [
+            "idioms-phrases"
+          ],
+          "explanation": "Combining two contradictory words ('awfully' and 'good') is an Oxymoron (a).",
+          "shortcut": "Notice two contradictory terms placed side by side: 'awfully' and 'good'."
+        },
+        {
+          "id": "snap-full-2024-set-2__en-07",
+          "passageId": null,
+          "text": "<p>Select the antonym of:</p><p class=\"stem-word\"><strong>Diffidence</strong></p>",
+          "options": [
+            "Timorousness",
+            "Meekness",
+            "Timidity",
+            "Confidence"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "synonyms-antonyms",
+          "topic": "synonyms-antonyms",
+          "subtopic": "contextual-synonym",
+          "topics": [
+            "synonyms-antonyms"
+          ],
+          "explanation": "'Diffidence' means modesty or shyness resulting from a lack of self-confidence; its antonym is 'Confidence' (d).",
+          "shortcut": "Timorousness, meekness, and timidity are all synonyms of diffidence (shyness/self-doubt)."
+        },
+        {
+          "id": "snap-full-2024-set-2__en-08",
+          "passageId": null,
+          "text": "<p>Select the option which best captures the meaning of the compound word given below:</p><p class=\"stem-word\"><strong>Thoroughfare</strong></p>",
+          "options": [
+            "A festivity or exhibition",
+            "A valuable deal",
+            "A main road",
+            "A fight"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "error-spotting",
+          "topic": "error-spotting",
+          "subtopic": "subject-verb",
+          "topics": [
+            "error-spotting"
+          ],
+          "explanation": "A 'thoroughfare' is a main road or public highway connecting one place to another (c).",
+          "shortcut": "Derived from 'through' + 'fare' (a passage or public way through)."
+        },
+        {
+          "id": "snap-full-2024-set-2__en-09",
+          "passageId": null,
+          "text": "<p>Identify the correct phrasal verb to complete the sentence:</p><p class=\"quote-line\">The team continued to slack off on their responsibilities, causing the manager to ________ on them.</p>",
+          "options": [
+            "cut into",
+            "look up",
+            "go off",
+            "pick out"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "fill-in-blanks",
+          "topic": "fill-in-blanks",
+          "subtopic": "single-filler",
+          "topics": [
+            "fill-in-blanks"
+          ],
+          "explanation": "'Go off (on someone)' means to lose one's temper and scold angrily (c).",
+          "shortcut": "Which phrasal verb means 'to explode in anger / lose one's temper at someone'?"
+        },
+        {
+          "id": "snap-full-2024-set-2__en-10",
+          "passageId": null,
+          "text": "<p>Select the word with the correct spelling:</p>",
+          "options": [
+            "idiosyncrasy",
+            "posession",
+            "wierd",
+            "jist"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "spellings",
+          "topic": "spellings",
+          "subtopic": "misspelled-word",
+          "topics": [
+            "spellings"
+          ],
+          "explanation": "'Idiosyncrasy' is spelled correctly. The others should be 'possession', 'weird', and 'gist' (a).",
+          "shortcut": "Check double-s in possession, 'ei' in weird, and 'g' in gist."
+        },
+        {
+          "id": "snap-full-2024-set-2__en-11",
+          "passageId": null,
+          "text": "<p>Identify the origin/source of the given word below:</p><p class=\"stem-word\"><strong>Check</strong></p>",
+          "options": [
+            "French",
+            "Persian",
+            "Italian",
+            "Polish"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "error-spotting",
+          "topic": "error-spotting",
+          "subtopic": "subject-verb",
+          "topics": [
+            "error-spotting"
+          ],
+          "explanation": "The word 'check' originated in Persian (from 'shah', meaning king, used in chess) (b).",
+          "shortcut": "Comes from chess ('Shah' = King in Persian, via 'Shah mat' / checkmate)."
+        },
+        {
+          "id": "snap-full-2024-set-2__en-12",
+          "passageId": null,
+          "text": "<p>Which of the following statements are grammatically correct?</p><div class=\"stmt-box\"><div><strong>A)</strong> Looking around the class, only a few hands were raised in response</div><div><strong>B)</strong> I was under the impression that the firm was being managed by the engineer from China</div><div><strong>C)</strong> Being the first born, she has always had a lot of responsibility on her shoulders</div></div>",
+          "options": [
+            "A only",
+            "C only",
+            "A and B only",
+            "B and C only"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "error-spotting",
+          "topic": "error-spotting",
+          "subtopic": "subject-verb",
+          "topics": [
+            "error-spotting"
+          ],
+          "explanation": "Statement A has a dangling modifier because 'hands' cannot look around the class. Statements B and C are grammatically correct (d).",
+          "shortcut": "In A, 'Looking around the class' modifies 'only a few hands' (hands cannot look around!)."
+        },
+        {
+          "id": "snap-full-2024-set-2__en-13",
+          "passageId": null,
+          "text": "<p>Choose the sentence in which the word <strong>&lsquo;fall&rsquo;</strong> is <strong>incorrectly</strong> used:</p>",
+          "options": [
+            "The team fell apart as soon as differences started cropping up",
+            "The boy stumbled on the brick and fell down on the road",
+            "After the disastrous event, Sam had a big fall out with his family",
+            "His hair started falling off as soon as he turned fifty"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "error-spotting",
+          "topic": "error-spotting",
+          "subtopic": "subject-verb",
+          "topics": [
+            "error-spotting"
+          ],
+          "explanation": "The idiomatic phrasal verb for losing hair is 'fall out', not 'fall off', making D incorrect (d).",
+          "shortcut": "Hair sheds from the scalp—we say hair 'falls out', not 'falls off'."
+        },
+        {
+          "id": "snap-full-2024-set-2__en-14",
+          "passageId": null,
+          "text": "<p>Read the passage and identify the parts of speech for the numbered words:</p><p class=\"quote-line\">The <u>MBA (1)</u> is hardly a prerequisite for success, but <u>it (2)</u> certainly <u>helps (3)</u>, and it has been getting more <u>important (4)</u> in recent years. <u>Most (5)</u> MBA programs equip their graduates to understand <u>how (6)</u> to deal with many of the important questions that their organizations will need to <u>tackle (7)</u> over time, <u>and (8)</u> that they will face in their careers.</p>",
+          "options": [
+            "1-Noun, 2-Pronoun, 3-Adverb, 4-Adjective, 5-Adjective, 8-Conjunction",
+            "1-Noun, 3-Adjective, 4-Adjective, 6-Adverb, 7-Adverb, 8-Article",
+            "1-Noun, 2-Pronoun, 4-Adjective, 7-Adverb, 8-Conjunction",
+            "2-Pronoun, 3-Verb, 4-Adjective, 7-Verb, 8-Conjunction"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "error-spotting",
+          "topic": "error-spotting",
+          "subtopic": "subject-verb",
+          "topics": [
+            "error-spotting"
+          ],
+          "explanation": "2 ('it') = Pronoun, 3 ('helps') = Verb, 4 ('important') = Adjective, 7 ('tackle') = Verb, and 8 ('and') = Conjunction (d).",
+          "shortcut": "Eliminate quickly: (3) 'helps' is a Verb (eliminates A & B); (7) 'tackle' is a Verb (eliminates C)."
+        },
+        {
+          "id": "snap-full-2024-set-2__en-15",
+          "passageId": null,
+          "text": "<p>Rearrange the four sentences in proper order to form a logical and meaningful paragraph:</p><div class=\"seq-list\"><div><strong>A.</strong> One of the most prominent and romantic characters in the history of the Oriental world is Cyrus the Great.</div><div><strong>B.</strong> The territory over which Cyrus bore rule extended nearly three thousand miles from east to west, and fifteen hundred miles from north to south.</div><div><strong>C.</strong> He was the founder and organizer of the greatest empire the world has seen.</div><div><strong>D.</strong> Even with such a big empire, it is a matter of regret that so little is really known of the Persian hero, both in the matter of events and also of exact dates.</div></div>",
+          "options": [
+            "ACBD",
+            "CABD",
+            "ABDC",
+            "CBAD"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "para-jumbles",
+          "topic": "para-jumbles",
+          "subtopic": "sentence-rearrangement",
+          "topics": [
+            "para-jumbles"
+          ],
+          "explanation": "A introduces Cyrus the Great, C states he founded the greatest empire, B details the geographical extent of that empire, and D concludes with 'Even with such a big empire...' Sequence: ACBD (a).",
+          "shortcut": "A introduces Cyrus the Great; C calls him founder of the greatest empire; B gives the empire's dimensions; D refers back to 'such a big empire'."
+        }
+      ]
+    },
+    {
+      "id": "re",
+      "name": "Analytical & Logical Reasoning",
+      "part": 1,
+      "durationMinutes": 60,
+      "passages": [
+        {
+          "id": "P_Q22_24",
+          "text": "<div style=\"font-weight:700;margin-bottom:8px;font-size:0.95rem;\">Laptop Distribution Puzzle (Q22–Q24)</div><p>An organization decides to distribute seven types of laptops on weekdays starting from Monday to Sunday. The seven laptops to be distributed are of <strong>Sony, Acer, Asus, Dell, HP, Lenovo</strong> and <strong>HCL</strong>, but not necessarily in the same order.</p><ul class=\"ctx-list\"><li>Dell laptops are to be given on Saturday.</li><li>Lenovo laptops are given just after Asus laptops, and Asus laptops are not given on Wednesday.</li><li>HP laptops are given three days after the distribution of Asus laptops.</li><li>Acer laptops are distributed just after Sony laptops.</li><li>HCL laptops are distributed before Acer laptops.</li><li>HP laptops are distributed after Dell laptops.</li></ul>"
+        },
+        {
+          "id": "P_Q31",
+          "text": "<div style=\"font-weight:700;margin-bottom:8px;font-size:0.95rem;\">Visual Sequence — Figure Series (Q31)</div><p class=\"ctx-note\">Which one of the five answer figures should come after the problem figures if the sequence were continued?</p><div class=\"svg-box\"><svg viewBox=\"0 0 380 156\" width=\"100%\" style=\"max-width:440px;height:auto;display:block;margin:0 auto\" role=\"img\" aria-label=\"Q31 Problem and Answer Figures\"><text x=\"10\" y=\"13\" font-size=\"11\" font-weight=\"bold\" fill=\"currentColor\">Problem figures</text><g transform=\"translate(10,18)\"><rect x=\"0\" y=\"0\" width=\"68\" height=\"48\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"10\" cy=\"8\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"26\" cy=\"8\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"42\" cy=\"8\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"58\" cy=\"8\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"10\" cy=\"19\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"26\" cy=\"19\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"42\" cy=\"19\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"58\" cy=\"19\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"10\" cy=\"30\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"26\" cy=\"30\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"42\" cy=\"30\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"58\" cy=\"30\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"10\" cy=\"41\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"26\" cy=\"41\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"42\" cy=\"41\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"58\" cy=\"41\" r=\"1.7\" fill=\"currentColor\"/><line x1=\"10\" y1=\"8\" x2=\"26\" y2=\"8\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"42\" y1=\"41\" x2=\"58\" y2=\"41\" stroke=\"currentColor\" stroke-width=\"1.6\"/><polygon points=\"10,30 26,19 26,41\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"10\" y1=\"30\" x2=\"26.0\" y2=\"30.0\" stroke=\"currentColor\" stroke-width=\"1.2\"/></g><g transform=\"translate(82,18)\"><rect x=\"0\" y=\"0\" width=\"68\" height=\"48\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"10\" cy=\"8\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"26\" cy=\"8\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"42\" cy=\"8\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"58\" cy=\"8\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"10\" cy=\"19\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"26\" cy=\"19\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"42\" cy=\"19\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"58\" cy=\"19\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"10\" cy=\"30\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"26\" cy=\"30\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"42\" cy=\"30\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"58\" cy=\"30\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"10\" cy=\"41\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"26\" cy=\"41\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"42\" cy=\"41\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"58\" cy=\"41\" r=\"1.7\" fill=\"currentColor\"/><line x1=\"26\" y1=\"8\" x2=\"42\" y2=\"8\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"26\" y1=\"41\" x2=\"42\" y2=\"41\" stroke=\"currentColor\" stroke-width=\"1.6\"/><polygon points=\"26,19 42,8 42,30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"26\" y1=\"19\" x2=\"42.0\" y2=\"19.0\" stroke=\"currentColor\" stroke-width=\"1.2\"/></g><g transform=\"translate(154,18)\"><rect x=\"0\" y=\"0\" width=\"68\" height=\"48\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"10\" cy=\"8\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"26\" cy=\"8\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"42\" cy=\"8\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"58\" cy=\"8\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"10\" cy=\"19\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"26\" cy=\"19\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"42\" cy=\"19\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"58\" cy=\"19\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"10\" cy=\"30\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"26\" cy=\"30\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"42\" cy=\"30\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"58\" cy=\"30\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"10\" cy=\"41\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"26\" cy=\"41\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"42\" cy=\"41\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"58\" cy=\"41\" r=\"1.7\" fill=\"currentColor\"/><line x1=\"42\" y1=\"8\" x2=\"58\" y2=\"8\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"10\" y1=\"41\" x2=\"26\" y2=\"41\" stroke=\"currentColor\" stroke-width=\"1.6\"/><polygon points=\"26,30 42,19 42,41\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"26\" y1=\"30\" x2=\"42.0\" y2=\"30.0\" stroke=\"currentColor\" stroke-width=\"1.2\"/></g><g transform=\"translate(226,18)\"><rect x=\"0\" y=\"0\" width=\"68\" height=\"48\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"10\" cy=\"8\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"26\" cy=\"8\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"42\" cy=\"8\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"58\" cy=\"8\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"10\" cy=\"19\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"26\" cy=\"19\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"42\" cy=\"19\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"58\" cy=\"19\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"10\" cy=\"30\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"26\" cy=\"30\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"42\" cy=\"30\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"58\" cy=\"30\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"10\" cy=\"41\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"26\" cy=\"41\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"42\" cy=\"41\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"58\" cy=\"41\" r=\"1.7\" fill=\"currentColor\"/><line x1=\"26\" y1=\"8\" x2=\"42\" y2=\"8\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"26\" y1=\"41\" x2=\"42\" y2=\"41\" stroke=\"currentColor\" stroke-width=\"1.6\"/><polygon points=\"26,19 42,8 42,30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"26\" y1=\"19\" x2=\"42.0\" y2=\"19.0\" stroke=\"currentColor\" stroke-width=\"1.2\"/></g><g transform=\"translate(298,18)\"><rect x=\"0\" y=\"0\" width=\"68\" height=\"48\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"10\" cy=\"8\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"26\" cy=\"8\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"42\" cy=\"8\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"58\" cy=\"8\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"10\" cy=\"19\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"26\" cy=\"19\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"42\" cy=\"19\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"58\" cy=\"19\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"10\" cy=\"30\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"26\" cy=\"30\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"42\" cy=\"30\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"58\" cy=\"30\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"10\" cy=\"41\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"26\" cy=\"41\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"42\" cy=\"41\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"58\" cy=\"41\" r=\"1.7\" fill=\"currentColor\"/><line x1=\"10\" y1=\"8\" x2=\"26\" y2=\"8\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"42\" y1=\"41\" x2=\"58\" y2=\"41\" stroke=\"currentColor\" stroke-width=\"1.6\"/><polygon points=\"42,30 58,19 58,41\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"42\" y1=\"30\" x2=\"58.0\" y2=\"30.0\" stroke=\"currentColor\" stroke-width=\"1.2\"/></g><text x=\"10\" y=\"83\" font-size=\"11\" font-weight=\"bold\" fill=\"currentColor\">Answer figures</text><g transform=\"translate(10,88)\"><rect x=\"0\" y=\"0\" width=\"68\" height=\"48\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"10\" cy=\"8\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"26\" cy=\"8\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"42\" cy=\"8\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"58\" cy=\"8\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"10\" cy=\"19\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"26\" cy=\"19\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"42\" cy=\"19\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"58\" cy=\"19\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"10\" cy=\"30\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"26\" cy=\"30\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"42\" cy=\"30\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"58\" cy=\"30\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"10\" cy=\"41\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"26\" cy=\"41\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"42\" cy=\"41\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"58\" cy=\"41\" r=\"1.7\" fill=\"currentColor\"/><line x1=\"26\" y1=\"8\" x2=\"42\" y2=\"8\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"26\" y1=\"41\" x2=\"42\" y2=\"41\" stroke=\"currentColor\" stroke-width=\"1.6\"/><polygon points=\"26,19 42,8 42,30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"26\" y1=\"19\" x2=\"42.0\" y2=\"19.0\" stroke=\"currentColor\" stroke-width=\"1.2\"/></g><text x=\"44\" y=\"150\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">(1)</text><g transform=\"translate(82,88)\"><rect x=\"0\" y=\"0\" width=\"68\" height=\"48\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"10\" cy=\"8\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"26\" cy=\"8\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"42\" cy=\"8\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"58\" cy=\"8\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"10\" cy=\"19\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"26\" cy=\"19\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"42\" cy=\"19\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"58\" cy=\"19\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"10\" cy=\"30\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"26\" cy=\"30\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"42\" cy=\"30\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"58\" cy=\"30\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"10\" cy=\"41\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"26\" cy=\"41\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"42\" cy=\"41\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"58\" cy=\"41\" r=\"1.7\" fill=\"currentColor\"/><line x1=\"42\" y1=\"8\" x2=\"58\" y2=\"8\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"10\" y1=\"41\" x2=\"26\" y2=\"41\" stroke=\"currentColor\" stroke-width=\"1.6\"/><polygon points=\"26,30 42,19 42,41\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"26\" y1=\"30\" x2=\"42.0\" y2=\"30.0\" stroke=\"currentColor\" stroke-width=\"1.2\"/></g><text x=\"116\" y=\"150\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">(2)</text><g transform=\"translate(154,88)\"><rect x=\"0\" y=\"0\" width=\"68\" height=\"48\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"10\" cy=\"8\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"26\" cy=\"8\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"42\" cy=\"8\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"58\" cy=\"8\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"10\" cy=\"19\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"26\" cy=\"19\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"42\" cy=\"19\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"58\" cy=\"19\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"10\" cy=\"30\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"26\" cy=\"30\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"42\" cy=\"30\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"58\" cy=\"30\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"10\" cy=\"41\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"26\" cy=\"41\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"42\" cy=\"41\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"58\" cy=\"41\" r=\"1.7\" fill=\"currentColor\"/><line x1=\"26\" y1=\"8\" x2=\"42\" y2=\"8\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"26\" y1=\"41\" x2=\"42\" y2=\"41\" stroke=\"currentColor\" stroke-width=\"1.6\"/><polygon points=\"26,19 42,8 42,30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"26\" y1=\"19\" x2=\"42.0\" y2=\"19.0\" stroke=\"currentColor\" stroke-width=\"1.2\"/></g><text x=\"188\" y=\"150\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">(3)</text><g transform=\"translate(226,88)\"><rect x=\"0\" y=\"0\" width=\"68\" height=\"48\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"10\" cy=\"8\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"26\" cy=\"8\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"42\" cy=\"8\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"58\" cy=\"8\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"10\" cy=\"19\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"26\" cy=\"19\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"42\" cy=\"19\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"58\" cy=\"19\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"10\" cy=\"30\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"26\" cy=\"30\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"42\" cy=\"30\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"58\" cy=\"30\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"10\" cy=\"41\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"26\" cy=\"41\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"42\" cy=\"41\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"58\" cy=\"41\" r=\"1.7\" fill=\"currentColor\"/><line x1=\"10\" y1=\"8\" x2=\"26\" y2=\"8\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"42\" y1=\"41\" x2=\"58\" y2=\"41\" stroke=\"currentColor\" stroke-width=\"1.6\"/><polygon points=\"26,19 42,8 42,30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"26\" y1=\"19\" x2=\"42.0\" y2=\"19.0\" stroke=\"currentColor\" stroke-width=\"1.2\"/></g><text x=\"260\" y=\"150\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">(4)</text><g transform=\"translate(298,88)\"><rect x=\"0\" y=\"0\" width=\"68\" height=\"48\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"10\" cy=\"8\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"26\" cy=\"8\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"42\" cy=\"8\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"58\" cy=\"8\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"10\" cy=\"19\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"26\" cy=\"19\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"42\" cy=\"19\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"58\" cy=\"19\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"10\" cy=\"30\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"26\" cy=\"30\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"42\" cy=\"30\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"58\" cy=\"30\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"10\" cy=\"41\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"26\" cy=\"41\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"42\" cy=\"41\" r=\"1.7\" fill=\"currentColor\"/><circle cx=\"58\" cy=\"41\" r=\"1.7\" fill=\"currentColor\"/><line x1=\"42\" y1=\"8\" x2=\"58\" y2=\"8\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"10\" y1=\"41\" x2=\"26\" y2=\"41\" stroke=\"currentColor\" stroke-width=\"1.6\"/><polygon points=\"26,30 42,19 42,41\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"26\" y1=\"30\" x2=\"42.0\" y2=\"30.0\" stroke=\"currentColor\" stroke-width=\"1.2\"/></g><text x=\"332\" y=\"150\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">(5)</text></svg></div>"
+        },
+        {
+          "id": "P_Q32",
+          "text": "<div style=\"font-weight:700;margin-bottom:8px;font-size:0.95rem;\">Visual Sequence — Rotation Series (Q32)</div><p class=\"ctx-note\">Which one of the five answer figures should come after the problem figures if the sequence were continued?</p><div class=\"svg-box\"><svg viewBox=\"0 0 380 162\" width=\"100%\" style=\"max-width:440px;height:auto;display:block;margin:0 auto\" role=\"img\" aria-label=\"Q32 Problem and Answer Figures\"><text x=\"10\" y=\"13\" font-size=\"11\" font-weight=\"bold\" fill=\"currentColor\">Problem figures</text><g transform=\"translate(10,18)\"><rect x=\"0\" y=\"0\" width=\"68\" height=\"52\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><g transform=\"translate(34,26) rotate(0)\"><polygon points=\"0,-19 16,-6 16,16 -16,16 -16,-6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"-4\" y=\"-11\" width=\"8\" height=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"/><line x1=\"0\" y1=\"1\" x2=\"0\" y2=\"11\" stroke=\"currentColor\" stroke-width=\"1.3\"/><polyline points=\"-3,8 0,11 3,8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\"/></g></g><g transform=\"translate(82,18)\"><rect x=\"0\" y=\"0\" width=\"68\" height=\"52\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><g transform=\"translate(34,26) rotate(45)\"><polygon points=\"0,-19 16,-6 16,16 -16,16 -16,-6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"-4\" y=\"-11\" width=\"8\" height=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"/><line x1=\"0\" y1=\"11\" x2=\"0\" y2=\"1\" stroke=\"currentColor\" stroke-width=\"1.3\"/><polyline points=\"-3,4 0,1 3,4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\"/></g></g><g transform=\"translate(154,18)\"><rect x=\"0\" y=\"0\" width=\"68\" height=\"52\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><g transform=\"translate(34,26) rotate(135)\"><polygon points=\"0,-19 16,-6 16,16 -16,16 -16,-6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"-4\" y=\"-11\" width=\"8\" height=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"/><line x1=\"0\" y1=\"11\" x2=\"0\" y2=\"1\" stroke=\"currentColor\" stroke-width=\"1.3\"/><polyline points=\"-3,4 0,1 3,4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\"/></g></g><g transform=\"translate(226,18)\"><rect x=\"0\" y=\"0\" width=\"68\" height=\"52\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><g transform=\"translate(34,26) rotate(270)\"><polygon points=\"0,-19 16,-6 16,16 -16,16 -16,-6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"-4\" y=\"-11\" width=\"8\" height=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"/><line x1=\"0\" y1=\"1\" x2=\"0\" y2=\"11\" stroke=\"currentColor\" stroke-width=\"1.3\"/><polyline points=\"-3,8 0,11 3,8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\"/></g></g><g transform=\"translate(298,18)\"><rect x=\"0\" y=\"0\" width=\"68\" height=\"52\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><g transform=\"translate(34,26) rotate(90)\"><polygon points=\"0,-19 16,-6 16,16 -16,16 -16,-6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"-4\" y=\"-11\" width=\"8\" height=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"/><line x1=\"0\" y1=\"1\" x2=\"0\" y2=\"11\" stroke=\"currentColor\" stroke-width=\"1.3\"/><polyline points=\"-3,8 0,11 3,8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\"/></g></g><text x=\"10\" y=\"87\" font-size=\"11\" font-weight=\"bold\" fill=\"currentColor\">Answer figures</text><g transform=\"translate(10,92)\"><rect x=\"0\" y=\"0\" width=\"68\" height=\"52\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><g transform=\"translate(34,26) rotate(45)\"><polygon points=\"0,-19 16,-6 16,16 -16,16 -16,-6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"-4\" y=\"-11\" width=\"8\" height=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"/><line x1=\"0\" y1=\"11\" x2=\"0\" y2=\"1\" stroke=\"currentColor\" stroke-width=\"1.3\"/><polyline points=\"-3,4 0,1 3,4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\"/></g></g><text x=\"44\" y=\"158\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">(1)</text><g transform=\"translate(82,92)\"><rect x=\"0\" y=\"0\" width=\"68\" height=\"52\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><g transform=\"translate(34,26) rotate(315)\"><polygon points=\"0,-19 16,-6 16,16 -16,16 -16,-6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"-4\" y=\"-11\" width=\"8\" height=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"/><line x1=\"0\" y1=\"11\" x2=\"0\" y2=\"1\" stroke=\"currentColor\" stroke-width=\"1.3\"/><polyline points=\"-3,4 0,1 3,4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\"/></g></g><text x=\"116\" y=\"158\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">(2)</text><g transform=\"translate(154,92)\"><rect x=\"0\" y=\"0\" width=\"68\" height=\"52\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><g transform=\"translate(34,26) rotate(180)\"><polygon points=\"0,-19 16,-6 16,16 -16,16 -16,-6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"-4\" y=\"-11\" width=\"8\" height=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"/><line x1=\"0\" y1=\"1\" x2=\"0\" y2=\"11\" stroke=\"currentColor\" stroke-width=\"1.3\"/><polyline points=\"-3,8 0,11 3,8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\"/></g></g><text x=\"188\" y=\"158\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">(3)</text><g transform=\"translate(226,92)\"><rect x=\"0\" y=\"0\" width=\"68\" height=\"52\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><g transform=\"translate(34,26) rotate(270)\"><polygon points=\"0,-19 16,-6 16,16 -16,16 -16,-6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"-4\" y=\"-11\" width=\"8\" height=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"/><line x1=\"0\" y1=\"1\" x2=\"0\" y2=\"11\" stroke=\"currentColor\" stroke-width=\"1.3\"/><polyline points=\"-3,8 0,11 3,8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\"/></g></g><text x=\"260\" y=\"158\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">(4)</text><g transform=\"translate(298,92)\"><rect x=\"0\" y=\"0\" width=\"68\" height=\"52\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><g transform=\"translate(34,26) rotate(315)\"><polygon points=\"0,-19 16,-6 16,16 -16,16 -16,-6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"-4\" y=\"-11\" width=\"8\" height=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"/><line x1=\"0\" y1=\"1\" x2=\"0\" y2=\"11\" stroke=\"currentColor\" stroke-width=\"1.3\"/><polyline points=\"-3,8 0,11 3,8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\"/></g></g><text x=\"332\" y=\"158\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">(5)</text></svg></div>"
+        }
+      ],
+      "questions": [
+        {
+          "id": "snap-full-2024-set-2__re-01",
+          "passageId": null,
+          "text": "<p>Identify the incorrect term of the series:</p><p class=\"stem-word\"><strong>4, 18, 48, 100, 180, 295</strong></p>",
+          "options": [
+            "18",
+            "295",
+            "180",
+            "48"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "alpha-numeric-series",
+          "topic": "alpha-numeric-series",
+          "subtopic": "letter-series",
+          "topics": [
+            "alpha-numeric-series"
+          ],
+          "explanation": "Terms follow n<sup>3</sup> − n<sup>2</sup>: 2<sup>3</sup>−2<sup>2</sup>=4, 3<sup>3</sup>−3<sup>2</sup>=18, 4<sup>3</sup>−4<sup>2</sup>=48, 5<sup>3</sup>−5<sup>2</sup>=100, 6<sup>3</sup>−6<sup>2</sup>=180, 7<sup>3</sup>−7<sup>2</sup>=343−49=294 (not 295) (b).",
+          "shortcut": "Check n<sup>3</sup> − n<sup>2</sup> for n = 2, 3, 4, 5, 6, 7."
+        },
+        {
+          "id": "snap-full-2024-set-2__re-02",
+          "passageId": null,
+          "text": "<p>What should come in place of the question mark (?) in the following number series?</p><p class=\"stem-word\"><strong>5, 8, 10, 16, 20, 32, ?</strong></p>",
+          "options": [
+            "38",
+            "36",
+            "44",
+            "40"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "alpha-numeric-series",
+          "topic": "alpha-numeric-series",
+          "subtopic": "letter-series",
+          "topics": [
+            "alpha-numeric-series"
+          ],
+          "explanation": "Alternating terms double each step: 5 → 10 → 20 → 40 (and 8 → 16 → 32) (d).",
+          "shortcut": "Split into two alternating series: (5, 10, 20, ?) and (8, 16, 32)."
+        },
+        {
+          "id": "snap-full-2024-set-2__re-03",
+          "passageId": null,
+          "text": "<p>Select the related number from the given options:</p><p class=\"stem-word\"><strong>78 : 225 :: 89 : ?</strong></p>",
+          "options": [
+            "305",
+            "289",
+            "324",
+            "296"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "arrangements-grouping",
+          "topic": "arrangements-grouping",
+          "subtopic": "matrix-distribution",
+          "topics": [
+            "arrangements-grouping"
+          ],
+          "explanation": "7 + 8 = 15 ⇒ 15<sup>2</sup> = 225. Similarly, 8 + 9 = 17 ⇒ 17<sup>2</sup> = 289 (b).",
+          "shortcut": "Sum the digits of 78: 7 + 8 = 15, and 15<sup>2</sup> = 225."
+        },
+        {
+          "id": "snap-full-2024-set-2__re-04",
+          "passageId": null,
+          "text": "<p><strong>Statements:</strong></p><div class=\"stmt-box\"><div>1) Some letters are pins.</div><div>2) Some keys are eyes.</div><div>3) All letters are keys.</div></div><p><strong>Conclusions:</strong></p><div class=\"stmt-box\"><div>1) Some pins are not letters.</div><div>2) All pins are letters.</div></div>",
+          "options": [
+            "Only 1 follows",
+            "Only 2 follows",
+            "Either 1 or 2 follows",
+            "Both 1 and 2 follows"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "syllogism",
+          "topic": "syllogism",
+          "subtopic": "basic-syllogism",
+          "topics": [
+            "syllogism"
+          ],
+          "explanation": "Since only 'Some letters are pins' is known, either all pins are inside letters or at least some pins are outside letters. Thus Conclusions 1 and 2 form a complementary either/or pair (c).",
+          "shortcut": "'Some pins are not letters' and 'All pins are letters' form a complementary (Some not + All) pair."
+        },
+        {
+          "id": "snap-full-2024-set-2__re-05",
+          "passageId": null,
+          "text": "<p><strong>Statements:</strong></p><div class=\"stmt-box\"><div>Some pins are boards.</div><div>Some boards are white.</div><div>No pin is a box.</div></div><p><strong>Conclusions:</strong></p><div class=\"stmt-box\"><div>Conclusion I: Some boxes are not boards</div><div>Conclusion II: No pins are white</div></div>",
+          "options": [
+            "If only conclusion I follows",
+            "If only conclusion II follows",
+            "If either conclusion I or II follows",
+            "If neither conclusion I or II follows"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "syllogism",
+          "topic": "syllogism",
+          "subtopic": "basic-syllogism",
+          "topics": [
+            "syllogism"
+          ],
+          "explanation": "All boxes could be inside the non-pin portion of boards (falsifying I), and pins can overlap white (falsifying II). Neither follows (d).",
+          "shortcut": "All boxes can lie completely inside boards (disjoint from pins), and pins can overlap white."
+        },
+        {
+          "id": "snap-full-2024-set-2__re-06",
+          "passageId": null,
+          "text": "<p>Select the odd number from the given alternatives:</p>",
+          "options": [
+            "1",
+            "243",
+            "256",
+            "32"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "arrangements-grouping",
+          "topic": "arrangements-grouping",
+          "subtopic": "matrix-distribution",
+          "topics": [
+            "arrangements-grouping"
+          ],
+          "explanation": "1 = 1<sup>5</sup>, 32 = 2<sup>5</sup>, and 243 = 3<sup>5</sup> are all 5th powers of natural numbers, whereas 256 (= 2<sup>8</sup> or 4<sup>4</sup>) is not a 5th power (c).",
+          "shortcut": "Check fifth powers: 1<sup>5</sup> = 1, 2<sup>5</sup> = 32, 3<sup>5</sup> = 243."
+        },
+        {
+          "id": "snap-full-2024-set-2__re-07",
+          "passageId": "P_Q22_24",
+          "text": "<p>If HCL is related with Tuesday, Sony is related with Wednesday, similarly Lenovo is related with which day?</p>",
+          "options": [
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "routes-networks",
+          "topic": "routes-networks",
+          "subtopic": "clocks-calendar-lr",
+          "topics": [
+            "routes-networks"
+          ],
+          "explanation": "Order Mon–Sun is HCL, Sony, Acer, Asus, Lenovo, Dell, HP. Since HCL (Mon) → Tuesday (+1 day) and Sony (Tue) → Wednesday (+1 day), Lenovo (Fri) relates to Saturday (c).",
+          "shortcut": "Schedule: Mon=HCL, Tue=Sony, Wed=Acer, Thu=Asus, Fri=Lenovo, Sat=Dell, Sun=HP. Notice the +1 day shift in the analogy!"
+        },
+        {
+          "id": "snap-full-2024-set-2__re-08",
+          "passageId": "P_Q22_24",
+          "text": "<p>On which day of the week are Lenovo laptops distributed?</p>",
+          "options": [
+            "Tuesday",
+            "Wednesday",
+            "Friday",
+            "Sunday"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "routes-networks",
+          "topic": "routes-networks",
+          "subtopic": "clocks-calendar-lr",
+          "topics": [
+            "routes-networks"
+          ],
+          "explanation": "Dell is on Saturday, so HP (after Dell) is on Sunday. Asus (3 days before HP) is on Thursday, and Lenovo (just after Asus) is on Friday (c).",
+          "shortcut": "Dell = Saturday, HP = Sunday, Asus = 3 days before HP (Thursday), and Lenovo is just after Asus."
+        },
+        {
+          "id": "snap-full-2024-set-2__re-09",
+          "passageId": "P_Q22_24",
+          "text": "<p>Which laptops are distributed just between the days when Lenovo and HP are distributed?</p>",
+          "options": [
+            "Asus",
+            "Dell",
+            "Sony",
+            "HCL"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "routes-networks",
+          "topic": "routes-networks",
+          "subtopic": "clocks-calendar-lr",
+          "topics": [
+            "routes-networks"
+          ],
+          "explanation": "Lenovo is distributed on Friday and HP on Sunday; Dell is distributed on Saturday right between them (b).",
+          "shortcut": "Lenovo is on Friday and HP is on Sunday; check what is scheduled on Saturday."
+        },
+        {
+          "id": "snap-full-2024-set-2__re-10",
+          "passageId": null,
+          "text": "<p>If &lsquo;DANGER&rsquo; is written as &lsquo;RDEAGN&rsquo; in a certain code, then how would &lsquo;PARALLEL&rsquo; be written in that code?</p>",
+          "options": [
+            "LAPAELLR",
+            "LPALEALR",
+            "LPEALRLA",
+            "LPLEARAL"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "coding-decoding",
+          "topic": "coding-decoding",
+          "subtopic": "letter-shift",
+          "topics": [
+            "coding-decoding"
+          ],
+          "explanation": "First half 'PARA' fills positions 2, 4, 6, 8 (_ P _ A _ R _ A). Second half 'LLEL' reversed ('LELL') fills positions 1, 3, 5, 7 (L _ E _ L _ L _), yielding LPEALRLA (c).",
+          "shortcut": "First half (D-A-N) goes to even positions (2, 4, 6); second half (G-E-R) goes in reverse (R-E-G) to odd positions (1, 3, 5)."
+        },
+        {
+          "id": "snap-full-2024-set-2__re-11",
+          "passageId": null,
+          "text": "<p>Rohit is the son of Rajesh&rsquo;s father&rsquo;s brother. How is Rohit related to Rajesh?</p>",
+          "options": [
+            "Cousin",
+            "Son-in-law",
+            "Nephew",
+            "Grandfather"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "blood-relations",
+          "topic": "blood-relations",
+          "subtopic": "family-tree",
+          "topics": [
+            "blood-relations"
+          ],
+          "explanation": "Rajesh's father's brother is his uncle, and his uncle's son is his Cousin (a).",
+          "shortcut": "Rajesh's father's brother is Rajesh's paternal uncle."
+        },
+        {
+          "id": "snap-full-2024-set-2__re-12",
+          "passageId": null,
+          "text": "<p>Pointing to a photograph, Mukesh said, &ldquo;This man&rsquo;s father is the father-in-law of my sister&rsquo;s husband&rsquo;s mother-in-law.&rdquo; How is the man in the photograph related to Mukesh?</p>",
+          "options": [
+            "Father",
+            "Grandfather",
+            "Brother",
+            "Uncle"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "blood-relations",
+          "topic": "blood-relations",
+          "subtopic": "family-tree",
+          "topics": [
+            "blood-relations"
+          ],
+          "explanation": "Sister's husband's mother-in-law is Mukesh's mother; her father-in-law is Mukesh's paternal grandfather. Since the man's father is Mukesh's grandfather, the man is Mukesh's Father (a).",
+          "shortcut": "Mukesh's sister's husband's mother-in-law = Mukesh's mother. Her father-in-law = Mukesh's grandfather."
+        },
+        {
+          "id": "snap-full-2024-set-2__re-13",
+          "passageId": null,
+          "text": "<p>At what time, between 4 and 5 o&rsquo;clock, will the minute and hour hands be together?</p>",
+          "options": [
+            "24 and <span class=\"frac\"><span>5</span><span>7</span></span> minutes past 4 o&rsquo;clock.",
+            "26 and <span class=\"frac\"><span>9</span><span>11</span></span> minutes past 4 o&rsquo;clock.",
+            "21 and <span class=\"frac\"><span>9</span><span>11</span></span> minutes past 4 o&rsquo;clock.",
+            "20 and <span class=\"frac\"><span>7</span><span>9</span></span> minutes past 4 o&rsquo;clock."
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "routes-networks",
+          "topic": "routes-networks",
+          "subtopic": "clocks-calendar-lr",
+          "topics": [
+            "routes-networks"
+          ],
+          "explanation": "6x = 0.5x + 120 ⇒ 5.5x = 120 ⇒ x = 240/11 = 21 9/11 minutes past 4 o'clock (c).",
+          "shortcut": "At 4:00, hands are 120° apart. Relative speed = 5.5°/min ⇒ t = 120 / 5.5 = 240 / 11 minutes."
+        },
+        {
+          "id": "snap-full-2024-set-2__re-14",
+          "passageId": null,
+          "text": "<p>If 1<sup>st</sup> July, 1977 was a Friday, then 1<sup>st</sup> July, 1970 was a:</p>",
+          "options": [
+            "Wednesday",
+            "Thursday",
+            "Sunday",
+            "Tuesday"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "routes-networks",
+          "topic": "routes-networks",
+          "subtopic": "clocks-calendar-lr",
+          "topics": [
+            "routes-networks"
+          ],
+          "explanation": "7 normal years + 2 leap days (1972, 1976) = 9 odd days ≡ 2 odd days forward from 1970 to 1977. Stepping back 2 days from Friday gives Wednesday (a).",
+          "shortcut": "From July 1, 1970 to July 1, 1977 is 7 years including two leap years (1972 and 1976) = 9 odd days ≡ 2 days."
+        },
+        {
+          "id": "snap-full-2024-set-2__re-15",
+          "passageId": null,
+          "text": "<p>A watch gains 7 seconds in 4 minutes and is correctly set at 10:00 AM. What time will it show at 11:00 PM on the same day?</p>",
+          "options": [
+            "11:21:05 PM",
+            "11:22:45 PM",
+            "11:21:25 PM",
+            "11:21:55 PM"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "arrangements-grouping",
+          "topic": "arrangements-grouping",
+          "subtopic": "matrix-distribution",
+          "topics": [
+            "arrangements-grouping"
+          ],
+          "explanation": "In 1 hour (60 min), watch gains 7 × 15 = 105 seconds. Over 13 hours (10 AM to 11 PM), total gain = 13 × 105 = 1,365 seconds = 22 minutes 45 seconds ⇒ 11:22:45 PM (b).",
+          "shortcut": "Gain per hour = 7 × (60/4) = 105 seconds. From 10:00 AM to 11:00 PM is 13 hours."
+        },
+        {
+          "id": "snap-full-2024-set-2__re-16",
+          "passageId": "P_Q31",
+          "text": "<p>Which one of the five answer figures should come next in the sequence?</p>",
+          "options": [
+            "(1)",
+            "(2)",
+            "(3)",
+            "(4)"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "visual-reasoning",
+          "topic": "visual-reasoning",
+          "subtopic": "cubes-dice",
+          "topics": [
+            "visual-reasoning"
+          ],
+          "explanation": "Continuing the horizontal bar shift and triangle progression from figure 5 leads to Answer Figure (2) (b).",
+          "shortcut": "Track the top/bottom horizontal bars shifting right/left by one grid step and the triangle translating across columns."
+        },
+        {
+          "id": "snap-full-2024-set-2__re-17",
+          "passageId": "P_Q32",
+          "text": "<p>Which one of the five answer figures should come next in the sequence?</p>",
+          "options": [
+            "(1)",
+            "(2)",
+            "(3)",
+            "(4)"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "visual-reasoning",
+          "topic": "visual-reasoning",
+          "subtopic": "cubes-dice",
+          "topics": [
+            "visual-reasoning"
+          ],
+          "explanation": "Adding +225° clockwise to the 5th figure's 90° orientation gives 315° (pointing top-left) with the arrow pointing towards the small square: Answer Figure (2) (b).",
+          "shortcut": "Rotation increments increase clockwise by +45°, +90°, +135°, +180°, so next is +225° (90° + 225° = 315°), with the arrow alternating away/towards the square.",
+          "duplicateOf": "snap-full-2024-set-2__re-16"
+        },
+        {
+          "id": "snap-full-2024-set-2__re-18",
+          "passageId": null,
+          "text": "<p>If &#36; is an operator such that 2 &#36; 5 = 32, what is the value of <span class=\"frac\"><span>4 &#36; 3</span><span>2 &#36; 5</span></span> ?</p>",
+          "options": [
+            "0",
+            "1",
+            "2",
+            "3"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "arrangements-grouping",
+          "topic": "arrangements-grouping",
+          "subtopic": "matrix-distribution",
+          "topics": [
+            "arrangements-grouping"
+          ],
+          "explanation": "Since 2<sup>5</sup> = 32, the operator &#36; denotes exponentiation (a<sup>b</sup>). Thus (4<sup>3</sup>) / (2<sup>5</sup>) = 64 / 32 = 2 (c).",
+          "shortcut": "2<sup>5</sup> = 32, so a &#36; b means a<sup>b</sup>."
+        },
+        {
+          "id": "snap-full-2024-set-2__re-19",
+          "passageId": null,
+          "text": "<p>Study the following code language:</p><div class=\"stmt-box\"><div>&lsquo;Make your trip interesting&rsquo; &rarr; <strong>de la pa ni</strong></div><div>&lsquo;your trip be customized&rsquo; &rarr; <strong>ha ni ta de</strong></div><div>&lsquo;customized trip always good&rsquo; &rarr; <strong>ta fa ka ni</strong></div><div>&lsquo;good make me happy&rsquo; &rarr; <strong>ka ro pa na</strong></div></div><p><strong>Which of the following represents &lsquo;good trip always interesting&rsquo;?</strong></p>",
+          "options": [
+            "de ka ni la",
+            "fa ni ka ro",
+            "na fa de ha",
+            "ni fa la ka"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "arrangements-grouping",
+          "topic": "arrangements-grouping",
+          "subtopic": "matrix-distribution",
+          "topics": [
+            "arrangements-grouping"
+          ],
+          "explanation": "trip = ni, good = ka, always = fa, interesting = la ⇒ 'ni fa la ka' (d).",
+          "shortcut": "Eliminate shared words: 'trip' = ni, 'your' = de, 'make' = pa ⇒ 'interesting' = la; 'customized' = ta, 'good' = ka ⇒ 'always' = fa."
+        },
+        {
+          "id": "snap-full-2024-set-2__re-20",
+          "passageId": null,
+          "text": "<p><strong>Statement:</strong> After the Reserve Bank of India&rsquo;s adoption of a flexible inflation-targeting framework from August 2016, the rules of monetary policy have changed in India, with the central bank becoming even more focused on anchoring inflation and inflation expectations than ever before.</p><div class=\"stmt-box\"><div><strong>Assumption I:</strong> There was a perceived need or rationale for the RBI to shift its monetary policy framework in 2016, suggesting that the previous rules may have been inadequate.</div><div><strong>Assumption II:</strong> Monetary policy can be adjusted and adapted to changing economic conditions and goals, such as inflation targeting.</div></div>",
+          "options": [
+            "Only I",
+            "Only II",
+            "Both I and II",
+            "Either I or II"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "assumption",
+          "topic": "assumption",
+          "subtopic": "implicit-assumption",
+          "topics": [
+            "assumption"
+          ],
+          "explanation": "Both assumptions are valid and implicit in adopting a new monetary policy framework (c).",
+          "shortcut": "A policy shift presupposes both a rationale to move away from prior rules (I) and the adaptability of monetary policy itself (II)."
+        },
+        {
+          "id": "snap-full-2024-set-2__re-21",
+          "passageId": null,
+          "text": "<p><strong>Effect:</strong> At least twenty school children were seriously injured while going for a school picnic during the weekend.</p><p><strong>Which of the following can be a probable cause of the above effect?</strong></p>",
+          "options": [
+            "The teacher accompanying the school children fell ill during the journey.",
+            "The bus in which the children were travelling met with an accident while taking turn on the main highway.",
+            "The driver of the bus in which the children were travelling did not report after the break at the halting place on their journey.",
+            "The school authority banned all school picnics for the next six months with immediate effect"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "arrangements-grouping",
+          "topic": "arrangements-grouping",
+          "subtopic": "matrix-distribution",
+          "topics": [
+            "arrangements-grouping"
+          ],
+          "explanation": "A highway bus accident directly explains how at least twenty school children were seriously injured while travelling to the picnic (b).",
+          "shortcut": "Identify the direct physical cause of serious injuries to 20 children during travel."
+        },
+        {
+          "id": "snap-full-2024-set-2__re-22",
+          "passageId": null,
+          "text": "<p><strong>Statement:</strong> A large number of people from city X are admitted in hospitals and are diagnosed to be suffering from malaria.</p><div class=\"stmt-box\"><div><strong>Course of Action I:</strong> The municipal authority of city X should take immediate steps to carry out extensive fumigation.</div><div><strong>Course of Action II:</strong> City X should be vacated immediately.</div></div>",
+          "options": [
+            "Only I",
+            "Either I or II",
+            "Neither I nor II",
+            "Both I and II"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "conclusion",
+          "topic": "conclusion",
+          "subtopic": "course-of-action",
+          "topics": [
+            "conclusion"
+          ],
+          "explanation": "Extensive fumigation is a practical public-health measure to curb malaria spread, whereas vacating the entire city is disproportionate (a).",
+          "shortcut": "Fumigation targets mosquito vectors practically; vacating an entire city is extreme and impractical."
+        },
+        {
+          "id": "snap-full-2024-set-2__re-23",
+          "passageId": null,
+          "text": "<p><strong>Statement:</strong> Companies serious about more harmonious relationships with the contractual workforce should offer them a pathway to up-skill and be employed as permanent workers over time.</p><div class=\"stmt-box\"><div><strong>Argument I:</strong> Building a good relationship with the contractual workforce will help both the companies and the employees to progress.</div><div><strong>Argument II:</strong> The policy of offering contractual workers permanent status is likely to face opposition from existing permanent staff.</div></div>",
+          "options": [
+            "I weakens the statement, whereas II strengthens it.",
+            "Both I and II weaken the statement.",
+            "I strengthens the statement, whereas II weakens it.",
+            "Both I and II strengthen the statement."
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "floor-flat",
+          "topic": "floor-flat",
+          "subtopic": "floor-only",
+          "topics": [
+            "floor-flat"
+          ],
+          "explanation": "Argument I supports the recommendation by citing mutual benefit, while Argument II weakens it by identifying a practical resistance hurdle (c).",
+          "shortcut": "Argument I highlights mutual progress (pro/strengthens); Argument II highlights internal friction/opposition (con/weakens)."
+        },
+        {
+          "id": "snap-full-2024-set-2__re-24",
+          "passageId": null,
+          "text": "<p>Determine the cause-and-effect relationship between the two statements:</p><div class=\"stmt-box\"><div><strong>Statement I:</strong> The country has seen no major breakthrough in medical research in the past few years.</div><div><strong>Statement II:</strong> The government, two years back, had banned patents and royalties on medicines.</div></div>",
+          "options": [
+            "Statement I is the cause and Statement II is its effect.",
+            "Statement II is the cause and Statement I is its effect.",
+            "Both statements I and II are independent causes.",
+            "Both statements I and II are effects of independent causes."
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "arrangements-grouping",
+          "topic": "arrangements-grouping",
+          "subtopic": "matrix-distribution",
+          "topics": [
+            "arrangements-grouping"
+          ],
+          "explanation": "Banning patents and royalties two years ago removed R&D incentives, resulting in a lack of medical research breakthroughs (b).",
+          "shortcut": "Removing patents and royalties removes financial incentives for pharmaceutical R&D."
+        },
+        {
+          "id": "snap-full-2024-set-2__re-25",
+          "passageId": null,
+          "text": "<p>Determine the cause-and-effect relationship between the two statements:</p><div class=\"stmt-box\"><div><strong>Statement I:</strong> A new covid variant named &lsquo;Omicron&rsquo; is spreading rapidly in the country. Lots of new cases are being reported in a short period of time.</div><div><strong>Statement II:</strong> The central government is in a dilemma on whether to proceed with a lockdown or not.</div></div>",
+          "options": [
+            "Statement I and Statement II are effects of some common cause",
+            "Statement I is the cause and Statement II is its effect",
+            "Statement I and Statement II are independent causes",
+            "Statement II is the cause and Statement I is its effect"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "arrangements-grouping",
+          "topic": "arrangements-grouping",
+          "subtopic": "matrix-distribution",
+          "topics": [
+            "arrangements-grouping"
+          ],
+          "explanation": "The rapid spread of the Omicron variant (Statement I) caused the central government to deliberate over imposing a lockdown (Statement II) (b).",
+          "shortcut": "Rapid surge in cases (I) prompted the government's lockdown deliberation (II)."
+        }
+      ]
+    },
+    {
+      "id": "qa",
+      "name": "Quantitative, DI & DS",
+      "part": 1,
+      "durationMinutes": 60,
+      "passages": [
+        {
+          "id": "P_Q59_60",
+          "text": "<div style=\"font-weight:700;margin-bottom:8px;font-size:0.95rem;\">Data Interpretation — Chocolate Distribution Pie Chart (Q59–Q60)</div><p class=\"ctx-note\">Answer the following using the Pie chart below. <strong>Total chocolates = 350.</strong></p><div class=\"svg-box\"><svg viewBox=\"0 0 460 230\" width=\"100%\" style=\"max-width:460px;height:auto;display:block;margin:0 auto\" role=\"img\" aria-label=\"Pie chart showing percentage of chocolates with each person\"><rect x=\"0\" y=\"0\" width=\"460\" height=\"230\" rx=\"8\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-opacity=\"0.15\"/><text x=\"165\" y=\"22\" font-size=\"13\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"currentColor\">Percentage of chocolates with each</text><path d=\"M165,125 L165,47 A78,78 0 0,1 210.8,61.9 Z\" fill=\"#60a5fa\"/><path d=\"M165,125 L210.8,61.9 A78,78 0 0,1 243,125 Z\" fill=\"#f97316\"/><path d=\"M165,125 L243,125 A78,78 0 0,1 189.1,199.2 Z\" fill=\"#9ca3af\"/><path d=\"M165,125 L189.1,199.2 A78,78 0 0,1 87,125 Z\" fill=\"#eab308\"/><path d=\"M165,125 L87,125 A78,78 0 0,1 165,47 Z\" fill=\"#2563eb\"/><text x=\"180\" y=\"75\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#ffffff\">10%</text><text x=\"212\" y=\"102\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#ffffff\">15%</text><text x=\"200\" y=\"158\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#ffffff\">20%</text><text x=\"132\" y=\"162\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#111827\">30%</text><text x=\"125\" y=\"96\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#ffffff\">25%</text><rect x=\"295\" y=\"65\" width=\"12\" height=\"12\" rx=\"2\" fill=\"#60a5fa\"/><text x=\"314\" y=\"75\" font-size=\"12\" fill=\"currentColor\">Srujay (10%)</text><rect x=\"295\" y=\"90\" width=\"12\" height=\"12\" rx=\"2\" fill=\"#f97316\"/><text x=\"314\" y=\"100\" font-size=\"12\" fill=\"currentColor\">Vamshi (15%)</text><rect x=\"295\" y=\"115\" width=\"12\" height=\"12\" rx=\"2\" fill=\"#9ca3af\"/><text x=\"314\" y=\"125\" font-size=\"12\" fill=\"currentColor\">Praful (20%)</text><rect x=\"295\" y=\"140\" width=\"12\" height=\"12\" rx=\"2\" fill=\"#eab308\"/><text x=\"314\" y=\"150\" font-size=\"12\" fill=\"currentColor\">Ravi (30%)</text><rect x=\"295\" y=\"165\" width=\"12\" height=\"12\" rx=\"2\" fill=\"#2563eb\"/><text x=\"314\" y=\"175\" font-size=\"12\" fill=\"currentColor\">Ramesh (25%)</text></svg></div>"
+        }
+      ],
+      "questions": [
+        {
+          "id": "snap-full-2024-set-2__qa-01",
+          "passageId": null,
+          "text": "<p>If N = a &times; b where a, b are distinct prime numbers, then what are the number of factors of N<sup>3</sup> / b<sup>2</sup> ?</p>",
+          "options": [
+            "4",
+            "6",
+            "8",
+            "9"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "factors-lcm-hcf",
+          "topic": "factors-lcm-hcf",
+          "subtopic": "lcm-hcf-apps",
+          "topics": [
+            "factors-lcm-hcf"
+          ],
+          "explanation": "N<sup>3</sup> / b<sup>2</sup> = a<sup>3</sup> · b<sup>1</sup>. Since a and b are distinct primes, total divisors = (3 + 1) × (1 + 1) = 4 × 2 = 8 (c).",
+          "shortcut": "N<sup>3</sup> / b<sup>2</sup> = (a<sup>3</sup> b<sup>3</sup>) / b<sup>2</sup> = a<sup>3</sup> b<sup>1</sup>. Number of factors = (3 + 1)(1 + 1)."
+        },
+        {
+          "id": "snap-full-2024-set-2__qa-02",
+          "passageId": null,
+          "text": "<p>X is a single digit number such that the LCM of the two-digit number X6 and 54 is 108. What is the value of X?</p>",
+          "options": [
+            "3",
+            "4",
+            "2",
+            "1"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "factors-lcm-hcf",
+          "topic": "factors-lcm-hcf",
+          "subtopic": "lcm-hcf-apps",
+          "topics": [
+            "factors-lcm-hcf"
+          ],
+          "explanation": "108 = 2<sup>2</sup> × 3<sup>3</sup> and 54 = 2 × 3<sup>3</sup>. Thus X6 must divide 108 and be divisible by 4. Among two-digit numbers ending in 6, 36 = 2<sup>2</sup> × 3<sup>2</sup> gives LCM(36, 54) = 108 ⇒ X = 3 (a).",
+          "shortcut": "Test options: 54 = 2 × 3<sup>3</sup> and 108 = 2<sup>2</sup> × 3<sup>3</sup>, so X6 must be a divisor of 108 containing 2<sup>2</sup> = 4."
+        },
+        {
+          "id": "snap-full-2024-set-2__qa-03",
+          "passageId": null,
+          "text": "<p>If one of the roots of ax<sup>2</sup> + bx + c = 0 is half of the other root, then which of the following conditions must be true?</p>",
+          "options": [
+            "b<sup>2</sup> &minus; a<sup>2</sup> = 9ac",
+            "4b<sup>2</sup> = 9ac",
+            "b<sup>2</sup> = 18ac",
+            "2b<sup>2</sup> = 9ac"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "quadratics",
+          "topic": "quadratics",
+          "subtopic": "roots-discriminant",
+          "topics": [
+            "quadratics"
+          ],
+          "explanation": "From 3p/2 = −b/a, p = −2b/(3a). Substituting into p<sup>2</sup>/2 = c/a gives (4b<sup>2</sup> / 9a<sup>2</sup>) / 2 = c/a ⇒ 2b<sup>2</sup> = 9ac (d).",
+          "shortcut": "Let roots be p and p/2. Sum = 3p/2 = −b/a and product = p<sup>2</sup>/2 = c/a."
+        },
+        {
+          "id": "snap-full-2024-set-2__qa-04",
+          "passageId": null,
+          "text": "<p>In a two-digit number, the difference between the digits is 4, and 10 times the number is equal to 14 times the sum of the number obtained by adding the digits of the original and the number formed by reversing the digits. Find the number.</p>",
+          "options": [
+            "84",
+            "26",
+            "62",
+            "51"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "linear-equations",
+          "topic": "linear-equations",
+          "subtopic": "word-problems",
+          "topics": [
+            "linear-equations"
+          ],
+          "explanation": "10(10x + y) = 14(2x + 11y) ⇒ 100x + 10y = 28x + 154y ⇒ 72x = 144y ⇒ x = 2y. With |x − y| = 4, y = 4 and x = 8 ⇒ 84 (a).",
+          "shortcut": "10(10x + y) = 14[(x + y) + (10y + x)] = 14(2x + 11y) ⇒ 72x = 144y ⇒ x = 2y."
+        },
+        {
+          "id": "snap-full-2024-set-2__qa-05",
+          "passageId": null,
+          "text": "<p>A large cube of volume 64 cubic metre is broken down into small cubes of volume 8 cubic metre each. The percentage increase in the surface area is:</p>",
+          "options": [
+            "50%",
+            "100%",
+            "200%",
+            "75%"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "mensuration-2d-3d",
+          "topic": "mensuration-2d-3d",
+          "subtopic": "2d-area-perimeter",
+          "topics": [
+            "mensuration-2d-3d"
+          ],
+          "explanation": "Large cube side = 4 m ⇒ SA = 6 × 4<sup>2</sup> = 96 m<sup>2</sup>. Breaking into 64/8 = 8 cubes of side 2 m gives total SA = 8 × (6 × 2<sup>2</sup>) = 192 m<sup>2</sup>. Percentage increase = (192 − 96)/96 × 100% = 100% (b).",
+          "shortcut": "Large side = 4 m (SA = 96 m<sup>2</sup>). Small side = 2 m, count = 64/8 = 8 cubes (total SA = 8 × 24 = 192 m<sup>2</sup>)."
+        },
+        {
+          "id": "snap-full-2024-set-2__qa-06",
+          "passageId": null,
+          "text": "<p>A, B and C are employed to do a piece of work for Rs. 700. A and B are supposed to finish <span class=\"frac\"><span>17</span><span>28</span></span><sup>th</sup> of the work together. Then, the amount that is paid to C is:</p>",
+          "options": [
+            "Rs. 250",
+            "Rs. 275",
+            "Rs. 150",
+            "Rs. 200"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "time-work-pipes",
+          "topic": "time-work-pipes",
+          "subtopic": "efficiency",
+          "topics": [
+            "time-work-pipes"
+          ],
+          "explanation": "C completes 1 − 17/28 = 11/28 of the work, so C receives (11/28) × 700 = 11 × 25 = Rs. 275 (b).",
+          "shortcut": "C's share of work = 1 − 17/28 = 11/28."
+        },
+        {
+          "id": "snap-full-2024-set-2__qa-07",
+          "passageId": null,
+          "text": "<p>A tank is fitted with 3 pipes A, B and C. A takes twice as much time to fill the tank as B takes to empty the tank. B takes twice as much time to empty the tank as C takes to fill the tank. If it is known that C takes 10 hours to fill the tank, in how much time will three-quarters of the tank be filled provided that all the taps were opened simultaneously?</p>",
+          "options": [
+            "7.5 hours",
+            "10 hours",
+            "5 hours",
+            "15 hours"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "time-work-pipes",
+          "topic": "time-work-pipes",
+          "subtopic": "efficiency",
+          "topics": [
+            "time-work-pipes"
+          ],
+          "explanation": "Times: C = 10h (fill), B = 20h (empty), A = 40h (fill). Taking capacity = 40 units: net fill rate = 1 − 2 + 4 = 3 units/hr. Three-quarters = 30 units ⇒ 30 / 3 = 10 hours (b).",
+          "shortcut": "C fills in 10h, B empties in 20h, A fills in 40h. Take tank capacity = 40 units: net rate = +1 − 2 + 4 = +3 units/hr."
+        },
+        {
+          "id": "snap-full-2024-set-2__qa-08",
+          "passageId": null,
+          "text": "<p>Sam and Ram run a 100 m race. Sam beats Ram by 20 m. Sam gives Ram a head start such that both Ram and Sam will be meeting each other at the 75 m mark. What will be the result of the race?</p>",
+          "options": [
+            "Ram loses by 5 m.",
+            "Ram loses by 10 m.",
+            "Ram loses by 15 m.",
+            "The race ends in a dead heat."
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "set-theory-venn",
+          "topic": "set-theory-venn",
+          "subtopic": "two-set-venn",
+          "topics": [
+            "set-theory-venn"
+          ],
+          "explanation": "Speed ratio S : R = 5 : 4. When Sam reaches 75 m, Ram has run 60 m, meaning Ram got a 15 m head start (total distance to run = 85 m). When Sam finishes 100 m, Ram has run 80 m (at the 95 m mark), losing by 5 m (a).",
+          "shortcut": "Speed ratio Sam : Ram = 100 : 80 = 5 : 4. When Sam runs 75 m, Ram covers (4/5) × 75 = 60 m, so head start = 15 m."
+        },
+        {
+          "id": "snap-full-2024-set-2__qa-09",
+          "passageId": null,
+          "text": "<p>If cosec(30°) + cot(60°) = y, what is the value of y?</p>",
+          "options": [
+            "<span class=\"frac\"><span>2√3 + 1</span><span>√3</span></span>",
+            "<span class=\"frac\"><span>√3 + 1</span><span>√3</span></span>",
+            "<span class=\"frac\"><span>3√2 + 1</span><span>√2</span></span>",
+            "<span class=\"frac\"><span>2√2 + 1</span><span>√2</span></span>"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "linear-equations",
+          "topic": "linear-equations",
+          "subtopic": "word-problems",
+          "topics": [
+            "linear-equations"
+          ],
+          "explanation": "y = 2 + 1/√3 = (2√3 + 1) / √3 (a).",
+          "shortcut": "cosec(30°) = 2 and cot(60°) = 1/√3."
+        },
+        {
+          "id": "snap-full-2024-set-2__qa-10",
+          "passageId": null,
+          "text": "<p>If a<sup>2</sup> = b<sup>3</sup> = c<sup>4</sup> and b<sup>2</sup> = d<sup>5</sup>, then find the value of log<sub>a</sub> b &times; log<sub>c</sub> d.</p>",
+          "options": [
+            "<span class=\"frac\"><span>8</span><span>45</span></span>",
+            "<span class=\"frac\"><span>4</span><span>15</span></span>",
+            "<span class=\"frac\"><span>8</span><span>15</span></span>",
+            "<span class=\"frac\"><span>16</span><span>45</span></span>"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "logarithms",
+          "topic": "logarithms",
+          "subtopic": "log-laws",
+          "topics": [
+            "logarithms"
+          ],
+          "explanation": "log<sub>a</sub> b = 1 / (3/2) = 2/3, and log<sub>c</sub> d = (2/5) / (3/4) = 8/15. Product = (2/3) × (8/15) = 16/45 (d).",
+          "shortcut": "Express everything in powers of b: a = b<sup>3/2</sup>, c = b<sup>3/4</sup>, d = b<sup>2/5</sup>."
+        },
+        {
+          "id": "snap-full-2024-set-2__qa-11",
+          "passageId": null,
+          "text": "<p>Krishna&rsquo;s piggy bank contains coins in the denominations of Rs. 1, Rs. 2, Rs. 5 in the ratio of 3 : 4 : 5 respectively. If the total value of all the coins combined is Rs. 1,296, what is the number of Rs. 2 coins in the piggy bank?</p>",
+          "options": [
+            "108",
+            "432",
+            "216",
+            "144"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "ratio-proportion",
+          "topic": "ratio-proportion",
+          "subtopic": "ratios",
+          "topics": [
+            "ratio-proportion"
+          ],
+          "explanation": "3x + 8x + 25x = 36x = 1,296 ⇒ x = 36. Number of Rs. 2 coins = 4 × 36 = 144 (d).",
+          "shortcut": "Total value = 1(3x) + 2(4x) + 5(5x) = 36x = 1296."
+        },
+        {
+          "id": "snap-full-2024-set-2__qa-12",
+          "passageId": null,
+          "text": "<p>A person travels one-fourth of his distance with 20 km/hr, half of the distance with 40 km/hr and the rest of the distance with 10 km/hr. What is his average speed throughout the journey?</p>",
+          "options": [
+            "20 km/hr",
+            "25 km/hr",
+            "30 km/hr",
+            "40 km/hr"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "tsd-boats-races",
+          "topic": "tsd-boats-races",
+          "subtopic": "relative-speed",
+          "topics": [
+            "tsd-boats-races"
+          ],
+          "explanation": "For distance 4d: Time = d/20 + 2d/40 + d/10 = d/20 + d/20 + 2d/20 = 4d/20 = d/5 hours. Average speed = 4d / (d/5) = 20 km/hr (a).",
+          "shortcut": "Let total distance = 4d km: d km at 20, 2d km at 40, d km at 10. Total time = d/20 + 2d/40 + d/10 = 4d/20."
+        },
+        {
+          "id": "snap-full-2024-set-2__qa-13",
+          "passageId": null,
+          "text": "<p>An arithmetic progression is such that the 12<sup>th</sup> term is 42. What should the common difference be, such that the product of the first, second and 33<sup>rd</sup> terms is maximum?</p>",
+          "options": [
+            "3/2",
+            "2",
+            "0",
+            "&minus;2"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "sequences-series",
+          "topic": "sequences-series",
+          "subtopic": "ap",
+          "topics": [
+            "sequences-series"
+          ],
+          "explanation": "T<sub>1</sub> + T<sub>2</sub> + T<sub>33</sub> = 3a + 33d = 3(a + 11d) = 126 (constant). For fixed sum, the product T<sub>1</sub> · T<sub>2</sub> · T<sub>33</sub> is maximum when all three terms are equal ⇒ d = 0 (c).",
+          "shortcut": "Sum of 1st, 2nd, and 33rd terms = a + (a+d) + (a+32d) = 3(a + 11d) = 3 × 42 = 126 (constant). Product of positive numbers with fixed sum is maximized when all three are equal."
+        },
+        {
+          "id": "snap-full-2024-set-2__qa-14",
+          "passageId": null,
+          "text": "<p>In a carom tournament in school all the kids played against each other exactly once. The number of games involving a girl and a boy is 150 and the number of games involving two girls is 60 less than the number of games involving two boys. Find the total strength of the school.</p>",
+          "options": [
+            "23",
+            "24",
+            "25",
+            "35"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "linear-equations",
+          "topic": "linear-equations",
+          "subtopic": "word-problems",
+          "topics": [
+            "linear-equations"
+          ],
+          "explanation": "B × G = 150. Trying B = 15, G = 10: <sup>15</sup>C<sub>2</sub> = 105 and <sup>10</sup>C<sub>2</sub> = 45, difference = 105 − 45 = 60. Total strength = 15 + 10 = 25 (c).",
+          "shortcut": "B × G = 150 and B(B − 1)/2 − G(G − 1)/2 = 60 ⇒ B(B − 1) − G(G − 1) = 120. Test factor pairs of 150 like (15, 10)."
+        },
+        {
+          "id": "snap-full-2024-set-2__qa-15",
+          "passageId": null,
+          "text": "<p>In a bag, there are 6 red balls, 3 green balls and 7 blue balls. One ball is picked up randomly. What is the probability that it is neither red nor blue?</p>",
+          "options": [
+            "1/8",
+            "2/7",
+            "3/16",
+            "1/4"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "probability",
+          "topic": "probability",
+          "subtopic": "classical-probability",
+          "topics": [
+            "probability"
+          ],
+          "explanation": "Total balls = 6 + 3 + 7 = 16; green balls = 3 ⇒ Probability = 3/16 (c).",
+          "shortcut": "'Neither red nor blue' means green (3 out of 6 + 3 + 7 = 16 balls)."
+        },
+        {
+          "id": "snap-full-2024-set-2__qa-16",
+          "passageId": null,
+          "text": "<p>A reduction of 20% in the price of rice enables a customer to purchase 4 kg more for Rs. 120. Then find the original price of rice per kg.</p>",
+          "options": [
+            "Rs. 20",
+            "Rs. 7.50",
+            "Rs. 8.25",
+            "Rs. 12"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "linear-equations",
+          "topic": "linear-equations",
+          "subtopic": "word-problems",
+          "topics": [
+            "linear-equations"
+          ],
+          "explanation": "Savings of 20% on Rs. 120 = Rs. 24 pays for the extra 4 kg, so reduced price = 24 / 4 = Rs. 6/kg. Original price = 6 / 0.8 = Rs. 7.50/kg (b).",
+          "shortcut": "20% of Rs. 120 = Rs. 24 buys 4 kg at the reduced price ⇒ reduced price = Rs. 6/kg (which is 80% of original price)."
+        },
+        {
+          "id": "snap-full-2024-set-2__qa-17",
+          "passageId": null,
+          "text": "<p>The time required for a sum of money to become 31 times of itself at 15% Simple Interest per annum is:</p>",
+          "options": [
+            "150 years",
+            "200 years",
+            "205 years",
+            "175 years"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "si-ci",
+          "topic": "si-ci",
+          "subtopic": "compound-interest",
+          "topics": [
+            "si-ci"
+          ],
+          "explanation": "SI = 31P − P = 30P. Using 30P = (P × 15 × t) / 100 ⇒ t = 3000 / 15 = 200 years (b).",
+          "shortcut": "Becoming 31 times means Simple Interest = 30P = 3000% of P. Divide 3000% by 15% per year."
+        },
+        {
+          "id": "snap-full-2024-set-2__qa-18",
+          "passageId": null,
+          "text": "<p>A trader mixes 20 kg of rice at Rs. 15 per kg with 25 kg of rice at Rs. 20 per kg and sells the mixture at Rs. 24 per kg. Then find his profit/loss percent.</p>",
+          "options": [
+            "33.33% profit",
+            "35% loss",
+            "25% loss",
+            "35% profit"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "profit-loss-discount",
+          "topic": "profit-loss-discount",
+          "subtopic": "cp-sp-mp",
+          "topics": [
+            "profit-loss-discount"
+          ],
+          "explanation": "Total CP = 300 + 500 = Rs. 800; Total SP = 45 × 24 = Rs. 1,080. Profit = Rs. 280 ⇒ (280 / 800) × 100% = 35% profit (d).",
+          "shortcut": "Total CP = 20×15 + 25×20 = 300 + 500 = Rs. 800. Total SP = 45 × 24 = Rs. 1,080."
+        },
+        {
+          "id": "snap-full-2024-set-2__qa-19",
+          "passageId": "P_Q59_60",
+          "text": "<p>What is the difference between the person receiving the highest and lowest number of chocolates?</p>",
+          "options": [
+            "105",
+            "80",
+            "90",
+            "70"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "bar-line-pie",
+          "topic": "bar-line-pie",
+          "subtopic": "combo-chart",
+          "topics": [
+            "bar-line-pie"
+          ],
+          "explanation": "Ravi = 30% of 350 = 105; Srujay = 10% of 350 = 35. Difference = 105 − 35 = 70 (d).",
+          "shortcut": "Highest = Ravi (30%), Lowest = Srujay (10%). Difference = 20% of 350."
+        },
+        {
+          "id": "snap-full-2024-set-2__qa-20",
+          "passageId": "P_Q59_60",
+          "text": "<p>What is the average number of chocolates received by Ravi, Praful and Srujay?</p>",
+          "options": [
+            "80",
+            "70",
+            "50",
+            "60"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "primaryTopic": "bar-line-pie",
+          "topic": "bar-line-pie",
+          "subtopic": "combo-chart",
+          "topics": [
+            "bar-line-pie"
+          ],
+          "explanation": "Ravi (105) + Praful (70) + Srujay (35) = 210 chocolates. Average = 210 / 3 = 70 (b).",
+          "shortcut": "Average percentage of (30% + 20% + 10%) = 60% / 3 = 20% of 350."
+        }
+      ]
+    }
+  ]
+}
