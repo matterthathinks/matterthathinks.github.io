@@ -7,7 +7,7 @@
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%2314161c'/%3E%3Cpath d='M23 16 10 10l4 6-4 6z' fill='%23f7a40c'/%3E%3C/svg%3E">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Flocking Arrows — Matter That Thinks">
-<meta property="og:description" content="Minimalist boids flocking experiment with tapered wake ribbons and soft steering.">
+<meta property="og:description" content="Minimalist boids flocking experiment with soft steering.">
 <script data-goatcounter="https://ashutoshnayak.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <style>
   html, body {
@@ -86,9 +86,6 @@
     <button class="item active" id="modeBtn" aria-label="Pointer mode" title="Flee / Follow (F)">
       <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 4v3M12 17v3M4 12h3M17 12h3"/></svg>
     </button>
-    <button class="item active" id="trailBtn" aria-label="Trails" title="Wake trails (T)">
-      <svg viewBox="0 0 24 24"><path d="M4 17c4-6 8-6 12-10l4 2-2 4c-4 4-8 4-14 4Z"/></svg>
-    </button>
   </div>
 </div>
 
@@ -98,7 +95,6 @@ const ARROWS = 64;             // flock size (auto-scaled gently on small screen
 const POINTER_RADIUS = 155;    // radius of flee / follow influence
 const MAX_SPEED = 240;         // top glide speed
 const MIN_SPEED = 78;          // minimum cruise speed
-const TRAIL_LENGTH = 16;       // wake ribbon segments
 // ------------------------------
 
 const canvas = document.getElementById('c');
@@ -108,7 +104,6 @@ const $ = id => document.getElementById(id);
 let W = 1, H = 1, dpr = 1;
 let lightMode = false;
 let attractMode = false;       // false = gentle flee, true = graceful follow
-let trailsOn = true;
 let pointerDown = false;
 const pointer = { x: -999, y: -999, active: false };
 
@@ -125,8 +120,7 @@ function initBoids() {
       x: rand(40, W - 40), y: rand(40, H - 40),
       vx: Math.cos(a) * spd, vy: Math.sin(a) * spd,
       size: rand(0.84, 1.16),
-      hueShift: rand(-10, 14),
-      trail: []
+      hueShift: rand(-10, 14)
     };
   });
 }
@@ -204,13 +198,6 @@ function update(dt) {
 
     b.x += b.vx * dt;
     b.y += b.vy * dt;
-
-    if (trailsOn) {
-      b.trail.push({ x: b.x, y: b.y });
-      if (b.trail.length > TRAIL_LENGTH) b.trail.shift();
-    } else if (b.trail.length) {
-      b.trail.length = 0;
-    }
   }
 }
 
@@ -227,23 +214,6 @@ function draw() {
     g.addColorStop(1, `rgba(${rgb},0)`);
     ctx.fillStyle = g;
     ctx.beginPath(); ctx.arc(pointer.x, pointer.y, r, 0, Math.PI * 2); ctx.fill();
-  }
-
-  // Soft wake ribbons
-  if (trailsOn) {
-    ctx.lineCap = 'round';
-    for (const b of boids) {
-      if (b.trail.length < 2) continue;
-      for (let i = 1; i < b.trail.length; i++) {
-        const f = i / b.trail.length;
-        const p0 = b.trail[i - 1], p1 = b.trail[i];
-        ctx.strokeStyle = lightMode
-          ? `rgba(176, 108, 14, ${f * 0.2})`
-          : `rgba(247, 174, 48, ${f * 0.24})`;
-        ctx.lineWidth = f * 2.2 * b.size;
-        ctx.beginPath(); ctx.moveTo(p0.x, p0.y); ctx.lineTo(p1.x, p1.y); ctx.stroke();
-      }
-    }
   }
 
   // Sleek tapered notched chevron arrows
@@ -289,18 +259,14 @@ function syncUI() {
   $('themeBtn').innerHTML = lightMode ? ICONS.sun : ICONS.moon;
   $('modeBtn').classList.toggle('active', attractMode);
   $('modeBtn').classList.toggle('off', !attractMode);
-  $('trailBtn').classList.toggle('active', trailsOn);
-  $('trailBtn').classList.toggle('off', !trailsOn);
 }
 try { lightMode = localStorage.getItem('mtt-theme') === 'light'; } catch(e){}
 $('dockToggle').onclick = e => { e.stopPropagation(); $('dock').classList.toggle('open'); };
 $('themeBtn').onclick = () => { lightMode = !lightMode; try { localStorage.setItem('mtt-theme', lightMode ? 'light' : 'dark'); } catch(e){} syncUI(); };
 $('modeBtn').onclick = () => { attractMode = !attractMode; syncUI(); };
-$('trailBtn').onclick = () => { trailsOn = !trailsOn; syncUI(); };
 addEventListener('keydown', e => {
   const k = e.key.toLowerCase();
   if (k === 'f') { attractMode = !attractMode; syncUI(); }
-  else if (k === 't') { trailsOn = !trailsOn; syncUI(); }
   else if (k === 'd') { lightMode = !lightMode; syncUI(); }
 });
 
