@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Critical Reasoning — Frameworks, Shortcuts &amp; Practice | Matter That Thinks</title>
+  <meta name="description" content="Assumptions, inferences, strengthen/weaken, and conclusions / course of action." />
+  <link rel="canonical" href="https://matterthathinks.github.io/reasoning/critical-reasoning/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" /></noscript>
+  <link rel="stylesheet" href="../css/style.css" />
+  <script data-goatcounter="https://ashutoshnayak.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body>
+  <div id="app"></div>
+  <script src="data/rules.js"></script>
+  <script src="data/questions.js"></script>
+  <script src="data/course.js"></script>
+  <script src="../js/app.js"></script>
+  <script>
+    startReasoningSite({
+      key: "reasoning.critical-reasoning.v1",
+      title: "Critical Reasoning",
+      chapterLabel: "Chapter 04",
+      homeUrl: "../index.html",
+      questions: window.CRITICAL_REASONING_QUESTIONS,
+      rules: window.SITE_RULES,
+      course: window.SITE_COURSE,
+      ruleMap: Object.fromEntries(window.SITE_RULES.map(r => [r.title, [r.id]]))
+    });
+  </script>
+</body>
+</html>

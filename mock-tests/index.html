@@ -13,7 +13,9 @@
 <meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="preload" href="data/catalog.json" as="fetch" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap"></noscript>
 <style>
   :root {
     --bg-main: #f6f3ee;
@@ -479,9 +481,43 @@
   .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: 0.85em; margin: 0 2px; }
   .frac > span:first-child { border-bottom: 1px solid currentColor; padding: 0 3px; }
   .frac > span:last-child { padding: 0 3px; }
-  table.data-tbl { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 0.83rem; font-variant-numeric: tabular-nums; }
-  table.data-tbl th, table.data-tbl td { border-bottom: 1px solid var(--border); padding: 8px 10px; text-align: left; }
-  table.data-tbl th { color: var(--text-muted); font-size: 0.72rem; text-transform: uppercase; letter-spacing: .05em; font-weight: 600; }
+  .table-wrap {
+    width: 100%; max-width: 100%; overflow-x: auto; margin: 12px 0;
+    border: 1px solid var(--border); border-radius: 10px; background: var(--bg-card);
+  }
+  .diagram-wrap {
+    margin: 12px 0; padding: 12px; background: var(--bg-main);
+    border: 1px solid var(--border); border-radius: 12px;
+    text-align: center; overflow-x: auto;
+  }
+  .diagram-wrap svg { max-width: 100%; height: auto; display: inline-block; }
+  table.data-tbl,
+  .passage-pane table, .sol-passage-pane table,
+  .q-stem-scroll table, .sol-q-scroll table,
+  .box-exp table, .box-hint table, .card table {
+    width: 100%; border-collapse: collapse; margin: 10px 0;
+    font-size: 0.83rem; font-variant-numeric: tabular-nums;
+    background: var(--bg-card); color: var(--text-main);
+  }
+  .table-wrap > table { margin: 0; }
+  table.data-tbl th, table.data-tbl td,
+  .passage-pane th, .passage-pane td, .sol-passage-pane th, .sol-passage-pane td,
+  .q-stem-scroll th, .q-stem-scroll td, .sol-q-scroll th, .sol-q-scroll td,
+  .box-exp th, .box-exp td, .box-hint th, .box-hint td, .card th, .card td {
+    border: 1px solid var(--border); padding: 7px 10px; text-align: left; vertical-align: middle;
+  }
+  table.data-tbl th,
+  .passage-pane th, .sol-passage-pane th,
+  .q-stem-scroll th, .sol-q-scroll th,
+  .box-exp th, .box-hint th, .card th {
+    background: var(--bg-elevated); color: var(--text-main);
+    font-size: 0.74rem; font-weight: 600; letter-spacing: .02em;
+  }
+  .passage-pane td, .sol-passage-pane td, .q-stem-scroll td, .sol-q-scroll td { min-width: 68px; }
+  .table-wrap tbody td { text-align: center; }
+  .table-wrap tbody td:first-child { text-align: left; }
+  #rev-sec-table th, #rev-sec-table td { border-left: none; border-right: none; }
+  #rev-sec-table th { background: transparent; color: var(--text-muted); text-transform: uppercase; font-size: 0.7rem; letter-spacing: .05em; }
 
   /* ---------- Analysis Suite v3 (Minimalist Editorial) ---------- */
   #results.sol-locked {
