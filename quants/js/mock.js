@@ -53,7 +53,7 @@
 
   document.getElementById("app").innerHTML = `
     <header class="top">
-      <div class="top-left"><a class="brand" href="index.html">Quants</a></div>
+      <div class="top-left"><a class="icon-btn" href="../" title="Matter That Thinks" aria-label="Matter That Thinks Home" style="width:32px;height:32px;"><svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h5v-6h4v6h5V9.5"/></svg></a><a class="brand" href="index.html">Quants</a></div>
       <div class="top-center">
         <div class="seg">
           <a href="index.html" style="padding:4px 12px; border-radius:7px; color:var(--muted); font-size:13px; font-weight:500;">Overview</a>
