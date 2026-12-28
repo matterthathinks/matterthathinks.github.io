@@ -273,36 +273,65 @@
   }
   .sub { color: var(--text-muted); margin: 0 0 22px; font-size: calc(0.95rem * var(--q-font-scale)); }
   .landing-bar {
-    display: flex; gap: 8px; align-items: center; flex-wrap: wrap;
-    margin-bottom: 18px;
+    display: flex; gap: 8px; align-items: center; flex-wrap: nowrap;
+    margin-bottom: 20px;
   }
-  .search-wrap { position: relative; flex: 1; min-width: 180px; display: flex; align-items: center; }
-  .search-wrap svg { position: absolute; left: 11px; color: var(--text-muted); pointer-events: none; }
-  .search-wrap input { width: 100%; padding-left: 34px; border-radius: 999px; background: var(--bg-card); }
+  .search-wrap { position: relative; flex: 1; min-width: 140px; display: flex; align-items: center; }
+  .search-wrap svg { position: absolute; left: 12px; color: var(--text-muted); pointer-events: none; }
+  .search-wrap input { width: 100%; padding-left: 35px; border-radius: 999px; background: var(--bg-card); height: 38px; }
+  .landing-stats { color: var(--text-muted); font-size: calc(0.84rem * var(--q-font-scale)); font-variant-numeric: tabular-nums; margin: 0; }
+  .hub-grid {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px;
+  }
+  @media (max-width: 580px) { .hub-grid { grid-template-columns: 1fr; } }
+  .hub-card {
+    background: var(--bg-card); border: 1px solid var(--border); border-radius: 18px;
+    padding: 18px 20px; box-shadow: var(--shadow); cursor: pointer;
+    display: flex; flex-direction: column; justify-content: space-between; gap: 12px;
+    text-align: left; color: var(--text-main); text-decoration: none;
+    transition: border-color .15s ease, background .15s ease, transform .12s ease;
+  }
+  .hub-card:hover { border-color: var(--accent); background: var(--bg-elevated); transform: translateY(-1px); }
+  .hub-card.accent { border-color: var(--accent); background: var(--accent-soft); flex-direction: row; align-items: center; }
+  .hub-card.accent:hover { background: var(--accent-soft); filter: brightness(0.98); }
+  .hub-card h2 { font-family: var(--serif); font-size: calc(1.22rem * var(--q-font-scale)); font-weight: 600; margin: 0 0 3px; line-height: 1.25; }
+  .hub-card p { font-size: calc(0.79rem * var(--q-font-scale)); color: var(--text-muted); margin: 0; }
+  .hub-foot-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; font-size: 0.76rem; color: var(--text-soft); font-variant-numeric: tabular-nums; }
+  .hub-bar { flex: 1; max-width: 90px; height: 5px; background: var(--border); border-radius: 999px; overflow: hidden; }
+  .hub-bar i { display: block; height: 100%; background: var(--accent); transition: width .2s; }
+  .hub-divider { font-size: 11px; text-transform: uppercase; letter-spacing: .09em; color: var(--text-muted); margin: 22px 2px 10px; font-weight: 600; }
+  .folder-head {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+    margin-bottom: 14px;
+  }
+  .folder-title-wrap { display: flex; align-items: center; gap: 10px; }
+  .folder-title-wrap h2 { font-family: var(--serif); font-size: calc(1.38rem * var(--q-font-scale)); font-weight: 600; margin: 0; line-height: 1.2; }
+  .paper-grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 11px;
+  }
   .cat-header {
     font-size: 11.5px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase;
-    color: var(--text-muted); margin: 26px 2px 10px; display: flex; align-items: center; gap: 8px;
+    color: var(--text-muted); margin: 18px 2px 9px; display: flex; align-items: center; gap: 8px;
   }
-  .cat-header:first-child { margin-top: 6px; }
+  .cat-header:first-child { margin-top: 2px; }
   .test-card {
     background: var(--bg-card); border: 1px solid var(--border); border-radius: 16px;
-    padding: 17px 20px; margin-bottom: 11px;
-    box-shadow: var(--shadow);
-    display: flex; flex-direction: column; gap: 0;
+    padding: 15px 17px; box-shadow: var(--shadow);
+    display: flex; flex-direction: column; justify-content: space-between; gap: 0;
     transition: border-color .15s ease, background .15s ease;
   }
   .test-card:hover { border-color: var(--accent); background: var(--bg-elevated); }
   .test-card-main {
-    display: flex; justify-content: space-between; align-items: center; gap: 14px; flex-wrap: wrap;
+    display: flex; justify-content: space-between; align-items: flex-start; gap: 10px;
   }
   .test-card h3 {
-    font-family: var(--serif); margin: 0 0 3px; font-size: calc(1.12rem * var(--q-font-scale));
+    font-family: var(--serif); margin: 0 0 4px; font-size: calc(1.03rem * var(--q-font-scale));
     font-weight: 600; letter-spacing: -.01em; line-height: 1.3;
   }
-  .test-meta { color: var(--text-muted); font-size: calc(0.8rem * var(--q-font-scale)); font-variant-numeric: tabular-nums; }
-  .test-actions { display: flex; align-items: center; gap: 7px; flex-shrink: 0; }
+  .test-meta { color: var(--text-muted); font-size: calc(0.77rem * var(--q-font-scale)); font-variant-numeric: tabular-nums; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+  .test-actions { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
   .test-history {
-    color: var(--text-muted); font-size: 0.77rem; margin-top: 6px;
+    color: var(--text-muted); font-size: 0.75rem; margin-top: 8px;
     display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
     font-variant-numeric: tabular-nums;
   }
@@ -690,10 +719,10 @@
     </div>
   </div>
 
-  <div style="margin-bottom:20px;">
+  <div style="margin-bottom:18px;">
     <p class="eyebrow">MBA &amp; Banking</p>
     <h1 class="hub-h1">Mock Tests</h1>
-    <p class="sub" style="margin-bottom:0;">Timed papers, split-pane solutions &amp; cross-paper drills.</p>
+    <p class="landing-stats" id="landing-stats">Loading catalog…</p>
   </div>
 
   <div class="landing-bar">
@@ -701,14 +730,9 @@
       <svg class="ico ico-sm" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
       <input type="text" id="landing-search" class="ctrl" placeholder="Search papers…" oninput="renderTestList()" />
     </div>
-    <select id="landing-cat" class="ctrl" style="border-radius:999px;padding-left:13px;padding-right:13px;" onchange="renderTestList()"><option value="ALL">All Exams</option></select>
-    <a class="btn btn-primary btn-sm" href="topic-drill.html" style="border-radius:999px;padding:7px 14px;" title="Cross-Paper Topic Drill">
-      <svg class="ico ico-sm" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
-      Drill
-    </a>
     <div class="menu-wrap">
       <input type="file" id="import-backup-input" accept=".json" class="hidden" onchange="importBackup(event)" />
-      <button class="icon-btn bordered" onclick="toggleMenu('landing-tools-menu', event)" title="More tools" aria-label="More tools">
+      <button class="icon-btn bordered" style="width:38px;height:38px;" onclick="toggleMenu('landing-tools-menu', event)" title="More tools" aria-label="More tools">
         <svg class="ico" viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.4" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.4" fill="currentColor" stroke="none"/><circle cx="19" cy="12" r="1.4" fill="currentColor" stroke="none"/></svg>
       </button>
       <div class="menu-pop hidden" id="landing-tools-menu">
@@ -1355,33 +1379,60 @@ function goHomeSafe() {
   renderTestList();
 }
 
-/* ---------- Landing ---------- */
+/* ---------- Landing (Lazy Catalog + Folder Hub) ---------- */
+let catalogPapers = [];
+let activeFolder = null;
+let activeStageFilter = "all";
+
 async function loadTests() {
-  loadedTests = []; testsById = {};
-  let fileList = FALLBACK_TEST_FILES;
+  catalogPapers = []; testsById = {}; loadedTests = [];
   try {
     const cres = await fetch(CATALOG_URL);
     if (cres.ok) {
       const cat = await cres.json();
       if (cat && Array.isArray(cat.papers) && cat.papers.length) {
-        fileList = cat.papers.map(p => p.file);
+        catalogPapers = cat.papers.slice();
+        checkAutosaveBanner();
+        renderTestList();
+        return;
       }
     }
-  } catch (e) { console.warn("Catalog unavailable, using fallback list", e); }
+  } catch (e) { console.warn("Catalog unavailable, trying fallback", e); }
 
-  for (const f of fileList) {
+  // Fallback for missing catalog.json
+  for (const f of FALLBACK_TEST_FILES) {
     try {
       const res = await fetch(f);
       if (!res.ok) continue;
       const data = await res.json();
-      loadedTests.push(data);
       testsById[data.id] = data;
+      loadedTests.push(data);
+      const qCnt = data.sections.reduce((a, s) => a + s.questions.length, 0);
+      const dur = data.partDurations
+        ? Object.values(data.partDurations).reduce((a, v) => a + Number(v || 0), 0)
+        : data.sections.reduce((a, s) => a + (s.durationMinutes || 0), 0);
+      catalogPapers.push({
+        id: data.id, file: f, examType: data.examType || "SBI Clerk", stage: data.stage || "full",
+        year: data.year || null, title: data.title, sections: data.sections.length,
+        questions: qCnt, durationMinutes: dur, hasExplanations: false
+      });
     } catch (e) { console.error("Could not load", f, e); }
   }
-  const cats = [...new Set(loadedTests.map(t => t.examType || "SBI PO / Clerk"))];
-  $("landing-cat").innerHTML = `<option value="ALL">All Exams</option>` + cats.map(c => `<option value="${escapeHtml(c)}">${escapeHtml(c)}</option>`).join("");
   checkAutosaveBanner();
   renderTestList();
+}
+
+async function ensurePaperLoaded(metaOrId) {
+  const id = typeof metaOrId === "string" ? metaOrId : metaOrId.id;
+  if (testsById[id]) return testsById[id];
+  const meta = typeof metaOrId === "object" ? metaOrId : catalogPapers.find(p => p.id === id);
+  if (!meta || !meta.file) throw new Error("Paper not found in catalog.");
+  showToast("Loading paper…");
+  const res = await fetch(meta.file);
+  if (!res.ok) throw new Error("HTTP " + res.status);
+  const data = await res.json();
+  testsById[data.id] = data;
+  return data;
 }
 function checkAutosaveBanner() {
   const s = safeGet(AUTOSAVE_KEY, null);
@@ -1429,66 +1480,181 @@ function discardLiveAttempt() {
   renderTestList();
 }
 
+function folderLabel(cat) {
+  if (cat === "SBI Clerk") return "SBI Clerk Prelims";
+  return cat;
+}
+function folderSub(items) {
+  const full = items.filter(p => p.stage === "full" || p.stage === "pre" || p.stage === "mains").length;
+  const pack = items.length - full;
+  if (full && pack) return `${full} full · ${pack} drill/GA`;
+  if (pack) return `${pack} drill pack${pack>1?"s":""}`;
+  return `${items.length} paper${items.length>1?"s":""}`;
+}
+function shortPaperTitle(title, cat) {
+  if (!activeFolder) return title;
+  let s = String(title || "");
+  if (cat === "SBI Clerk") s = s.replace(/^SBI Clerk Prelims\s*/i, "");
+  else if (cat === "SBI Clerk Mains") s = s.replace(/^SBI Clerk Mains\s*/i, "").replace(/^GA\/FA\s*—\s*/i, "GA · ");
+  else if (cat === "SNAP") s = s.replace(/^SNAP\s*/i, "");
+  else if (cat === "XAT") s = s.replace(/^XAT\s*/i, "");
+  return s.replace(/^—\s*/, "").trim() || title;
+}
+function stageLabel(st) {
+  if (st === "pre" || st === "mains" || st === "full") return "Full";
+  if (st === "sectional") return "Set";
+  return st || "Mock";
+}
+function buildPaperCard(t, hist) {
+  const attempts = hist[t.id] || [];
+  let historyHtml = "";
+  if (attempts.length) {
+    const best = Math.max(...attempts.map(a => (a.summary && a.summary.totalMarks) || 0));
+    historyHtml = `<div class="test-history"><span>${attempts.length} run${attempts.length>1?"s":""} · best <strong>${best.toFixed(1)}</strong></span><button class="link-btn" data-hist="1">History</button></div>`;
+  }
+  const cat = t.examType || "Mock";
+  const card = document.createElement("div");
+  card.className = "test-card";
+  card.style.cursor = "pointer";
+  card.innerHTML = `
+    <div class="test-card-main">
+      <div style="flex:1;min-width:160px;">
+        <h3>${escapeHtml(shortPaperTitle(t.title, cat))}</h3>
+        <div class="test-meta">
+          <span>${t.sections} sec · ${t.questions} Qs · ${t.durationMinutes}m</span>
+          ${t.hasExplanations ? '<span class="badge accent" style="font-size:0.65rem;padding:1px 7px;">Sol</span>' : ''}
+        </div>
+      </div>
+      <div class="test-actions">
+        <span class="badge" style="font-size:0.66rem;">${escapeHtml(stageLabel(t.stage))}</span>
+      </div>
+    </div>
+    ${historyHtml}`;
+  card.onclick = async (e) => {
+    if (e.target.closest("[data-hist], .history-box")) return;
+    try {
+      const fullPaper = await ensurePaperLoaded(t);
+      openInstructions(fullPaper);
+    } catch (err) {
+      alert("Could not load paper: " + err.message);
+    }
+  };
+  const hb = card.querySelector("[data-hist]");
+  if (hb) hb.onclick = (e) => { e.stopPropagation(); toggleHistoryBox(card, t.id); };
+  return card;
+}
+
 function renderTestList() {
   const listEl = $("testList");
-  if (!loadedTests.length) {
-    listEl.innerHTML = `<div class="empty-note">No test files loaded. If you opened this file directly via <code>file://</code>, browsers block <code>fetch()</code> — run a local server (<code>python -m http.server 8000</code>) or open on GitHub Pages.</div>`;
+  const statsEl = $("landing-stats");
+  if (!catalogPapers.length) {
+    if (statsEl) statsEl.textContent = "No papers loaded";
+    listEl.innerHTML = `<div class="empty-note">Could not load <code>data/catalog.json</code>. Open on GitHub Pages or run a local server (<code>python -m http.server 8000</code>).</div>`;
     return;
   }
-  const q = ($("landing-search").value || "").toLowerCase().trim();
-  const catFilter = $("landing-cat").value;
   const hist = loadHistory();
+  const totalQs = catalogPapers.reduce((s, p) => s + (p.questions || 0), 0);
+  const donePapers = catalogPapers.filter(p => (hist[p.id] || []).length > 0).length;
+  if (statsEl) {
+    statsEl.textContent = `${catalogPapers.length} papers · ${totalQs.toLocaleString()} Qs${donePapers ? ` · ${donePapers} attempted` : ""}`;
+  }
+
+  const q = ($("landing-search").value || "").toLowerCase().trim();
   const groups = {}, order = [];
-  loadedTests.filter(t => {
-    const cat = t.examType || "SBI PO / Clerk";
-    if (catFilter !== "ALL" && cat !== catFilter) return false;
-    if (q && !(`${t.title} ${cat}`.toLowerCase().includes(q))) return false;
-    return true;
-  }).forEach(t => {
-    const cat = t.examType || "SBI PO / Clerk";
+  catalogPapers.forEach(t => {
+    const cat = t.examType || "Other";
     if (!groups[cat]) { groups[cat] = []; order.push(cat); }
     groups[cat].push(t);
   });
-  if (!order.length) { listEl.innerHTML = `<div class="empty-note">No tests match your filter.</div>`; return; }
+  order.sort((a, b) => folderLabel(a).localeCompare(folderLabel(b)));
 
   listEl.innerHTML = "";
-  order.forEach(cat => {
-    const h = document.createElement("div"); h.className = "cat-header"; h.textContent = cat; listEl.appendChild(h);
-    groups[cat].forEach(t => {
-      const totalQ = t.sections.reduce((a, s) => a + s.questions.length, 0);
-      const totalMin = t.partDurations
-        ? Object.values(t.partDurations).reduce((a, v) => a + Number(v || 0), 0)
-        : t.sections.reduce((a, s) => a + (s.durationMinutes || 0), 0);
-      const attempts = hist[t.id] || [];
-      let historyHtml = "";
-      if (attempts.length) {
-        const best = Math.max(...attempts.map(a => (a.summary && a.summary.totalMarks) || 0));
-        historyHtml = `<div class="test-history"><span>${attempts.length} run${attempts.length>1?"s":""} · best <strong>${best.toFixed(2)}</strong></span><button class="link-btn" data-hist="1">History</button></div>`;
-      }
-      const card = document.createElement("div");
-      card.className = "test-card";
-      card.innerHTML = `<div class="test-card-main">
-          <div style="flex:1;min-width:200px;">
-            <h3>${escapeHtml(t.title)}</h3>
-            <div class="test-meta">${t.sections.length} sec · ${totalQ} Qs · ${totalMin}m</div>
-            ${historyHtml}
-          </div>
-          <div class="test-actions">
-            <button class="icon-btn bordered" data-start="1" title="Open test" aria-label="Open ${escapeHtml(t.title)}">
-              <svg class="ico ico-sm" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
-            </button>
-          </div>
-        </div>`;
-      card.style.cursor = "pointer";
-      card.onclick = (e) => {
-        if (e.target.closest("[data-hist], .history-box")) return;
-        openInstructions(t);
-      };
-      const hb = card.querySelector("[data-hist]");
-      if (hb) hb.onclick = (e) => { e.stopPropagation(); toggleHistoryBox(card, t.id); };
-      listEl.appendChild(card);
+
+  // Mode 1: Global search across all papers
+  if (q) {
+    const hits = catalogPapers.filter(t => `${t.title} ${t.examType || ""} ${t.year || ""}`.toLowerCase().includes(q));
+    if (!hits.length) { listEl.innerHTML = `<div class="empty-note">No papers match “${escapeHtml(q)}”.</div>`; return; }
+    const h = document.createElement("div"); h.className = "cat-header"; h.textContent = `${hits.length} result${hits.length>1?"s":""}`; listEl.appendChild(h);
+    const grid = document.createElement("div"); grid.className = "paper-grid";
+    hits.forEach(t => grid.appendChild(buildPaperCard(t, hist)));
+    listEl.appendChild(grid);
+    return;
+  }
+
+  // Mode 2: Opened Exam Folder
+  if (activeFolder && groups[activeFolder]) {
+    const items = groups[activeFolder].slice();
+    const hasMixedStages = new Set(items.map(x => stageLabel(x.stage))).size > 1;
+    const head = document.createElement("div");
+    head.className = "folder-head";
+    head.innerHTML = `
+      <div class="folder-title-wrap">
+        <button class="icon-btn bordered" id="btn-folder-back" title="All exams" aria-label="Back to all exams">
+          <svg class="ico ico-sm" viewBox="0 0 24 24"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+        </button>
+        <div>
+          <h2>${escapeHtml(folderLabel(activeFolder))}</h2>
+          <div class="test-meta">${items.length} papers · ${items.reduce((s,p)=>s+(p.questions||0),0)} Qs</div>
+        </div>
+      </div>
+      ${hasMixedStages ? `<div class="tabs" id="stage-pills">
+        <button class="tab ${activeStageFilter==='all'?'active':''}" data-st="all">All</button>
+        <button class="tab ${activeStageFilter==='Full'?'active':''}" data-st="Full">Full</button>
+        <button class="tab ${activeStageFilter==='Set'?'active':''}" data-st="Set">Sets / Drills</button>
+      </div>` : ""}`;
+    listEl.appendChild(head);
+    head.querySelector("#btn-folder-back").onclick = () => { activeFolder = null; activeStageFilter = "all"; renderTestList(); };
+    head.querySelectorAll("[data-st]").forEach(b => {
+      b.onclick = () => { activeStageFilter = b.dataset.st; renderTestList(); };
     });
+
+    const filtered = activeStageFilter === "all" ? items : items.filter(x => stageLabel(x.stage) === activeStageFilter);
+    const grid = document.createElement("div"); grid.className = "paper-grid";
+    filtered.forEach(t => grid.appendChild(buildPaperCard(t, hist)));
+    listEl.appendChild(grid);
+    return;
+  }
+
+  // Mode 3: Default Clean Folder Hub (Matches /english/ & /quants/)
+  const hubGrid = document.createElement("div");
+  hubGrid.className = "hub-grid";
+  order.forEach(cat => {
+    const items = groups[cat];
+    const qsSum = items.reduce((s, p) => s + (p.questions || 0), 0);
+    const done = items.filter(p => (hist[p.id] || []).length > 0).length;
+    const pct = items.length ? Math.round((done / items.length) * 100) : 0;
+    const card = document.createElement("button");
+    card.type = "button";
+    card.className = "hub-card";
+    card.innerHTML = `
+      <div>
+        <h2>${escapeHtml(folderLabel(cat))}</h2>
+        <p>${escapeHtml(folderSub(items))} · ${qsSum} Qs</p>
+      </div>
+      <div class="hub-foot-row">
+        <span>${done} / ${items.length} done</span>
+        <div class="hub-bar"><i style="width:${pct}%"></i></div>
+      </div>`;
+    card.onclick = () => { activeFolder = cat; activeStageFilter = "all"; renderTestList(); };
+    hubGrid.appendChild(card);
   });
+  listEl.appendChild(hubGrid);
+
+  const div = document.createElement("div");
+  div.className = "hub-divider";
+  div.textContent = "Cross-Paper";
+  listEl.appendChild(div);
+
+  const drill = document.createElement("a");
+  drill.className = "hub-card accent";
+  drill.href = "topic-drill.html";
+  drill.innerHTML = `
+    <div>
+      <h2>Topic Drill</h2>
+      <p>Mix questions by topic across all papers — duplicates skipped</p>
+    </div>
+    <span style="color:var(--accent);font-weight:700;font-size:1.1rem;flex-shrink:0;">→</span>`;
+  listEl.appendChild(drill);
 }
 
 function toggleHistoryBox(card, testId) {
