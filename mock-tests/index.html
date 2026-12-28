@@ -11,52 +11,66 @@
 <meta property="og:description" content="Practice free timed mock tests with exam-like interface, collapsible analysis palette, Blind Retry, What-If score simulator, and persistent mistake notes.">
 <meta property="og:url" content="https://matterthathinks.github.io/mock-tests/">
 <meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap">
 <style>
   :root {
-    --bg-main: #eef2f6;
-    --bg-card: #ffffff;
-    --bg-elevated: #f8fafc;
-    --bg-header: #132a4c;
-    --navy-dark: #0c1d38;
-    --text-main: #1b2433;
-    --text-muted: #5b667a;
-    --border: #d5dce6;
-    --accent: #0284c7;
-    --accent-hover: #0369a1;
+    --bg-main: #f6f3ee;
+    --bg-card: #fffdfa;
+    --bg-elevated: #f2ede4;
+    --bg-header: #f6f3ee;
+    --navy-dark: #1d5c56;
+    --text-main: #1c2128;
+    --text-soft: #4e5662;
+    --text-muted: #6e7682;
+    --border: #e4ded3;
+    --border-strong: #cec6b8;
+    --accent: #1d5c56;
+    --accent-hover: #154541;
+    --accent-soft: #e3efec;
     --accent-ink: #ffffff;
-    --green: #15803d;
-    --green-bg: rgba(21, 128, 61, 0.10);
-    --red: #b91c1c;
-    --red-bg: rgba(185, 28, 28, 0.10);
-    --amber: #b45309;
-    --amber-bg: rgba(180, 83, 9, 0.12);
-    --purple: #6d28d9;
-    --purple-bg: rgba(109, 40, 217, 0.11);
+    --green: #1c7a47;
+    --green-bg: #e7f3ec;
+    --red: #b23b2e;
+    --red-bg: #f9e9e7;
+    --amber: #8f6200;
+    --amber-bg: #f8f0dc;
+    --purple: #534b8a;
+    --purple-bg: #eeedf7;
+    --shadow: 0 1px 2px rgba(30,25,15,.04), 0 8px 24px rgba(30,25,15,.045);
     --q-font-scale: 1;
     --split-left: 42%;
-    --mono: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
-    --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    --serif: Fraunces, "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+    --sans: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, system-ui, sans-serif;
+    --mono: ui-monospace, "SFMono-Regular", Consolas, Menlo, monospace;
+    color-scheme: light;
   }
   [data-theme="dark"] {
-    --bg-main: #0f172a;
-    --bg-card: #1e293b;
-    --bg-elevated: #273549;
-    --bg-header: #131c31;
-    --navy-dark: #0b1120;
-    --text-main: #f1f5f9;
-    --text-muted: #94a3b8;
-    --border: #334155;
-    --accent: #38bdf8;
-    --accent-hover: #0284c7;
-    --accent-ink: #0b1120;
-    --green: #22c55e;
-    --green-bg: rgba(34, 197, 94, 0.14);
-    --red: #ef4444;
-    --red-bg: rgba(239, 68, 68, 0.14);
-    --amber: #f59e0b;
-    --amber-bg: rgba(245, 158, 11, 0.16);
-    --purple: #a855f7;
-    --purple-bg: rgba(168, 85, 247, 0.18);
+    --bg-main: #101317;
+    --bg-card: #171b21;
+    --bg-elevated: #1e232b;
+    --bg-header: #101317;
+    --navy-dark: #1a2d2d;
+    --text-main: #eae7e1;
+    --text-soft: #b4bbc5;
+    --text-muted: #8b93a0;
+    --border: #282e37;
+    --border-strong: #39414d;
+    --accent: #79c7bc;
+    --accent-hover: #96d4cb;
+    --accent-soft: #1a2d2d;
+    --accent-ink: #0c1716;
+    --green: #6fd39a;
+    --green-bg: #16291f;
+    --red: #f08a7e;
+    --red-bg: #2e1b18;
+    --amber: #e0b868;
+    --amber-bg: #292214;
+    --purple: #a9a2e0;
+    --purple-bg: #211f36;
+    --shadow: none;
+    color-scheme: dark;
   }
   * { box-sizing: border-box; }
   html, body { height: 100%; }
@@ -65,7 +79,10 @@
     font-family: var(--sans);
     background: var(--bg-main);
     color: var(--text-main);
-    line-height: 1.55;
+    line-height: 1.58;
+    font-size: 15px;
+    -webkit-font-smoothing: antialiased;
+    transition: background .18s ease, color .18s ease;
   }
   body.locked-viewport {
     height: 100vh;
@@ -74,322 +91,539 @@
     flex-direction: column;
   }
   .hidden { display: none !important; }
+  svg.ico {
+    width: 17px; height: 17px; flex-shrink: 0;
+    fill: none; stroke: currentColor; stroke-width: 1.75;
+    stroke-linecap: round; stroke-linejoin: round;
+    display: block;
+  }
+  svg.ico-sm { width: 14px; height: 14px; }
+  svg.ico-xs { width: 12px; height: 12px; }
 
-  /* ---------- Global Header ---------- */
+  /* ---------- Minimalist Sticky Editorial Header ---------- */
   header.app-header {
+    position: sticky; top: 0; z-index: 40;
     flex-shrink: 0;
+    min-height: 58px;
+    padding: 8px 16px;
     background: var(--bg-header);
-    color: #fff;
-    padding: 8px 14px;
+    color: var(--text-main);
+    border-bottom: 1px solid var(--border);
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 10px;
-    flex-wrap: wrap;
-    border-bottom: 1px solid rgba(255,255,255,0.1);
-    z-index: 40;
   }
-  .brand { display: flex; align-items: center; gap: 9px; font-weight: 700; font-size: 0.96rem; flex-wrap: wrap; }
-  .brand-mark { width: 28px; height: 28px; border-radius: 6px; background: rgba(255,255,255,0.16); color: #fff; display: inline-flex; align-items: center; justify-content: center; font-weight: 800; font-size: 13px; text-decoration: none; }
-  .hdr-controls { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
-  header.app-header .btn { background: rgba(255,255,255,0.10); border-color: rgba(255,255,255,0.22); color: #fff; }
-  header.app-header .btn:hover:not(:disabled) { background: rgba(255,255,255,0.20); border-color: rgba(255,255,255,0.45); }
-  header.app-header .btn-danger-hdr { background: rgba(220,38,38,0.28); border-color: rgba(252,165,165,0.5); color: #fee2e2; }
-  header.app-header .btn-danger-hdr:hover { background: #dc2626; color: #fff; }
+  .brand {
+    display: flex; align-items: center; gap: 10px;
+    min-width: 0;
+  }
+  .brand-home {
+    width: 34px; height: 34px; border-radius: 50%;
+    border: 1px solid var(--border); background: var(--card-bg, var(--bg-card));
+    color: var(--text-soft); display: inline-flex; align-items: center; justify-content: center;
+    text-decoration: none; flex-shrink: 0; transition: all .14s ease;
+  }
+  .brand-home:hover { color: var(--text-main); border-color: var(--accent); background: var(--bg-elevated); }
+  .brand-name {
+    font-family: var(--serif);
+    font-size: 1.2rem;
+    font-weight: 600;
+    letter-spacing: -.015em;
+    color: var(--text-main);
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .hdr-controls { display: flex; align-items: center; gap: 6px; flex-wrap: nowrap; }
+  .icon-btn {
+    width: 34px; height: 34px; border-radius: 50%;
+    border: 1px solid transparent; background: transparent;
+    color: var(--text-soft); display: inline-flex; align-items: center; justify-content: center;
+    cursor: pointer; padding: 0; flex-shrink: 0; transition: all .14s ease;
+  }
+  .icon-btn:hover:not(:disabled) { background: var(--bg-elevated); color: var(--text-main); border-color: var(--border); }
+  .icon-btn.bordered { border-color: var(--border); background: var(--bg-card); }
+  .icon-btn.bordered:hover:not(:disabled) { border-color: var(--accent); background: var(--bg-elevated); }
+  .icon-btn.active { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+  .icon-btn.danger:hover:not(:disabled) { background: var(--red-bg); color: var(--red); border-color: var(--red); }
+  .icon-btn.warn { background: var(--amber-bg); color: var(--amber); border-color: var(--amber); }
+  .icon-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+  .hdr-sep { width: 1px; height: 18px; background: var(--border); margin: 0 2px; flex-shrink: 0; }
+  .font-seg {
+    display: inline-flex; align-items: center;
+    background: var(--bg-elevated); border: 1px solid var(--border);
+    border-radius: 999px; padding: 2px; gap: 1px; flex-shrink: 0;
+  }
+  .font-seg button {
+    border: none; background: transparent; color: var(--text-muted);
+    font-family: var(--sans); font-size: 11px; font-weight: 600;
+    min-width: 24px; height: 24px; padding: 0 6px; border-radius: 999px;
+    cursor: pointer; transition: all .12s ease; line-height: 1;
+  }
+  .font-seg button:hover { color: var(--text-main); }
+  .font-seg button.active { background: var(--bg-card); color: var(--text-main); box-shadow: 0 1px 2px rgba(0,0,0,.08); }
   .timer-pill {
     font-family: var(--mono);
     font-variant-numeric: tabular-nums;
-    font-size: 0.92rem;
-    font-weight: 800;
-    padding: 4px 11px;
-    border-radius: 7px;
-    background: var(--navy-dark);
-    border: 1px solid rgba(255,255,255,0.28);
-    color: #fff;
+    font-size: 0.84rem;
+    font-weight: 700;
+    padding: 5px 11px;
+    border-radius: 999px;
+    background: var(--bg-card);
+    border: 1px solid var(--border-strong);
+    color: var(--text-main);
+    white-space: nowrap;
   }
-  .timer-pill.warn { background: #dc2626; border-color: #fecaca; animation: pulse 1.2s infinite; }
+  .timer-pill.warn { background: var(--red); border-color: var(--red); color: #fff; animation: pulse 1.2s infinite; }
   @keyframes pulse { 0%,100%{opacity:1;} 50%{opacity:0.72;} }
 
+  /* Floating popover menus */
+  .menu-wrap { position: relative; display: inline-flex; }
+  .menu-pop {
+    position: absolute; top: calc(100% + 6px); right: 0; z-index: 90;
+    min-width: 185px; background: var(--bg-card); border: 1px solid var(--border);
+    border-radius: 13px; padding: 6px; box-shadow: 0 14px 36px rgba(15,18,22,.16);
+    display: flex; flex-direction: column; gap: 2px;
+  }
+  .menu-item {
+    display: flex; align-items: center; gap: 9px; width: 100%;
+    padding: 8px 10px; border-radius: 9px; border: none; background: transparent;
+    color: var(--text-main); font-size: 0.82rem; font-weight: 500;
+    font-family: var(--sans); text-decoration: none; text-align: left;
+    cursor: pointer; transition: background .12s;
+  }
+  .menu-item:hover { background: var(--bg-elevated); }
+  .menu-item.danger { color: var(--red); }
+  .menu-item.danger:hover { background: var(--red-bg); }
+  .menu-div { height: 1px; background: var(--border); margin: 4px 6px; }
+
+  /* Subtle toast for scale / feedback */
+  #ui-toast {
+    position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%) translateY(10px);
+    background: var(--text-main); color: var(--bg-main);
+    font-size: 0.78rem; font-weight: 600; padding: 6px 14px; border-radius: 999px;
+    opacity: 0; pointer-events: none; transition: all .18s ease; z-index: 200;
+  }
+  #ui-toast.show { opacity: 0.94; transform: translateX(-50%) translateY(0); }
+
   /* ---------- Primitives ---------- */
-  .container { max-width: 980px; margin: 0 auto; padding: 22px 18px 60px; }
-  .card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 11px; padding: 18px 20px; margin-bottom: 14px; }
+  .container {
+    max-width: 760px; margin: 0 auto; padding: 26px 18px 68px;
+    font-size: calc(0.95rem * var(--q-font-scale));
+  }
+  .container.wide { max-width: 960px; }
+  .card {
+    background: var(--bg-card); border: 1px solid var(--border);
+    border-radius: 18px; padding: 20px 22px; margin-bottom: 14px;
+    box-shadow: var(--shadow);
+  }
   .badge {
     display: inline-flex; align-items: center; gap: 4px;
     font-size: 0.72rem; font-weight: 600;
-    padding: 2px 8px; border-radius: 999px;
+    padding: 2px 9px; border-radius: 999px;
     background: var(--bg-elevated); border: 1px solid var(--border); color: var(--text-muted);
+    white-space: nowrap;
   }
-  header.app-header .badge { background: rgba(255,255,255,0.14); border-color: rgba(255,255,255,0.25); color: #fff; }
+  .badge.accent { background: var(--accent-soft); color: var(--accent); border-color: transparent; }
   .btn {
-    border: 1px solid var(--border); border-radius: 7px; padding: 7px 13px;
-    font-size: 0.84rem; font-weight: 600; cursor: pointer; font-family: var(--sans);
-    background: var(--bg-elevated); color: var(--text-main);
-    display: inline-flex; align-items: center; gap: 5px; transition: all 0.14s ease;
+    border: 1px solid var(--border); border-radius: 10px; padding: 7px 13px;
+    font-size: 0.83rem; font-weight: 500; cursor: pointer; font-family: var(--sans);
+    background: var(--bg-card); color: var(--text-main);
+    display: inline-flex; align-items: center; gap: 6px; transition: all .14s ease;
+    text-decoration: none; white-space: nowrap;
   }
-  .btn:hover:not(:disabled) { border-color: var(--accent); }
-  .btn:disabled { opacity: 0.45; cursor: not-allowed; }
-  .btn-primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
-  .btn-primary:hover:not(:disabled) { background: var(--accent-hover); color: #fff; border-color: var(--accent-hover); }
+  .btn:hover:not(:disabled) { border-color: var(--accent); background: var(--bg-elevated); }
+  .btn:disabled { opacity: 0.42; cursor: not-allowed; }
+  .btn-primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-weight: 600; }
+  .btn-primary:hover:not(:disabled) { background: var(--accent-hover); color: var(--accent-ink); border-color: var(--accent-hover); }
+  .btn-quiet { background: transparent; border-color: transparent; color: var(--text-muted); }
+  .btn-quiet:hover:not(:disabled) { background: var(--bg-elevated); color: var(--text-main); border-color: transparent; }
   .btn-warn { background: var(--amber-bg); color: var(--amber); border-color: var(--amber); }
-  .btn-danger { background: var(--red-bg); color: var(--red); border-color: var(--red); }
-  .btn-sm { padding: 5px 10px; font-size: 0.79rem; border-radius: 6px; }
-  .btn-xs { padding: 2px 7px; font-size: 0.72rem; border-radius: 5px; }
+  .btn-danger { background: var(--red-bg); color: var(--red); border-color: transparent; }
+  .btn-danger:hover:not(:disabled) { border-color: var(--red); }
+  .btn-sm { padding: 6px 11px; font-size: 0.79rem; border-radius: 9px; }
+  .btn-xs { padding: 3px 8px; font-size: 0.72rem; border-radius: 7px; }
+  .btn-ico { width: 32px; height: 32px; padding: 0; justify-content: center; border-radius: 9px; }
+  .btn-ico.sm { width: 28px; height: 28px; border-radius: 8px; }
   select.ctrl, input.ctrl {
-    background: var(--bg-elevated); color: var(--text-main); border: 1px solid var(--border);
-    padding: 5px 9px; border-radius: 6px; font-size: 0.82rem; font-family: var(--sans);
+    background: var(--bg-card); color: var(--text-main); border: 1px solid var(--border);
+    padding: 7px 11px; border-radius: 10px; font-size: 0.83rem; font-family: var(--sans);
+    outline: none; transition: border-color .14s;
   }
-  .tabs { display: flex; gap: 5px; flex-wrap: wrap; align-items: center; }
+  select.ctrl:focus, input.ctrl:focus { border-color: var(--accent); }
+  .tabs { display: flex; gap: 4px; flex-wrap: wrap; align-items: center; }
   .tab {
-    padding: 5px 11px; border-radius: 7px; border: 1px solid var(--border);
-    background: var(--bg-elevated); color: var(--text-muted);
-    font-size: 0.8rem; font-weight: 700; cursor: pointer; font-family: var(--sans);
+    padding: 5px 11px; border-radius: 999px; border: 1px solid var(--border);
+    background: transparent; color: var(--text-muted);
+    font-size: 0.77rem; font-weight: 600; cursor: pointer; font-family: var(--sans);
+    display: inline-flex; align-items: center; gap: 4px; transition: all .14s;
   }
   .tab:hover:not(:disabled) { border-color: var(--accent); color: var(--text-main); }
   .tab.active { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
-  .tab.locked { opacity: 0.55; cursor: not-allowed; }
+  .tab.locked { opacity: 0.48; cursor: not-allowed; }
 
-  /* ---------- Landing ---------- */
-  h1 { font-size: 1.7rem; margin: 0 0 6px; }
-  .sub { color: var(--text-muted); margin: 0 0 18px; font-size: 0.92rem; }
-  .cat-header { font-size: 0.74rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-muted); margin: 20px 0 9px; }
-  .cat-header:first-child { margin-top: 4px; }
-  .test-card {
-    background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px;
-    padding: 16px 18px; margin-bottom: 12px;
-    display: flex; justify-content: space-between; align-items: flex-start; gap: 14px; flex-wrap: wrap;
+  /* ---------- Landing (Matches /english/ & /quants/) ---------- */
+  .eyebrow {
+    font-size: 11.5px; text-transform: uppercase; letter-spacing: .09em;
+    color: var(--text-muted); font-weight: 600; margin: 0 0 6px;
   }
-  .test-card h3 { margin: 0 0 4px; font-size: 1rem; }
-  .test-meta { color: var(--text-muted); font-size: 0.82rem; }
-  .test-history { color: var(--text-muted); font-size: 0.79rem; margin-top: 7px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
-  .link-btn { background: none; border: none; color: var(--accent); font-size: 0.79rem; font-weight: 700; cursor: pointer; padding: 0; text-decoration: underline; font-family: var(--sans); }
-  .history-box { width: 100%; margin-top: 10px; border-top: 1px solid var(--border); padding-top: 9px; }
-  .history-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; font-size: 0.8rem; padding: 6px 8px; border-radius: 6px; background: var(--bg-elevated); margin-bottom: 5px; }
-  .empty-note { color: var(--text-muted); font-size: 0.86rem; line-height: 1.6; background: var(--bg-card); border: 1px dashed var(--border); border-radius: 10px; padding: 18px 20px; }
-  .mode-box { background: var(--bg-elevated); border: 1px solid var(--border); border-radius: 9px; padding: 14px; }
+  h1.hub-h1 {
+    font-family: var(--serif); font-size: 2.1rem; font-weight: 600;
+    line-height: 1.2; letter-spacing: -.02em; margin: 0 0 6px;
+  }
+  .sub { color: var(--text-muted); margin: 0 0 22px; font-size: calc(0.95rem * var(--q-font-scale)); }
+  .landing-bar {
+    display: flex; gap: 8px; align-items: center; flex-wrap: wrap;
+    margin-bottom: 18px;
+  }
+  .search-wrap { position: relative; flex: 1; min-width: 180px; display: flex; align-items: center; }
+  .search-wrap svg { position: absolute; left: 11px; color: var(--text-muted); pointer-events: none; }
+  .search-wrap input { width: 100%; padding-left: 34px; border-radius: 999px; background: var(--bg-card); }
+  .cat-header {
+    font-size: 11.5px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase;
+    color: var(--text-muted); margin: 26px 2px 10px; display: flex; align-items: center; gap: 8px;
+  }
+  .cat-header:first-child { margin-top: 6px; }
+  .test-card {
+    background: var(--bg-card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 17px 20px; margin-bottom: 11px;
+    box-shadow: var(--shadow);
+    display: flex; flex-direction: column; gap: 0;
+    transition: border-color .15s ease, background .15s ease;
+  }
+  .test-card:hover { border-color: var(--accent); background: var(--bg-elevated); }
+  .test-card-main {
+    display: flex; justify-content: space-between; align-items: center; gap: 14px; flex-wrap: wrap;
+  }
+  .test-card h3 {
+    font-family: var(--serif); margin: 0 0 3px; font-size: calc(1.12rem * var(--q-font-scale));
+    font-weight: 600; letter-spacing: -.01em; line-height: 1.3;
+  }
+  .test-meta { color: var(--text-muted); font-size: calc(0.8rem * var(--q-font-scale)); font-variant-numeric: tabular-nums; }
+  .test-actions { display: flex; align-items: center; gap: 7px; flex-shrink: 0; }
+  .test-history {
+    color: var(--text-muted); font-size: 0.77rem; margin-top: 6px;
+    display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+    font-variant-numeric: tabular-nums;
+  }
+  .link-btn {
+    background: none; border: none; color: var(--accent); font-size: 0.77rem;
+    font-weight: 600; cursor: pointer; padding: 0; font-family: var(--sans);
+    display: inline-flex; align-items: center; gap: 3px;
+  }
+  .link-btn:hover { text-decoration: underline; }
+  .history-box { width: 100%; margin-top: 12px; border-top: 1px solid var(--border); padding-top: 10px; }
+  .history-row {
+    display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap;
+    font-size: 0.8rem; padding: 7px 10px; border-radius: 10px;
+    background: var(--bg-main); border: 1px solid var(--border); margin-bottom: 6px;
+    font-variant-numeric: tabular-nums;
+  }
+  .empty-note {
+    color: var(--text-muted); font-size: 0.86rem; line-height: 1.6;
+    background: var(--bg-card); border: 1px dashed var(--border-strong);
+    border-radius: 16px; padding: 20px; text-align: center;
+  }
+  .mode-box {
+    background: var(--bg-main); border: 1px solid var(--border);
+    border-radius: 14px; padding: 16px; display: flex; flex-direction: column; justify-content: space-between; gap: 10px;
+  }
+  .mode-box strong { font-family: var(--serif); font-size: 1.05rem; font-weight: 600; }
 
   /* ---------- Instructions ---------- */
-  #instructions ul { padding-left: 20px; line-height: 1.85; font-size: 0.9rem; margin: 10px 0; }
-  .legend { display: flex; gap: 16px; flex-wrap: wrap; margin: 16px 0; padding: 12px 14px; background: var(--bg-elevated); border: 1px solid var(--border); border-radius: 8px; }
-  .legend-item { display: flex; align-items: center; gap: 7px; font-size: 0.8rem; }
-  .swatch { width: 16px; height: 16px; border-radius: 3px; flex-shrink: 0; }
+  #instructions h2 { font-family: var(--serif); font-weight: 600; font-size: calc(1.4rem * var(--q-font-scale)); }
+  #instructions ul { padding-left: 20px; line-height: 1.75; font-size: calc(0.9rem * var(--q-font-scale)); margin: 12px 0; color: var(--text-soft); }
+  .legend {
+    display: flex; gap: 14px; flex-wrap: wrap; margin: 14px 0; padding: 11px 14px;
+    background: var(--bg-main); border: 1px solid var(--border); border-radius: 12px;
+  }
+  .legend-item { display: flex; align-items: center; gap: 7px; font-size: 0.77rem; color: var(--text-soft); }
+  .swatch { width: 14px; height: 14px; border-radius: 4px; flex-shrink: 0; }
 
   /* ---------- Exam Workspace (Locked 100vh) ---------- */
   #exam { flex: 1; min-height: 0; display: flex; flex-direction: column; overflow: hidden; }
-  .exam-secbar { flex-shrink: 0; background: var(--bg-card); border-bottom: 1px solid var(--border); padding: 6px 14px; display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .exam-secbar {
+    flex-shrink: 0; background: var(--bg-card); border-bottom: 1px solid var(--border);
+    padding: 6px 14px; display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap;
+  }
   .exam-body { flex: 1; min-height: 0; display: flex; overflow: hidden; position: relative; }
   .exam-main-col { flex: 1; min-width: 0; min-height: 0; display: flex; flex-direction: column; overflow: hidden; }
   .split-area { flex: 1; min-height: 0; display: flex; overflow: hidden; background: var(--bg-card); }
   .passage-pane {
     width: var(--split-left); min-width: 220px; max-width: 72%; height: 100%;
-    overflow-y: auto; padding: 15px 17px; background: var(--bg-elevated);
-    font-size: calc(0.93rem * var(--q-font-scale)); line-height: 1.65;
+    overflow-y: auto; padding: 18px 20px; background: var(--bg-main);
+    font-size: calc(0.94rem * var(--q-font-scale)); line-height: 1.68;
   }
-  .split-divider { width: 7px; flex-shrink: 0; background: var(--border); cursor: col-resize; position: relative; transition: background 0.15s; }
+  .split-divider { width: 5px; flex-shrink: 0; background: var(--border); cursor: col-resize; position: relative; transition: background .15s; }
   .split-divider:hover, .split-divider.dragging { background: var(--accent); }
-  .split-divider::after { content: ""; position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%); width: 3px; height: 34px; border-radius: 3px; background: rgba(255,255,255,0.45); }
+  .split-divider::after { content: ""; position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%); width: 2px; height: 28px; border-radius: 2px; background: var(--text-muted); opacity: 0.45; }
   .q-pane { flex: 1; min-width: 0; min-height: 0; height: 100%; display: flex; flex-direction: column; overflow: hidden; background: var(--bg-card); }
-  .q-pane-header { flex-shrink: 0; padding: 10px 16px; border-bottom: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
-  .q-stem-scroll { flex: 1; min-height: 0; overflow-y: auto; padding: 14px 16px; font-size: calc(0.98rem * var(--q-font-scale)); line-height: 1.6; }
-  .q-options-dock { flex-shrink: 0; max-height: 50%; overflow-y: auto; padding: 10px 16px 12px; border-top: 1px solid var(--border); background: var(--bg-card); }
-  .exam-footer { flex-shrink: 0; display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; padding: 9px 14px; background: var(--bg-card); border-top: 1px solid var(--border); }
-  .q-image, .passage-image { max-width: 100%; border-radius: 8px; margin-bottom: 12px; border: 1px solid var(--border); display: block; }
-  textarea.scratch { width: 100%; min-height: 68px; background: var(--bg-main); color: var(--text-main); border: 1px solid var(--border); border-radius: 7px; padding: 8px; font-family: inherit; font-size: 0.83rem; margin-top: 12px; resize: vertical; }
+  .q-pane-header {
+    flex-shrink: 0; padding: 10px 18px; border-bottom: 1px solid var(--border);
+    display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap;
+  }
+  .q-stem-scroll {
+    flex: 1; min-height: 0; overflow-y: auto; padding: 18px 20px;
+    font-size: calc(1rem * var(--q-font-scale)); line-height: 1.64;
+  }
+  .q-options-dock {
+    flex-shrink: 0; max-height: 50%; overflow-y: auto;
+    padding: 12px 20px 14px; border-top: 1px solid var(--border); background: var(--bg-card);
+  }
+  .exam-footer {
+    flex-shrink: 0; display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap;
+    padding: 9px 16px; background: var(--bg-card); border-top: 1px solid var(--border);
+  }
+  .q-image, .passage-image { max-width: 100%; border-radius: 10px; margin-bottom: 12px; border: 1px solid var(--border); display: block; }
+  textarea.scratch {
+    width: 100%; min-height: 68px; background: var(--bg-card); color: var(--text-main);
+    border: 1px solid var(--border); border-radius: 10px; padding: 9px 11px;
+    font-family: inherit; font-size: 0.82rem; margin-top: 14px; resize: vertical;
+  }
 
-  .exam-sidebar { width: 264px; flex-shrink: 0; height: 100%; min-height: 0; display: flex; flex-direction: column; background: var(--bg-card); border-left: 1px solid var(--border); overflow: hidden; }
-  .legend-grid { flex-shrink: 0; padding: 10px 12px; border-bottom: 1px solid var(--border); display: grid; grid-template-columns: 1fr 1fr; gap: 6px 8px; font-size: 0.73rem; color: var(--text-muted); }
+  .exam-sidebar {
+    width: 256px; flex-shrink: 0; height: 100%; min-height: 0;
+    display: flex; flex-direction: column; background: var(--bg-card);
+    border-left: 1px solid var(--border); overflow: hidden;
+  }
+  .legend-grid {
+    flex-shrink: 0; padding: 11px 12px; border-bottom: 1px solid var(--border);
+    display: grid; grid-template-columns: 1fr 1fr; gap: 6px 8px; font-size: 0.72rem; color: var(--text-muted);
+  }
   .legend-item.full { grid-column: 1 / -1; }
-  .leg-badge { min-width: 24px; height: 21px; border-radius: 4px; display: inline-flex; align-items: center; justify-content: center; font-weight: 800; font-size: 0.71rem; color: #fff; flex-shrink: 0; }
-  .leg-ans { background: #16a34a; border-radius: 4px 4px 10px 10px; }
-  .leg-not-ans { background: #dc2626; border-radius: 10px 10px 4px 4px; }
-  .leg-not-vis { background: #64748b; }
-  .leg-marked { background: #7c3aed; border-radius: 50%; }
-  .leg-ans-marked { background: #7c3aed; border-radius: 50%; position: relative; }
-  .leg-ans-marked::after { content: ""; position: absolute; right: -1px; bottom: -1px; width: 8px; height: 8px; border-radius: 50%; background: #22c55e; border: 1.5px solid var(--bg-card); }
-  .palette-head { flex-shrink: 0; padding: 7px 12px; background: var(--bg-elevated); border-bottom: 1px solid var(--border); font-size: 0.79rem; font-weight: 700; display: flex; justify-content: space-between; align-items: center; }
-  .palette-scroll { flex: 1; min-height: 0; overflow-y: auto; padding: 10px 12px; }
+  .leg-badge { min-width: 22px; height: 20px; border-radius: 5px; display: inline-flex; align-items: center; justify-content: center; font-weight: 700; font-size: 0.7rem; color: #fff; flex-shrink: 0; font-variant-numeric: tabular-nums; }
+  .leg-ans { background: #1c7a47; border-radius: 4px 4px 9px 9px; }
+  .leg-not-ans { background: #b23b2e; border-radius: 9px 9px 4px 4px; }
+  .leg-not-vis { background: #788291; }
+  .leg-marked { background: #6055a5; border-radius: 50%; }
+  .leg-ans-marked { background: #6055a5; border-radius: 50%; position: relative; }
+  .leg-ans-marked::after { content: ""; position: absolute; right: -1px; bottom: -1px; width: 7px; height: 7px; border-radius: 50%; background: #4ade80; border: 1.5px solid var(--bg-card); }
+  .palette-head {
+    flex-shrink: 0; padding: 7px 12px; background: var(--bg-elevated);
+    border-bottom: 1px solid var(--border); font-size: 0.75rem; font-weight: 600;
+    color: var(--text-soft); display: flex; justify-content: space-between; align-items: center;
+  }
+  .palette-scroll { flex: 1; min-height: 0; overflow-y: auto; padding: 11px 12px; }
   .palette-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 7px; }
-  .p-btn { height: 33px; border-radius: 5px; border: 1px solid var(--border); font-weight: 700; font-size: 0.79rem; cursor: pointer; background: var(--bg-elevated); color: var(--text-main); position: relative; font-family: var(--sans); }
+  .p-btn {
+    height: 33px; border-radius: 7px; border: 1px solid var(--border);
+    font-weight: 600; font-size: 0.78rem; cursor: pointer;
+    background: var(--bg-main); color: var(--text-soft); position: relative;
+    font-family: var(--sans); font-variant-numeric: tabular-nums; transition: transform .08s;
+  }
+  .p-btn:hover { transform: scale(1.04); }
   .p-btn.current { outline: 2px solid var(--accent); outline-offset: 1px; z-index: 2; }
-  .p-btn.answered { background: #16a34a; border-color: #15803d; color: #fff; border-radius: 4px 4px 11px 11px; }
-  .p-btn.not-answered { background: #dc2626; border-color: #b91c1c; color: #fff; border-radius: 11px 11px 4px 4px; }
-  .p-btn.marked { background: #7c3aed; border-color: #6d28d9; color: #fff; border-radius: 50%; }
-  .p-btn.marked-answered { background: #7c3aed; border-color: #6d28d9; color: #fff; border-radius: 50%; }
-  .p-btn.marked-answered::after { content: ""; position: absolute; right: 0; bottom: 0; width: 9px; height: 9px; border-radius: 50%; background: #22c55e; border: 1.5px solid #fff; }
-  .sidebar-submit { flex-shrink: 0; padding: 9px 12px; border-top: 1px solid var(--border); background: var(--bg-card); }
+  .p-btn.answered { background: #1c7a47; border-color: #1c7a47; color: #fff; border-radius: 5px 5px 11px 11px; }
+  .p-btn.not-answered { background: #b23b2e; border-color: #b23b2e; color: #fff; border-radius: 11px 11px 5px 5px; }
+  .p-btn.marked { background: #6055a5; border-color: #6055a5; color: #fff; border-radius: 50%; }
+  .p-btn.marked-answered { background: #6055a5; border-color: #6055a5; color: #fff; border-radius: 50%; }
+  .p-btn.marked-answered::after { content: ""; position: absolute; right: 0; bottom: 0; width: 8px; height: 8px; border-radius: 50%; background: #4ade80; border: 1.5px solid #fff; }
+  .sidebar-submit { flex-shrink: 0; padding: 10px 12px; border-top: 1px solid var(--border); background: var(--bg-card); }
   .btn-mobile-palette { display: none; }
   .palette-backdrop { display: none; }
 
   /* ---------- Options & Boxes ---------- */
   .opt-list { display: flex; flex-direction: column; gap: 7px; }
   .opt-item {
-    display: flex; align-items: flex-start; gap: 10px; padding: 9px 12px;
-    background: var(--bg-elevated); border: 1px solid var(--border); border-radius: 8px;
+    display: flex; align-items: flex-start; gap: 11px; padding: 10px 13px;
+    background: var(--bg-main); border: 1px solid var(--border); border-radius: 11px;
     cursor: pointer; text-align: left; color: var(--text-main);
-    font-size: calc(0.92rem * var(--q-font-scale)); line-height: 1.45; width: 100%; font-family: var(--sans);
+    font-size: calc(0.93rem * var(--q-font-scale)); line-height: 1.48; width: 100%; font-family: var(--sans);
+    transition: border-color .12s, background .12s;
   }
-  .opt-item:hover { border-color: var(--accent); }
-  .opt-item.selected { border-color: var(--accent); background: rgba(2,132,199,0.12); box-shadow: inset 3px 0 0 var(--accent); }
+  .opt-item:hover { border-color: var(--border-strong); background: var(--bg-elevated); }
+  .opt-item.selected { border-color: var(--accent); background: var(--accent-soft); }
+  .opt-item.selected .opt-key { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
   .opt-item.correct { border-color: var(--green); background: var(--green-bg); }
+  .opt-item.correct .opt-key { background: var(--green); border-color: var(--green); color: #fff; }
   .opt-item.wrong { border-color: var(--red); background: var(--red-bg); }
-  .opt-key { min-width: 24px; height: 24px; border-radius: 6px; background: var(--bg-card); border: 1px solid var(--border); display: inline-flex; align-items: center; justify-content: center; font-weight: 700; font-size: 0.78rem; flex-shrink: 0; }
-  .box-hint { margin-top: 10px; padding: 9px 12px; border-radius: 8px; background: var(--amber-bg); border-left: 3px solid var(--amber); font-size: 0.87rem; }
-  .box-exp { margin-top: 9px; padding: 10px 12px; border-radius: 8px; background: var(--green-bg); border-left: 3px solid var(--green); font-size: 0.88rem; }
-  .box-warn { margin-top: 8px; padding: 7px 11px; border-radius: 7px; background: var(--amber-bg); border: 1px solid var(--amber); color: var(--amber); font-size: 0.8rem; }
+  .opt-item.wrong .opt-key { background: var(--red); border-color: var(--red); color: #fff; }
+  .opt-key {
+    min-width: 24px; height: 24px; border-radius: 6px;
+    background: var(--bg-card); border: 1px solid var(--border-strong); color: var(--text-muted);
+    display: inline-flex; align-items: center; justify-content: center;
+    font-weight: 600; font-size: 0.74rem; flex-shrink: 0; margin-top: 1px;
+  }
+  .box-hint { margin-top: 10px; padding: 10px 13px; border-radius: 10px; background: var(--amber-bg); border-left: 3px solid var(--amber); font-size: calc(0.88rem * var(--q-font-scale)); }
+  .box-exp { margin-top: 10px; padding: 11px 14px; border-radius: 10px; background: var(--green-bg); border-left: 3px solid var(--green); font-size: calc(0.89rem * var(--q-font-scale)); line-height: 1.6; }
+  .box-warn { margin-top: 8px; padding: 8px 12px; border-radius: 9px; background: var(--amber-bg); border: 1px solid var(--amber); color: var(--amber); font-size: calc(0.82rem * var(--q-font-scale)); }
   .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: 0.85em; margin: 0 2px; }
   .frac > span:first-child { border-bottom: 1px solid currentColor; padding: 0 3px; }
   .frac > span:last-child { padding: 0 3px; }
-  table.data-tbl { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 0.84rem; }
-  table.data-tbl th, table.data-tbl td { border: 1px solid var(--border); padding: 7px 9px; text-align: left; }
-  table.data-tbl th { background: var(--bg-elevated); }
+  table.data-tbl { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 0.83rem; font-variant-numeric: tabular-nums; }
+  table.data-tbl th, table.data-tbl td { border-bottom: 1px solid var(--border); padding: 8px 10px; text-align: left; }
+  table.data-tbl th { color: var(--text-muted); font-size: 0.72rem; text-transform: uppercase; letter-spacing: .05em; font-weight: 600; }
 
-  /* ---------- Analysis Suite v3 (Tabbed + CL-Style Split Solutions & Palette) ---------- */
+  /* ---------- Analysis Suite v3 (Minimalist Editorial) ---------- */
   #results.sol-locked {
     flex: 1; min-height: 0; max-width: none !important; width: 100%;
     padding: 0 !important; margin: 0 !important;
     display: flex; flex-direction: column; overflow: hidden;
   }
   .rev-subnav {
-    display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
-    background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px;
-    padding: 8px 12px; margin-bottom: 14px; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: nowrap;
+    background: var(--bg-card); border: 1px solid var(--border); border-radius: 14px;
+    padding: 6px 10px; margin-bottom: 16px; flex-shrink: 0;
   }
   #results.sol-locked .rev-subnav { border-radius: 0; border-left: none; border-right: none; border-top: none; margin-bottom: 0; padding: 6px 14px; }
-  .rev-tabs { display: flex; gap: 4px; flex-wrap: wrap; align-items: center; }
+  .rev-tabs { display: flex; gap: 2px; align-items: center; overflow-x: auto; scrollbar-width: none; }
   .rev-tab {
-    padding: 6px 13px; border-radius: 7px; border: 1px solid transparent; background: transparent;
-    color: var(--text-muted); font-size: 0.84rem; font-weight: 700; cursor: pointer; font-family: var(--sans);
-    display: inline-flex; align-items: center; gap: 6px;
+    padding: 6px 12px; border-radius: 9px; border: 1px solid transparent; background: transparent;
+    color: var(--text-muted); font-size: 0.82rem; font-weight: 500; cursor: pointer; font-family: var(--sans);
+    display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; transition: all .12s;
   }
   .rev-tab:hover { color: var(--text-main); background: var(--bg-elevated); }
-  .rev-tab.active { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
-  .rev-tab .cnt-chip { font-size: 0.7rem; padding: 1px 6px; border-radius: 999px; background: rgba(255,255,255,0.2); }
-  .rev-tab:not(.active) .cnt-chip { background: var(--bg-elevated); border: 1px solid var(--border); }
+  .rev-tab.active { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+  .rev-tab .cnt-chip { font-size: 0.68rem; padding: 0 6px; border-radius: 999px; background: var(--bg-elevated); color: var(--text-muted); font-variant-numeric: tabular-nums; }
+  .rev-tab.active .cnt-chip { background: var(--accent); color: var(--accent-ink); }
+  .rev-actions { display: flex; align-items: center; gap: 4px; flex-shrink: 0; }
 
-  .score-hero { background: var(--bg-header); color: #fff; border-radius: 11px; padding: 20px 24px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px; margin-bottom: 12px; }
-  .score-hero .big { font-size: 1.95rem; font-weight: 800; font-family: var(--mono); }
-  .score-hero .label { font-size: 0.72rem; opacity: 0.8; text-transform: uppercase; letter-spacing: 0.05em; }
-  .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(115px, 1fr)); gap: 9px; margin-top: 10px; }
-  .kpi { background: var(--bg-elevated); border: 1px solid var(--border); border-radius: 9px; padding: 10px 12px; text-align: center; }
-  .kpi .val { font-size: 1.18rem; font-weight: 800; font-family: var(--mono); }
-  .kpi .lbl { font-size: 0.72rem; color: var(--text-muted); margin-top: 2px; }
-  .insight-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 10px; margin-top: 12px; }
-  .insight-card { background: var(--bg-elevated); border: 1px solid var(--border); border-radius: 9px; padding: 11px 13px; display: flex; flex-direction: column; gap: 3px; }
-  .insight-card .ins-label { font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--text-muted); }
-  .insight-card .ins-val { font-size: 1.02rem; font-weight: 800; }
-  .insight-card .ins-sub { font-size: 0.78rem; color: var(--text-muted); }
+  .score-hero {
+    background: var(--bg-card); border: 1px solid var(--border); border-radius: 18px;
+    padding: 22px 26px; display: flex; justify-content: space-between; align-items: center;
+    flex-wrap: wrap; gap: 18px; margin-bottom: 14px; box-shadow: var(--shadow);
+  }
+  .score-hero .big { font-family: var(--serif); font-size: calc(2.05rem * var(--q-font-scale)); font-weight: 600; line-height: 1.1; color: var(--text-main); font-variant-numeric: tabular-nums; }
+  .score-hero .label { font-size: 0.7rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: .07em; font-weight: 600; margin-bottom: 4px; }
+  .score-hero .hero-accent { color: var(--accent); }
+  .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(105px, 1fr)); gap: 9px; margin-top: 12px; }
+  .kpi { background: var(--bg-main); border: 1px solid var(--border); border-radius: 12px; padding: 11px 10px; text-align: center; }
+  .kpi .val { font-size: calc(1.15rem * var(--q-font-scale)); font-weight: 700; font-variant-numeric: tabular-nums; }
+  .kpi .lbl { font-size: 0.7rem; color: var(--text-muted); margin-top: 2px; }
+  .insight-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; margin-top: 12px; }
+  .insight-card { background: var(--bg-main); border: 1px solid var(--border); border-radius: 12px; padding: 12px 14px; display: flex; flex-direction: column; gap: 3px; }
+  .insight-card .ins-label { font-size: 0.68rem; font-weight: 600; text-transform: uppercase; letter-spacing: .05em; color: var(--text-muted); }
+  .insight-card .ins-val { font-size: calc(1.02rem * var(--q-font-scale)); font-weight: 700; }
+  .insight-card .ins-sub { font-size: 0.77rem; color: var(--text-muted); }
   .insight-card.leak { border-left: 3px solid var(--red); }
   .insight-card.time { border-left: 3px solid var(--amber); }
   .insight-card.gain { border-left: 3px solid var(--green); }
   .insight-card.pace { border-left: 3px solid var(--accent); }
-  .sec-bars { display: flex; flex-direction: column; gap: 9px; margin-top: 12px; }
-  .sec-bar-row { display: grid; grid-template-columns: 155px 1fr 130px; gap: 10px; align-items: center; font-size: 0.82rem; }
-  .sec-bar-track { height: 17px; border-radius: 999px; overflow: hidden; background: var(--bg-main); border: 1px solid var(--border); display: flex; }
-  .bar-seg-corr { background: #16a34a; height: 100%; }
-  .bar-seg-wrong { background: #dc2626; height: 100%; }
-  .bar-seg-skip { background: #ca8a04; height: 100%; opacity: 0.8; }
-  .mini-bar-row { display: grid; grid-template-columns: 76px 1fr 48px; gap: 8px; align-items: center; font-size: 0.77rem; margin: 4px 0; }
-  .mini-bar-track { height: 10px; border-radius: 999px; background: var(--bg-main); overflow: hidden; border: 1px solid var(--border); }
+  .sec-bars { display: flex; flex-direction: column; gap: 9px; margin-top: 14px; }
+  .sec-bar-row { display: grid; grid-template-columns: 145px 1fr 115px; gap: 10px; align-items: center; font-size: 0.81rem; }
+  .sec-bar-track { height: 10px; border-radius: 999px; overflow: hidden; background: var(--bg-elevated); display: flex; }
+  .bar-seg-corr { background: #1c7a47; height: 100%; }
+  .bar-seg-wrong { background: #b23b2e; height: 100%; }
+  .bar-seg-skip { background: #c59b27; height: 100%; opacity: 0.78; }
+  .mini-bar-row { display: grid; grid-template-columns: 64px 1fr 42px; gap: 8px; align-items: center; font-size: 0.77rem; margin: 5px 0; }
+  .mini-bar-track { height: 8px; border-radius: 999px; background: var(--bg-elevated); overflow: hidden; }
   .mini-bar-fill { height: 100%; border-radius: 999px; }
-  .bucket-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(155px, 1fr)); gap: 10px; margin-top: 10px; }
-  .bucket-card { background: var(--bg-elevated); border: 1px solid var(--border); border-radius: 9px; padding: 11px 13px; cursor: pointer; text-align: left; font-family: var(--sans); color: var(--text-main); transition: transform 0.1s, border-color 0.15s; }
-  .bucket-card:hover { transform: translateY(-1px); border-color: var(--accent); }
-  .bucket-card .b-cnt { font-size: 1.4rem; font-weight: 800; line-height: 1.15; }
-  .bucket-card .b-lbl { font-size: 0.78rem; font-weight: 700; margin-top: 2px; }
-  .bucket-card .b-sub { font-size: 0.73rem; color: var(--text-muted); margin-top: 2px; }
-  .whatif-row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; padding: 8px 10px; border-radius: 8px; background: var(--bg-elevated); border: 1px solid var(--border); margin-top: 7px; font-size: 0.84rem; cursor: pointer; }
-  .whatif-row input { transform: scale(1.1); cursor: pointer; }
+  .bucket-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(145px, 1fr)); gap: 10px; margin-top: 12px; }
+  .bucket-card { background: var(--bg-main); border: 1px solid var(--border); border-radius: 13px; padding: 13px 14px; cursor: pointer; text-align: left; font-family: var(--sans); color: var(--text-main); transition: border-color .14s; }
+  .bucket-card:hover { border-color: var(--accent); }
+  .bucket-card .b-cnt { font-family: var(--serif); font-size: 1.55rem; font-weight: 600; line-height: 1.1; }
+  .bucket-card .b-lbl { font-size: 0.8rem; font-weight: 600; margin-top: 3px; }
+  .bucket-card .b-sub { font-size: 0.72rem; color: var(--text-muted); margin-top: 2px; }
+  .whatif-row { display: flex; gap: 10px; align-items: center; padding: 9px 12px; border-radius: 10px; background: var(--bg-main); border: 1px solid var(--border); margin-top: 7px; font-size: 0.83rem; cursor: pointer; }
+  .whatif-row input { accent-color: var(--accent); transform: scale(1.08); cursor: pointer; }
 
   /* Split-Pane Solutions + Collapsible Palette */
   #results.sol-locked #rev-tab-solutions:not(.hidden) { flex: 1; min-height: 0; display: flex; flex-direction: column; overflow: hidden; }
   #rev-sol-focus { flex: 1; min-height: 0; display: flex; flex-direction: column; overflow: hidden; background: var(--bg-main); }
-  .sol-secbar { flex-shrink: 0; display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; padding: 6px 14px; background: var(--bg-card); border-bottom: 1px solid var(--border); }
+  .sol-secbar { flex-shrink: 0; display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 6px 14px; background: var(--bg-card); border-bottom: 1px solid var(--border); }
   .sol-body { flex: 1; min-height: 0; display: flex; overflow: hidden; position: relative; }
   .sol-main-col { flex: 1; min-width: 0; min-height: 0; display: flex; flex-direction: column; overflow: hidden; }
   .sol-split { flex: 1; min-height: 0; display: flex; overflow: hidden; background: var(--bg-card); }
-  .sol-passage-pane { width: var(--split-left); min-width: 220px; max-width: 70%; height: 100%; overflow-y: auto; padding: 14px 16px; background: var(--bg-elevated); border-right: 1px solid var(--border); font-size: calc(0.92rem * var(--q-font-scale)); line-height: 1.65; }
+  .sol-passage-pane { width: var(--split-left); min-width: 220px; max-width: 70%; height: 100%; overflow-y: auto; padding: 18px 20px; background: var(--bg-main); border-right: 1px solid var(--border); font-size: calc(0.93rem * var(--q-font-scale)); line-height: 1.68; }
   .sol-q-pane { flex: 1; min-width: 0; min-height: 0; height: 100%; display: flex; flex-direction: column; overflow: hidden; background: var(--bg-card); }
-  .sol-q-head { flex-shrink: 0; padding: 9px 16px; border-bottom: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
-  .sol-q-scroll { flex: 1; min-height: 0; overflow-y: auto; padding: 14px 16px 26px; font-size: calc(0.94rem * var(--q-font-scale)); line-height: 1.58; }
-  .sol-footer { flex-shrink: 0; display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; padding: 8px 14px; background: var(--bg-card); border-top: 1px solid var(--border); }
+  .sol-q-head { flex-shrink: 0; padding: 9px 18px; border-bottom: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+  .sol-q-scroll { flex: 1; min-height: 0; overflow-y: auto; padding: 18px 20px 28px; font-size: calc(0.96rem * var(--q-font-scale)); line-height: 1.62; }
+  .sol-footer { flex-shrink: 0; display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 16px; background: var(--bg-card); border-top: 1px solid var(--border); }
   .sol-pal-wrap { display: flex; flex-shrink: 0; height: 100%; min-height: 0; position: relative; }
-  .sol-collapse-btn { width: 18px; flex-shrink: 0; background: var(--bg-elevated); border: none; border-left: 1px solid var(--border); border-right: 1px solid var(--border); color: var(--text-muted); cursor: pointer; display: flex; align-items: center; justify-content: center; font-size: 0.78rem; font-weight: 800; padding: 0; }
+  .sol-collapse-btn { width: 16px; flex-shrink: 0; background: var(--bg-elevated); border: none; border-left: 1px solid var(--border); border-right: 1px solid var(--border); color: var(--text-muted); cursor: pointer; display: flex; align-items: center; justify-content: center; font-size: 0.78rem; padding: 0; transition: all .12s; }
   .sol-collapse-btn:hover { background: var(--accent); color: var(--accent-ink); }
-  .sol-sidebar { width: 268px; flex-shrink: 0; height: 100%; min-height: 0; display: flex; flex-direction: column; background: var(--bg-card); overflow: hidden; }
+  .sol-sidebar { width: 258px; flex-shrink: 0; height: 100%; min-height: 0; display: flex; flex-direction: column; background: var(--bg-card); overflow: hidden; }
   .sol-pal-wrap.collapsed .sol-sidebar { display: none; }
-  .sol-legend { flex-shrink: 0; padding: 9px 12px; border-bottom: 1px solid var(--border); display: flex; flex-direction: column; gap: 5px; font-size: 0.75rem; color: var(--text-muted); }
-  .sol-leg-row { display: flex; align-items: center; justify-content: space-between; }
-  .sol-leg-left { display: flex; align-items: center; gap: 7px; }
-  .sol-leg-dot { width: 18px; height: 18px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 0.65rem; font-weight: 800; color: #fff; flex-shrink: 0; }
-  .sol-leg-dot.c { background: #16a34a; }
-  .sol-leg-dot.w { background: #dc2626; }
-  .sol-leg-dot.s { background: #ca8a04; }
-  .sol-leg-dot.b { background: var(--bg-elevated); border: 1.5px solid #f59e0b; color: #f59e0b; }
-  .sol-pal-head { flex-shrink: 0; padding: 7px 10px; background: #0284c7; color: #fff; font-size: 0.79rem; font-weight: 700; display: flex; flex-direction: column; gap: 6px; }
+  .sol-legend { flex-shrink: 0; padding: 9px 12px; border-bottom: 1px solid var(--border); display: grid; grid-template-columns: 1fr 1fr; gap: 5px 8px; font-size: 0.71rem; color: var(--text-muted); }
+  .sol-leg-row { display: flex; align-items: center; justify-content: space-between; gap: 4px; }
+  .sol-leg-left { display: flex; align-items: center; gap: 5px; }
+  .sol-leg-dot { width: 15px; height: 15px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 0.58rem; font-weight: 800; color: #fff; flex-shrink: 0; }
+  .sol-leg-dot.c { background: #1c7a47; }
+  .sol-leg-dot.w { background: #b23b2e; }
+  .sol-leg-dot.s { background: #c59b27; }
+  .sol-leg-dot.b { background: var(--bg-elevated); border: 1.5px solid #d97706; color: #d97706; }
+  .sol-pal-head { flex-shrink: 0; padding: 8px 10px; background: var(--bg-elevated); border-bottom: 1px solid var(--border); color: var(--text-main); font-size: 0.75rem; font-weight: 600; display: flex; flex-direction: column; gap: 6px; }
   .sol-pal-chips { display: flex; gap: 4px; flex-wrap: wrap; }
-  .pal-chip { font-size: 0.67rem; font-weight: 700; padding: 2px 7px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.38); background: rgba(255,255,255,0.12); color: #fff; cursor: pointer; font-family: var(--sans); }
-  .pal-chip.active { background: #fff; color: #0f4c81; border-color: #fff; }
+  .pal-chip { font-size: 0.67rem; font-weight: 600; padding: 2px 7px; border-radius: 999px; border: 1px solid var(--border); background: var(--bg-card); color: var(--text-muted); cursor: pointer; font-family: var(--sans); }
+  .pal-chip.active { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
   .sol-pal-scroll { flex: 1; min-height: 0; overflow-y: auto; padding: 10px 11px; }
   .sol-pal-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
-  .sp-btn { width: 42px; height: 42px; margin: 0 auto; border-radius: 50%; border: 2px solid transparent; font-weight: 800; font-size: 0.79rem; cursor: pointer; color: #fff; position: relative; transition: transform 0.08s ease; font-family: var(--sans); }
+  .sp-btn { width: 40px; height: 40px; margin: 0 auto; border-radius: 50%; border: 2px solid transparent; font-weight: 700; font-size: 0.76rem; cursor: pointer; color: #fff; position: relative; transition: transform .08s ease; font-family: var(--sans); font-variant-numeric: tabular-nums; }
   .sp-btn:hover { transform: scale(1.06); }
-  .sp-btn.corr { background: #16a34a; }
-  .sp-btn.wrong { background: #dc2626; }
-  .sp-btn.skip { background: #ca8a04; color: #fff; }
-  .sp-btn.current { box-shadow: 0 0 0 3px var(--accent), 0 0 10px rgba(2,132,199,0.5); border-color: #fff; z-index: 2; }
-  .sp-btn.dimmed { opacity: 0.22; }
-  .sp-btn.bm::after { content: "★"; position: absolute; top: -4px; right: -4px; width: 15px; height: 15px; border-radius: 50%; background: #f59e0b; color: #0b1120; font-size: 0.6rem; line-height: 15px; text-align: center; border: 1.5px solid var(--bg-card); }
-  .sp-btn.ot::before { content: "⏱"; position: absolute; bottom: -4px; left: -4px; width: 14px; height: 14px; border-radius: 50%; background: var(--bg-card); color: #ea580c; font-size: 0.56rem; line-height: 14px; text-align: center; border: 1px solid #ea580c; }
-  .sol-pal-foot { flex-shrink: 0; padding: 8px 10px; border-top: 1px solid var(--border); background: var(--bg-card); display: flex; flex-direction: column; gap: 6px; font-size: 0.74rem; color: var(--text-muted); }
-  .bm-btn { border: 1px solid var(--border); background: var(--bg-elevated); color: var(--text-muted); padding: 3px 8px; border-radius: 6px; font-size: 0.78rem; font-weight: 700; cursor: pointer; font-family: var(--sans); }
-  .bm-btn.active { border-color: #f59e0b; background: var(--amber-bg); color: #d97706; }
-  .tag-row { display: flex; gap: 5px; flex-wrap: wrap; align-items: center; margin-top: 10px; }
-  .tag-pill { font-size: 0.72rem; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--border); background: var(--bg-elevated); color: var(--text-muted); cursor: pointer; user-select: none; }
-  .tag-pill.active { border-color: var(--purple); background: var(--purple-bg); color: var(--purple); font-weight: 700; }
-  .note-input { width: 100%; margin-top: 7px; padding: 6px 9px; border-radius: 6px; background: var(--bg-main); color: var(--text-main); border: 1px solid var(--border); font-size: 0.82rem; font-family: var(--sans); }
-  .filter-bar { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px; align-items: end; }
-  .filter-group label { display: block; font-size: 0.7rem; font-weight: 700; text-transform: uppercase; color: var(--text-muted); margin-bottom: 4px; }
+  .sp-btn.corr { background: #1c7a47; }
+  .sp-btn.wrong { background: #b23b2e; }
+  .sp-btn.skip { background: #c59b27; color: #fff; }
+  .sp-btn.current { box-shadow: 0 0 0 2px var(--bg-card), 0 0 0 4px var(--accent); z-index: 2; }
+  .sp-btn.dimmed { opacity: 0.2; }
+  .sp-btn.bm::after { content: "★"; position: absolute; top: -4px; right: -4px; width: 14px; height: 14px; border-radius: 50%; background: #d97706; color: #fff; font-size: 0.56rem; line-height: 14px; text-align: center; border: 1.5px solid var(--bg-card); }
+  .sp-btn.ot::before { content: "•"; position: absolute; bottom: -2px; left: -2px; width: 11px; height: 11px; border-radius: 50%; background: #ea580c; border: 1.5px solid var(--bg-card); color: transparent; }
+  .sol-pal-foot { flex-shrink: 0; padding: 9px 10px; border-top: 1px solid var(--border); background: var(--bg-card); display: flex; flex-direction: column; gap: 6px; font-size: 0.72rem; color: var(--text-muted); }
+  .bm-btn { border: 1px solid var(--border); background: var(--bg-card); color: var(--text-muted); width: 30px; height: 30px; border-radius: 50%; font-size: 0.92rem; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; transition: all .12s; }
+  .bm-btn:hover { border-color: #d97706; color: #d97706; }
+  .bm-btn.active { border-color: #d97706; background: var(--amber-bg); color: #d97706; }
+  .meta-details summary { cursor: pointer; font-size: 0.75rem; font-weight: 600; color: var(--text-muted); list-style: none; display: inline-flex; align-items: center; gap: 5px; padding: 3px 8px; border-radius: 7px; border: 1px solid var(--border); background: var(--bg-main); }
+  .meta-details summary::-webkit-details-marker { display: none; }
+  .meta-details summary:hover { color: var(--text-main); border-color: var(--accent); }
+  .tag-row { display: flex; gap: 5px; flex-wrap: wrap; align-items: center; margin-top: 9px; }
+  .tag-pill { font-size: 0.71rem; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--border); background: var(--bg-main); color: var(--text-muted); cursor: pointer; user-select: none; }
+  .tag-pill.active { border-color: var(--purple); background: var(--purple-bg); color: var(--purple); font-weight: 600; }
+  .note-input { width: 100%; margin-top: 7px; padding: 7px 10px; border-radius: 9px; background: var(--bg-main); color: var(--text-main); border: 1px solid var(--border); font-size: 0.81rem; font-family: var(--sans); }
+  .filter-drawer { background: var(--bg-main); border: 1px solid var(--border); border-radius: 12px; padding: 14px; margin-top: 10px; }
+  .filter-bar { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 9px; align-items: end; }
+  .filter-group label { display: block; font-size: 0.68rem; font-weight: 600; text-transform: uppercase; letter-spacing: .05em; color: var(--text-muted); margin-bottom: 4px; }
   .filter-group select { width: 100%; }
   .sol-pal-mob-btn { display: none; }
   .sol-pal-backdrop { display: none; }
 
   /* Floating Draggable Calculator */
-  #calc-panel { position: fixed; top: 68px; right: 280px; z-index: 130; width: 264px; background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; box-shadow: 0 18px 40px rgba(0,0,0,0.4); overflow: hidden; }
-  .calc-head { background: var(--bg-header); color: #fff; padding: 7px 10px; display: flex; justify-content: space-between; align-items: center; cursor: move; font-size: 0.82rem; font-weight: 700; user-select: none; }
+  #calc-panel { position: fixed; top: 66px; right: 274px; z-index: 130; width: 256px; background: var(--bg-card); border: 1px solid var(--border-strong); border-radius: 14px; box-shadow: 0 20px 48px rgba(0,0,0,.22); overflow: hidden; }
+  .calc-head { background: var(--accent); color: var(--accent-ink); padding: 8px 12px; display: flex; justify-content: space-between; align-items: center; cursor: move; font-size: 0.79rem; font-weight: 600; user-select: none; }
   .calc-body { padding: 10px; }
-  .calc-disp { width: 100%; background: var(--bg-main); color: var(--text-main); border: 1px solid var(--border); border-radius: 6px; padding: 7px 9px; text-align: right; font-variant-numeric: tabular-nums; font-size: 1.15rem; font-weight: 700; margin-bottom: 4px; }
-  .calc-sub { text-align: right; font-size: 0.7rem; color: var(--text-muted); min-height: 15px; margin-bottom: 6px; }
+  .calc-disp { width: 100%; background: var(--bg-main); color: var(--text-main); border: 1px solid var(--border); border-radius: 8px; padding: 7px 9px; text-align: right; font-variant-numeric: tabular-nums; font-size: 1.15rem; font-weight: 700; margin-bottom: 4px; }
+  .calc-sub { text-align: right; font-size: 0.69rem; color: var(--text-muted); min-height: 14px; margin-bottom: 6px; }
   .calc-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 5px; }
-  .calc-btn { padding: 8px 0; border-radius: 5px; border: 1px solid var(--border); background: var(--bg-elevated); color: var(--text-main); font-weight: 700; font-size: 0.8rem; cursor: pointer; }
+  .calc-btn { padding: 8px 0; border-radius: 7px; border: 1px solid var(--border); background: var(--bg-main); color: var(--text-main); font-weight: 600; font-size: 0.79rem; cursor: pointer; }
+  .calc-btn:hover { background: var(--bg-elevated); }
   .calc-btn.op { color: var(--accent); }
   .calc-btn.eq { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
   .calc-btn.clr { color: var(--red); }
 
   /* Modal */
-  .modal-overlay { position: fixed; inset: 0; z-index: 140; background: rgba(2,6,23,0.65); display: flex; align-items: center; justify-content: center; padding: 16px; }
-  .modal-box { background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px; width: 100%; max-width: 780px; max-height: 85vh; display: flex; flex-direction: column; overflow: hidden; }
-  .modal-head { padding: 12px 16px; border-bottom: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; font-weight: 700; }
-  .modal-body { padding: 14px 16px; overflow-y: auto; flex: 1; font-size: 0.9rem; }
+  .modal-overlay { position: fixed; inset: 0; z-index: 140; background: rgba(12,14,18,.52); display: flex; align-items: center; justify-content: center; padding: 16px; }
+  .modal-box { background: var(--bg-card); border: 1px solid var(--border); border-radius: 18px; width: 100%; max-width: 720px; max-height: 84vh; display: flex; flex-direction: column; overflow: hidden; box-shadow: 0 24px 60px rgba(0,0,0,.28); }
+  .modal-head { padding: 14px 18px; border-bottom: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; font-family: var(--serif); font-size: 1.1rem; font-weight: 600; }
+  .modal-body { padding: 16px 18px; overflow-y: auto; flex: 1; font-size: calc(0.9rem * var(--q-font-scale)); }
 
   @media (max-width: 920px) {
     .btn-mobile-palette, .sol-pal-mob-btn { display: inline-flex; }
     .split-area, .sol-split { flex-direction: column; }
     .passage-pane, .sol-passage-pane { width: 100% !important; max-width: 100% !important; height: 36%; border-right: none; border-bottom: 1px solid var(--border); }
     .split-divider, .sol-collapse-btn { display: none; }
-    .exam-sidebar { position: fixed; top: 0; right: -280px; bottom: 0; z-index: 115; transition: right 0.2s ease; box-shadow: -8px 0 30px rgba(0,0,0,0.4); }
+    .exam-sidebar { position: fixed; top: 0; right: -275px; bottom: 0; z-index: 115; transition: right .2s ease; box-shadow: -8px 0 30px rgba(0,0,0,.3); }
     .exam-sidebar.open { right: 0; }
-    .palette-backdrop.open { display: block; position: fixed; inset: 0; z-index: 110; background: rgba(0,0,0,0.45); }
-    .sol-pal-wrap { position: fixed; top: 0; right: -280px; bottom: 0; z-index: 115; transition: right 0.2s ease; box-shadow: -8px 0 30px rgba(0,0,0,0.45); }
+    .palette-backdrop.open { display: block; position: fixed; inset: 0; z-index: 110; background: rgba(0,0,0,.4); }
+    .sol-pal-wrap { position: fixed; top: 0; right: -275px; bottom: 0; z-index: 115; transition: right .2s ease; box-shadow: -8px 0 30px rgba(0,0,0,.3); }
     .sol-pal-wrap.mob-open { right: 0; }
     .sol-pal-wrap.collapsed .sol-sidebar { display: flex; }
-    .sol-pal-backdrop.mob-open { display: block; position: fixed; inset: 0; z-index: 110; background: rgba(0,0,0,0.45); }
-    .sec-bar-row { grid-template-columns: 110px 1fr 90px; font-size: 0.76rem; }
+    .sol-pal-backdrop.mob-open { display: block; position: fixed; inset: 0; z-index: 110; background: rgba(0,0,0,.4); }
+    .sec-bar-row { grid-template-columns: 105px 1fr 85px; font-size: 0.75rem; }
     #calc-panel { right: 12px; top: 62px; }
+    .hdr-controls { gap: 4px; }
+    .sol-keys-hint { display: none; }
+  }
+  @media (max-width: 560px) {
+    header.app-header { padding: 8px 10px; }
+    .brand-name { font-size: 1.05rem; }
+    .hdr-badge-pill { display: none; }
+    .container { padding: 18px 14px 56px; }
+    .rev-tab { padding: 5px 9px; font-size: 0.77rem; }
+    .score-hero { padding: 16px 18px; }
   }
   @media print {
     body, body.locked-viewport { background: #fff !important; color: #000 !important; height: auto !important; overflow: visible !important; display: block !important; }
-    header.app-header, .no-print, #calc-panel, .modal-overlay, .exam-sidebar, .rev-subnav, .sol-pal-wrap, #rev-sol-focus, .sol-pal-backdrop, .tag-row, .note-input { display: none !important; }
+    header.app-header, .no-print, #calc-panel, .modal-overlay, .exam-sidebar, .rev-subnav, .sol-pal-wrap, #rev-sol-focus, .sol-pal-backdrop, .tag-row, .note-input, #ui-toast { display: none !important; }
     #results.sol-locked { display: block !important; overflow: visible !important; }
-    .card { border: 1px solid #888 !important; background: #fff !important; color: #000 !important; break-inside: avoid; }
+    .card { border: 1px solid #888 !important; background: #fff !important; color: #000 !important; break-inside: avoid; box-shadow: none !important; }
     .box-hint, .box-exp { background: #f4f4f4 !important; color: #000 !important; border-left: 3px solid #333 !important; display: block !important; }
     .opt-item.correct { background: #e6f6ec !important; border-color: #15803d !important; font-weight: 700; }
     .opt-item.wrong { background: #fdecec !important; border-color: #b91c1c !important; }
@@ -402,59 +636,96 @@
 
 <header class="app-header">
   <div class="brand">
-    <a class="brand-mark" href="../" title="Matter That Thinks Home">M</a>
-    <span>Mock Test Portal</span>
-    <span class="badge" id="hdr-badge">Banking &amp; MBA</span>
+    <a class="brand-home" href="../" title="Matter That Thinks" aria-label="Matter That Thinks Home">
+      <svg class="ico" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h5v-6h4v6h5V9.5"/></svg>
+    </a>
+    <a class="brand-name" href="javascript:void(0)" onclick="goHomeSafe()">Mocks</a>
+    <span class="badge hdr-badge-pill" id="hdr-badge">Banking &amp; MBA</span>
   </div>
   <div class="hdr-controls no-print">
     <span id="timer-display" class="timer-pill hidden">00:00</span>
-    <button class="btn btn-sm hidden" id="btn-pause" onclick="togglePause()">Pause</button>
-    <button class="btn btn-sm hidden" id="btn-qpaper" onclick="openQPaperModal()">Question Paper</button>
-    <button class="btn btn-sm hidden" id="btn-calc" onclick="toggleCalc()">Calculator</button>
-    <button class="btn btn-sm btn-mobile-palette hidden" id="btn-mob-pal" onclick="toggleMobilePalette()">Palette</button>
-    <button class="btn btn-sm btn-danger-hdr hidden" id="btn-discard-live" onclick="discardLiveAttempt()" title="Exit and discard this attempt without saving">Discard Attempt</button>
-    <span style="display:inline-flex;gap:2px;" title="Font size">
-      <button class="btn btn-xs" onclick="changeFont(-0.08)">A−</button>
-      <button class="btn btn-xs" onclick="changeFont(0)">A</button>
-      <button class="btn btn-xs" onclick="changeFont(0.08)">A+</button>
+    <button class="icon-btn bordered hidden" id="btn-pause" onclick="togglePause()" title="Pause / Resume" aria-label="Pause or resume timer">
+      <svg class="ico" viewBox="0 0 24 24"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>
+    </button>
+    <button class="icon-btn bordered hidden" id="btn-qpaper" onclick="openQPaperModal()" title="Question Paper" aria-label="Question Paper">
+      <svg class="ico" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+    </button>
+    <button class="icon-btn bordered hidden" id="btn-calc" onclick="toggleCalc()" title="Calculator" aria-label="On-screen Calculator">
+      <svg class="ico" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="8" y2="11.01"/><line x1="12" y1="11" x2="12" y2="11.01"/><line x1="16" y1="11" x2="16" y2="11.01"/><line x1="8" y1="15" x2="8" y2="15.01"/><line x1="12" y1="15" x2="12" y2="15.01"/><line x1="16" y1="15" x2="16" y2="18.5"/></svg>
+    </button>
+    <button class="icon-btn bordered btn-mobile-palette hidden" id="btn-mob-pal" onclick="toggleMobilePalette()" title="Question Palette" aria-label="Question Palette">
+      <svg class="ico" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+    </button>
+    <button class="icon-btn bordered danger hidden" id="btn-discard-live" onclick="discardLiveAttempt()" title="Discard Attempt" aria-label="Discard attempt without saving">
+      <svg class="ico" viewBox="0 0 24 24"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/><path d="M10 11v6M14 11v6M9 6V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2"/></svg>
+    </button>
+    <span class="font-seg" role="group" aria-label="Text size">
+      <button type="button" id="font-dec" onclick="changeFont(-0.1)" title="Decrease text size" aria-label="Decrease text size">A−</button>
+      <button type="button" id="font-reset" class="active" onclick="changeFont(0)" title="Reset text size" aria-label="Reset text size">A</button>
+      <button type="button" id="font-inc" onclick="changeFont(0.1)" title="Increase text size" aria-label="Increase text size">A+</button>
     </span>
-    <button class="btn btn-sm hidden" id="btn-home" onclick="goHomeSafe()">Home</button>
-    <button class="btn btn-sm" onclick="toggleTheme()" id="btn-theme">Dark Mode</button>
+    <button class="icon-btn bordered hidden" id="btn-home" onclick="goHomeSafe()" title="Test List" aria-label="Back to Test List">
+      <svg class="ico" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="7" y1="9" x2="17" y2="9"/><line x1="7" y1="13" x2="17" y2="13"/><line x1="7" y1="17" x2="13" y2="17"/></svg>
+    </button>
+    <button class="icon-btn bordered" onclick="toggleTheme()" id="btn-theme" title="Toggle theme" aria-label="Toggle dark/light theme"></button>
   </div>
 </header>
 
+<div id="ui-toast" aria-live="polite"></div>
+
 <!-- ============ LANDING ============ -->
 <section id="landing" class="container">
-  <div id="resume-banner" class="card hidden" style="border-color:var(--amber);background:var(--amber-bg);">
+  <div id="resume-banner" class="card hidden" style="border-color:var(--amber);background:var(--amber-bg);padding:14px 18px;">
     <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;">
       <div>
-        <strong>Unfinished Session Found</strong>
-        <div id="resume-meta" style="font-size:0.84rem;color:var(--text-muted);"></div>
+        <strong style="font-size:0.9rem;">Unfinished session</strong>
+        <div id="resume-meta" style="font-size:0.8rem;color:var(--text-soft);"></div>
       </div>
-      <div style="display:flex;gap:8px;flex-wrap:wrap;">
-        <button class="btn btn-primary btn-sm" onclick="resumeAutosave()">Resume Attempt</button>
-        <button class="btn btn-danger btn-sm" onclick="discardAutosave()">Discard Session</button>
+      <div style="display:flex;gap:7px;align-items:center;">
+        <button class="btn btn-primary btn-sm" onclick="resumeAutosave()">Resume</button>
+        <button class="icon-btn bordered danger" onclick="discardAutosave()" title="Discard session" aria-label="Discard session">
+          <svg class="ico ico-sm" viewBox="0 0 24 24"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/></svg>
+        </button>
       </div>
     </div>
   </div>
 
-  <div class="card">
-    <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;">
-      <div>
-        <h1>Mock Test Portal</h1>
-        <p class="sub" style="margin-bottom:0;">Timed sectional mocks &amp; practice tests with TCS-iON workspace, split-pane solutions, Blind Retry, mistake tracking, and What-If analysis.</p>
-      </div>
-      <div style="display:flex;gap:7px;flex-wrap:wrap;align-items:center;">
-        <a class="btn btn-primary btn-sm" href="topic-drill.html" style="text-decoration:none;">Topic Drill</a>
-        <a class="btn btn-sm" href="validate.html" style="text-decoration:none;">Validate</a>
-        <input type="file" id="import-backup-input" accept=".json" class="hidden" onchange="importBackup(event)" />
-        <button class="btn btn-sm" onclick="exportBackup()">Export Backup</button>
-        <button class="btn btn-sm" onclick="document.getElementById('import-backup-input').click()">Import Backup</button>
-      </div>
+  <div style="margin-bottom:20px;">
+    <p class="eyebrow">MBA &amp; Banking</p>
+    <h1 class="hub-h1">Mock Tests</h1>
+    <p class="sub" style="margin-bottom:0;">Timed papers, split-pane solutions &amp; cross-paper drills.</p>
+  </div>
+
+  <div class="landing-bar">
+    <div class="search-wrap">
+      <svg class="ico ico-sm" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      <input type="text" id="landing-search" class="ctrl" placeholder="Search papers…" oninput="renderTestList()" />
     </div>
-    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;align-items:center;">
-      <input type="text" id="landing-search" class="ctrl" placeholder="Search mock tests..." style="min-width:200px;flex:1;" oninput="renderTestList()" />
-      <select id="landing-cat" class="ctrl" onchange="renderTestList()"><option value="ALL">All Exams</option></select>
+    <select id="landing-cat" class="ctrl" style="border-radius:999px;padding-left:13px;padding-right:13px;" onchange="renderTestList()"><option value="ALL">All Exams</option></select>
+    <a class="btn btn-primary btn-sm" href="topic-drill.html" style="border-radius:999px;padding:7px 14px;" title="Cross-Paper Topic Drill">
+      <svg class="ico ico-sm" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+      Drill
+    </a>
+    <div class="menu-wrap">
+      <input type="file" id="import-backup-input" accept=".json" class="hidden" onchange="importBackup(event)" />
+      <button class="icon-btn bordered" onclick="toggleMenu('landing-tools-menu', event)" title="More tools" aria-label="More tools">
+        <svg class="ico" viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.4" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.4" fill="currentColor" stroke="none"/><circle cx="19" cy="12" r="1.4" fill="currentColor" stroke="none"/></svg>
+      </button>
+      <div class="menu-pop hidden" id="landing-tools-menu">
+        <a class="menu-item" href="validate.html">
+          <svg class="ico ico-sm" viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+          Validate Papers
+        </a>
+        <div class="menu-div"></div>
+        <button class="menu-item" onclick="exportBackup();closeAllMenus()">
+          <svg class="ico ico-sm" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Export Backup
+        </button>
+        <button class="menu-item" onclick="document.getElementById('import-backup-input').click();closeAllMenus()">
+          <svg class="ico ico-sm" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+          Import Backup
+        </button>
+      </div>
     </div>
   </div>
 
@@ -463,39 +734,46 @@
 
 <!-- ============ INSTRUCTIONS ============ -->
 <section id="instructions" class="container hidden">
+  <div style="margin-bottom:12px;">
+    <button class="btn btn-quiet btn-sm" id="backBtn" style="padding-left:4px;">
+      <svg class="ico ico-sm" viewBox="0 0 24 24"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+      All tests
+    </button>
+  </div>
   <div class="card">
     <h2 id="instrTitle" style="margin:0 0 8px;"></h2>
     <ul id="instrList"></ul>
     <div class="legend">
-      <div class="legend-item"><span class="swatch" style="background:#64748b;"></span>Not visited</div>
-      <div class="legend-item"><span class="swatch" style="background:#dc2626;"></span>Not answered</div>
-      <div class="legend-item"><span class="swatch" style="background:#16a34a;"></span>Answered</div>
-      <div class="legend-item"><span class="swatch" style="background:#7c3aed;border-radius:50%;"></span>Marked for review</div>
-      <div class="legend-item"><span class="swatch" style="background:#7c3aed;border-radius:50%;box-shadow:inset 0 0 0 2px #4be08a;"></span>Answered &amp; marked</div>
+      <div class="legend-item"><span class="swatch" style="background:#788291;"></span>Not visited</div>
+      <div class="legend-item"><span class="swatch" style="background:#b23b2e;"></span>Not answered</div>
+      <div class="legend-item"><span class="swatch" style="background:#1c7a47;"></span>Answered</div>
+      <div class="legend-item"><span class="swatch" style="background:#6055a5;border-radius:50%;"></span>Marked</div>
+      <div class="legend-item"><span class="swatch" style="background:#6055a5;border-radius:50%;box-shadow:inset 0 0 0 2px #4ade80;"></span>Answered &amp; marked</div>
     </div>
 
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px;margin-top:14px;">
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:16px;">
       <div class="mode-box">
-        <strong style="display:block;margin-bottom:4px;">Real Mock Mode</strong>
-        <div style="font-size:0.82rem;color:var(--text-muted);margin-bottom:10px;">Official timers, sequential locked sections (or shared pool where configured), and full scorecard + skip rules.</div>
-        <button class="btn btn-primary" id="startBtn">Start Real Mock</button>
-      </div>
-      <div class="mode-box">
-        <strong style="display:block;margin-bottom:4px;">Practice Mode (Self-Paced)</strong>
-        <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">
-          <select id="prac-sec" class="ctrl" style="flex:1;min-width:130px;"></select>
-          <select id="prac-timer" class="ctrl">
-            <option value="untimed">Untimed</option>
-            <option value="stopwatch">Stopwatch</option>
-            <option value="per_q">Per-Q Timer</option>
-          </select>
-          <input type="number" id="prac-per-q" class="ctrl" value="60" min="15" max="600" style="width:66px;" title="Seconds per question" />
+        <div>
+          <strong style="display:block;margin-bottom:4px;">Real Mock</strong>
+          <div style="font-size:0.81rem;color:var(--text-muted);">Official timers, locked sections, and exact marking &amp; skip rules.</div>
         </div>
-        <button class="btn" onclick="startPracticeFromInstructions()">Start Practice</button>
+        <button class="btn btn-primary" id="startBtn" style="justify-content:center;">Start Mock</button>
       </div>
-    </div>
-    <div style="margin-top:14px;">
-      <button class="btn btn-sm" id="backBtn">&larr; Back to Test List</button>
+      <div class="mode-box">
+        <div>
+          <strong style="display:block;margin-bottom:6px;">Practice</strong>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;">
+            <select id="prac-sec" class="ctrl" style="flex:1;min-width:130px;"></select>
+            <select id="prac-timer" class="ctrl">
+              <option value="untimed">Untimed</option>
+              <option value="stopwatch">Stopwatch</option>
+              <option value="per_q">Per-Q</option>
+            </select>
+            <input type="number" id="prac-per-q" class="ctrl" value="60" min="15" max="600" style="width:64px;" title="Seconds per question" />
+          </div>
+        </div>
+        <button class="btn" onclick="startPracticeFromInstructions()" style="justify-content:center;">Start Practice</button>
+      </div>
     </div>
   </div>
 </section>
@@ -504,10 +782,14 @@
 <section id="exam" class="hidden">
   <div class="exam-secbar">
     <div class="tabs" id="exam-sec-tabs"></div>
-    <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;">
-      <span class="badge" id="q-time-badge">Q Time: 0s</span>
-      <button class="btn btn-sm hidden" id="btn-prac-hint" onclick="toggleWorkspaceHint()">Shortcut (H)</button>
-      <button class="btn btn-sm hidden" id="btn-prac-check" onclick="checkWorkspaceInstant()">Check Answer</button>
+    <div style="display:flex;gap:6px;align-items:center;">
+      <span class="badge" id="q-time-badge" style="font-family:var(--mono);font-variant-numeric:tabular-nums;">0s</span>
+      <button class="icon-btn bordered hidden" id="btn-prac-hint" onclick="toggleWorkspaceHint()" title="Shortcut hint (H)" aria-label="Show shortcut hint" style="width:30px;height:30px;">
+        <svg class="ico ico-sm" viewBox="0 0 24 24"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.2 1 2h6c0-.8.4-1.5 1-2A7 7 0 0 0 12 2z"/></svg>
+      </button>
+      <button class="icon-btn bordered hidden" id="btn-prac-check" onclick="checkWorkspaceInstant()" title="Check answer" aria-label="Check answer" style="width:30px;height:30px;">
+        <svg class="ico ico-sm" viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+      </button>
     </div>
   </div>
 
@@ -516,16 +798,16 @@
       <div class="split-area" id="split-area">
         <div class="passage-pane hidden" id="passagePanel">
           <div id="passageContent"></div>
-          <textarea class="scratch" id="scratchpad" placeholder="Scratchpad notes for this passage / set..." oninput="saveScratchpad()"></textarea>
+          <textarea class="scratch" id="scratchpad" placeholder="Scratchpad…" oninput="saveScratchpad()"></textarea>
         </div>
-        <div class="split-divider hidden" id="split-divider" title="Drag to resize pane"></div>
+        <div class="split-divider hidden" id="split-divider" title="Drag to resize"></div>
         <div class="q-pane">
           <div class="q-pane-header">
             <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
-              <strong id="qHeader">Question 1</strong>
+              <strong id="qHeader" style="font-size:0.88rem;">Q1</strong>
               <span class="badge hidden" id="qTopicBadge"></span>
             </div>
-            <span class="badge" id="qMarksBadge">+1 / −0.25</span>
+            <span class="badge" id="qMarksBadge" style="font-family:var(--mono);">+1 / −0.25</span>
           </div>
           <div class="q-stem-scroll" id="qStemScroll">
             <div id="qImageWrap"></div>
@@ -540,12 +822,17 @@
       </div>
 
       <div class="exam-footer">
-        <div style="display:flex;gap:7px;flex-wrap:wrap;">
-          <button class="btn btn-sm" id="markBtn">Mark for Review &amp; Next (M)</button>
-          <button class="btn btn-sm" id="clearBtn">Clear Response</button>
-          <button class="btn btn-sm" id="prevBtn">&larr; Previous (P)</button>
+        <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;">
+          <button class="btn btn-sm" id="markBtn" title="Mark for review &amp; next (M)">Mark &amp; Next</button>
+          <button class="btn btn-sm btn-quiet" id="clearBtn" title="Clear response">Clear</button>
+          <button class="btn btn-ico sm" id="prevBtn" title="Previous (P)" aria-label="Previous question">
+            <svg class="ico ico-sm" viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
         </div>
-        <button class="btn btn-primary btn-sm" id="nextBtn">Save &amp; Next (N) &rarr;</button>
+        <button class="btn btn-primary btn-sm" id="nextBtn" title="Save &amp; next (N)">
+          Save &amp; Next
+          <svg class="ico ico-sm" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+        </button>
       </div>
     </div>
 
@@ -553,70 +840,93 @@
     <aside class="exam-sidebar" id="exam-sidebar">
       <div class="legend-grid">
         <div class="legend-item"><span class="leg-badge leg-ans" id="cnt-ans">0</span> Answered</div>
-        <div class="legend-item"><span class="leg-badge leg-not-ans" id="cnt-not-ans">0</span> Not Answered</div>
-        <div class="legend-item"><span class="leg-badge leg-not-vis" id="cnt-not-vis">0</span> Not Visited</div>
+        <div class="legend-item"><span class="leg-badge leg-not-ans" id="cnt-not-ans">0</span> Unanswered</div>
+        <div class="legend-item"><span class="leg-badge leg-not-vis" id="cnt-not-vis">0</span> Unvisited</div>
         <div class="legend-item"><span class="leg-badge leg-marked" id="cnt-marked">0</span> Marked</div>
-        <div class="legend-item full"><span class="leg-badge leg-ans-marked" id="cnt-ans-marked">0</span> Answered &amp; Marked <em>(evaluated)</em></div>
+        <div class="legend-item full"><span class="leg-badge leg-ans-marked" id="cnt-ans-marked">0</span> Answered &amp; Marked</div>
       </div>
       <div class="palette-head">
-        <span id="palette-sec-label">Choose a Question</span>
-        <button class="btn btn-xs btn-mobile-palette" onclick="toggleMobilePalette()">Close</button>
+        <span id="palette-sec-label">Palette</span>
+        <button class="icon-btn btn-mobile-palette" style="width:26px;height:26px;" onclick="toggleMobilePalette()" aria-label="Close palette">
+          <svg class="ico ico-sm" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
       </div>
       <div class="palette-scroll">
         <div class="palette-grid" id="navGrid"></div>
-        <div style="margin-top:12px;font-size:0.71rem;color:var(--text-muted);line-height:1.5;">
-          Keys: <code>1–5</code>/<code>A–E</code> select &bull; <code>N</code>/<code>→</code> next &bull; <code>P</code>/<code>←</code> prev &bull; <code>M</code> mark &bull; <code>H</code> shortcut
+        <div style="margin-top:12px;font-size:0.69rem;color:var(--text-muted);line-height:1.5;opacity:0.85;">
+          <code>1–5</code>/<code>A–E</code> pick · <code>N</code>/<code>P</code> nav · <code>M</code> mark · <code>H</code> hint
         </div>
       </div>
       <div class="sidebar-submit">
-        <button class="btn btn-primary" style="width:100%;justify-content:center;" id="submitSectionBtn">Submit Section</button>
+        <button class="btn btn-primary" style="width:100%;justify-content:center;" id="submitSectionBtn">Submit</button>
       </div>
     </aside>
   </div>
 </section>
 
 <!-- ============ RESULTS / ANALYSIS SUITE v3 ============ -->
-<section id="results" class="container hidden">
+<section id="results" class="container wide hidden">
   <div class="rev-subnav no-print">
     <div class="rev-tabs">
       <button class="rev-tab active" data-rtab="overview" onclick="switchRevTab('overview')">Scorecard</button>
-      <button class="rev-tab" data-rtab="accuracy" onclick="switchRevTab('accuracy')">Accuracy &amp; Time</button>
+      <button class="rev-tab" data-rtab="accuracy" onclick="switchRevTab('accuracy')">Insights</button>
       <button class="rev-tab" data-rtab="solutions" onclick="switchRevTab('solutions')">Solutions <span class="cnt-chip" id="rtab-sol-cnt">0</span></button>
-      <button class="rev-tab" data-rtab="bookmarks" onclick="switchRevTab('bookmarks')">Bookmarks &amp; Notes <span class="cnt-chip" id="rtab-bm-cnt">0</span></button>
+      <button class="rev-tab" data-rtab="bookmarks" onclick="switchRevTab('bookmarks')">Saved <span class="cnt-chip" id="rtab-bm-cnt">0</span></button>
     </div>
-    <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
-      <button class="btn btn-primary btn-sm" onclick="switchRevTab('solutions')">Open Solutions &rarr;</button>
-      <button class="btn btn-sm" onclick="reattemptFiltered()">Re-Attempt Filtered</button>
-      <button class="btn btn-danger btn-sm" id="btn-del-cur-attempt" onclick="deleteCurrentAttempt()" title="Remove this attempt from saved history">Delete Attempt</button>
-      <button class="btn btn-sm" onclick="window.print()">Print</button>
-      <button class="btn btn-sm" id="restartBtn">Test List</button>
+    <div class="rev-actions">
+      <button class="icon-btn bordered" onclick="reattemptFiltered()" title="Re-attempt filtered set" aria-label="Re-attempt filtered set">
+        <svg class="ico ico-sm" viewBox="0 0 24 24"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/></svg>
+      </button>
+      <div class="menu-wrap">
+        <button class="icon-btn bordered" onclick="toggleMenu('rev-more-menu', event)" title="More actions" aria-label="More analysis actions">
+          <svg class="ico" viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.4" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.4" fill="currentColor" stroke="none"/><circle cx="19" cy="12" r="1.4" fill="currentColor" stroke="none"/></svg>
+        </button>
+        <div class="menu-pop hidden" id="rev-more-menu">
+          <button class="menu-item" onclick="switchRevTab('solutions');closeAllMenus()">
+            <svg class="ico ico-sm" viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+            Open Solutions
+          </button>
+          <button class="menu-item" onclick="window.print();closeAllMenus()">
+            <svg class="ico ico-sm" viewBox="0 0 24 24"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+            Print / PDF
+          </button>
+          <button class="menu-item" id="restartBtn" onclick="closeAllMenus()">
+            <svg class="ico ico-sm" viewBox="0 0 24 24"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+            All Tests
+          </button>
+          <div class="menu-div"></div>
+          <button class="menu-item danger" id="btn-del-cur-attempt" onclick="deleteCurrentAttempt();closeAllMenus()">
+            <svg class="ico ico-sm" viewBox="0 0 24 24"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/></svg>
+            Delete Attempt
+          </button>
+        </div>
+      </div>
     </div>
   </div>
 
-  <!-- TAB 1: SCORECARD & INSIGHTS -->
+  <!-- TAB 1: SCORECARD -->
   <div id="rev-tab-overview">
     <div class="score-hero">
-      <div><div class="label" id="revHeroTitle">Final Score</div><div class="big" id="finalScore">0 / 0</div></div>
+      <div><div class="label" id="revHeroTitle">Score</div><div class="big hero-accent" id="finalScore">0 / 0</div></div>
       <div><div class="label">Accuracy</div><div class="big" id="accuracy">0%</div></div>
-      <div><div class="label">Total Time</div><div class="big" id="totalTime">0:00</div></div>
+      <div><div class="label">Time</div><div class="big" id="totalTime">0:00</div></div>
     </div>
     <div class="card">
       <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
         <div>
-          <strong id="rev-title" style="font-size:1.05rem;">Attempt Scorecard</strong>
-          <div id="rev-subtitle" style="font-size:0.82rem;color:var(--text-muted);"></div>
+          <strong id="rev-title" style="font-family:var(--serif);font-size:1.1rem;">Scorecard</strong>
+          <div id="rev-subtitle" style="font-size:0.79rem;color:var(--text-muted);"></div>
         </div>
-        <div class="no-print" style="display:flex;gap:6px;flex-wrap:wrap;">
-          <button class="btn btn-sm" onclick="jumpSolPreset('wrong')">Review Mistakes</button>
-          <button class="btn btn-sm" onclick="jumpSolPreset('skip')">Review Skipped</button>
+        <div class="no-print" style="display:flex;gap:6px;">
+          <button class="btn btn-sm" onclick="jumpSolPreset('wrong')" title="Review mistakes">✗ Mistakes</button>
+          <button class="btn btn-sm" onclick="jumpSolPreset('skip')" title="Review skipped">— Skipped</button>
         </div>
       </div>
       <div class="kpi-grid" id="rev-kpis"></div>
       <div class="insight-grid" id="rev-insights"></div>
     </div>
     <div class="card">
-      <h3 style="margin:0 0 6px;">Section-wise Breakdown</h3>
-      <div style="font-size:0.8rem;color:var(--text-muted);margin-bottom:8px;">Click any section name to jump straight into its Solutions split-view.</div>
+      <h3 style="margin:0 0 8px;font-family:var(--serif);font-size:1.12rem;">Sections</h3>
       <div style="overflow-x:auto;"><table class="data-tbl" id="rev-sec-table"></table></div>
       <div class="sec-bars" id="rev-sec-bars"></div>
     </div>
@@ -626,34 +936,39 @@
   <!-- TAB 2: ACCURACY & TIME -->
   <div id="rev-tab-accuracy" class="hidden">
     <div class="card">
-      <h3 style="margin:0 0 4px;">Time vs. Outcome Matrix</h3>
-      <div style="font-size:0.82rem;color:var(--text-muted);">Click any bucket to inspect those exact questions in the Solutions panel.</div>
+      <h3 style="margin:0 0 2px;font-family:var(--serif);font-size:1.12rem;">Time × Outcome</h3>
+      <div style="font-size:0.79rem;color:var(--text-muted);">Tap a bucket to inspect those questions.</div>
       <div class="bucket-grid" id="rev-buckets"></div>
     </div>
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:14px;">
-      <div class="card" style="margin:0;"><h3 style="margin:0 0 8px;">Avg Time per Outcome (by Section)</h3><div id="rev-time-bars"></div></div>
-      <div class="card" style="margin:0;"><h3 style="margin:0 0 8px;">Mistake Tag Breakdown</h3><div id="rev-tag-breakdown"></div></div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;">
+      <div class="card" style="margin:0;"><h3 style="margin:0 0 8px;font-family:var(--serif);font-size:1.08rem;">Avg Time</h3><div id="rev-time-bars"></div></div>
+      <div class="card" style="margin:0;"><h3 style="margin:0 0 8px;font-family:var(--serif);font-size:1.08rem;">Mistake Tags</h3><div id="rev-tag-breakdown"></div></div>
     </div>
     <div class="card" style="margin-top:14px;">
-      <h3 style="margin:0 0 4px;">What-If Score Simulator</h3>
-      <div style="font-size:0.82rem;color:var(--text-muted);">See your projected score if you eliminate specific error types.</div>
+      <h3 style="margin:0 0 4px;font-family:var(--serif);font-size:1.08rem;">What-If Simulator</h3>
       <div id="rev-whatif-box" style="margin-top:8px;"></div>
     </div>
     <div class="card" id="rev-compare-card" style="display:none;">
-      <h3 style="margin:0 0 6px;">Comparison vs. Previous Attempt</h3>
+      <h3 style="margin:0 0 6px;font-family:var(--serif);font-size:1.08rem;">vs. Previous Attempt</h3>
       <div id="rev-compare-box"></div>
     </div>
   </div>
 
-  <!-- TAB 3: SOLUTIONS (SPLIT-PANE + COLLAPSIBLE PALETTE | LIST/PRINT) -->
+  <!-- TAB 3: SOLUTIONS -->
   <div id="rev-tab-solutions" class="hidden">
     <div id="rev-sol-focus">
       <div class="sol-secbar no-print">
         <div class="tabs" id="sol-sec-tabs"></div>
-        <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;">
-          <button class="btn btn-xs" id="btn-sol-blind" onclick="toggleSolBlind()">Blind Retry: OFF</button>
-          <button class="btn btn-xs" onclick="setSolViewMode('list')">List / Print View</button>
-          <button class="btn btn-xs sol-pal-mob-btn" onclick="toggleSolMobilePalette()">Palette</button>
+        <div style="display:flex;gap:5px;align-items:center;flex-shrink:0;">
+          <button class="icon-btn bordered" id="btn-sol-blind" onclick="toggleSolBlind()" title="Blind Retry (R)" aria-label="Toggle Blind Retry" style="width:30px;height:30px;">
+            <svg class="ico ico-sm" viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+          </button>
+          <button class="icon-btn bordered" onclick="setSolViewMode('list')" title="List / Print View" aria-label="Switch to list view" style="width:30px;height:30px;">
+            <svg class="ico ico-sm" viewBox="0 0 24 24"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><circle cx="4" cy="6" r="1" fill="currentColor" stroke="none"/><circle cx="4" cy="12" r="1" fill="currentColor" stroke="none"/><circle cx="4" cy="18" r="1" fill="currentColor" stroke="none"/></svg>
+          </button>
+          <button class="icon-btn bordered sol-pal-mob-btn" onclick="toggleSolMobilePalette()" title="Question Palette" aria-label="Open question palette" style="width:30px;height:30px;">
+            <svg class="ico ico-sm" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+          </button>
         </div>
       </div>
       <div class="sol-body">
@@ -663,89 +978,104 @@
             <div class="sol-q-pane">
               <div class="sol-q-head">
                 <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;" id="sol-q-meta"></div>
-                <button class="bm-btn" id="btn-sol-bm" onclick="toggleCurrentSolBookmark()">☆ Bookmark</button>
+                <button class="bm-btn" id="btn-sol-bm" onclick="toggleCurrentSolBookmark()" title="Bookmark (B)" aria-label="Toggle bookmark">☆</button>
               </div>
               <div class="sol-q-scroll" id="sol-q-scroll">
                 <div id="sol-q-img"></div>
                 <div id="sol-q-stem"></div>
                 <div class="opt-list" id="sol-q-opts" style="margin-top:12px;"></div>
                 <div id="sol-blind-msg" class="box-warn hidden" style="margin-top:10px;"></div>
-                <div style="display:flex;gap:7px;flex-wrap:wrap;margin-top:12px;" class="no-print">
-                  <button class="btn btn-primary btn-sm" id="btn-sol-view-exp" onclick="toggleSolReveal('exp')">View Solution (S)</button>
-                  <button class="btn btn-sm" id="btn-sol-view-hint" onclick="toggleSolReveal('hint')">Shortcut (H)</button>
-                  <button class="btn btn-sm" id="btn-sol-view-ans" onclick="toggleSolReveal('ans')">Hide Answer (A)</button>
+                <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:13px;" class="no-print">
+                  <button class="btn btn-primary btn-sm" id="btn-sol-view-exp" onclick="toggleSolReveal('exp')" title="Shortcut: S">Solution</button>
+                  <button class="btn btn-sm" id="btn-sol-view-hint" onclick="toggleSolReveal('hint')" title="Shortcut: H">Hint</button>
+                  <button class="btn btn-sm" id="btn-sol-view-ans" onclick="toggleSolReveal('ans')" title="Shortcut: A">Answer</button>
                 </div>
                 <div id="sol-ans-box" class="box-exp hidden"></div>
                 <div id="sol-hint-box" class="box-hint hidden"></div>
                 <div id="sol-exp-box" class="box-exp hidden"></div>
-                <div id="sol-meta-editor" style="margin-top:12px;"></div>
+                <div id="sol-meta-editor" style="margin-top:14px;"></div>
               </div>
             </div>
           </div>
           <div class="sol-footer no-print">
             <div style="display:flex;gap:7px;align-items:center;">
-              <button class="btn btn-sm" id="btn-sol-prev" onclick="solStep(-1)">&larr; Previous</button>
-              <span class="badge" id="sol-pos-badge">Q 0 of 0</span>
+              <button class="btn btn-ico sm" id="btn-sol-prev" onclick="solStep(-1)" title="Previous (←)" aria-label="Previous question">
+                <svg class="ico ico-sm" viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>
+              </button>
+              <span class="badge" id="sol-pos-badge" style="font-variant-numeric:tabular-nums;">0 / 0</span>
             </div>
-            <div style="font-size:0.73rem;color:var(--text-muted);">Keys: <code>←/→</code> nav &bull; <code>S</code> solution &bull; <code>H</code> shortcut &bull; <code>A</code> answer &bull; <code>B</code> bookmark &bull; <code>R</code> blind retry</div>
-            <button class="btn btn-primary btn-sm" id="btn-sol-next" onclick="solStep(1)">Next &rarr;</button>
+            <div class="sol-keys-hint" style="font-size:0.7rem;color:var(--text-muted);"><code>←/→</code> nav · <code>S</code> sol · <code>H</code> hint · <code>A</code> ans · <code>B</code> star · <code>R</code> blind</div>
+            <button class="btn btn-primary btn-ico sm" id="btn-sol-next" onclick="solStep(1)" title="Next (→)" aria-label="Next question">
+              <svg class="ico ico-sm" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
           </div>
         </div>
         <div class="sol-pal-backdrop" id="sol-pal-backdrop" onclick="toggleSolMobilePalette()"></div>
         <div class="sol-pal-wrap" id="sol-pal-wrap">
-          <button class="sol-collapse-btn" id="sol-collapse-btn" onclick="toggleSolPaletteCollapse()" title="Collapse / expand question palette">&rsaquo;</button>
+          <button class="sol-collapse-btn" id="sol-collapse-btn" onclick="toggleSolPaletteCollapse()" title="Toggle palette">&rsaquo;</button>
           <aside class="sol-sidebar">
             <div class="sol-legend" id="sol-legend"></div>
             <div class="sol-pal-head">
               <div style="display:flex;justify-content:space-between;align-items:center;">
-                <span id="sol-pal-title">Choose a Question</span>
-                <button class="btn btn-xs sol-pal-mob-btn" style="background:rgba(255,255,255,0.2);color:#fff;border-color:rgba(255,255,255,0.4);" onclick="toggleSolMobilePalette()">Close</button>
+                <span id="sol-pal-title">Questions</span>
+                <button class="icon-btn sol-pal-mob-btn" style="width:24px;height:24px;" onclick="toggleSolMobilePalette()" aria-label="Close palette">
+                  <svg class="ico ico-sm" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                </button>
               </div>
               <div class="sol-pal-chips" id="sol-pal-chips"></div>
             </div>
             <div class="sol-pal-scroll"><div class="sol-pal-grid" id="sol-pal-grid"></div></div>
             <div class="sol-pal-foot">
               <div id="sol-pal-summary" style="display:flex;justify-content:space-between;"></div>
-              <button class="btn btn-primary btn-sm" style="width:100%;justify-content:center;" onclick="reattemptSolFiltered()">Re-Attempt Filtered Set</button>
+              <button class="btn btn-primary btn-sm" style="width:100%;justify-content:center;" onclick="reattemptSolFiltered()">Re-attempt set</button>
             </div>
           </aside>
         </div>
       </div>
     </div>
 
-    <div id="rev-sol-list" class="container hidden" style="padding-top:12px;">
-      <div class="card no-print">
-        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
-          <strong>All Cards / Print Mistake Book</strong>
-          <button class="btn btn-primary btn-sm" onclick="setSolViewMode('focus')">&larr; Back to Split-Pane Solutions</button>
+    <div id="rev-sol-list" class="container wide hidden" style="padding-top:14px;">
+      <div class="card no-print" style="padding:14px 16px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+          <div style="display:flex;gap:8px;align-items:center;">
+            <span class="badge accent" id="rev-count-badge">0</span>
+            <button class="btn btn-sm" onclick="document.getElementById('rev-list-drawer').classList.toggle('hidden')" title="Filter &amp; toggle reveals">
+              <svg class="ico ico-sm" viewBox="0 0 24 24"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg>
+              Filters
+            </button>
+            <button class="btn btn-quiet btn-sm" onclick="resetRevFilters()">Reset</button>
+          </div>
+          <button class="btn btn-primary btn-sm" onclick="setSolViewMode('focus')" title="Split view">
+            <svg class="ico ico-sm" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="10" y1="3" x2="10" y2="21"/></svg>
+            Split View
+          </button>
         </div>
-        <div class="filter-bar">
-          <div class="filter-group"><label for="f-section">Section</label><select id="f-section" class="ctrl" onchange="renderRevCards()"></select></div>
-          <div class="filter-group"><label for="f-status">Status</label>
-            <select id="f-status" class="ctrl" onchange="renderRevCards()">
-              <option value="all">All Questions</option><option value="wrong">Incorrect Only</option><option value="skip">Skipped Only</option>
-              <option value="corr">Correct Only</option><option value="mistake_book">Incorrect + Skipped</option><option value="bm">Bookmarked (★)</option><option value="tagged">Has Tag / Note</option>
-            </select>
+        <div id="rev-list-drawer" class="filter-drawer hidden">
+          <div class="filter-bar">
+            <div class="filter-group"><label for="f-section">Section</label><select id="f-section" class="ctrl" onchange="renderRevCards()"></select></div>
+            <div class="filter-group"><label for="f-status">Status</label>
+              <select id="f-status" class="ctrl" onchange="renderRevCards()">
+                <option value="all">All</option><option value="wrong">Incorrect</option><option value="skip">Skipped</option>
+                <option value="corr">Correct</option><option value="mistake_book">Mistake Book</option><option value="bm">Starred</option><option value="tagged">Tagged / Noted</option>
+              </select>
+            </div>
+            <div class="filter-group"><label for="f-diff">Difficulty</label><select id="f-diff" class="ctrl" onchange="renderRevCards()"><option value="all">All</option><option value="easy">Easy</option><option value="medium">Medium</option><option value="hard">Hard</option></select></div>
+            <div class="filter-group"><label for="f-tag">Tag</label>
+              <select id="f-tag" class="ctrl" onchange="renderRevCards()">
+                <option value="all">All Tags</option><option value="Silly Mistake">Silly Mistake</option><option value="Concept Gap">Concept Gap</option>
+                <option value="Time Pressure">Time Pressure</option><option value="Misread">Misread</option><option value="Guess">Guess</option>
+              </select>
+            </div>
+            <div class="filter-group"><label for="f-sort">Sort</label>
+              <select id="f-sort" class="ctrl" onchange="renderRevCards()">
+                <option value="order">Order</option><option value="slow_desc">Slowest</option><option value="fast_asc">Fastest</option><option value="wrong_slow">Wrong Slowest</option>
+              </select>
+            </div>
           </div>
-          <div class="filter-group"><label for="f-diff">Difficulty</label><select id="f-diff" class="ctrl" onchange="renderRevCards()"><option value="all">All</option><option value="easy">Easy</option><option value="medium">Medium</option><option value="hard">Hard</option></select></div>
-          <div class="filter-group"><label for="f-tag">Mistake Tag</label>
-            <select id="f-tag" class="ctrl" onchange="renderRevCards()">
-              <option value="all">All Tags</option><option value="Silly Mistake">Silly Mistake</option><option value="Concept Gap">Concept Gap</option>
-              <option value="Time Pressure">Time Pressure</option><option value="Misread">Misread</option><option value="Guess">Guess</option>
-            </select>
-          </div>
-          <div class="filter-group"><label for="f-sort">Time &amp; Sort</label>
-            <select id="f-sort" class="ctrl" onchange="renderRevCards()">
-              <option value="order">Question Order</option><option value="slow_desc">Slowest First</option><option value="fast_asc">Fastest First</option><option value="wrong_slow">Wrong Slowest First</option>
-            </select>
-          </div>
-        </div>
-        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-top:12px;">
-          <div style="display:flex;gap:8px;align-items:center;"><span class="badge" id="rev-count-badge">Showing 0</span><button class="btn btn-xs" onclick="resetRevFilters()">Reset</button></div>
-          <div style="display:flex;gap:6px;flex-wrap:wrap;">
-            <button class="btn btn-sm" onclick="toggleRevAll('ans')">Toggle All Answers</button>
-            <button class="btn btn-sm" onclick="toggleRevAll('hint')">Toggle All Shortcuts</button>
-            <button class="btn btn-sm" onclick="toggleRevAll('exp')">Toggle All Explanations</button>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:11px;padding-top:10px;border-top:1px solid var(--border);">
+            <button class="btn btn-xs" onclick="toggleRevAll('ans')">Answers</button>
+            <button class="btn btn-xs" onclick="toggleRevAll('hint')">Hints</button>
+            <button class="btn btn-xs" onclick="toggleRevAll('exp')">Solutions</button>
           </div>
         </div>
       </div>
@@ -757,11 +1087,8 @@
   <div id="rev-tab-bookmarks" class="hidden">
     <div class="card">
       <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
-        <div>
-          <h3 style="margin:0;">Bookmarked Questions, Tags &amp; Notes</h3>
-          <div style="font-size:0.82rem;color:var(--text-muted);">Saved per test in your browser — survives refreshes and included in Export Backup.</div>
-        </div>
-        <button class="btn btn-primary btn-sm" onclick="jumpSolPreset('bm')">Practice Bookmarked Set</button>
+        <h3 style="margin:0;font-family:var(--serif);font-size:1.12rem;">Saved &amp; Notes</h3>
+        <button class="btn btn-primary btn-sm" onclick="jumpSolPreset('bm')">Practice Set</button>
       </div>
       <div id="rev-bookmarks-list" style="margin-top:12px;"></div>
     </div>
@@ -771,8 +1098,8 @@
 <!-- Draggable On-Screen Calculator -->
 <div id="calc-panel" class="hidden no-print">
   <div class="calc-head" id="calc-drag-head">
-    <span>On-Screen Calculator</span>
-    <button class="btn btn-xs" style="background:rgba(255,255,255,0.16);color:#fff;border-color:rgba(255,255,255,0.3);" onclick="toggleCalc()">✕</button>
+    <span>Calculator</span>
+    <button class="btn btn-xs" style="background:rgba(255,255,255,0.2);color:inherit;border-color:transparent;" onclick="toggleCalc()" aria-label="Close calculator">✕</button>
   </div>
   <div class="calc-body">
     <div class="calc-sub" id="calc-sub">&nbsp;</div>
@@ -875,28 +1202,75 @@ function formatMs(ms) {
 }
 function formatSec(sec) { return formatMs((sec || 0) * 1000); }
 
-/* ---------- Theme & Prefs ---------- */
+/* ---------- Theme, Icons & Prefs ---------- */
+const ICO_SUN = '<svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></svg>';
+const ICO_MOON = '<svg class="ico" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>';
+const ICO_PAUSE = '<svg class="ico" viewBox="0 0 24 24"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>';
+const ICO_PLAY = '<svg class="ico" viewBox="0 0 24 24"><polygon points="6 4 20 12 6 20 6 4"/></svg>';
+const ICO_LOCK = '<svg class="ico ico-xs" viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>';
+
+let toastTimer = null;
+function showToast(msg) {
+  const el = $("ui-toast"); if (!el) return;
+  el.textContent = msg; el.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => el.classList.remove("show"), 1100);
+}
+function toggleMenu(id, ev) {
+  if (ev) ev.stopPropagation();
+  const el = $(id); if (!el) return;
+  const wasHidden = el.classList.contains("hidden");
+  closeAllMenus();
+  if (wasHidden) el.classList.remove("hidden");
+}
+function closeAllMenus() {
+  document.querySelectorAll(".menu-pop").forEach(m => m.classList.add("hidden"));
+}
+document.addEventListener("click", closeAllMenus);
+
+let currentTheme = "light";
 function initTheme() {
-  const t = safeGet(THEME_KEY, "light");
-  document.documentElement.setAttribute("data-theme", t === "dark" ? "dark" : "light");
-  $("btn-theme").textContent = t === "dark" ? "Light Mode" : "Dark Mode";
+  let saved = null;
+  try {
+    const raw = localStorage.getItem(THEME_KEY) || localStorage.getItem("english.theme") || localStorage.getItem("quants.theme");
+    if (raw) saved = raw.replace(/"/g, "").trim();
+  } catch (err) {}
+  currentTheme = saved === "dark" ? "dark" : "light";
+  document.documentElement.setAttribute("data-theme", currentTheme);
+  $("btn-theme").innerHTML = currentTheme === "dark" ? ICO_SUN : ICO_MOON;
+  $("btn-theme").title = currentTheme === "dark" ? "Light theme" : "Dark theme";
 }
 function toggleTheme() {
-  const nxt = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
-  document.documentElement.setAttribute("data-theme", nxt);
-  safeSet(THEME_KEY, nxt);
-  $("btn-theme").textContent = nxt === "dark" ? "Light Mode" : "Dark Mode";
+  currentTheme = currentTheme === "dark" ? "light" : "dark";
+  document.documentElement.setAttribute("data-theme", currentTheme);
+  safeSet(THEME_KEY, currentTheme);
+  $("btn-theme").innerHTML = currentTheme === "dark" ? ICO_SUN : ICO_MOON;
+  $("btn-theme").title = currentTheme === "dark" ? "Light theme" : "Dark theme";
 }
-function getPrefs() { return safeGet(PREFS_KEY, { fontScale: 1, splitLeft: 42 }); }
+let memPrefs = null;
+function getPrefs() {
+  if (!memPrefs) {
+    const raw = safeGet(PREFS_KEY, null);
+    memPrefs = (raw && typeof raw === "object") ? { fontScale: Number(raw.fontScale) || 1, splitLeft: Number(raw.splitLeft) || 42 } : { fontScale: 1, splitLeft: 42 };
+  }
+  return memPrefs;
+}
 function applyPrefs() {
   const p = getPrefs();
-  document.documentElement.style.setProperty("--q-font-scale", Math.min(1.35, Math.max(0.8, p.fontScale || 1)));
+  const fs = Math.round(Math.min(1.35, Math.max(0.85, p.fontScale || 1)) * 100) / 100;
+  p.fontScale = fs;
+  document.documentElement.style.setProperty("--q-font-scale", String(fs));
   document.documentElement.style.setProperty("--split-left", Math.min(70, Math.max(25, p.splitLeft || 42)) + "%");
+  if ($("font-dec")) $("font-dec").classList.toggle("active", fs < 0.99);
+  if ($("font-reset")) $("font-reset").classList.toggle("active", Math.abs(fs - 1) <= 0.01);
+  if ($("font-inc")) $("font-inc").classList.toggle("active", fs > 1.01);
 }
 function changeFont(d) {
   const p = getPrefs();
-  p.fontScale = d === 0 ? 1 : Math.round(Math.min(1.35, Math.max(0.8, (p.fontScale || 1) + d)) * 100) / 100;
-  safeSet(PREFS_KEY, p); applyPrefs();
+  p.fontScale = d === 0 ? 1 : Math.round(Math.min(1.35, Math.max(0.85, (p.fontScale || 1) + d)) * 100) / 100;
+  safeSet(PREFS_KEY, p);
+  applyPrefs();
+  showToast(`Text ${Math.round(p.fontScale * 100)}%`);
 }
 
 /* ---------- Storage: History, Meta & Autosave ---------- */
@@ -1089,17 +1463,29 @@ function renderTestList() {
       let historyHtml = "";
       if (attempts.length) {
         const best = Math.max(...attempts.map(a => (a.summary && a.summary.totalMarks) || 0));
-        const lastA = attempts[attempts.length - 1];
-        const lastScore = (lastA.summary && lastA.summary.totalMarks) || 0;
-        historyHtml = `<div class="test-history"><strong>${attempts.length}</strong> attempt${attempts.length>1?"s":""} · best <strong>${best.toFixed(2)}</strong> · last <strong>${lastScore.toFixed(2)}</strong> <button class="link-btn" data-hist="1">View / manage history</button></div>`;
+        historyHtml = `<div class="test-history"><span>${attempts.length} run${attempts.length>1?"s":""} · best <strong>${best.toFixed(2)}</strong></span><button class="link-btn" data-hist="1">History</button></div>`;
       }
       const card = document.createElement("div");
       card.className = "test-card";
-      card.innerHTML = `<div style="flex:1;min-width:220px;"><h3>${escapeHtml(t.title)}</h3><div class="test-meta">${t.sections.length} section${t.sections.length>1?"s":""} · ${totalQ} questions · ${totalMin} min</div>${historyHtml}</div>
-        <button class="btn btn-primary btn-sm" data-start="1">Open Test</button>`;
-      card.querySelector("[data-start]").onclick = () => openInstructions(t);
+      card.innerHTML = `<div class="test-card-main">
+          <div style="flex:1;min-width:200px;">
+            <h3>${escapeHtml(t.title)}</h3>
+            <div class="test-meta">${t.sections.length} sec · ${totalQ} Qs · ${totalMin}m</div>
+            ${historyHtml}
+          </div>
+          <div class="test-actions">
+            <button class="icon-btn bordered" data-start="1" title="Open test" aria-label="Open ${escapeHtml(t.title)}">
+              <svg class="ico ico-sm" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
+          </div>
+        </div>`;
+      card.style.cursor = "pointer";
+      card.onclick = (e) => {
+        if (e.target.closest("[data-hist], .history-box")) return;
+        openInstructions(t);
+      };
       const hb = card.querySelector("[data-hist]");
-      if (hb) hb.onclick = () => toggleHistoryBox(card, t.id);
+      if (hb) hb.onclick = (e) => { e.stopPropagation(); toggleHistoryBox(card, t.id); };
       listEl.appendChild(card);
     });
   });
@@ -1119,14 +1505,16 @@ function toggleHistoryBox(card, testId) {
     const acc = (sm.correct + sm.wrong) ? Math.round((sm.correct / (sm.correct + sm.wrong)) * 100) + "%" : "—";
     const modeTag = a.mode === "practice" ? `<span class="badge">Practice</span>` : `<span class="badge" style="color:var(--accent);border-color:var(--accent);">Mock</span>`;
     return `<div class="history-row">
-      <span><strong>#${realIdx + 1}</strong> ${modeTag} ${d.toLocaleDateString()} ${d.toLocaleTimeString([], {hour:"2-digit",minute:"2-digit"})}</span>
-      <span><strong>${Number(sm.totalMarks).toFixed(2)}</strong> / ${Number(sm.maxMarks).toFixed(2)} · ${acc}</span>
-      <span style="display:flex;gap:5px;">
-        <button class="btn btn-xs btn-primary" data-view="${realIdx}">Analyze</button>
-        <button class="btn btn-xs btn-danger" data-del="${realIdx}">Delete</button>
+      <span><strong>#${realIdx + 1}</strong> ${modeTag} ${d.toLocaleDateString()}</span>
+      <span><strong>${Number(sm.totalMarks).toFixed(2)}</strong>/${Number(sm.maxMarks).toFixed(2)} · ${acc}</span>
+      <span style="display:flex;gap:5px;align-items:center;">
+        <button class="btn btn-xs btn-primary" data-view="${realIdx}">Review</button>
+        <button class="icon-btn danger" style="width:24px;height:24px;" data-del="${realIdx}" title="Delete attempt" aria-label="Delete attempt">
+          <svg class="ico ico-xs" viewBox="0 0 24 24"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/></svg>
+        </button>
       </span>
     </div>`;
-  }).join("") + `<div style="margin-top:7px;text-align:right;"><button class="btn btn-xs btn-danger" data-clear="1">Clear All Attempts for This Test</button></div>`;
+  }).join("") + `<div style="margin-top:6px;text-align:right;"><button class="link-btn" style="color:var(--red);" data-clear="1">Clear all</button></div>`;
 
   box.querySelectorAll("button[data-view]").forEach(btn => {
     btn.onclick = () => openAttemptReview(testId, Number(btn.dataset.view));
@@ -1190,7 +1578,9 @@ function beginSession(test, mode, sections, timerMode, perQSec, isSubset) {
     state.sectionTimers[s.id] = Math.round((s.durationMinutes || 20) * 60);
     s.questions.forEach(q => { state.status[q.id] = "not-visited"; });
   });
-  $("hdr-badge").textContent = mode === "mock" ? "Real Mock" : "Practice Mode";
+  $("btn-pause").innerHTML = ICO_PAUSE;
+  $("btn-pause").classList.remove("warn");
+  $("hdr-badge").textContent = mode === "mock" ? "Mock" : "Practice";
   show("exam"); runTimer(); renderQuestion(); renderNav(); saveAutosave();
 }
 
@@ -1231,7 +1621,9 @@ function togglePause() {
   if (!state.paused) logTimeForPreviousQuestion();
   state.paused = !state.paused;
   if (!state.paused) state.questionEnteredAt = Date.now();
-  $("btn-pause").textContent = state.paused ? "Resume" : "Pause";
+  $("btn-pause").innerHTML = state.paused ? ICO_PLAY : ICO_PAUSE;
+  $("btn-pause").title = state.paused ? "Resume timer" : "Pause timer";
+  $("btn-pause").classList.toggle("warn", state.paused);
 }
 function updateTimerDisplay() {
   const box = $("timer-display");
@@ -1253,7 +1645,7 @@ function updateTimerDisplay() {
   }
   const q = currentQuestion();
   const liveExtra = (!state.paused && state.questionEnteredAt) ? (Date.now() - state.questionEnteredAt) : 0;
-  $("q-time-badge").textContent = `Q Time: ${Math.floor(((state.timeSpent[q.id] || 0) + liveExtra) / 1000)}s`;
+  $("q-time-badge").textContent = `${Math.floor(((state.timeSpent[q.id] || 0) + liveExtra) / 1000)}s`;
 }
 
 function logTimeForPreviousQuestion() {
@@ -1281,7 +1673,7 @@ function renderQuestion() {
     const samePart = curPart !== null && s.part === curPart;
     const alreadyDone = state.sectionResults.some(r => r.id === s.id);
     const locked = state.mode === "mock" && (alreadyDone || (i !== state.sectionIndex && !samePart));
-    return `<button class="tab ${i === state.sectionIndex ? 'active' : ''} ${locked ? 'locked' : ''}" ${locked ? 'disabled title="Section locked"' : `onclick="switchLiveSection(${i})"`}>${locked ? '🔒 ' : ''}${escapeHtml(s.name)} (${s.questions.length})</button>`;
+    return `<button class="tab ${i === state.sectionIndex ? 'active' : ''} ${locked ? 'locked' : ''}" ${locked ? 'disabled title="Section locked"' : `onclick="switchLiveSection(${i})"`}>${locked ? ICO_LOCK : ''}${escapeHtml(s.name)} (${s.questions.length})</button>`;
   }).join("");
 
   const isPrac = state.mode !== "mock";
@@ -1318,8 +1710,6 @@ function renderQuestion() {
   ).join("");
 
   $("prevBtn").disabled = state.qIndex === 0;
-  const isLastSec = state.sectionIndex === state.sections.length - 1;
-  $("submitSectionBtn").textContent = isLastSec ? "Submit Test" : "Submit Section & Next";
   $("palette-sec-label").textContent = sec.name;
 
   state.questionEnteredAt = Date.now();
@@ -1817,12 +2207,12 @@ function renderSolFocus() {
   const nB = secItems.filter(x=>x.bookmarked||x.tags.length||x.note).length;
 
   $("sol-legend").innerHTML = `
-    <div class="sol-leg-row"><span class="sol-leg-left"><span class="sol-leg-dot c">✓</span> Correct Answer</span><strong>${nC}</strong></div>
-    <div class="sol-leg-row"><span class="sol-leg-left"><span class="sol-leg-dot w">✗</span> Incorrect Answer</span><strong>${nW}</strong></div>
-    <div class="sol-leg-row"><span class="sol-leg-left"><span class="sol-leg-dot s">—</span> Unattempted</span><strong>${nS}</strong></div>
-    <div class="sol-leg-row"><span class="sol-leg-left"><span class="sol-leg-dot b">★</span> Star / Tag / Note</span><strong>${nB}</strong></div>`;
+    <div class="sol-leg-row"><span class="sol-leg-left"><span class="sol-leg-dot c">✓</span> Right</span><strong>${nC}</strong></div>
+    <div class="sol-leg-row"><span class="sol-leg-left"><span class="sol-leg-dot w">✗</span> Wrong</span><strong>${nW}</strong></div>
+    <div class="sol-leg-row"><span class="sol-leg-left"><span class="sol-leg-dot s">—</span> Skipped</span><strong>${nS}</strong></div>
+    <div class="sol-leg-row"><span class="sol-leg-left"><span class="sol-leg-dot b">★</span> Saved</span><strong>${nB}</strong></div>`;
   const curSecObj = rev.sectionResults.find(s => s.id === rev.secFilter);
-  $("sol-pal-title").textContent = curSecObj ? curSecObj.name : "Choose a Question (All)";
+  $("sol-pal-title").textContent = curSecObj ? curSecObj.name : "All Questions";
   $("sol-pal-chips").innerHTML = [["all", `All (${secItems.length})`], ["wrong", `✗ ${nW}`], ["skip", `— ${nS}`], ["corr", `✓ ${nC}`], ["bm", `★ ${nB}`]]
     .map(([k, l]) => `<button class="pal-chip ${rev.statusFilter===k?'active':''}" onclick="setSolStatus('${k}')">${l}</button>`).join("") +
     ((rev.statusFilter.startsWith("fast_") || rev.statusFilter.startsWith("slow_") || rev.statusFilter.startsWith("tag:"))
@@ -1834,7 +2224,7 @@ function renderSolFocus() {
     $("sol-passage-pane").classList.add("hidden");
     $("sol-q-meta").innerHTML = `<strong>No questions match this filter</strong>`;
     $("sol-q-img").innerHTML = ""; $("sol-q-stem").innerHTML = `<p style="color:var(--text-muted);">Clear a filter chip in the right palette.</p>`;
-    $("sol-q-opts").innerHTML = ""; $("sol-pos-badge").textContent = "Q 0 of 0";
+    $("sol-q-opts").innerHTML = ""; $("sol-pos-badge").textContent = "0 / 0";
     ["sol-ans-box","sol-hint-box","sol-exp-box","sol-blind-msg"].forEach(id => $(id).classList.add("hidden"));
     $("sol-meta-editor").innerHTML = "";
     return;
@@ -1857,16 +2247,17 @@ function renderSolFocus() {
     pPane.innerHTML = (cur.passageImage ? `<img class="passage-image" src="${cur.passageImage}" alt="passage figure">` : "") + renderText(cur.passageText || "");
   } else pPane.classList.add("hidden");
 
-  $("btn-sol-blind").textContent = rev.blind ? "Blind Retry: ON" : "Blind Retry: OFF";
-  $("btn-sol-blind").classList.toggle("btn-warn", rev.blind);
+  $("btn-sol-blind").classList.toggle("warn", rev.blind);
+  $("btn-sol-blind").title = rev.blind ? "Blind Retry: ON (R)" : "Blind Retry: OFF (R)";
   $("btn-sol-bm").classList.toggle("active", cur.bookmarked);
-  $("btn-sol-bm").textContent = cur.bookmarked ? "★ Bookmarked" : "☆ Bookmark";
+  $("btn-sol-bm").textContent = cur.bookmarked ? "★" : "☆";
+  $("btn-sol-bm").title = cur.bookmarked ? "Remove bookmark (B)" : "Bookmark (B)";
 
   const stBadge = rev.blind && rev.blindPick === null ? `<span class="badge" style="color:var(--amber);border-color:var(--amber);">Blind Retry</span>`
     : cur.isCorr ? `<span class="badge" style="color:var(--green);border-color:var(--green);">Correct (+${cur.marks})</span>`
     : cur.isWrong ? `<span class="badge" style="color:var(--red);border-color:var(--red);">Incorrect (−${cur.negativeMarks})</span>`
     : `<span class="badge">Unattempted (0)</span>`;
-  $("sol-q-meta").innerHTML = `<strong>Q${cur.gNum}</strong> <span class="badge">${escapeHtml(cur.secName)}</span> ${cur.topic?`<span class="badge">${escapeHtml(cur.topic)}</span>`:""} ${stBadge} ${!rev.blind?`<span class="badge">Your Choice: ${cur.given!==undefined?LETTERS[cur.given]:"—"}</span>`:""} <span class="badge">Time: ${cur.timeSec}s <small>(avg ${cur.secAvgSec}s)</small></span> ${cur.isOverTime?'<span class="badge" style="color:#ea580c;border-color:#ea580c;">⏱ Slow</span>':''}`;
+  $("sol-q-meta").innerHTML = `<strong>Q${cur.gNum}</strong> <span class="badge">${escapeHtml(cur.secName)}</span> ${cur.topic?`<span class="badge">${escapeHtml(cur.topic)}</span>`:""} ${stBadge} ${!rev.blind?`<span class="badge">Pick: ${cur.given!==undefined?LETTERS[cur.given]:"—"}</span>`:""} <span class="badge" style="font-family:var(--mono);">${cur.timeSec}s <small style="opacity:.75;">/${cur.secAvgSec}s</small></span> ${cur.isOverTime?'<span class="badge" style="color:var(--amber);border-color:var(--amber);">Slow</span>':''}`;
   $("sol-q-img").innerHTML = cur.image ? `<img class="q-image" src="${cur.image}" alt="question figure">` : "";
   $("sol-q-stem").innerHTML = renderText(cur.text);
 
@@ -1893,16 +2284,20 @@ function renderSolFocus() {
   $("sol-hint-box").innerHTML = `<strong>Shortcut:</strong> ${renderText(cur.shortcut || "No shortcut saved for this question yet.")}`;
   $("sol-exp-box").classList.toggle("hidden", !rev.solReveal.exp);
   $("sol-exp-box").innerHTML = `<strong>Explanation:</strong> ${cur.explanation ? renderText(cur.explanation) : "<em>No worked explanation saved for this question yet.</em>"}`;
-  $("btn-sol-view-exp").textContent = rev.solReveal.exp ? "Hide Solution (S)" : "View Solution (S)";
+  $("btn-sol-view-exp").textContent = rev.solReveal.exp ? "Hide Solution" : "Solution";
   $("btn-sol-view-hint").classList.toggle("hidden", !cur.shortcut);
-  $("btn-sol-view-hint").textContent = rev.solReveal.hint ? "Hide Shortcut (H)" : "Shortcut (H)";
-  $("btn-sol-view-ans").textContent = rev.solReveal.ans ? "Hide Answer (A)" : "Show Answer (A)";
+  $("btn-sol-view-hint").textContent = rev.solReveal.hint ? "Hide Hint" : "Hint";
+  $("btn-sol-view-ans").textContent = rev.solReveal.ans ? "Hide Answer" : "Answer";
 
+  const hasMeta = cur.tags.length > 0 || !!cur.note;
   $("sol-meta-editor").innerHTML = `
-    <div class="tag-row"><span style="font-size:0.72rem;color:var(--text-muted);font-weight:700;">Mistake Tag:</span>${MISTAKE_TAGS.map(tg => `<span class="tag-pill ${cur.tags.includes(tg)?'active':''}" onclick="toggleMistakeTag('${escapeHtml(cur.id)}','${tg}')">${tg}</span>`).join("")}</div>
-    <input type="text" class="note-input" placeholder="1-line takeaway note for Q${cur.gNum} (auto-saved)..." value="${escapeHtml(cur.note)}" onchange="saveQuestionNote('${escapeHtml(cur.id)}', this.value)" />`;
+    <details class="meta-details" ${hasMeta ? 'open' : ''}>
+      <summary>${hasMeta ? `Tags &amp; note (${cur.tags.length}${cur.note ? ' · noted' : ''})` : '+ Tag / note'}</summary>
+      <div class="tag-row">${MISTAKE_TAGS.map(tg => `<span class="tag-pill ${cur.tags.includes(tg)?'active':''}" onclick="toggleMistakeTag('${escapeHtml(cur.id)}','${tg}')">${tg}</span>`).join("")}</div>
+      <input type="text" class="note-input" placeholder="1-line takeaway for Q${cur.gNum}…" value="${escapeHtml(cur.note)}" onchange="saveQuestionNote('${escapeHtml(cur.id)}', this.value)" />
+    </details>`;
 
-  $("sol-pos-badge").textContent = `Q ${idx + 1} of ${filtered.length}`;
+  $("sol-pos-badge").textContent = `${idx + 1} / ${filtered.length}`;
   $("btn-sol-prev").disabled = idx <= 0;
   $("btn-sol-next").disabled = idx >= filtered.length - 1;
   $("sol-q-scroll").scrollTop = 0;
@@ -1953,8 +2348,10 @@ function renderRevCards() {
       </div>
       ${x.shortcut?`<div class="box-hint ${rev.listReveal.hint?'':'hidden'}"><strong>Shortcut:</strong> ${renderText(x.shortcut)}</div>`:""}
       ${x.explanation?`<div class="box-exp ${rev.listReveal.exp?'':'hidden'}"><strong>Explanation:</strong> ${renderText(x.explanation)}</div>`:""}
-      <div class="tag-row"><span style="font-size:0.72rem;color:var(--text-muted);font-weight:700;">Tag:</span>${MISTAKE_TAGS.map(tg=>`<span class="tag-pill ${x.tags.includes(tg)?'active':''}" onclick="toggleMistakeTag('${escapeHtml(x.id)}','${tg}')">${tg}</span>`).join("")}</div>
-      <input type="text" class="note-input" placeholder="1-line note for Q${x.gNum}..." value="${escapeHtml(x.note)}" onchange="saveQuestionNote('${escapeHtml(x.id)}', this.value)" />
+      <details class="meta-details no-print" style="margin-top:10px;" ${x.tags.length||x.note?'open':''}><summary>${x.tags.length||x.note?'Tags &amp; note':'+ Tag / note'}</summary>
+        <div class="tag-row">${MISTAKE_TAGS.map(tg=>`<span class="tag-pill ${x.tags.includes(tg)?'active':''}" onclick="toggleMistakeTag('${escapeHtml(x.id)}','${tg}')">${tg}</span>`).join("")}</div>
+        <input type="text" class="note-input" placeholder="1-line note for Q${x.gNum}…" value="${escapeHtml(x.note)}" onchange="saveQuestionNote('${escapeHtml(x.id)}', this.value)" />
+      </details>
     </div>`).join("") : `<div class="card">No questions match these filters.</div>`;
 }
 function resetRevFilters() { $("f-section").value="ALL"; $("f-status").value="all"; $("f-diff").value="all"; $("f-tag").value="all"; $("f-sort").value="order"; renderRevCards(); }
@@ -2056,7 +2453,7 @@ function calcMem(m) { const v = parseFloat(calcState.cur) || 0; if (m === "MC") 
   head.addEventListener("pointerup", () => { on = false; });
 })();
 
-$("restartBtn").onclick = () => { show("landing"); $("hdr-badge").textContent = "Banking & MBA"; renderTestList(); };
+$("restartBtn").onclick = () => { closeAllMenus(); show("landing"); $("hdr-badge").textContent = "Banking & MBA"; renderTestList(); };
 
 /* ---------- Keyboard Shortcuts ---------- */
 document.addEventListener("keydown", e => {
