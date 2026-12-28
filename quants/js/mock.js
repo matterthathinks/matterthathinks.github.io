@@ -209,9 +209,27 @@
       <p class="wt-sub">${ok} right · ${wrong} wrong · ${ses.qs.length - att} skipped · ${acc}% accuracy</p>
       <div class="wt-row" style="margin-top:14px;">
         <button class="btn btn-primary" id="rAgain">New mock</button>
+        <button class="btn" id="rShare">Share score</button>
         <a class="btn" href="index.html">Overview</a>
       </div>
+    </div>
+    <div class="mtt-sub-card">
+      <div class="sub-top">
+        <div>
+          <h3>Enjoyed this drill?</h3>
+          <p>Get weekly essays on economics, policy &amp; structured thinking from <em>Matter That Thinks</em>.</p>
+        </div>
+        <a class="btn btn-sm btn-primary" href="https://matterthathinks.substack.com/subscribe?utm_source=mtt_quants&utm_medium=mock_results" target="_blank" rel="noopener">Subscribe ↗</a>
+      </div>
+      <iframe class="mtt-sub-embed" src="https://matterthathinks.substack.com/embed" title="Subscribe to Matter That Thinks on Substack" frameborder="0" scrolling="no" loading="lazy"></iframe>
     </div>`;
+    const rShare = document.getElementById("rShare");
+    if (rShare) rShare.onclick = () => {
+      const txt = `I just scored ${score} / ${ses.qs.length * 3} (${acc}% accuracy) on ${ses.scope} (Quants) on Matter That Thinks — free prep hub: https://matterthathinks.github.io/quants/`;
+      const done = () => { rShare.textContent = "Copied!"; setTimeout(() => { rShare.textContent = "Share score"; }, 1800); };
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(done).catch(done);
+      else done();
+    };
     document.getElementById("rAgain").onclick = () => { rv.style.display = "none"; document.getElementById("setupView").style.display = ""; ses = null; };
   }
 

@@ -301,10 +301,24 @@
         <span>Time <strong>${fmt(ses.elapsed)}</strong></span>
       </div>
       ${Object.entries(bk).map(([t, s]) => `<div class="m-row"><span>${esc(t)}</span><span class="m-sub">${s.c} / ${s.t}</span></div>`).join("")}
-      <div style="display:flex; justify-content:flex-end; gap:8px; margin-top:16px;">
-        <button class="btn" id="rNew">New mock</button>
-        <button class="btn btn-primary" data-close="repModal">Review answers</button>
+      <div class="mtt-sub-inline">
+        <p><strong>Enjoyed this drill?</strong> Get weekly essays on economics, policy &amp; structured thinking from <em>Matter That Thinks</em>.</p>
+        <a class="btn btn-sm btn-primary" href="https://matterthathinks.substack.com/subscribe?utm_source=mtt_english&utm_medium=mock_results" target="_blank" rel="noopener">Subscribe ↗</a>
+      </div>
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-top:16px;">
+        <button class="btn" id="rShare">Share score</button>
+        <div style="display:flex; gap:8px;">
+          <button class="btn" id="rNew">New mock</button>
+          <button class="btn btn-primary" data-close="repModal">Review answers</button>
+        </div>
       </div>`;
+    const rShare = document.getElementById("rShare");
+    if (rShare) rShare.onclick = () => {
+      const txt = `I just scored ${score.toFixed(2)} / ${ses.qs.length} (${acc}% accuracy) on ${ses.label} (English) on Matter That Thinks — free prep hub: https://matterthathinks.github.io/english/`;
+      const done = () => { rShare.textContent = "Copied!"; setTimeout(() => { rShare.textContent = "Share score"; }, 1800); };
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(done).catch(done);
+      else done();
+    };
     document.getElementById("rNew").onclick = () => { document.getElementById("repModal").classList.remove("open"); ses = null; render(); };
     document.getElementById("repModal").classList.add("open");
   }

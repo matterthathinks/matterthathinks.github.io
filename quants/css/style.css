@@ -991,3 +991,25 @@ a { color: inherit; text-decoration: none; }
   align-items: center;
 }
 .formula-filter-row .input { flex: 1; min-width: 180px; }
+
+/* ===== SUBSTACK & CURATED ESSAY HOOKS ===== */
+.mtt-essay-strip {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+  margin-top: 14px; padding: 11px 14px; border-radius: 12px;
+  border: 1px solid var(--line); border-left: 3px solid var(--accent);
+  background: var(--card); color: var(--ink); text-decoration: none;
+  transition: border-color .14s, background .14s;
+}
+.mtt-essay-strip:hover { border-color: var(--accent); background: var(--subtle); }
+.mtt-essay-strip .es-meta { font-size: 11px; text-transform: uppercase; letter-spacing: .08em; font-weight: 600; color: var(--accent); display: block; margin-bottom: 1px; }
+.mtt-essay-strip .es-title { font-family: var(--serif); font-size: 15px; font-weight: 600; color: var(--ink); }
+.mtt-essay-strip .es-cta { font-size: 12.5px; font-weight: 600; color: var(--accent); white-space: nowrap; }
+.mtt-sub-card {
+  margin-top: 16px; padding: 18px 20px; border-radius: 16px;
+  border: 1px solid var(--line); background: var(--card); box-shadow: var(--shadow);
+}
+.mtt-sub-card .sub-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; flex-wrap: wrap; margin-bottom: 12px; }
+.mtt-sub-card h3 { font-family: var(--serif); font-size: 1.08rem; font-weight: 600; margin: 0 0 3px; color: var(--ink); }
+.mtt-sub-card p { font-size: 0.84rem; color: var(--ink-soft); line-height: 1.5; margin: 0; }
+.mtt-sub-embed { width: 100%; height: 150px; border: 1px solid var(--line); background: #fff; border-radius: 10px; color-scheme: light; display: block; }
+@media print { .mtt-sub-card, .mtt-essay-strip { display: none !important; } }

@@ -22,7 +22,33 @@
 
   const LAST_SYNC_KEY = "mtt.sync.lastAt";
   const OPT_IN_PENDING_KEY = "mtt.sync.newsletterPending";
+  const SUB_DISMISSED_KEY = "mtt-sub-dismissed";
   const AUTH_HINT_KEY = "sb-cqzwwvlmrzhvxjjartzp-auth-token";
+
+  function getUtmSource() {
+    const p = (window.location.pathname || "").toLowerCase();
+    if (p.includes("/mock-tests")) return "mtt_mocks";
+    if (p.includes("/english")) return "mtt_english";
+    if (p.includes("/quants")) return "mtt_quants";
+    if (p.includes("/reasoning")) return "mtt_reasoning";
+    return "mtt_site";
+  }
+
+  function getSubstackUrl(medium) {
+    const params = new URLSearchParams({ utm_source: getUtmSource() });
+    if (medium) params.set("utm_medium", medium);
+    return `${SUBSTACK_URL}/subscribe?${params.toString()}`;
+  }
+
+  function isSubDismissed() {
+    try { return localStorage.getItem(SUB_DISMISSED_KEY) === "1"; } catch (e) { return false; }
+  }
+
+  function dismissSubNudge() {
+    try { origSetItem.call(localStorage, SUB_DISMISSED_KEY, "1"); } catch (e) {}
+    const el = document.getElementById("mtt-sub-nudge");
+    if (el) el.classList.remove("show");
+  }
 
   const PLAIN_STRING_KEYS = new Set([
     "mtt-theme",
@@ -200,8 +226,17 @@
         currentUser = session ? session.user : null;
         updateFabUI();
         if (event === "SIGNED_IN" && currentUser && currentUser.id !== prevId) {
+          const isFirstSync = !localStorage.getItem(LAST_SYNC_KEY);
+          let wasPending = false;
+          try {
+            wasPending = sessionStorage.getItem("mtt-sync-signin-pending") === "1";
+            sessionStorage.removeItem("mtt-sync-signin-pending");
+          } catch (e) {}
           await handlePendingOptIn();
           await syncAll("merge");
+          if ((isFirstSync || wasPending) && !isSubDismissed()) {
+            setTimeout(() => showSubNudge(), 900);
+          }
         }
         renderModal();
       });
@@ -354,6 +389,7 @@
       try { origSetItem.call(localStorage, OPT_IN_PENDING_KEY, "1"); } catch (e) {}
     }
     try {
+      try { sessionStorage.setItem("mtt-sync-signin-pending", "1"); } catch (e) {}
       setStatus("syncing", "");
       const sb = await loadSupabase();
       const { error } = await sb.auth.signInWithOAuth({
@@ -375,6 +411,7 @@
       try { origSetItem.call(localStorage, OPT_IN_PENDING_KEY, "1"); } catch (e) {}
     }
     try {
+      try { sessionStorage.setItem("mtt-sync-signin-pending", "1"); } catch (e) {}
       setStatus("syncing", "");
       const sb = await loadSupabase();
       const { error } = await sb.auth.signInWithOtp({
@@ -485,7 +522,41 @@
       }
       #mtt-sync-banner.show { display: inline-flex; }
       #mtt-sync-banner button { background: none; border: none; color: inherit; text-decoration: underline; cursor: pointer; font-weight: 700; font-size: 0.78rem; }
-      @media print { #mtt-sync-fab, #mtt-sync-overlay, #mtt-sync-banner { display: none !important; } }
+      #mtt-sub-nudge {
+        position: fixed; right: 16px; bottom: 66px; z-index: 215;
+        width: min(340px, calc(100vw - 32px));
+        background: var(--mtt-sync-bg); color: var(--mtt-sync-ink);
+        border: 1px solid var(--mtt-sync-line); border-left: 3px solid var(--mtt-sync-acc);
+        border-radius: 14px; padding: 13px 14px;
+        box-shadow: 0 12px 32px rgba(0,0,0,.18);
+        display: none; flex-direction: column; gap: 9px;
+        font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      }
+      body.has-bottom-tabs #mtt-sub-nudge, body:has(.bottom-tabs) #mtt-sub-nudge { bottom: 118px; }
+      body.locked-viewport #mtt-sub-nudge { display: none !important; }
+      #mtt-sub-nudge.show { display: flex; }
+      .msn-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+      .msn-top p { margin: 0; font-size: 0.81rem; line-height: 1.45; color: var(--mtt-sync-ink); }
+      .msn-top strong { font-weight: 600; }
+      .msn-x {
+        border: none; background: transparent; color: var(--mtt-sync-muted);
+        cursor: pointer; font-size: 0.95rem; line-height: 1; padding: 2px 4px; border-radius: 6px;
+      }
+      .msn-x:hover { background: var(--mtt-sync-subtle); color: var(--mtt-sync-ink); }
+      .msn-actions { display: flex; align-items: center; gap: 10px; }
+      .msn-cta {
+        display: inline-flex; align-items: center; gap: 5px;
+        padding: 6px 12px; border-radius: 9px;
+        background: var(--mtt-sync-acc); color: var(--mtt-sync-on-acc);
+        text-decoration: none; font-size: 0.78rem; font-weight: 600;
+      }
+      .msn-cta:hover { filter: brightness(0.95); }
+      .msn-later {
+        background: none; border: none; color: var(--mtt-sync-muted);
+        font-size: 0.76rem; cursor: pointer; padding: 4px; font-family: inherit;
+      }
+      .msn-later:hover { color: var(--mtt-sync-ink); }
+      @media print { #mtt-sync-fab, #mtt-sync-overlay, #mtt-sync-banner, #mtt-sub-nudge { display: none !important; } }
     `;
     document.head.appendChild(st);
   }
@@ -497,6 +568,30 @@
     b.classList.add("show");
     document.getElementById("ms-reload-btn").onclick = () => window.location.reload();
     setTimeout(() => b.classList.remove("show"), 7000);
+  }
+
+  function showSubNudge() {
+    if (isSubDismissed()) return;
+    let el = document.getElementById("mtt-sub-nudge");
+    if (!el) {
+      el = document.createElement("div");
+      el.id = "mtt-sub-nudge";
+      el.setAttribute("role", "status");
+      el.innerHTML = `
+        <div class="msn-top">
+          <p><strong>Progress synced across devices!</strong> Want my new essays delivered to your inbox too?</p>
+          <button type="button" class="msn-x" id="msn-close" aria-label="Dismiss">✕</button>
+        </div>
+        <div class="msn-actions">
+          <a class="msn-cta" id="msn-sub" href="${getSubstackUrl("sync_nudge")}" target="_blank" rel="noopener">Subscribe on Substack ↗</a>
+          <button type="button" class="msn-later" id="msn-later">No thanks</button>
+        </div>`;
+      document.body.appendChild(el);
+      document.getElementById("msn-close").onclick = dismissSubNudge;
+      document.getElementById("msn-later").onclick = dismissSubNudge;
+      document.getElementById("msn-sub").onclick = dismissSubNudge;
+    }
+    el.classList.add("show");
   }
 
   function updateFabUI() {
@@ -531,8 +626,8 @@
           <button class="ms-btn sm" id="ms-push">Push Local → Cloud</button>
           <button class="ms-btn sm" id="ms-pull">Pull Cloud → Local</button>
         </div>
-        <div class="ms-div">blog</div>
-        <a class="ms-btn sm" href="${SUBSTACK_URL}" target="_blank" rel="noopener">Subscribe on Substack ↗</a>
+        <div class="ms-div">essays</div>
+        <a class="ms-btn sm" href="${getSubstackUrl("sync_modal")}" target="_blank" rel="noopener">Subscribe on Substack ↗</a>
         <div class="ms-row" style="margin-top:10px;">
           <button class="ms-btn sm dng" id="ms-signout">Sign Out</button>
         </div>

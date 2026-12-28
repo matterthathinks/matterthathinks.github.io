@@ -6,6 +6,11 @@
   <title>Cross-Paper Topic Drill — Matter That Thinks</title>
   <meta name="description" content="Practice topic-wise questions across all mock papers with automatic duplicate skipping, filters, timers, passages, and instant explanations." />
   <link rel="canonical" href="https://matterthathinks.github.io/mock-tests/topic-drill.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Cross-Paper Topic Drill — Matter That Thinks" />
+  <meta property="og:description" content="Practice topic-wise PYQs across all 20 mock papers (1,703 Qs) with filters, timers, passages, and instant explanations." />
+  <meta property="og:url" content="https://matterthathinks.github.io/mock-tests/topic-drill.html" />
+  <meta name="twitter:card" content="summary" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preload" href="data/topic-index.json" as="fetch" crossorigin />
@@ -102,6 +107,11 @@
     .table-wrap > table { margin: 0; }
     th, td { border: 1px solid var(--line); padding: 7px 10px; text-align: left; vertical-align: middle; }
     th { background: var(--subtle); font-size: 0.82em; font-weight: 600; }
+    .mtt-sub-card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 20px 22px; margin-top: 14px; box-shadow: var(--shadow); }
+    .mtt-sub-card .sub-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; flex-wrap: wrap; margin-bottom: 12px; }
+    .mtt-sub-card h3 { font-family: var(--serif); font-size: 1.08rem; font-weight: 600; margin-bottom: 3px; color: var(--ink); }
+    .mtt-sub-card p { font-size: 0.84rem; color: var(--ink-soft); line-height: 1.5; margin: 0; }
+    .mtt-sub-embed { width: 100%; height: 150px; border: 1px solid var(--line); background: #fff; border-radius: 10px; color-scheme: light; display: block; }
   </style>
 </head>
 <body>
@@ -237,8 +247,19 @@
       <div class="kpi-grid" id="sumKpis"></div>
       <div class="row">
         <button class="btn btn-primary" id="btnRetryWrong">Retry Missed</button>
+        <button class="btn" id="btnShareDrill">Share score</button>
         <button class="btn" id="btnBackSetup">New Drill</button>
       </div>
+    </div>
+    <div class="mtt-sub-card">
+      <div class="sub-top">
+        <div>
+          <h3>Enjoyed this drill?</h3>
+          <p>Get weekly essays on economics, policy &amp; structured thinking from <em>Matter That Thinks</em>.</p>
+        </div>
+        <a class="btn btn-sm btn-primary" href="https://matterthathinks.substack.com/subscribe?utm_source=mtt_mocks&utm_medium=topic_drill" target="_blank" rel="noopener">Subscribe ↗</a>
+      </div>
+      <iframe class="mtt-sub-embed" data-src="https://matterthathinks.substack.com/embed" title="Subscribe to Matter That Thinks on Substack" frameborder="0" scrolling="no" loading="lazy"></iframe>
     </div>
   </section>
 </main>
@@ -529,6 +550,20 @@ function finishDrill() {
   $("btnRetryWrong").disabled = !missedRefs.length;
   $("btnRetryWrong").textContent = missedRefs.length ? `Retry Missed/Skipped (${missedRefs.length})` : "All Correct!";
   $("btnRetryWrong").onclick = () => startDrillFromRefs(missedRefs, drill.perQSec);
+  const subEmbed = document.querySelector("#summaryView .mtt-sub-embed");
+  if (subEmbed && !subEmbed.getAttribute("src") && subEmbed.dataset.src) {
+    subEmbed.setAttribute("src", subEmbed.dataset.src);
+  }
+  const shareBtn = $("btnShareDrill");
+  if (shareBtn) {
+    shareBtn.textContent = "Share score";
+    shareBtn.onclick = () => {
+      const txt = `I just scored ${ok}/${drill.items.length} (${acc}% accuracy) on a Topic Drill on Matter That Thinks — free 1,703 Q mock & drill portal: https://matterthathinks.github.io/mock-tests/topic-drill.html`;
+      const done = () => { shareBtn.textContent = "Copied!"; setTimeout(() => { shareBtn.textContent = "Share score"; }, 1800); };
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(done).catch(() => done());
+      else done();
+    };
+  }
 }
 $("btnBackSetup").onclick = () => {
   $("summaryView").classList.add("hidden");

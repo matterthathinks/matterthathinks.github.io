@@ -582,6 +582,29 @@
   .whatif-row { display: flex; gap: 10px; align-items: center; padding: 9px 12px; border-radius: 10px; background: var(--bg-main); border: 1px solid var(--border); margin-top: 7px; font-size: 0.83rem; cursor: pointer; }
   .whatif-row input { accent-color: var(--accent); transform: scale(1.08); cursor: pointer; }
 
+  /* ---------- Substack & Curated Essay Hooks ---------- */
+  .mtt-essay-strip {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+    background: var(--bg-card); border: 1px solid var(--border); border-left: 3px solid var(--accent);
+    border-radius: 12px; padding: 10px 14px; margin-bottom: 16px;
+    text-decoration: none; color: var(--text-main); transition: border-color .14s, background .14s;
+  }
+  .mtt-essay-strip:hover { border-color: var(--accent); background: var(--bg-elevated); }
+  .mtt-essay-strip .es-meta { font-size: 0.72rem; text-transform: uppercase; letter-spacing: .07em; color: var(--accent); font-weight: 700; margin-right: 8px; }
+  .mtt-essay-strip .es-title { font-family: var(--serif); font-size: 0.96rem; font-weight: 600; color: var(--text-main); }
+  .mtt-essay-strip .es-cta { font-size: 0.78rem; font-weight: 600; color: var(--accent); white-space: nowrap; }
+  .mtt-sub-card {
+    background: var(--bg-card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 18px 20px; margin-top: 14px; box-shadow: var(--shadow);
+  }
+  .mtt-sub-card .sub-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; flex-wrap: wrap; margin-bottom: 12px; }
+  .mtt-sub-card h3 { margin: 0 0 3px; font-family: var(--serif); font-size: 1.08rem; font-weight: 600; color: var(--text-main); }
+  .mtt-sub-card p { margin: 0; font-size: 0.84rem; color: var(--text-soft); line-height: 1.5; }
+  .mtt-sub-embed {
+    width: 100%; height: 150px; border: 1px solid var(--border);
+    background: #fff; border-radius: 10px; color-scheme: light; display: block;
+  }
+
   /* Split-Pane Solutions + Collapsible Palette */
   #results.sol-locked #rev-tab-solutions:not(.hidden) { flex: 1; min-height: 0; display: flex; flex-direction: column; overflow: hidden; }
   #rev-sol-focus { flex: 1; min-height: 0; display: flex; flex-direction: column; overflow: hidden; background: var(--bg-main); }
@@ -760,6 +783,11 @@
     <h1 class="hub-h1">Mock Tests</h1>
     <p class="landing-stats" id="landing-stats">Loading catalog…</p>
   </div>
+
+  <a class="mtt-essay-strip no-print" href="https://matterthathinks.substack.com/p/the-price-of-trust?utm_source=mtt_mocks&utm_medium=curated_link" target="_blank" rel="noopener">
+    <span><span class="es-meta">Read this week</span><span class="es-title">The Price of Trust — Why Ponzi schemes break more than wallets</span></span>
+    <span class="es-cta">Read essay ↗</span>
+  </a>
 
   <div class="landing-bar">
     <div class="search-wrap">
@@ -977,7 +1005,11 @@
           <strong id="rev-title" style="font-family:var(--serif);font-size:1.1rem;">Scorecard</strong>
           <div id="rev-subtitle" style="font-size:0.79rem;color:var(--text-muted);"></div>
         </div>
-        <div class="no-print" style="display:flex;gap:6px;">
+        <div class="no-print" style="display:flex;gap:6px;flex-wrap:wrap;">
+          <button class="btn btn-sm" id="btnShareScore" onclick="shareCurrentScore()" title="Copy score summary to share">
+            <svg class="ico ico-sm" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+            Share score
+          </button>
           <button class="btn btn-sm" onclick="jumpSolPreset('wrong')" title="Review mistakes">✗ Mistakes</button>
           <button class="btn btn-sm" onclick="jumpSolPreset('skip')" title="Review skipped">— Skipped</button>
         </div>
@@ -991,6 +1023,16 @@
       <div class="sec-bars" id="rev-sec-bars"></div>
     </div>
     <div class="card" id="diffSummary"></div>
+    <div class="mtt-sub-card no-print">
+      <div class="sub-top">
+        <div>
+          <h3>Finished this mock?</h3>
+          <p>Get weekly essays on economics, policy &amp; structured thinking from <em>Matter That Thinks</em>.</p>
+        </div>
+        <a class="btn btn-sm btn-primary" href="https://matterthathinks.substack.com/subscribe?utm_source=mtt_mocks&utm_medium=results_embed" target="_blank" rel="noopener">Subscribe ↗</a>
+      </div>
+      <iframe class="mtt-sub-embed" data-src="https://matterthathinks.substack.com/embed" title="Subscribe to Matter That Thinks on Substack" frameborder="0" scrolling="no" loading="lazy"></iframe>
+    </div>
   </div>
 
   <!-- TAB 2: ACCURACY & TIME -->
@@ -2223,7 +2265,37 @@ function jumpSolToQ(qid) {
   switchRevTab("solutions");
 }
 
+function shareCurrentScore() {
+  const { sum } = getEnrichedFlatQuestions();
+  const acc = sum.attemptedCount ? ((sum.correct / sum.attemptedCount) * 100).toFixed(1) + "%" : "—";
+  const totalQ = (catalogPapers || []).reduce((a, p) => a + (Number(p.questions) || 0), 0);
+  const qLabel = totalQ ? `${totalQ.toLocaleString("en-IN")} Q` : "free";
+  const text = `I just scored ${sum.totalMarks.toFixed(2)} / ${sum.maxMarks.toFixed(2)} (${acc} accuracy) on ${rev.testTitle} on Matter That Thinks — free ${qLabel} mock portal: https://matterthathinks.github.io/mock-tests/`;
+  const done = () => showToast("Score copied — paste it in your study group!");
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(done).catch(() => fallbackCopy(text, done));
+  } else {
+    fallbackCopy(text, done);
+  }
+}
+function fallbackCopy(text, cb) {
+  const ta = document.createElement("textarea");
+  ta.value = text;
+  ta.setAttribute("readonly", "");
+  ta.style.position = "fixed";
+  ta.style.opacity = "0";
+  document.body.appendChild(ta);
+  ta.select();
+  try { document.execCommand("copy"); } catch (e) {}
+  ta.remove();
+  if (cb) cb();
+}
+
 function updateRevOverview() {
+  const embed = document.querySelector("#rev-tab-overview .mtt-sub-embed");
+  if (embed && !embed.getAttribute("src") && embed.dataset.src) {
+    embed.setAttribute("src", embed.dataset.src);
+  }
   const { flat, sum } = getEnrichedFlatQuestions();
   $("rtab-sol-cnt").textContent = flat.length;
   $("rtab-bm-cnt").textContent = flat.filter(x => x.bookmarked || x.tags.length || x.note).length;
