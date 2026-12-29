@@ -15,7 +15,7 @@ window.SITE_COURSE = (function () {
         ],
         tip: "Zero duplication: full PYQs stay in Mock Portal → Topic Drill."
       },
-      { kind: "cards", heading: "Concept anchors &amp; checklists", items: r.formulas, tip: r.trick }
+      { kind: "cards", heading: "Concept anchors & checklists", items: r.formulas, tip: r.trick }
     ];
     qs.forEach((q, i) => steps.push({ kind: "quiz", qid: q.id, label: `${q.examTag} · ${i + 1} of ${qs.length}` }));
     return { id, title, summary, steps };

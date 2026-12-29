@@ -17,7 +17,7 @@ window.SITE_COURSE = (function () {
         ],
         tip: "RRB Clerk/PO & RBI Assistant test all 6 topics directly; IBPS/SBI Mains focus heavily on Session 6 (Binary, Logic Gates & Flowcharts)."
       },
-      { kind: "cards", heading: "Cheat sheet &amp; tables", items: r.formulas, tip: r.trick }
+      { kind: "cards", heading: "Cheat sheet & tables", items: r.formulas, tip: r.trick }
     ];
     qs.forEach((q, i) => steps.push({ kind: "quiz", qid: q.id, label: `${q.examTag} · ${i + 1} of ${qs.length}` }));
     return { id, title, summary, steps };

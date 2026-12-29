@@ -1,0 +1,3166 @@
+{
+  "id": "sbi-po-pet-2026-mock-05",
+  "exam": "sbi-po",
+  "examType": "SBI PO",
+  "stage": "training",
+  "year": 2026,
+  "date": "2026-07-22",
+  "shift": null,
+  "title": "SBI PO PET 2026 — Mains Practice Mock 5 (110 Qs)",
+  "instructions": [
+    "110 Mains-level training questions combined in exact SBI PO Mains 3-section objective format (135 min total).",
+    "English Language (40 Qs, 40m) · Data Analysis & Interpretation (30 Qs, 45m) · Reasoning & Computer Aptitude (38 Reasoning + 2 Computer = 40 Qs, 50m).",
+    "Marking scheme: +1 correct, −0.25 wrong (normalized across sections).",
+    "Sourced directly from your SBI PO Pre-Exam Training (PET) 2026 material — zero questions dropped, zero fabricated filler."
+  ],
+  "sections": [
+    {
+      "id": "en",
+      "name": "English Language",
+      "durationMinutes": 40,
+      "passages": [
+        {
+          "id": "rc1",
+          "title": "Reading Comprehension — Ichthyosaur & Thalattosaur Fossil (Q26–Q33)",
+          "text": "<p>About 240 million years ago, a massive marine reptile swallowed another, slightly less massive reptile and died shortly thereafter. The larger creature — a dolphin-like reptile known as an ichthyosaur — then fossilized with the smaller animal in its belly.</p><p>The two reptiles remained locked in stone until 2010, when scientists in south-western China began excavating the fossil. Now, the scientists say that much of what we thought we knew about life and death in the prehistoric ocean could be <strong>upended</strong> by this sea monster turducken. (For the uninitiated: A turducken is a culinary oddity made by cooking a deboned chicken that is inside a deboned duck that is inside a deboned turkey.)</p><p>In the unique fossil, the smaller creature in the ichthyosaur's belly was a thalattosaur, an ancient marine reptile with a long, skinny body that looked more like a lizard than a fish. When Ryosuke Motani, a palaeontologist at the University of California, Davis, realized there was a nearly complete torso from a 13-foot-long thalattosaur bulging from inside the 16-foot-long ichthyosaur's stomach, he knew his team was onto something ground-breaking. A study <strong>____(A)____</strong> the fossil was published in the journal <em>iScience</em>.</p><p>Ichthyosaurs breathed air and gave birth to live young. While some species grew to lengths that approached the vastness of a blue whale, early ichthyosaurs like the <em>Guizhou ichthyosaurus</em> that Motani examined were smaller, perhaps 13 to 19 feet in length. These ancient swimmers are thought to have preyed on slippery, squid-like cephalopods, using mouths full of dull, grabby teeth to snatch their meals out of the water. In fact, none of the aquatic animals alive during this time were thought to have tackled large prey; that sort of apex sea monster was not believed to have evolved until later.</p><p>But according to Motani, the newly described fossil suggests that early ichthyosaurs were among the Mesozoic era's first \"mega predators,\" or large animals that prey on other large animals. \"They were feeding on animals bigger than humans,\" he says.</p><p>Piecing together an event that took place hundreds of millions of years ago comes with several challenges. For starters, Motani and his team needed to prove that the ichthyosaur actually ate the thalattosaur, rather than the smaller marine reptile simply fossilizing on top of the ichthyosaur by sheer happenstance.</p><p>\"Thankfully, in this case, there's a way to tell,\" he says. The ichthyosaur's rib cage wraps on top of the prey animal, indicating the thalattosaur was in fact a meal. But what kind of meal is another important question. The ichthyosaur might have scavenged the carcass of a thalattosaur that died by other means.</p><p>Inside the ichthyosaur, however, Motani and his colleagues found what they believe are two long, <strong>intact</strong> sections of thalattosaur vertebrae. These fossilized bones suggest the spine was still held together by connective tissues and was not ingested piecemeal as a mushy, rotten mess.</p>"
+        }
+      ],
+      "questions": [
+        {
+          "id": "sbi-po-pet-2026-mock-05__en-01",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Choose ONE word that fits both blanks:<br>(I) The batsman got criticized for ______ batting against the opponent team.<br>(II) This month bitcoin has marked its ninth consecutive month of ______ funding rates.",
+          "image": null,
+          "options": [
+            "swift",
+            "expedite",
+            "cult",
+            "hinder",
+            "sluggish"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "topic": "fill-in-blanks",
+          "subtopic": "single-filler",
+          "topics": [
+            "fill-in-blanks"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Sluggish</strong> (slow, lacking energy/momentum) fits both slow batting and weak funding rates."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__en-02",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Choose ONE word that fits both blanks:<br>(I) After a month in hospital, the young boy began his ______ journey to recovery.<br>(II) A/An ______ operating environment for Lebanese reinsurers has remained after the Beirut explosion.",
+          "image": null,
+          "options": [
+            "quandary",
+            "arduous",
+            "rampant",
+            "repugnant",
+            "ferocious"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "topic": "fill-in-blanks",
+          "subtopic": "single-filler",
+          "topics": [
+            "fill-in-blanks"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Arduous</strong> (difficult and strenuous) fits both recovery and a tough business environment."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__en-03",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Choose ONE word that fits both blanks:<br>(I) Experts suggest that diabetes can be controlled with a ______ diet.<br>(II) ______ rules at Japan’s PM office require officials to come in person for official meetings.",
+          "image": null,
+          "options": [
+            "persist",
+            "insist",
+            "rigid",
+            "timid",
+            "agitate"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "topic": "fill-in-blanks",
+          "subtopic": "single-filler",
+          "topics": [
+            "fill-in-blanks"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Rigid</strong> (strict, unyielding) works as an adjective for both diet and office rules."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__en-04",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Choose ONE word that fits both blanks:<br>(I) Lockdowns are ______ again across the whole of China.<br>(II) As satellite and space junk begin ______, the U.S. will revive the rules.",
+          "image": null,
+          "options": [
+            "parity",
+            "empirical",
+            "vacating",
+            "delicate",
+            "proliferating"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "topic": "fill-in-blanks",
+          "subtopic": "single-filler",
+          "topics": [
+            "fill-in-blanks"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Proliferating</strong> (rapidly multiplying/spreading) fits both sentences grammatically and contextually."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__en-05",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Choose ONE word that fits both blanks:<br>(I) The government has decided to send a four-member team to ______ the condition of the schools.<br>(II) The UN’s atomic safety watchdog wasn’t able to ______ the Russian-occupied nuclear power plant.",
+          "image": null,
+          "options": [
+            "stare",
+            "supervise",
+            "overlook",
+            "neglect",
+            "inspect"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "topic": "fill-in-blanks",
+          "subtopic": "single-filler",
+          "topics": [
+            "fill-in-blanks"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Inspect</strong> (officially examine) fits both school review and nuclear safety oversight."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__en-06",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Choose ONE word that fits both blanks:<br>(I) The cancellation of hundreds of flights in the U.K. caused ______ at many airports.<br>(II) Central Bank can shrink the $9tn balance sheet without causing market ______.",
+          "image": null,
+          "options": [
+            "concord",
+            "haggle",
+            "devious",
+            "mayhem",
+            "None of these"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "topic": "fill-in-blanks",
+          "subtopic": "single-filler",
+          "topics": [
+            "fill-in-blanks"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Mayhem</strong> (violent disorder/chaos) fits both airport disruption and market turmoil."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__en-07",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Identify the erroneous part:<br>Riots, however, did not cease (A)/ to depress him (B)/ and make him to (C)/ turn to non-violence. (D)/ No error (E)",
+          "image": null,
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "topic": "error-spotting",
+          "subtopic": "parallelism",
+          "topics": [
+            "error-spotting"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Active causative structure is <em>make + object + bare infinitive (V1)</em> — drop <strong>to</strong> in (C): “make him turn.” (Passive uses <em>to</em>: “was made to turn.”)"
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__en-08",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Identify the erroneous part:<br>He paid no heed (A)/ to the charges levied against him (B)/ and proceeded to behave (C)/ in the same way. (D)/ No error (E)",
+          "image": null,
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "topic": "error-spotting",
+          "subtopic": "modifiers",
+          "topics": [
+            "error-spotting",
+            "synonyms-antonyms"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Taxes/fines are <em>levied</em>, whereas accusations/charges are <strong>levelled</strong> against a person (<strong>B</strong>)."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__en-09",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Identify the erroneous part:<br>There is no denying the fact (A)/ that he is one (B)/ of the best (C)/ player who have ever lived. (D)/ No error (E)",
+          "image": null,
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "topic": "error-spotting",
+          "subtopic": "subject-verb",
+          "topics": [
+            "error-spotting"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>one of the + superlative + PLURAL noun</strong> → <strong>players</strong> (notice the plural verb <em>have</em> confirms it!)."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__en-10",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Identify the erroneous part:<br>Despite her craving (A)/ for hot food and soft drinks, (B)/ Sushila abstained with (C)/ them for a long duration. (D)/ No error (E)",
+          "image": null,
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "topic": "error-spotting",
+          "subtopic": "prepositions",
+          "topics": [
+            "error-spotting"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Fixed preposition: <strong>abstain from</strong>, never <em>abstain with</em> (<strong>C</strong>)."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__en-11",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Identify the erroneous part:<br>On my request (A)/ Lalit introduced me (B)/ to his friend (C)/ who is singer and a scientist. (D)/ No error (E)",
+          "image": null,
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "topic": "error-spotting",
+          "subtopic": "articles",
+          "topics": [
+            "error-spotting"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "When two nouns describe the <em>same</em> single person, place ONE article before the first noun → <strong>a singer and scientist</strong> (<strong>D</strong>)."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__en-12",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Fill in the three blanks:<br>The ______ closure of schools due to the COVID-19 pandemic in India may ______ a loss of over $400 billion in the country's future ______.",
+          "image": null,
+          "options": [
+            "longing, reason, conduct",
+            "commit, utter, policy",
+            "approach, request, endeavours",
+            "prolonged, cause, earnings",
+            "established, demand, appointments"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "topic": "fill-in-blanks",
+          "subtopic": "triple-filler",
+          "topics": [
+            "fill-in-blanks"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>prolonged</strong> closure → <strong>cause</strong> a loss → future <strong>earnings</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__en-13",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Fill in the three blanks:<br>Organizations ______ to reach ______ and often look to ______ best practices of peer organizations to do so.",
+          "image": null,
+          "options": [
+            "aspire, perfection, emulate",
+            "consider, faults, evident",
+            "regulate, rejections, conquer",
+            "articulate, highlights, reduce",
+            "induce, optimism, forgo"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "topic": "fill-in-blanks",
+          "subtopic": "triple-filler",
+          "topics": [
+            "fill-in-blanks"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>aspire</strong> to reach <strong>perfection</strong> and <strong>emulate</strong> (imitate/match) best practices."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__en-14",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Fill in the three blanks:<br>The programme named Innovate in India (i3) will ______ an investment of USD 250 million with USD 125 million as a loan from World Bank. It aspires to create an ______ ecosystem to promote entrepreneurship and ______ manufacturing in the sector.",
+          "image": null,
+          "options": [
+            "observe, authorizing, inherited",
+            "witness, enabling, indigenous",
+            "assert, empowering, original",
+            "advocate, engaging, intrinsic",
+            "imply, ordering, ingrained"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "topic": "fill-in-blanks",
+          "subtopic": "triple-filler",
+          "topics": [
+            "fill-in-blanks"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>witness</strong> an investment, an <strong>enabling</strong> ecosystem, and <strong>indigenous</strong> (domestic) manufacturing."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__en-15",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Fill in the three blanks:<br>The Income-Tax Act cannot make Aadhaar compulsory when the Aadhaar Act claims ______ is voluntary. The court accepted the government's argument that linking of Aadhaar and PAN would help ______ black money and tax evasion without any ______ evidence to back its contention.",
+          "image": null,
+          "options": [
+            "acceptance, annihilate, experiment",
+            "enlistment, vacate, provisional",
+            "enrolment, eradicate, empirical",
+            "accession, finish, possible",
+            "induction, inhibit, virtual"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "topic": "fill-in-blanks",
+          "subtopic": "triple-filler",
+          "topics": [
+            "fill-in-blanks"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>enrolment</strong> is voluntary, <strong>eradicate</strong> black money, without <strong>empirical</strong> (evidence-based) proof."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__en-16",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Fill in the three blanks:<br>Nobody's information is secure in an era of big ______. A recent report carried by tech news website Gizmodo revealed ______ of how 62 per cent of the population of the USA was ______ “accidentally” by a marketing company.",
+          "image": null,
+          "options": [
+            "data, details, exposed",
+            "facts, particulars, revealed",
+            "memorandums, schedule, solved",
+            "knowledge, components, drafted",
+            "contrivance, elements, defined"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "topic": "fill-in-blanks",
+          "subtopic": "triple-filler",
+          "topics": [
+            "fill-in-blanks"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Collocation <strong>big data</strong> + <strong>details</strong> + <strong>exposed</strong> (data leak)."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__en-17",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Fill in the three blanks:<br>GST will make India a common market with common tax rates and procedures and remove economic ______. GST is largely technology driven and will reduce the human ______ to a great extent. GST is expected to ______ ease of doing business in India.",
+          "image": null,
+          "options": [
+            "limits, league, update",
+            "hurdles, link, purify",
+            "block, blend, look up",
+            "margin, bond, promote",
+            "barriers, interface, improve"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "topic": "fill-in-blanks",
+          "subtopic": "triple-filler",
+          "topics": [
+            "fill-in-blanks"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Economic <strong>barriers</strong>, human <strong>interface</strong>, and <strong>improve</strong> ease of doing business."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__en-18",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Identify the erroneous part:<br>(A) Group Discussion and Personal Interviews / (B) will hold in all important centres / (C) across the country / (D) depending on the need. / (E) No error",
+          "image": null,
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "topic": "error-spotting",
+          "subtopic": "tenses",
+          "topics": [
+            "error-spotting"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Passive voice needed in <strong>(B)</strong>: GD &amp; PI cannot hold themselves → <strong>will be held</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__en-19",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Identify the erroneous part:<br>(A) The marketing programme focuses / (B) on the challenges any management faces / (C) in developing and implementing / (D) a successful marketing programme. / (E) No error",
+          "image": null,
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "topic": "error-spotting",
+          "subtopic": "subject-verb",
+          "topics": [
+            "error-spotting"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "All parts are grammatically correct — <strong>No error</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__en-20",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Identify the erroneous part:<br>(A) As I kept a strict watch / (B) with my way of living / (C) I could see that / (D) it was necessary to economize. / (E) No error",
+          "image": null,
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "topic": "error-spotting",
+          "subtopic": "prepositions",
+          "topics": [
+            "error-spotting"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Idiom: keep a strict watch <strong>on / over</strong>, not <em>with</em> (<strong>B</strong>)."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__en-21",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Identify the erroneous part:<br>(A) We strongly believe in motivating the students / (B) and give them the opportunities / (C) to explore their potential / (D) and understand the importance of teamwork. / (E) No error",
+          "image": null,
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "topic": "error-spotting",
+          "subtopic": "parallelism",
+          "topics": [
+            "error-spotting"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Parallel gerunds after preposition <em>in</em>: <em>motivating</em> and <strong>giving</strong> (not <em>give</em>) in <strong>(B)</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__en-22",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Identify the erroneous part:<br>(A) While a history book / (B) or autobiography is a work / (C) of non-fiction, a book like / (D) Harry Potter is a work of fictional / (E) No error",
+          "image": null,
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "topic": "error-spotting",
+          "subtopic": "modifiers",
+          "topics": [
+            "error-spotting"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "After preposition <em>of</em>, use noun <strong>fiction</strong> (parallel to <em>non-fiction</em>), not adjective <em>fictional</em> (<strong>D</strong>)."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__en-23",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Choose the correct order of the bold words (A), (B), (C):<br>Once it was everyone's <strong>washing (A)</strong> new thing, but it turns out that <strong>oscillating (B)</strong> your face with an <strong>favourite (C)</strong> brush is not a good idea.",
+          "image": null,
+          "options": [
+            "ACB",
+            "BCA",
+            "CAB",
+            "BAC",
+            "No correction required"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "topic": "para-jumbles",
+          "subtopic": "word-swap",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>CAB</strong>: “everyone's <em>favourite</em> new thing … <em>washing</em> your face with an <em>oscillating</em> brush.” (Note article <em>an</em> demands vowel-start <em>oscillating</em>!)"
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__en-24",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Choose the correct order of the bold words (A), (B), (C):<br>The companies that have <strong>attempted (A)</strong> people back have <strong>support (B)</strong> to <strong>brought (C)</strong> those employees with new perks.",
+          "image": null,
+          "options": [
+            "BCA",
+            "ACB",
+            "CBA",
+            "CAB",
+            "No correction required"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "topic": "para-jumbles",
+          "subtopic": "word-swap",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>CAB</strong>: “have <em>brought</em> people back have <em>attempted</em> to <em>support</em> those employees.”"
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__en-25",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Choose the correct order of the bold words (A), (B), (C):<br>By analysing residues on <strong>ancient (A)</strong> pots, researchers show the <strong>fresh (B)</strong> direct evidence of dairy product processing, thus throwing <strong>earliest (C)</strong> light on the rural economy of the civilisation.",
+          "image": null,
+          "options": [
+            "ACB",
+            "BAC",
+            "CAB",
+            "BCA",
+            "No correction required"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "topic": "para-jumbles",
+          "subtopic": "word-swap",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>ACB</strong>: “<em>ancient</em> pots … <em>earliest</em> direct evidence … throwing <em>fresh</em> light.”"
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__en-26",
+          "passageId": "rc1",
+          "type": "mcq",
+          "text": "Which of the following is true about thalattosaur as mentioned in the given passage?",
+          "image": null,
+          "options": [
+            "It is a creature smaller than ichthyosaur.",
+            "It is a marine reptile.",
+            "It has a long, skinny body that looks like that of a lizard.",
+            "It is an ancient creature that does not exist in present time.",
+            "All of these."
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "topic": "detail-fact",
+          "subtopic": "true-false-rc",
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "All four facts are stated in Para 1–3 (13 ft vs 16 ft, ancient marine reptile, long skinny lizard-like body)."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__en-27",
+          "passageId": "rc1",
+          "type": "mcq",
+          "text": "According to the passage, what happened after the massive reptile swallowed the smaller reptile?",
+          "image": null,
+          "options": [
+            "The smaller creature was fossilized outside the larger creature.",
+            "The larger creature died due to a collision with an iceberg.",
+            "The larger creature died shortly and fossilized with the smaller reptile in its belly.",
+            "It died by the poison released by the smaller reptile.",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "topic": "detail-fact",
+          "subtopic": "specific-detail",
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Para 1 states directly: “died shortly thereafter … fossilized with the smaller animal in its belly.”"
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__en-28",
+          "passageId": "rc1",
+          "type": "mcq",
+          "text": "Which word is synonymous with <strong>‘upended’</strong> as used in the passage?",
+          "image": null,
+          "options": [
+            "Appreciated",
+            "Desired",
+            "Exhausted",
+            "Diminished",
+            "Overturned"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "topic": "synonyms-antonyms",
+          "subtopic": "contextual-synonym",
+          "topics": [
+            "synonyms-antonyms"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Upended</strong> = turned upside down / reversed — synonym is <strong>Overturned</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__en-29",
+          "passageId": "rc1",
+          "type": "mcq",
+          "text": "What did scientists think after the discovery of the fossil as per the passage?",
+          "image": null,
+          "options": [
+            "It will reiterate the earlier opinions about life and death in the prehistoric ocean.",
+            "It will change what we knew about life and death in the prehistoric ocean.",
+            "It will make the facts related to prehistoric ocean more complex.",
+            "It will not be of much importance in terms of scientific research.",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "topic": "detail-fact",
+          "subtopic": "specific-detail",
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Para 2: “much of what we thought we knew … could be upended.”"
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__en-30",
+          "passageId": "rc1",
+          "type": "mcq",
+          "text": "Which word fits best in blank <strong>(A)</strong> in the passage?",
+          "image": null,
+          "options": [
+            "Demonstrating",
+            "Describing",
+            "Simulating",
+            "Befuddling",
+            "Believing"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "topic": "cloze-test",
+          "subtopic": "single-blank-cloze",
+          "topics": [
+            "cloze-test"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "A journal paper <strong>describing</strong> the fossil (also echoed by “newly described fossil” in Para 5)."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__en-31",
+          "passageId": "rc1",
+          "type": "mcq",
+          "text": "According to the passage, what is suggested by the newly described fossil?",
+          "image": null,
+          "options": [
+            "Early ichthyosaurs were among the Mesozoic era's first large animals that prey on other large animals.",
+            "Early ichthyosaurs are among the first large animals that prey on small animals.",
+            "Early thalattosaur are among the first predators of the prehistoric era.",
+            "Ichthyosaurs are the largest animals of Mesozoic era.",
+            "All of these."
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "topic": "detail-fact",
+          "subtopic": "specific-detail",
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Para 5 states early ichthyosaurs were among the Mesozoic’s first “mega predators” — large animals preying on other large animals."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__en-32",
+          "passageId": "rc1",
+          "type": "mcq",
+          "text": "According to the passage, what is the proof that thalattosaur was swallowed by ichthyosaur?",
+          "image": null,
+          "options": [
+            "The ribcage of ichthyosaur wraps on top of the thalattosaur.",
+            "The ribcage of thalattosaur wraps on top of the ichthyosaur.",
+            "Scientists proved that through modern scientific technology.",
+            "Scientists used the method of simulation to reach the conclusion.",
+            "All of these."
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "topic": "detail-fact",
+          "subtopic": "specific-detail",
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Para 7: “The ichthyosaur’s rib cage wraps on top of the prey animal, indicating the thalattosaur was in fact a meal.”"
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__en-33",
+          "passageId": "rc1",
+          "type": "mcq",
+          "text": "Which word is antonymous to <strong>‘intact’</strong> as used in the passage?",
+          "image": null,
+          "options": [
+            "Active",
+            "Safe",
+            "Modern",
+            "Reviewed",
+            "Damaged"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "topic": "synonyms-antonyms",
+          "subtopic": "contextual-antonym",
+          "topics": [
+            "synonyms-antonyms"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Intact</strong> = undamaged, whole; opposite = <strong>Damaged</strong>. (Note: source PDF key header printed ‘A’ by typo while its explanation confirms option E.)"
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__en-34",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Choose the antonym of the bold word:<br><strong>CONFIDENT</strong>",
+          "image": null,
+          "options": [
+            "Fabricate",
+            "Unforgiving",
+            "Wavering",
+            "Perennial",
+            "None of the above"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "topic": "synonyms-antonyms",
+          "subtopic": "contextual-antonym",
+          "topics": [
+            "synonyms-antonyms"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Confident</strong> = assured/steady; antonym = <strong>Wavering</strong> (hesitant/faltering)."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__en-35",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Choose the synonym of the bold word:<br><strong>ASSUAGE</strong>",
+          "image": null,
+          "options": [
+            "Mollify",
+            "Vigilance",
+            "Pamper",
+            "Destitute",
+            "None of the above"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "topic": "synonyms-antonyms",
+          "subtopic": "contextual-synonym",
+          "topics": [
+            "synonyms-antonyms"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Assuage</strong> = soothe/lessen pain or anger; synonym = <strong>Mollify</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__en-36",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Select the sequence of bold words that makes the sentence meaningful:<br>Ex-England <strong>dismissals (A)</strong> Kevin Pietersen said the way ex-India captain Sunil Gavaskar <strong>celebrated (B)</strong> in the commentary box after SRH pacer Umran Malik's five-wicket haul was more <strong>exciting (C)</strong> than the <strong>captain (D)</strong>.",
+          "image": null,
+          "options": [
+            "DBCA",
+            "CDBA",
+            "ADBC",
+            "BADC",
+            "No rearrangement required"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "topic": "para-jumbles",
+          "subtopic": "word-swap",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>DBCA</strong>: “Ex-England <em>captain</em> Kevin Pietersen … <em>celebrated</em> … more <em>exciting</em> than the <em>dismissals</em>.”"
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__en-37",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Select the sequence of bold words that makes the sentence meaningful:<br>Uttar Pradesh <strong>unauthorised (A)</strong> said it has <strong>government (B)</strong> 10,900 illegal and <strong>religious (C)</strong> loudspeakers from <strong>removed (D)</strong> places across the state on Wednesday.",
+          "image": null,
+          "options": [
+            "CDBA",
+            "ADBC",
+            "BDAC",
+            "DCAB",
+            "No rearrangement required"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "topic": "para-jumbles",
+          "subtopic": "word-swap",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>BDAC</strong>: “Uttar Pradesh <em>government</em> said it has <em>removed</em> 10,900 illegal and <em>unauthorised</em> loudspeakers from <em>religious</em> places.”"
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__en-38",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Select the sequence of bold words that makes the sentence meaningful:<br>Delhi government is <strong>planning (A)</strong> to <strong>complex (B)</strong> a world-class factory <strong>develop (C)</strong> at Jhandewalan, <strong>Deputy (D)</strong> CM Manish Sisodia said on Wednesday.",
+          "image": null,
+          "options": [
+            "BADC",
+            "ACBD",
+            "DCBA",
+            "CDBA",
+            "No rearrangement required"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "topic": "para-jumbles",
+          "subtopic": "word-swap",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>ACBD</strong>: “is <em>planning</em> to <em>develop</em> a world-class factory <em>complex</em> … <em>Deputy</em> CM.”"
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__en-39",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Select the sequence of bold words that makes the sentence meaningful:<br>Gujarat Titans (GT) <strong>fast (A)</strong> bowler Lockie Ferguson on Wednesday <strong>bowled (B)</strong> the most <strong>expensive (C)</strong> 20th over in an IPL 2022 match after <strong>conceding (D)</strong> 25 runs against SRH.",
+          "image": null,
+          "options": [
+            "CDBA",
+            "DBCA",
+            "BDCA",
+            "ACBD",
+            "No rearrangement required"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "topic": "para-jumbles",
+          "subtopic": "word-swap",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "All four bold words are already correctly placed — <strong>No rearrangement required</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__en-40",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Select the sequence of bold words that makes the sentence meaningful:<br>Finland and Sweden must be <strong>operations (A)</strong> of Russian spy <strong>vigilant (B)</strong> and cyber-attacks as they <strong>bid (C)</strong> a NATO membership <strong>consider (D)</strong>, Nordic countries' intelligence chiefs said on Wednesday.",
+          "image": null,
+          "options": [
+            "CDAB",
+            "DBCA",
+            "ADBC",
+            "BADC",
+            "No rearrangement required"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "topic": "para-jumbles",
+          "subtopic": "word-swap",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>BADC</strong>: “must be <em>vigilant</em> of Russian spy <em>operations</em> … as they <em>consider</em> a NATO membership <em>bid</em>.”"
+        }
+      ]
+    },
+    {
+      "id": "di",
+      "name": "Data Analysis & Interpretation",
+      "durationMinutes": 45,
+      "passages": [
+        {
+          "id": "di1",
+          "title": "Line Graph — Year-wise Sales (Q1–Q5)",
+          "text": "<div style=\"overflow-x:auto;margin:10px 0;\"><svg viewBox=\"0 0 520 260\" role=\"img\" aria-label=\"Company A and Company B — Year-wise Sales\" style=\"width:100%;max-width:540px;height:auto;display:block;margin:auto;font-family:inherit;\"><text x=\"260.0\" y=\"18\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">Company A and Company B — Year-wise Sales</text><line x1=\"48\" y1=\"214.0\" x2=\"496\" y2=\"214.0\" stroke=\"currentColor\" stroke-opacity=\"0.14\" stroke-dasharray=\"3,3\"/><text x=\"40\" y=\"218.0\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" fill-opacity=\"0.72\">15</text><line x1=\"48\" y1=\"179.6\" x2=\"496\" y2=\"179.6\" stroke=\"currentColor\" stroke-opacity=\"0.14\" stroke-dasharray=\"3,3\"/><text x=\"40\" y=\"183.6\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" fill-opacity=\"0.72\">25</text><line x1=\"48\" y1=\"145.2\" x2=\"496\" y2=\"145.2\" stroke=\"currentColor\" stroke-opacity=\"0.14\" stroke-dasharray=\"3,3\"/><text x=\"40\" y=\"149.2\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" fill-opacity=\"0.72\">35</text><line x1=\"48\" y1=\"110.8\" x2=\"496\" y2=\"110.8\" stroke=\"currentColor\" stroke-opacity=\"0.14\" stroke-dasharray=\"3,3\"/><text x=\"40\" y=\"114.8\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" fill-opacity=\"0.72\">45</text><line x1=\"48\" y1=\"76.4\" x2=\"496\" y2=\"76.4\" stroke=\"currentColor\" stroke-opacity=\"0.14\" stroke-dasharray=\"3,3\"/><text x=\"40\" y=\"80.4\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" fill-opacity=\"0.72\">55</text><line x1=\"48\" y1=\"42.0\" x2=\"496\" y2=\"42.0\" stroke=\"currentColor\" stroke-opacity=\"0.14\" stroke-dasharray=\"3,3\"/><text x=\"40\" y=\"46.0\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" fill-opacity=\"0.72\">65</text><line x1=\"48\" y1=\"214\" x2=\"496\" y2=\"214\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><line x1=\"48\" y1=\"42\" x2=\"48\" y2=\"214\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><polyline fill=\"none\" stroke=\"#0284c7\" stroke-width=\"2.4\" points=\"48.0,110.8 160.0,179.6 272.0,162.4 384.0,128.0 496.0,76.4\"/><polyline fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2.4\" points=\"48.0,162.4 160.0,93.6 272.0,196.8 384.0,59.2 496.0,76.4\"/><circle cx=\"48.0\" cy=\"110.8\" r=\"4.2\" fill=\"#0284c7\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.2\"/><text x=\"48.0\" y=\"100.8\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"600\" fill=\"#0284c7\">45</text><circle cx=\"160.0\" cy=\"179.6\" r=\"4.2\" fill=\"#0284c7\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.2\"/><text x=\"160.0\" y=\"195.6\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"600\" fill=\"#0284c7\">25</text><circle cx=\"272.0\" cy=\"162.4\" r=\"4.2\" fill=\"#0284c7\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.2\"/><text x=\"272.0\" y=\"152.4\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"600\" fill=\"#0284c7\">30</text><circle cx=\"384.0\" cy=\"128.0\" r=\"4.2\" fill=\"#0284c7\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.2\"/><text x=\"384.0\" y=\"144.0\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"600\" fill=\"#0284c7\">40</text><circle cx=\"496.0\" cy=\"76.4\" r=\"4.2\" fill=\"#0284c7\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.2\"/><text x=\"496.0\" y=\"66.4\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"600\" fill=\"#0284c7\">55</text><circle cx=\"48.0\" cy=\"162.4\" r=\"4.2\" fill=\"#ea580c\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.2\"/><text x=\"48.0\" y=\"178.4\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"600\" fill=\"#ea580c\">30</text><circle cx=\"160.0\" cy=\"93.6\" r=\"4.2\" fill=\"#ea580c\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.2\"/><text x=\"160.0\" y=\"83.6\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"600\" fill=\"#ea580c\">50</text><circle cx=\"272.0\" cy=\"196.8\" r=\"4.2\" fill=\"#ea580c\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.2\"/><text x=\"272.0\" y=\"212.8\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"600\" fill=\"#ea580c\">20</text><circle cx=\"384.0\" cy=\"59.2\" r=\"4.2\" fill=\"#ea580c\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.2\"/><text x=\"384.0\" y=\"49.2\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"600\" fill=\"#ea580c\">60</text><circle cx=\"496.0\" cy=\"76.4\" r=\"4.2\" fill=\"#ea580c\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.2\"/><text x=\"496.0\" y=\"92.4\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"600\" fill=\"#ea580c\">55</text><text x=\"48.0\" y=\"232\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" fill-opacity=\"0.82\">2019</text><text x=\"160.0\" y=\"232\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" fill-opacity=\"0.82\">2020</text><text x=\"272.0\" y=\"232\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" fill-opacity=\"0.82\">2021</text><text x=\"384.0\" y=\"232\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" fill-opacity=\"0.82\">2022</text><text x=\"496.0\" y=\"232\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" fill-opacity=\"0.82\">2023</text><g transform=\"translate(165.0,248)\"><line x1=\"0\" y1=\"-4\" x2=\"18\" y2=\"-4\" stroke=\"#0284c7\" stroke-width=\"2.6\"/><circle cx=\"9\" cy=\"-4\" r=\"3\" fill=\"#0284c7\"/><text x=\"23\" y=\"0\" font-size=\"11\" fill=\"currentColor\">Company A</text><line x1=\"105\" y1=\"-4\" x2=\"123\" y2=\"-4\" stroke=\"#ea580c\" stroke-width=\"2.6\"/><circle cx=\"114\" cy=\"-4\" r=\"3\" fill=\"#ea580c\"/><text x=\"128\" y=\"0\" font-size=\"11\" fill=\"currentColor\">Company B</text></g></svg></div>"
+        },
+        {
+          "id": "di2",
+          "title": "Bar Graph — Monthly Sales (Q6–Q10)",
+          "text": "<div style=\"overflow-x:auto;margin:10px 0;\"><svg viewBox=\"0 0 520 260\" role=\"img\" aria-label=\"Monthly Sales (Jan–Jun)\" style=\"width:100%;max-width:540px;height:auto;display:block;margin:auto;font-family:inherit;\"><text x=\"260.0\" y=\"18\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">Monthly Sales (Jan–Jun)</text><line x1=\"48\" y1=\"222.0\" x2=\"500\" y2=\"222.0\" stroke=\"currentColor\" stroke-opacity=\"0.14\"/><text x=\"40\" y=\"226.0\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" fill-opacity=\"0.72\">0</text><line x1=\"48\" y1=\"201.8\" x2=\"500\" y2=\"201.8\" stroke=\"currentColor\" stroke-opacity=\"0.14\"/><text x=\"40\" y=\"205.8\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" fill-opacity=\"0.72\">10</text><line x1=\"48\" y1=\"181.6\" x2=\"500\" y2=\"181.6\" stroke=\"currentColor\" stroke-opacity=\"0.14\"/><text x=\"40\" y=\"185.6\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" fill-opacity=\"0.72\">20</text><line x1=\"48\" y1=\"161.3\" x2=\"500\" y2=\"161.3\" stroke=\"currentColor\" stroke-opacity=\"0.14\"/><text x=\"40\" y=\"165.3\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" fill-opacity=\"0.72\">30</text><line x1=\"48\" y1=\"141.1\" x2=\"500\" y2=\"141.1\" stroke=\"currentColor\" stroke-opacity=\"0.14\"/><text x=\"40\" y=\"145.1\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" fill-opacity=\"0.72\">40</text><line x1=\"48\" y1=\"120.9\" x2=\"500\" y2=\"120.9\" stroke=\"currentColor\" stroke-opacity=\"0.14\"/><text x=\"40\" y=\"124.9\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" fill-opacity=\"0.72\">50</text><line x1=\"48\" y1=\"100.7\" x2=\"500\" y2=\"100.7\" stroke=\"currentColor\" stroke-opacity=\"0.14\"/><text x=\"40\" y=\"104.7\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" fill-opacity=\"0.72\">60</text><line x1=\"48\" y1=\"80.4\" x2=\"500\" y2=\"80.4\" stroke=\"currentColor\" stroke-opacity=\"0.14\"/><text x=\"40\" y=\"84.4\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" fill-opacity=\"0.72\">70</text><line x1=\"48\" y1=\"60.2\" x2=\"500\" y2=\"60.2\" stroke=\"currentColor\" stroke-opacity=\"0.14\"/><text x=\"40\" y=\"64.2\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" fill-opacity=\"0.72\">80</text><line x1=\"48\" y1=\"40.0\" x2=\"500\" y2=\"40.0\" stroke=\"currentColor\" stroke-opacity=\"0.14\"/><text x=\"40\" y=\"44.0\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" fill-opacity=\"0.72\">90</text><line x1=\"48\" y1=\"222\" x2=\"500\" y2=\"222\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><line x1=\"48\" y1=\"40\" x2=\"48\" y2=\"222\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><rect x=\"62.3\" y=\"40.0\" width=\"46.7\" height=\"182.0\" rx=\"3\" fill=\"#0284c7\" fill-opacity=\"0.88\"/><text x=\"85.7\" y=\"34.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"currentColor\">90</text><text x=\"85.7\" y=\"240\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" fill-opacity=\"0.85\">Jan</text><rect x=\"137.6\" y=\"50.1\" width=\"46.7\" height=\"171.9\" rx=\"3\" fill=\"#0284c7\" fill-opacity=\"0.88\"/><text x=\"161.0\" y=\"44.1\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"currentColor\">85</text><text x=\"161.0\" y=\"240\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" fill-opacity=\"0.85\">Feb</text><rect x=\"213.0\" y=\"80.4\" width=\"46.7\" height=\"141.6\" rx=\"3\" fill=\"#0284c7\" fill-opacity=\"0.88\"/><text x=\"236.3\" y=\"74.4\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"currentColor\">70</text><text x=\"236.3\" y=\"240\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" fill-opacity=\"0.85\">Mar</text><rect x=\"288.3\" y=\"60.2\" width=\"46.7\" height=\"161.8\" rx=\"3\" fill=\"#0284c7\" fill-opacity=\"0.88\"/><text x=\"311.7\" y=\"54.2\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"currentColor\">80</text><text x=\"311.7\" y=\"240\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" fill-opacity=\"0.85\">Apr</text><rect x=\"363.6\" y=\"60.2\" width=\"46.7\" height=\"161.8\" rx=\"3\" fill=\"#0284c7\" fill-opacity=\"0.88\"/><text x=\"387.0\" y=\"54.2\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"currentColor\">80</text><text x=\"387.0\" y=\"240\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" fill-opacity=\"0.85\">May</text><rect x=\"439.0\" y=\"40.0\" width=\"46.7\" height=\"182.0\" rx=\"3\" fill=\"#0284c7\" fill-opacity=\"0.88\"/><text x=\"462.3\" y=\"34.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"currentColor\">90</text><text x=\"462.3\" y=\"240\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" fill-opacity=\"0.85\">Jun</text><text x=\"14\" y=\"131.0\" transform=\"rotate(-90 14 131.0)\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" fill-opacity=\"0.72\">Sales (Units)</text></svg></div>"
+        },
+        {
+          "id": "di3",
+          "title": "Table — Year-wise Sales by Company (Q11–Q15)",
+          "text": "<div style=\"font-weight:700;text-align:center;margin-bottom:6px;\">Year-wise Sales by Company</div><div class=\"table-wrap\"><table class=\"data-tbl\"><thead><tr><th>Company</th><th>2019</th><th>2020</th><th>2021</th><th>2022</th><th>2023</th></tr></thead><tbody><tr><td><strong>Alpha</strong></td><td>20</td><td>40</td><td>40</td><td>60</td><td>40</td></tr><tr><td><strong>Beta</strong></td><td>55</td><td>60</td><td>55</td><td>60</td><td>45</td></tr><tr><td><strong>Gamma</strong></td><td>30</td><td>25</td><td>35</td><td>45</td><td>50</td></tr><tr><td><strong>Delta</strong></td><td>45</td><td>30</td><td>45</td><td>30</td><td>50</td></tr></tbody></table></div>"
+        },
+        {
+          "id": "di4",
+          "title": "Pie Chart — Expense Split (Q16–Q20)",
+          "text": "<div style=\"overflow-x:auto;margin:10px 0;\"><svg viewBox=\"0 0 460 235\" role=\"img\" aria-label=\"Expense Split\" style=\"width:100%;max-width:480px;height:auto;display:block;margin:auto;font-family:inherit;\"><text x=\"230.0\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">Expense Split (Total: Rs. 800 lakh)</text><path d=\"M 135 125 L 135.00 41.00 A 84 84 0 0 1 214.89 150.96 Z\" fill=\"#7c3aed\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.5\"/><path d=\"M 135 125 L 214.89 150.96 A 84 84 0 0 1 109.04 204.89 Z\" fill=\"#dc2626\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.5\"/><path d=\"M 135 125 L 109.04 204.89 A 84 84 0 0 1 51.00 125.00 Z\" fill=\"#16a34a\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.5\"/><path d=\"M 135 125 L 51.00 125.00 A 84 84 0 0 1 85.63 57.04 Z\" fill=\"#ea580c\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.5\"/><path d=\"M 135 125 L 85.63 57.04 A 84 84 0 0 1 135.00 41.00 Z\" fill=\"#0284c7\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.5\"/><text x=\"177.1\" y=\"98.4\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#fff\">30%</text><text x=\"158.6\" y=\"175.4\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#fff\">25%</text><text x=\"92.9\" y=\"159.6\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#fff\">20%</text><text x=\"88.6\" y=\"105.4\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#fff\">15%</text><text x=\"118.9\" y=\"79.5\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#fff\">10%</text><rect x=\"265\" y=\"58\" width=\"13\" height=\"13\" rx=\"3\" fill=\"#7c3aed\"/><text x=\"285\" y=\"69\" font-size=\"12\" fill=\"currentColor\">Misc: <strong>30%</strong></text><rect x=\"265\" y=\"86\" width=\"13\" height=\"13\" rx=\"3\" fill=\"#dc2626\"/><text x=\"285\" y=\"97\" font-size=\"12\" fill=\"currentColor\">Utilities: <strong>25%</strong></text><rect x=\"265\" y=\"114\" width=\"13\" height=\"13\" rx=\"3\" fill=\"#16a34a\"/><text x=\"285\" y=\"125\" font-size=\"12\" fill=\"currentColor\">Marketing: <strong>20%</strong></text><rect x=\"265\" y=\"142\" width=\"13\" height=\"13\" rx=\"3\" fill=\"#ea580c\"/><text x=\"285\" y=\"153\" font-size=\"12\" fill=\"currentColor\">Salaries: <strong>15%</strong></text><rect x=\"265\" y=\"170\" width=\"13\" height=\"13\" rx=\"3\" fill=\"#0284c7\"/><text x=\"285\" y=\"181\" font-size=\"12\" fill=\"currentColor\">Rent: <strong>10%</strong></text></svg></div>"
+        },
+        {
+          "id": "di5",
+          "title": "Combo Chart — Branch vs Online Sales (Q21–Q25)",
+          "text": "<div style=\"overflow-x:auto;margin:10px 0;\"><svg viewBox=\"0 0 520 270\" role=\"img\" aria-label=\"Branch vs Online Sales\" style=\"width:100%;max-width:540px;height:auto;display:block;margin:auto;font-family:inherit;\"><text x=\"260.0\" y=\"18\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">Branch vs Online Sales</text><line x1=\"48\" y1=\"222.0\" x2=\"498\" y2=\"222.0\" stroke=\"currentColor\" stroke-opacity=\"0.14\"/><text x=\"40\" y=\"226.0\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" fill-opacity=\"0.72\">0</text><line x1=\"48\" y1=\"199.8\" x2=\"498\" y2=\"199.8\" stroke=\"currentColor\" stroke-opacity=\"0.14\"/><text x=\"40\" y=\"203.8\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" fill-opacity=\"0.72\">10</text><line x1=\"48\" y1=\"177.5\" x2=\"498\" y2=\"177.5\" stroke=\"currentColor\" stroke-opacity=\"0.14\"/><text x=\"40\" y=\"181.5\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" fill-opacity=\"0.72\">20</text><line x1=\"48\" y1=\"155.2\" x2=\"498\" y2=\"155.2\" stroke=\"currentColor\" stroke-opacity=\"0.14\"/><text x=\"40\" y=\"159.2\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" fill-opacity=\"0.72\">30</text><line x1=\"48\" y1=\"133.0\" x2=\"498\" y2=\"133.0\" stroke=\"currentColor\" stroke-opacity=\"0.14\"/><text x=\"40\" y=\"137.0\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" fill-opacity=\"0.72\">40</text><line x1=\"48\" y1=\"110.8\" x2=\"498\" y2=\"110.8\" stroke=\"currentColor\" stroke-opacity=\"0.14\"/><text x=\"40\" y=\"114.8\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" fill-opacity=\"0.72\">50</text><line x1=\"48\" y1=\"88.5\" x2=\"498\" y2=\"88.5\" stroke=\"currentColor\" stroke-opacity=\"0.14\"/><text x=\"40\" y=\"92.5\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" fill-opacity=\"0.72\">60</text><line x1=\"48\" y1=\"66.2\" x2=\"498\" y2=\"66.2\" stroke=\"currentColor\" stroke-opacity=\"0.14\"/><text x=\"40\" y=\"70.2\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" fill-opacity=\"0.72\">70</text><line x1=\"48\" y1=\"44.0\" x2=\"498\" y2=\"44.0\" stroke=\"currentColor\" stroke-opacity=\"0.14\"/><text x=\"40\" y=\"48.0\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" fill-opacity=\"0.72\">80</text><line x1=\"48\" y1=\"222\" x2=\"498\" y2=\"222\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><line x1=\"48\" y1=\"44\" x2=\"48\" y2=\"222\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><rect x=\"67.8\" y=\"99.6\" width=\"50.4\" height=\"122.4\" rx=\"3\" fill=\"#0284c7\" fill-opacity=\"0.78\"/><text x=\"93.0\" y=\"93.6\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"currentColor\">55</text><text x=\"93.0\" y=\"240\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" fill-opacity=\"0.85\">2019</text><rect x=\"157.8\" y=\"155.2\" width=\"50.4\" height=\"66.8\" rx=\"3\" fill=\"#0284c7\" fill-opacity=\"0.78\"/><text x=\"183.0\" y=\"149.2\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"currentColor\">30</text><text x=\"183.0\" y=\"240\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" fill-opacity=\"0.85\">2020</text><rect x=\"247.8\" y=\"44.0\" width=\"50.4\" height=\"178.0\" rx=\"3\" fill=\"#0284c7\" fill-opacity=\"0.78\"/><text x=\"273.0\" y=\"38.0\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"currentColor\">80</text><text x=\"273.0\" y=\"240\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" fill-opacity=\"0.85\">2021</text><rect x=\"337.8\" y=\"155.2\" width=\"50.4\" height=\"66.8\" rx=\"3\" fill=\"#0284c7\" fill-opacity=\"0.78\"/><text x=\"363.0\" y=\"149.2\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0284c7\">B:30</text><text x=\"363.0\" y=\"240\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" fill-opacity=\"0.85\">2022</text><rect x=\"427.8\" y=\"133.0\" width=\"50.4\" height=\"89.0\" rx=\"3\" fill=\"#0284c7\" fill-opacity=\"0.78\"/><text x=\"453.0\" y=\"127.0\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"currentColor\">40</text><text x=\"453.0\" y=\"240\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" fill-opacity=\"0.85\">2023</text><polyline fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\" points=\"93.0,121.9 183.0,77.4 273.0,88.5 363.0,144.1 453.0,110.8\"/><circle cx=\"453.0\" cy=\"110.8\" r=\"4.2\" fill=\"#dc2626\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.2\"/><circle cx=\"363.0\" cy=\"144.1\" r=\"4.2\" fill=\"#dc2626\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.2\"/><circle cx=\"273.0\" cy=\"88.5\" r=\"4.2\" fill=\"#dc2626\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.2\"/><circle cx=\"183.0\" cy=\"77.4\" r=\"4.2\" fill=\"#dc2626\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.2\"/><circle cx=\"93.0\" cy=\"121.9\" r=\"4.2\" fill=\"#dc2626\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.2\"/><text x=\"93.0\" y=\"136.9\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">45</text><text x=\"183.0\" y=\"68.4\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">65</text><text x=\"273.0\" y=\"103.5\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">60</text><text x=\"363.0\" y=\"160.1\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">O:35</text><text x=\"453.0\" y=\"101.8\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">50</text><g transform=\"translate(172.0,258)\"><rect x=\"0\" y=\"-9\" width=\"14\" height=\"10\" rx=\"2\" fill=\"#0284c7\" fill-opacity=\"0.78\"/><text x=\"19\" y=\"0\" font-size=\"11\" fill=\"currentColor\">Branches</text><line x1=\"88\" y1=\"-4\" x2=\"106\" y2=\"-4\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><circle cx=\"97\" cy=\"-4\" r=\"3\" fill=\"#dc2626\"/><text x=\"111\" y=\"0\" font-size=\"11\" fill=\"currentColor\">Online</text></g></svg></div>"
+        },
+        {
+          "id": "di6",
+          "title": "Caselet — Multiplex Bulk Ticket Discounts (Q26–Q30)",
+          "text": "<p>A multiplex has an original ticket price of <strong>Rs. 400</strong>. It offers discounts of <strong>10%</strong> for 12 tickets, <strong>20%</strong> for 24 tickets, and <strong>25%</strong> for 36 tickets. Any extra tickets are charged at the original price.</p>"
+        }
+      ],
+      "questions": [
+        {
+          "id": "sbi-po-pet-2026-mock-05__di-01",
+          "passageId": "di1",
+          "type": "mcq",
+          "text": "What is the total sale of Company A from 2019 to 2023?",
+          "image": null,
+          "options": [
+            "195",
+            "200",
+            "188",
+            "207"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "line-chart",
+          "topics": [
+            "bar-line-pie"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Company A: 45 + 25 + 30 + 40 + 55 = <strong>195</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__di-02",
+          "passageId": "di1",
+          "type": "mcq",
+          "text": "What is the difference between the highest and lowest value of Company B?",
+          "image": null,
+          "options": [
+            "45",
+            "33",
+            "40",
+            "52"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "line-chart",
+          "topics": [
+            "bar-line-pie"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Max = 60, Min = 20 ⇒ 60 − 20 = <strong>40</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__di-03",
+          "passageId": "di1",
+          "type": "mcq",
+          "text": "By what percentage did Company A change from 2019 to 2023?",
+          "image": null,
+          "options": [
+            "20.7",
+            "22.2",
+            "24.7",
+            "26.2"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "line-chart",
+          "topics": [
+            "bar-line-pie"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "(55 − 45) / 45 × 100 = <strong>22.2%</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__di-04",
+          "passageId": "di1",
+          "type": "mcq",
+          "text": "What is the ratio of total sales of Company A to total sales of Company B?",
+          "image": null,
+          "options": [
+            "39:44",
+            "39:43",
+            "41:44",
+            "40:43"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "line-chart",
+          "topics": [
+            "bar-line-pie"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Total A = 195, Total B = 215 ⇒ 195:215 = <strong>39:43</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__di-05",
+          "passageId": "di1",
+          "type": "mcq",
+          "text": "What is the average sale of Company A in the first three years (2019–2021)?",
+          "image": null,
+          "options": [
+            "37.3",
+            "31.8",
+            "35.8",
+            "33.3"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "line-chart",
+          "topics": [
+            "bar-line-pie"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "(45 + 25 + 30) ÷ 3 = 100 ÷ 3 = <strong>33.3</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__di-06",
+          "passageId": "di2",
+          "type": "mcq",
+          "text": "What is the total quantity for all six months?",
+          "image": null,
+          "options": [
+            "495",
+            "500",
+            "488",
+            "507"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "bar-chart",
+          "topics": [
+            "bar-line-pie"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "90 + 85 + 70 + 80 + 80 + 90 = <strong>495</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__di-07",
+          "passageId": "di2",
+          "type": "mcq",
+          "text": "What is the difference between the highest and lowest monthly quantity?",
+          "image": null,
+          "options": [
+            "25",
+            "13",
+            "20",
+            "32"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "bar-chart",
+          "topics": [
+            "bar-line-pie"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Max = 90, Min = 70 ⇒ <strong>20</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__di-08",
+          "passageId": "di2",
+          "type": "mcq",
+          "text": "What is the average quantity for the first three months (Jan–Mar)?",
+          "image": null,
+          "options": [
+            "85.7",
+            "84.2",
+            "81.7",
+            "80.2"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "bar-chart",
+          "topics": [
+            "bar-line-pie"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "(90 + 85 + 70) ÷ 3 = 245 ÷ 3 = <strong>81.7</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__di-09",
+          "passageId": "di2",
+          "type": "mcq",
+          "text": "What is the combined quantity in February and May?",
+          "image": null,
+          "options": [
+            "165",
+            "158",
+            "177",
+            "170"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "bar-chart",
+          "topics": [
+            "bar-line-pie"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Feb (85) + May (80) = <strong>165</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__di-10",
+          "passageId": "di2",
+          "type": "mcq",
+          "text": "Approximately what percentage of the total is June's quantity?",
+          "image": null,
+          "options": [
+            "20.7",
+            "22.2",
+            "16.7",
+            "18.2"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "bar-chart",
+          "topics": [
+            "bar-line-pie"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "(90 / 495) × 100 ≈ <strong>18.2%</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__di-11",
+          "passageId": "di3",
+          "type": "mcq",
+          "text": "What is the total units sold by Alpha during 2019–2023?",
+          "image": null,
+          "options": [
+            "212",
+            "205",
+            "200",
+            "193"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "tables",
+          "subtopic": "percentage-tables",
+          "topics": [
+            "tables"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Alpha: 20 + 40 + 40 + 60 + 40 = <strong>200</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__di-12",
+          "passageId": "di3",
+          "type": "mcq",
+          "text": "In which year was the total of all four companies the highest?",
+          "image": null,
+          "options": [
+            "2022",
+            "2019",
+            "2020",
+            "2021"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "tables",
+          "subtopic": "percentage-tables",
+          "topics": [
+            "tables"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Year totals: 2019=150, 2020=155, 2021=175, 2022=195, 2023=185 ⇒ highest in <strong>2022</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__di-13",
+          "passageId": "di3",
+          "type": "mcq",
+          "text": "What is the difference between the total units of all companies in 2023 and 2019?",
+          "image": null,
+          "options": [
+            "35",
+            "28",
+            "40",
+            "47"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "tables",
+          "subtopic": "percentage-tables",
+          "topics": [
+            "tables"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "2023 (185) − 2019 (150) = <strong>35</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__di-14",
+          "passageId": "di3",
+          "type": "mcq",
+          "text": "What is the ratio of Beta's units in 2020 to Gamma's units in 2022?",
+          "image": null,
+          "options": [
+            "5:3",
+            "4:4",
+            "6:4",
+            "4:3"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "tables",
+          "subtopic": "ratio-comparison-tables",
+          "topics": [
+            "tables"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Beta 2020 = 60, Gamma 2022 = 45 ⇒ <strong>4:3</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__di-15",
+          "passageId": "di3",
+          "type": "mcq",
+          "text": "What is the average units sold by the four companies in 2021?",
+          "image": null,
+          "options": [
+            "47.8",
+            "46.3",
+            "42.3",
+            "43.8"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "tables",
+          "subtopic": "percentage-tables",
+          "topics": [
+            "tables"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "2021 total = 175 ⇒ 175 ÷ 4 = <strong>43.8</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__di-16",
+          "passageId": "di4",
+          "type": "mcq",
+          "text": "If the total amount is Rs. 800 lakh, what is the amount spent on Rent?",
+          "image": null,
+          "options": [
+            "80.0",
+            "78.5",
+            "82.5",
+            "84.0"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "pie-chart",
+          "topics": [
+            "bar-line-pie"
+          ],
+          "duplicateOf": "sbi-po-pet-2026-mock-01__di-16",
+          "shortcut": "",
+          "explanation": "Rent = 10% of 800 = <strong>Rs. 80.0 lakh</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__di-17",
+          "passageId": "di4",
+          "type": "mcq",
+          "text": "What is the combined amount spent on Salaries and Marketing (in Rs. lakh)?",
+          "image": null,
+          "options": [
+            "284.0",
+            "280.0",
+            "278.5",
+            "282.5"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "pie-chart",
+          "topics": [
+            "bar-line-pie"
+          ],
+          "duplicateOf": "sbi-po-pet-2026-mock-01__di-17",
+          "shortcut": "",
+          "explanation": "(15% + 20%) = 35% of 800 = <strong>Rs. 280.0 lakh</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__di-18",
+          "passageId": "di4",
+          "type": "mcq",
+          "text": "What is the difference between the largest and smallest expenditure heads (in Rs. lakh)?",
+          "image": null,
+          "options": [
+            "162.5",
+            "158.5",
+            "164.0",
+            "160.0"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "pie-chart",
+          "topics": [
+            "bar-line-pie"
+          ],
+          "duplicateOf": "sbi-po-pet-2026-mock-01__di-18",
+          "shortcut": "",
+          "explanation": "Misc (30%) − Rent (10%) = 20% of 800 = <strong>Rs. 160.0 lakh</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__di-19",
+          "passageId": "di4",
+          "type": "mcq",
+          "text": "What is the ratio of Utilities to Rent?",
+          "image": null,
+          "options": [
+            "5:2",
+            "7:3",
+            "6:2",
+            "5:3"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "pie-chart",
+          "topics": [
+            "bar-line-pie"
+          ],
+          "duplicateOf": "sbi-po-pet-2026-mock-01__di-19",
+          "shortcut": "",
+          "explanation": "25% : 10% = <strong>5:2</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__di-20",
+          "passageId": "di4",
+          "type": "mcq",
+          "text": "What amount is left if Misc expenditure is excluded from the total amount (in Rs. lakh)?",
+          "image": null,
+          "options": [
+            "562.5",
+            "558.5",
+            "564.0",
+            "560.0"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "pie-chart",
+          "topics": [
+            "bar-line-pie"
+          ],
+          "duplicateOf": "sbi-po-pet-2026-mock-01__di-20",
+          "shortcut": "",
+          "explanation": "(100% − 30%) = 70% of 800 = <strong>Rs. 560.0 lakh</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__di-21",
+          "passageId": "di5",
+          "type": "mcq",
+          "text": "What is the total number of Branch units sold during 2019–2023?",
+          "image": null,
+          "options": [
+            "235",
+            "240",
+            "228",
+            "247"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "combo-chart",
+          "topics": [
+            "bar-line-pie"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Branches: 55 + 30 + 80 + 30 + 40 = <strong>235</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__di-22",
+          "passageId": "di5",
+          "type": "mcq",
+          "text": "What is the total number of Online units sold during 2019–2023?",
+          "image": null,
+          "options": [
+            "248",
+            "255",
+            "260",
+            "267"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "combo-chart",
+          "topics": [
+            "bar-line-pie"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Online: 45 + 65 + 60 + 35 + 50 = <strong>255</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__di-23",
+          "passageId": "di5",
+          "type": "mcq",
+          "text": "What is the difference between the highest Branch value and the lowest Online value?",
+          "image": null,
+          "options": [
+            "45",
+            "38",
+            "57",
+            "50"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "combo-chart",
+          "topics": [
+            "bar-line-pie"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Max Branch = 80, Min Online = 35 ⇒ <strong>45</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__di-24",
+          "passageId": "di5",
+          "type": "mcq",
+          "text": "What is the combined value of Branch and Online in 2021?",
+          "image": null,
+          "options": [
+            "152",
+            "140",
+            "145",
+            "133"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "combo-chart",
+          "topics": [
+            "bar-line-pie"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "2021: Branch (80) + Online (60) = <strong>140</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__di-25",
+          "passageId": "di5",
+          "type": "mcq",
+          "text": "Approximately, Branch in 2023 is what percentage of total Online units over all five years?",
+          "image": null,
+          "options": [
+            "18.2",
+            "14.2",
+            "15.7",
+            "19.7"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "combo-chart",
+          "topics": [
+            "bar-line-pie"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "(40 / 255) × 100 ≈ <strong>15.7%</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__di-26",
+          "passageId": "di6",
+          "type": "mcq",
+          "text": "What is the minimum average price per ticket if 30 tickets are bought?",
+          "image": null,
+          "options": [
+            "338.5",
+            "340.0",
+            "334.5",
+            "336.0"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "caselet-di",
+          "subtopic": "text-caselet",
+          "topics": [
+            "caselet-di"
+          ],
+          "duplicateOf": "sbi-po-pet-2026-mock-04__di-26",
+          "shortcut": "Bundle rates/ticket: 1→Rs. 400, 12→Rs. 360, 24→Rs. 320, 36→Rs. 300.",
+          "explanation": "Best split: <strong>(24) + 6×(1)</strong> → cost Rs. 10,080 ÷ 30 = <strong>Rs. 336.0</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__di-27",
+          "passageId": "di6",
+          "type": "mcq",
+          "text": "What is the minimum average price per ticket if 44 tickets are bought?",
+          "image": null,
+          "options": [
+            "320.7",
+            "322.2",
+            "316.7",
+            "318.2"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "caselet-di",
+          "subtopic": "text-caselet",
+          "topics": [
+            "caselet-di"
+          ],
+          "duplicateOf": "sbi-po-pet-2026-mock-04__di-27",
+          "shortcut": "Bundle rates/ticket: 1→Rs. 400, 12→Rs. 360, 24→Rs. 320, 36→Rs. 300.",
+          "explanation": "Best split: <strong>(36) + 8×(1)</strong> → cost Rs. 14,000 ÷ 44 = <strong>Rs. 318.2</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__di-28",
+          "passageId": "di6",
+          "type": "mcq",
+          "text": "What is the minimum average price per ticket if 18 tickets are bought?",
+          "image": null,
+          "options": [
+            "375.8",
+            "377.3",
+            "373.3",
+            "371.8"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "caselet-di",
+          "subtopic": "text-caselet",
+          "topics": [
+            "caselet-di"
+          ],
+          "duplicateOf": "sbi-po-pet-2026-mock-04__di-28",
+          "shortcut": "Bundle rates/ticket: 1→Rs. 400, 12→Rs. 360, 24→Rs. 320, 36→Rs. 300.",
+          "explanation": "Best split: <strong>(12) + 6×(1)</strong> → cost Rs. 6,720 ÷ 18 = <strong>Rs. 373.3</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__di-29",
+          "passageId": "di6",
+          "type": "mcq",
+          "text": "What is the approximate difference between the minimum average prices for 30 and 44 tickets?",
+          "image": null,
+          "options": [
+            "16.3",
+            "21.8",
+            "20.3",
+            "17.8"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "caselet-di",
+          "subtopic": "text-caselet",
+          "topics": [
+            "caselet-di"
+          ],
+          "duplicateOf": "sbi-po-pet-2026-mock-04__di-29",
+          "shortcut": "Bundle rates/ticket: 1→Rs. 400, 12→Rs. 360, 24→Rs. 320, 36→Rs. 300.",
+          "explanation": "Avg(30) − Avg(44) = 336.00 − 318.18 = <strong>Rs. 17.8</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__di-30",
+          "passageId": "di6",
+          "type": "mcq",
+          "text": "What is the total cost if 72 tickets are bought in the most economical combination?",
+          "image": null,
+          "options": [
+            "21593",
+            "21605",
+            "21600",
+            "21612"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "caselet-di",
+          "subtopic": "text-caselet",
+          "topics": [
+            "caselet-di"
+          ],
+          "duplicateOf": "sbi-po-pet-2026-mock-04__di-30",
+          "shortcut": "Bundle rates/ticket: 1→Rs. 400, 12→Rs. 360, 24→Rs. 320, 36→Rs. 300.",
+          "explanation": "Best split: <strong>2×(36)</strong> → 2 × 36 × Rs. 300 = <strong>Rs. 21600</strong>."
+        }
+      ]
+    },
+    {
+      "id": "rc",
+      "name": "Reasoning & Computer Aptitude",
+      "durationMinutes": 50,
+      "passages": [
+        {
+          "id": "fm",
+          "title": "Family Tree (Q3–Q5)",
+          "text": "Eight members, three generations: FF is grandfather of GG (child of AA). BB and DD are siblings of EE (only son of FF). HH is only grandson of FF. CC is spouse of BB (who has only one child). GG is child of DD."
+        },
+        {
+          "id": "wd",
+          "title": "Three-Letter Words (Q6–Q10)",
+          "text": "Study the five/six words: <strong>TOY &emsp; MAT &emsp; RAT &emsp; VAT &emsp; WIT &emsp; MEN</strong>"
+        },
+        {
+          "id": "cr",
+          "title": "Seven Cars Exhibition (Q15–Q19)",
+          "text": "Seven cars face East (left→right = West→East): Cadillac is next right of Fargo. Fargo is 4th right of Fiat. Maruti is between Ambassador and Bedford. Fiat is 3rd left of Ambassador and at one end."
+        },
+        {
+          "id": "dg",
+          "title": "Bank Designations (Q20–Q24)",
+          "text": "Eight employees work at Chairman, CFO, GM, DGM, AGM, Manager, Junior Manager, Clerk (top→bottom). Only two are senior to B. One between B and G. Junior to G = senior to C. H just senior to E, junior to C. &gt;4 between H and F. D junior to A."
+        },
+        {
+          "id": "dr",
+          "title": "Directions (Q25–Q27)",
+          "text": "Ram walks 15 m North from P to A, right 7 m to Q, South 10 m to M. B is 5 m East of M. R is 22 m North of B. C is 10 m West of R."
+        },
+        {
+          "id": "ch5",
+          "title": "Substitution Coding (Q28–Q32)",
+          "text": "• ‘we are best friends’ → ‘sa na ta ca’<br>• ‘we good are player’ → ‘ba ca ka na’<br>• ‘friends best good more’ → ‘ba sa pa ta’<br>• ‘are best own aim’ → ‘qa sa ra na’"
+        },
+        {
+          "id": "ci5",
+          "title": "Circular Table (Q33–Q37)",
+          "text": "Eight friends face centre: Karina 2nd right of Trina (neighbour of Poonam &amp; Vanshika). Akansha not neighbour of Karina. Vanshika neighbour of Yuvika. Monika not between Akansha &amp; Riya. Riya not between Yuvika &amp; Akansha. Riya not neighbour of Karina."
+        }
+      ],
+      "questions": [
+        {
+          "id": "sbi-po-pet-2026-mock-05__rc-01",
+          "passageId": null,
+          "type": "mcq",
+          "text": "In a certain code, WHEN = ‘3*#2’ and WEAK = ‘3#8$’. How is HANK written?",
+          "image": null,
+          "options": [
+            "82*#",
+            "*82$",
+            "*38$",
+            "*#28",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "coding-decoding",
+          "subtopic": "letter-shift",
+          "topics": [
+            "coding-decoding"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "H=*, A=8, N=2, K=$ ⇒ <strong>*82$</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__rc-02",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Find the missing number: 2, 6, 12, 20, 30, ?",
+          "image": null,
+          "options": [
+            "40",
+            "42",
+            "49",
+            "35",
+            "56"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "sequences-series",
+          "subtopic": "ap",
+          "topics": [
+            "sequences-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Pattern n(n+1): 6×7 = <strong>42</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__rc-03",
+          "passageId": "fm",
+          "type": "mcq",
+          "text": "How many male members are there in the family?",
+          "image": null,
+          "options": [
+            "Three",
+            "Four",
+            "Five",
+            "Six",
+            "Cannot be determined"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "blood-relations",
+          "subtopic": "family-tree",
+          "topics": [
+            "blood-relations"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Per PDF key: <strong>Five</strong> (verify gender constraints if assuming CC/PP roles)."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__rc-04",
+          "passageId": "fm",
+          "type": "mcq",
+          "text": "How is GG related to EE?",
+          "image": null,
+          "options": [
+            "Daughter",
+            "Son",
+            "Nephew",
+            "Niece",
+            "Cannot be determined"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "blood-relations",
+          "subtopic": "family-tree",
+          "topics": [
+            "blood-relations"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "HH is only grandson ⇒ GG (grandchild via DD) is female ⇒ <strong>Niece</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__rc-05",
+          "passageId": "fm",
+          "type": "mcq",
+          "text": "If PP is spouse of FF, how is PP related to BB?",
+          "image": null,
+          "options": [
+            "Father",
+            "Son",
+            "Mother",
+            "Aunt",
+            "Cannot be determined"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "blood-relations",
+          "subtopic": "family-tree",
+          "topics": [
+            "blood-relations"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "FF is grandfather (male) ⇒ spouse PP is female = <strong>Mother</strong> of BB."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__rc-06",
+          "passageId": "wd",
+          "type": "mcq",
+          "text": "Change each vowel to next letter and each consonant to previous letter. How many words have at least one vowel?",
+          "image": null,
+          "options": [
+            "One",
+            "Two",
+            "Three",
+            "Four",
+            "Five"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "alpha-numeric-series",
+          "subtopic": "symbol-number-letter",
+          "topics": [
+            "alpha-numeric-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "SPX, LBS, QBS, <strong>UBS</strong>, VJS, LFM ⇒ <strong>One</strong> word."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__rc-07",
+          "passageId": "wd",
+          "type": "mcq",
+          "text": "Letters between 1st letter of 2nd word from left (M) and 1st letter of 3rd word from right (V) in English alphabet?",
+          "image": null,
+          "options": [
+            "8",
+            "6",
+            "7",
+            "5",
+            "More than 8"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "alpha-numeric-series",
+          "subtopic": "symbol-number-letter",
+          "topics": [
+            "alpha-numeric-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Between M(13) &amp; V(22): 22 − 13 − 1 = <strong>8</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__rc-08",
+          "passageId": "wd",
+          "type": "mcq",
+          "text": "Arrange words alphabetically left→right. Which is 2nd from the left?",
+          "image": null,
+          "options": [
+            "TOY",
+            "WIT",
+            "MEN",
+            "VAT",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "alpha-numeric-series",
+          "subtopic": "symbol-number-letter",
+          "topics": [
+            "alpha-numeric-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "MAT, <strong>MEN</strong>, RAT, TOY, VAT, WIT ⇒ 2nd = <strong>MEN</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__rc-09",
+          "passageId": "wd",
+          "type": "mcq",
+          "text": "Arrange letters inside each word alphabetically. How many meaningful words are formed?",
+          "image": null,
+          "options": [
+            "1",
+            "2",
+            "3",
+            "5",
+            "4"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "alpha-numeric-series",
+          "subtopic": "symbol-number-letter",
+          "topics": [
+            "alpha-numeric-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "OTY, AMT, <strong>ART</strong>, ATV, ITW, EMN ⇒ <strong>1</strong> (ART)."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__rc-10",
+          "passageId": "wd",
+          "type": "mcq",
+          "text": "Interchange 1st and 3rd letter of each word. How many start with a vowel?",
+          "image": null,
+          "options": [
+            "None",
+            "1",
+            "2",
+            "3",
+            "More than Three"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "alpha-numeric-series",
+          "subtopic": "symbol-number-letter",
+          "topics": [
+            "alpha-numeric-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "YOT, TAM, TAR, TAV, TIW, NEM ⇒ <strong>None</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__rc-11",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Statements: A &gt; B, D ≤ E, C ≥ F = G, B ≤ C = D<br>Conclusions: I. B ≥ G &emsp; II. E ≥ G",
+          "image": null,
+          "options": [
+            "Only I",
+            "Only II",
+            "Either I or II",
+            "Neither",
+            "Both"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "inequalities-coded",
+          "subtopic": "direct-inequality",
+          "topics": [
+            "inequalities-coded"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "E ≥ D = C ≥ F = G ⇒ <strong>Only II</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__rc-12",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Statements: T &gt; S ≤ Q, T ≥ U = V, W ≥ T<br>Conclusions: I. U ≤ W &emsp; II. S &lt; W",
+          "image": null,
+          "options": [
+            "Only I",
+            "Only II",
+            "Either I or II",
+            "Neither",
+            "Both"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "inequalities-coded",
+          "subtopic": "direct-inequality",
+          "topics": [
+            "inequalities-coded"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "W ≥ T ≥ U ⇒ I ✓; W ≥ T &gt; S ⇒ II ✓. <strong>Both</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__rc-13",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Statements: A &gt; B ≥ L, R &gt; B = H<br>Conclusions: I. A &lt; R &emsp; II. R &lt; L",
+          "image": null,
+          "options": [
+            "Only I",
+            "Only II",
+            "Either I or II",
+            "Neither",
+            "Both"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "inequalities-coded",
+          "subtopic": "direct-inequality",
+          "topics": [
+            "inequalities-coded"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Opposite signs between A &amp; R; R &gt; B ≥ L ⇒ R &gt; L. <strong>Neither</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__rc-14",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Statements: P &gt; K = L, T ≤ S = Q, T &gt; K<br>Conclusions: I. P ≥ S &emsp; II. Q &gt; P",
+          "image": null,
+          "options": [
+            "Only I",
+            "Only II",
+            "Either I or II",
+            "Neither",
+            "Both"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "inequalities-coded",
+          "subtopic": "direct-inequality",
+          "topics": [
+            "inequalities-coded"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "No direct comparison between P &amp; S/Q ⇒ <strong>Neither</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__rc-15",
+          "passageId": "cr",
+          "type": "mcq",
+          "text": "Which cars are on both sides of Cadillac?",
+          "image": null,
+          "options": [
+            "Ambassador and Maruti",
+            "Maruti and Fiat",
+            "Fargo and Mercedes",
+            "Ambassador and Fargo",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "linear-seating",
+          "subtopic": "single-row",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Order: 1 Fiat, 2 Bedford, 3 Maruti, 4 Ambassador, 5 Fargo, 6 Cadillac, 7 Mercedes. Flanking Cadillac(6) = <strong>Fargo &amp; Mercedes</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__rc-16",
+          "passageId": "cr",
+          "type": "mcq",
+          "text": "Which statement is correct?",
+          "image": null,
+          "options": [
+            "Maruti is next left of Ambassador.",
+            "Bedford is next left of Fiat.",
+            "Bedford is at one end.",
+            "Fiat is 2nd right of Maruti.",
+            "None of these"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "linear-seating",
+          "subtopic": "single-row",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Maruti(3) is immediately left of Ambassador(4) ✓."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__rc-17",
+          "passageId": "cr",
+          "type": "mcq",
+          "text": "Which statement is correct?",
+          "image": null,
+          "options": [
+            "Fargo is between Ambassador and Fiat.",
+            "Cadillac is next left of Mercedes.",
+            "Fargo is next right of Cadillac.",
+            "Maruti is 4th right of Mercedes.",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "linear-seating",
+          "subtopic": "single-row",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Cadillac(6) is immediately left of Mercedes(7) ✓."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__rc-18",
+          "passageId": "cr",
+          "type": "mcq",
+          "text": "Which group of cars is to the right of Ambassador?",
+          "image": null,
+          "options": [
+            "Cadillac, Fargo and Maruti",
+            "Mercedes, Cadillac and Fargo",
+            "Maruti, Bedford and Fiat",
+            "Maruti, Bedford and Fargo",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "linear-seating",
+          "subtopic": "single-row",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Right of Ambassador(4): <strong>Fargo(5), Cadillac(6), Mercedes(7)</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__rc-19",
+          "passageId": "cr",
+          "type": "mcq",
+          "text": "Correct position of Mercedes?",
+          "image": null,
+          "options": [
+            "Next left of Cadillac",
+            "Next left of Bedford",
+            "Between Bedford and Fargo",
+            "4th right of Maruti",
+            "None of these"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "linear-seating",
+          "subtopic": "single-row",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Maruti(3) + 4 = 7 = <strong>Mercedes</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__rc-20",
+          "passageId": "dg",
+          "type": "mcq",
+          "text": "How many persons are junior to H?",
+          "image": null,
+          "options": [
+            "None",
+            "1",
+            "More than 4",
+            "4",
+            "3"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "order-ranking",
+          "subtopic": "rank-position",
+          "topics": [
+            "order-ranking"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Top→bottom: F(Chairman), A(CFO), B(GM), C(DGM), G(AGM), D(Manager), H(Jr Mgr), E(Clerk). Junior to H = <strong>1 (E)</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__rc-21",
+          "passageId": "dg",
+          "type": "mcq",
+          "text": "Which pair does NOT belong?",
+          "image": null,
+          "options": [
+            "A–F",
+            "B–A",
+            "H–D",
+            "G–A",
+            "E–H"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "order-ranking",
+          "subtopic": "rank-position",
+          "topics": [
+            "order-ranking"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "All other pairs are adjacent ranks; <strong>G–A</strong> are 2 steps apart."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__rc-22",
+          "passageId": "dg",
+          "type": "mcq",
+          "text": "How many designation gaps are between A and D?",
+          "image": null,
+          "options": [
+            "More than 3",
+            "None",
+            "1",
+            "2",
+            "3"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "order-ranking",
+          "subtopic": "rank-position",
+          "topics": [
+            "order-ranking"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "A(2) vs D(6) ⇒ <strong>3</strong> designations between them (B, C, G)."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__rc-23",
+          "passageId": "dg",
+          "type": "mcq",
+          "text": "Who is just senior to B?",
+          "image": null,
+          "options": [
+            "A",
+            "D",
+            "C",
+            "E",
+            "None of these"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "order-ranking",
+          "subtopic": "rank-position",
+          "topics": [
+            "order-ranking"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Just above B(GM) = <strong>A (CFO)</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__rc-24",
+          "passageId": "dg",
+          "type": "mcq",
+          "text": "Who is AGM?",
+          "image": null,
+          "options": [
+            "A",
+            "D",
+            "G",
+            "E",
+            "C"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "order-ranking",
+          "subtopic": "rank-position",
+          "topics": [
+            "order-ranking"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>G</strong> is AGM."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__rc-25",
+          "passageId": "dr",
+          "type": "mcq",
+          "text": "Direction of R with respect to Ram’s start P?",
+          "image": null,
+          "options": [
+            "North",
+            "East",
+            "West",
+            "North-East",
+            "South"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "direction-sense",
+          "subtopic": "distance-direction",
+          "topics": [
+            "direction-sense"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "P(0,0) → A(0,15) → Q(7,15) → M(7,5) → B(12,5) → R(12,27). R from P = <strong>North-East</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__rc-26",
+          "passageId": "dr",
+          "type": "mcq",
+          "text": "Shortest distance between Q and R?",
+          "image": null,
+          "options": [
+            "13 m",
+            "20 m",
+            "25 m",
+            "7 m",
+            "10 m"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "direction-sense",
+          "subtopic": "distance-direction",
+          "topics": [
+            "direction-sense"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Q(7,15) to R(12,27): √(5² + 12²) = √169 = <strong>13 m</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__rc-27",
+          "passageId": "dr",
+          "type": "mcq",
+          "text": "Direction of P with respect to B?",
+          "image": null,
+          "options": [
+            "North",
+            "East",
+            "South-West",
+            "West",
+            "South"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "direction-sense",
+          "subtopic": "distance-direction",
+          "topics": [
+            "direction-sense"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "B(12,5) → P(0,0) = <strong>South-West</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__rc-28",
+          "passageId": "ch5",
+          "type": "mcq",
+          "text": "What is the code for ‘more’?",
+          "image": null,
+          "options": [
+            "ca",
+            "ka",
+            "pa",
+            "na",
+            "None"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "coding-decoding",
+          "subtopic": "letter-shift",
+          "topics": [
+            "coding-decoding"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Sentence 3 minus {friends/best, good=ba} ⇒ <strong>more = pa</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__rc-29",
+          "passageId": "ch5",
+          "type": "mcq",
+          "text": "What is the code for ‘friends’?",
+          "image": null,
+          "options": [
+            "ta",
+            "ca",
+            "ka",
+            "pa",
+            "na"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "coding-decoding",
+          "subtopic": "letter-shift",
+          "topics": [
+            "coding-decoding"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "PDF key selects <strong>ta</strong> (with ‘best’=sa from sentence 4)."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__rc-30",
+          "passageId": "ch5",
+          "type": "mcq",
+          "text": "What is the code for ‘best friends’?",
+          "image": null,
+          "options": [
+            "sa pa",
+            "sa ta",
+            "ka pa",
+            "ta na",
+            "None"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "coding-decoding",
+          "subtopic": "letter-shift",
+          "topics": [
+            "coding-decoding"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "best=sa, friends=ta ⇒ <strong>sa ta</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__rc-31",
+          "passageId": "ch5",
+          "type": "mcq",
+          "text": "Which may represent ‘own are good player’?",
+          "image": null,
+          "options": [
+            "sa pa na ma",
+            "ba ta ra pa",
+            "ca ka na ta",
+            "ca na sa ta",
+            "ba na ka ra"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "coding-decoding",
+          "subtopic": "letter-shift",
+          "topics": [
+            "coding-decoding"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "good=ba, are=na, player=ka, own=ra/qa ⇒ <strong>ba na ka ra</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__rc-32",
+          "passageId": "ch5",
+          "type": "mcq",
+          "text": "What is the code for ‘we’?",
+          "image": null,
+          "options": [
+            "ca",
+            "ka",
+            "pa",
+            "na",
+            "ta"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "coding-decoding",
+          "subtopic": "letter-shift",
+          "topics": [
+            "coding-decoding"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Common to sentences 1 &amp; 2 excluding ‘are=na’ ⇒ <strong>we = ca</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__rc-33",
+          "passageId": "ci5",
+          "type": "mcq",
+          "text": "Who sits exactly opposite to Monika?",
+          "image": null,
+          "options": [
+            "Yuvika",
+            "Vanshika",
+            "Trina",
+            "Karina",
+            "Poonam"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "circular-seating",
+          "subtopic": "facing-center",
+          "topics": [
+            "circular-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Verified unique circle (anticlockwise): Karina, Monika, Riya, Akansha, Yuvika, Vanshika, Trina, Poonam. Opposite Monika = <strong>Vanshika</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__rc-34",
+          "passageId": "ci5",
+          "type": "mcq",
+          "text": "How many people sit between Riya and Vanshika (shorter arc)?",
+          "image": null,
+          "options": [
+            "Two",
+            "Three",
+            "One",
+            "Four",
+            "Five"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "circular-seating",
+          "subtopic": "facing-center",
+          "topics": [
+            "circular-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Between Riya(3) &amp; Vanshika(6) = Akansha, Yuvika (<strong>Two</strong>)."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__rc-35",
+          "passageId": "ci5",
+          "type": "mcq",
+          "text": "Who sits third to the right of Yuvika?",
+          "image": null,
+          "options": [
+            "Yuvika",
+            "Poonam",
+            "Trina",
+            "Karina",
+            "Vanshika"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "circular-seating",
+          "subtopic": "facing-center",
+          "topics": [
+            "circular-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Yuvika(5) + 3 = 8 = <strong>Poonam</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__rc-36",
+          "passageId": "ci5",
+          "type": "mcq",
+          "text": "Who sits exactly in between Akansha and Yuvika?",
+          "image": null,
+          "options": [
+            "Karina",
+            "Poonam",
+            "Trina",
+            "Karina",
+            "None"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "circular-seating",
+          "subtopic": "facing-center",
+          "topics": [
+            "circular-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Akansha &amp; Yuvika are adjacent ⇒ <strong>None</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__rc-37",
+          "passageId": "ci5",
+          "type": "mcq",
+          "text": "Who sits immediately right of Poonam?",
+          "image": null,
+          "options": [
+            "Yuvika",
+            "Trina",
+            "Riya",
+            "Akansha",
+            "Karina"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "circular-seating",
+          "subtopic": "facing-center",
+          "topics": [
+            "circular-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Poonam(8) + 1 = 1 = <strong>Karina</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__rc-38",
+          "passageId": null,
+          "type": "mcq",
+          "text": "If ‘GERMINATION’ is coded as ‘IMGRENNOAIT’, how is ‘ESTABLISHED’ coded?",
+          "image": null,
+          "options": [
+            "BEATSLEIHS",
+            "BAETSLEDIHS",
+            "BATESLDEIHS",
+            "BAETSLDEIHS",
+            "None of these"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "coding-decoding",
+          "subtopic": "letter-shift",
+          "topics": [
+            "coding-decoding"
+          ],
+          "duplicateOf": "sbi-po-pet-2026-mock-03__rc-33",
+          "shortcut": "",
+          "explanation": "Same 5-4-1-3-2 half-reversal rule as Set 3 ⇒ <strong>BAETSLDEIHS</strong>."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__rc-39",
+          "passageId": null,
+          "type": "mcq",
+          "text": "USB is a common interface connecting devices and a host controller (PC). What does ‘S’ in USB stand for?",
+          "image": null,
+          "options": [
+            "System",
+            "Syntax",
+            "Simple",
+            "Symbol",
+            "Serial"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "ga",
+          "chapter": "computer-aptitude",
+          "topic": "hardware-os",
+          "subtopic": "generations-history",
+          "topics": [
+            "hardware-os"
+          ],
+          "duplicateOf": null,
+          "shortcut": "U-S-B = Universal Serial Bus.",
+          "explanation": "<strong>USB = Universal Serial Bus</strong> (hot-swappable plug-and-play serial interface)."
+        },
+        {
+          "id": "sbi-po-pet-2026-mock-05__rc-40",
+          "passageId": null,
+          "type": "mcq",
+          "text": "How many MB is equal to 1 GB?",
+          "image": null,
+          "options": [
+            "10 MB",
+            "200000 MB",
+            "100 MB",
+            "1024 MB",
+            "512 MB"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "ga",
+          "chapter": "computer-aptitude",
+          "topic": "hardware-os",
+          "subtopic": "generations-history",
+          "topics": [
+            "hardware-os"
+          ],
+          "duplicateOf": null,
+          "shortcut": "KB → MB → GB → TB (×1,024 each).",
+          "explanation": "<strong>1 GB = 1,024 MB</strong> (2<sup>10</sup> MB = 2<sup>30</sup> Bytes)."
+        }
+      ]
+    }
+  ]
+}

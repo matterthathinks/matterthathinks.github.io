@@ -79,5 +79,77 @@ window.PUZZLES_SEATING_QUESTIONS = [
       "scheduling-box"
     ],
     "subtopic": "scheduling-box"
+  },
+  {
+    "id": "ps-05",
+    "topic": "Linear Seating",
+    "examTag": "SBI PO Pattern",
+    "prompt": "An uncertain number of persons sit in a row facing North. A sits 3rd from the left end. Two persons sit between A and B. C sits 4th to the right of B. Only 3 persons sit to the right of C. How many total persons sit in the row?",
+    "options": [
+      "11",
+      "12",
+      "13",
+      "14"
+    ],
+    "answer": 2,
+    "explanation": "A = 3 (left end). B = 3 + 3 = 6 (cannot be left of A). C = 6 + 4 = 10. Three persons to the right of C ⇒ total = 10 + 3 = <strong>13 persons</strong>.",
+    "hook": "Chain absolute positions left-to-right: 3 → (+3) 6 → (+4) 10 → (+3) 13!",
+    "type": "mcq",
+    "topics": ["linear-seating"],
+    "subtopic": "uncertain-number"
+  },
+  {
+    "id": "ps-06",
+    "topic": "Circular & Table Seating",
+    "examTag": "SBI PO Pattern",
+    "prompt": "Six persons sit around a circular table: P, Q, R face inside; S, T, U face outside. P sits opposite S. Q sits 2nd to the right of P. T sits 2nd to the left of S. Who sits directly opposite Q?",
+    "options": [
+      "T",
+      "U",
+      "R",
+      "P"
+    ],
+    "answer": 0,
+    "explanation": "Number seats 1–6 clockwise. Place P = 1 (inside) ⇒ opposite S = 4 (outside). Facing inside, right = anticlockwise ⇒ Q = 5. Facing outside, left = anticlockwise ⇒ T = 2. Directly opposite seat 5 is seat 2 = <strong>T</strong>.",
+    "hook": "Clockwise seat numbering: Inside-right = −1, Outside-left = −1 (same visual turn!).",
+    "type": "mcq",
+    "topics": ["circular-seating"],
+    "subtopic": "in-out-mixed"
+  },
+  {
+    "id": "ps-07",
+    "topic": "Floor & Flat Puzzles",
+    "examTag": "SBI PO Pattern",
+    "prompt": "A building has 3 floors (1=Ground, 3=Top) and 2 flats per floor (Flat A west of Flat B). P lives on an even floor in Flat A. Q lives immediately above P in Flat B. R lives on the same floor as P. Who lives in Floor 3, Flat B?",
+    "options": [
+      "P",
+      "Q",
+      "R",
+      "Cannot be determined"
+    ],
+    "answer": 1,
+    "explanation": "Only even floor = 2 ⇒ P = (2, A). R shares floor 2 ⇒ R = (2, B). Q lives on floor 3 directly above P’s floor in Flat B ⇒ <strong>Q = (3, B)</strong>.",
+    "hook": "Lock the 3×2 grid [Floor | Flat A | Flat B] and fill forced even/odd clues first!",
+    "type": "mcq",
+    "topics": ["floor-flat"],
+    "subtopic": "floor-and-flat"
+  },
+  {
+    "id": "ps-08",
+    "topic": "Scheduling & Box Stacks",
+    "examTag": "SBI PO Pattern",
+    "prompt": "Four exams (M, N, O, P) are held in April, May, June, and July (one per month). M is held in a 30-day month after May. One exam occurs between M and N. O is held immediately after N. Which month is O held in?",
+    "options": [
+      "May",
+      "June",
+      "July",
+      "April"
+    ],
+    "answer": 0,
+    "explanation": "30-day months: April &amp; June. Since M is after May ⇒ <strong>M = June</strong>. One exam between M and N ⇒ <strong>N = April</strong>. O immediately after N ⇒ <strong>O = May</strong> (leaving P = July).",
+    "hook": "Write 30/31 beside months at t = 0: June is the only 30-day month after May!",
+    "type": "mcq",
+    "topics": ["scheduling-box"],
+    "subtopic": "month-date-puzzle"
   }
 ];

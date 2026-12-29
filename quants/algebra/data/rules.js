@@ -102,5 +102,25 @@ window.SITE_RULES = [
       { label: "Range of a rational function via discriminant", html: "y = f(x) &nbsp;⇒&nbsp; quadratic in x,&emsp;D ≥ 0" },
       { label: "AM–GM inequality (n terms)", html: "<span class=\"frac\"><span>a<sub>1</sub> + a<sub>2</sub> + … + a<sub>n</sub></span><span>n</span></span> ≥ (a<sub>1</sub>a<sub>2</sub>…a<sub>n</sub>)<sup>1/n</sup>" }
     ]
+  },
+  {
+    id: 9, slug: "number-series-banking", title: "Missing & Wrong Number Series (Banking)",
+    trick: "Always compute <strong>first differences (Δ<sub>1</sub>)</strong> first — 65% of SBI/IBPS series collapse by Δ<sub>2</sub>! If terms jump by &gt;3× near the end, switch immediately to multiplication (×n ± k). Watch for decimal ×0.5, ×1, ×1.5, ×2 patterns (sharp dip then steep rise!).",
+    formulas: [
+      { label: "Dip-then-rise fingerprint (e.g. 12, 6, 6, 9, 18…)", html: "Multiply by <strong>0.5, 1, 1.5, 2, 2.5</strong>" },
+      { label: "Power-difference checklist", html: "n<sup>2</sup> ± 1,&emsp;n<sup>3</sup> ± n,&emsp;n<sup>2</sup> ± n,&emsp;prime squares (4, 9, 25, 49, 121)" },
+      { label: "Wrong-number series rule", html: "A single wrong term breaks <strong>two consecutive differences</strong> — inspect the middle term between them!" },
+      { label: "Alternating (double) series trigger", html: "Values bounce up &amp; down (e.g. 14, 28, 17, 25, 20) ⇒ split odd &amp; even positions." }
+    ]
+  },
+  {
+    id: 10, slug: "quadratic-comparison", title: "Quadratic Root Comparison Shortcut (Prelims)",
+    trick: "Check the <strong>sign table BEFORE factoring</strong>! In banking Prelims, ~40% of ‘compare x and y’ questions finish in 3 seconds from signs alone — especially when both equations have negative constant terms (c &lt; 0 ⇒ always <strong>CND</strong>!).",
+    formulas: [
+      { label: "ax<sup>2</sup> + bx + c = 0 &nbsp;(+, +)", html: "Both roots <strong>negative (−, −)</strong>" },
+      { label: "ax<sup>2</sup> − bx + c = 0 &nbsp;(−, +)", html: "Both roots <strong>positive (+, +)</strong> &nbsp;⇒&nbsp; beats (+, +) instantly!" },
+      { label: "ax<sup>2</sup> ± bx − c = 0 &nbsp;(constant &lt; 0)", html: "One positive, one negative <strong>(+, −)</strong>; two such equations ⇒ <strong>ALWAYS x = y or CND!</strong>" },
+      { label: "Factor-pair fast rule", html: "If a ≠ 1, multiply roots by the <em>other</em> equation’s leading coefficient instead of dividing into fractions!" }
+    ]
   }
 ];
