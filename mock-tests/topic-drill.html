@@ -4,11 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Cross-Paper Topic Drill — Matter That Thinks</title>
-  <meta name="description" content="Practice topic-wise questions across all mock papers with automatic duplicate skipping, filters, timers, passages, and instant explanations." />
+  <meta name="description" content="Practice real topic-wise &amp; subtopic-wise questions across all mock papers with automatic duplicate skipping, chapter grouping, filters, timers, passages, and instant explanations." />
   <link rel="canonical" href="https://matterthathinks.github.io/mock-tests/topic-drill.html" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Cross-Paper Topic Drill — Matter That Thinks" />
-  <meta property="og:description" content="Practice topic-wise PYQs across all 41 mock papers &amp; packs (3,691 unique Qs) with filters, timers, passages, and instant explanations." />
+  <meta property="og:description" content="Practice topic-wise PYQs across all 41 mock papers &amp; packs (3,691 unique Qs) with chapter/topic/subtopic filters, timers, passages, and instant explanations." />
   <meta property="og:url" content="https://matterthathinks.github.io/mock-tests/topic-drill.html" />
   <meta name="twitter:card" content="summary" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -50,18 +50,18 @@
     .font-seg { display: inline-flex; align-items: center; background: var(--subtle); border: 1px solid var(--line); border-radius: 999px; padding: 2px; gap: 1px; }
     .font-seg button { border: none; background: transparent; color: var(--muted); font-size: 11px; font-weight: 600; min-width: 24px; height: 24px; padding: 0 6px; border-radius: 999px; cursor: pointer; font-family: inherit; }
     .font-seg button.active { background: var(--card); color: var(--ink); box-shadow: 0 1px 2px rgba(0,0,0,.08); }
-    .container { max-width: 780px; margin: 0 auto; padding: 26px 18px 56px; }
+    .container { max-width: 840px; margin: 0 auto; padding: 26px 18px 56px; }
     .card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 22px; margin-bottom: 16px; box-shadow: var(--shadow); }
     .eyebrow { font-size: 11.5px; text-transform: uppercase; letter-spacing: .09em; color: var(--muted); font-weight: 600; margin-bottom: 4px; }
     h1 { font-family: var(--serif); font-size: 1.95rem; font-weight: 600; letter-spacing: -.02em; margin-bottom: 4px; line-height: 1.2; }
     .sub { color: var(--muted); font-size: 0.9rem; margin-bottom: 16px; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px; margin-bottom: 16px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 10px; margin-bottom: 14px; }
     label.fld { display: flex; flex-direction: column; gap: 4px; font-size: 0.72rem; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: .04em; }
-    select, input[type="text"] {
+    select, input[type="text"], input[type="search"] {
       padding: 8px 11px; border-radius: 10px; border: 1px solid var(--line); background: var(--bg);
       color: var(--ink); font-size: 0.88rem; font-family: inherit; outline: none;
     }
-    select:focus, input[type="text"]:focus { border-color: var(--accent); }
+    select:focus, input[type="text"]:focus, input[type="search"]:focus { border-color: var(--accent); }
     .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
     .btn {
       padding: 8px 14px; border-radius: 10px; border: 1px solid var(--line); background: var(--card);
@@ -88,9 +88,37 @@
     .exp-box { padding: 13px 15px; border-radius: 11px; border-left: 3px solid var(--accent); background: var(--accent-soft); margin-top: 12px; font-size: 0.9em; }
     .exp-box.ok { border-color: var(--ok); background: var(--ok-soft); }
     .exp-box.no { border-color: var(--no); background: var(--no-soft); }
-    .topic-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
-    .topic-chip { padding: 5px 11px; border-radius: 99px; border: 1px solid var(--line); background: var(--bg); color: var(--ink-soft); font-size: 0.78rem; cursor: pointer; font-family: inherit; }
+
+    /* Pillar tabs & Topic explorer */
+    .pillar-tabs { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 14px; }
+    .pillar-tab {
+      padding: 6px 13px; border-radius: 999px; border: 1px solid var(--line); background: var(--bg);
+      color: var(--ink-soft); font-size: 0.82rem; font-weight: 600; cursor: pointer; font-family: inherit; transition: all .14s;
+    }
+    .pillar-tab:hover { border-color: var(--accent); color: var(--ink); }
+    .pillar-tab.active { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+    .topic-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+    .topic-chip {
+      padding: 5px 11px; border-radius: 99px; border: 1px solid var(--line); background: var(--bg);
+      color: var(--ink-soft); font-size: 0.78rem; cursor: pointer; font-family: inherit; transition: all .12s;
+    }
     .topic-chip:hover, .topic-chip.active { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); font-weight: 600; }
+    .topic-chip.sub-chip { font-style: normal; border-style: dashed; }
+    .topic-chip .cnt { opacity: 0.72; font-variant-numeric: tabular-nums; margin-left: 3px; }
+    .pillar-group { margin-top: 14px; border: 1px solid var(--line); border-radius: 14px; background: var(--bg); overflow: hidden; }
+    .pillar-group > summary {
+      cursor: pointer; list-style: none; padding: 11px 15px; display: flex; justify-content: space-between; align-items: center;
+      font-weight: 700; font-size: 0.92rem; background: var(--subtle); color: var(--ink); user-select: none;
+    }
+    .pillar-group > summary::-webkit-details-marker { display: none; }
+    .pillar-group-body { padding: 12px 15px 14px; display: flex; flex-direction: column; gap: 12px; }
+    .chap-block { display: flex; flex-direction: column; gap: 4px; }
+    .chap-title { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+    .active-filter-bar { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; padding: 9px 12px; border-radius: 11px; background: var(--accent-soft); margin-bottom: 12px; font-size: 0.83rem; }
+    .active-filter-bar strong { color: var(--accent); }
+    .match-badge { font-size: 0.8rem; font-weight: 600; color: var(--accent); font-variant-numeric: tabular-nums; }
+    .sec-divider { font-size: 0.72rem; text-transform: uppercase; letter-spacing: .07em; font-weight: 700; color: var(--muted); margin: 4px 0 2px; }
+
     .frac { display: inline-flex; flex-direction: column; align-items: center; vertical-align: middle; margin: 0 2px; font-size: 0.9em; line-height: 1.08; }
     .frac > span:first-child { border-bottom: 1.3px solid currentColor; padding: 0 3px 1px; }
     .frac > span:last-child { padding: 1px 3px 0; }
@@ -139,30 +167,41 @@
 <main class="container">
   <section id="setupView">
     <div style="margin-bottom:18px;">
-      <p class="eyebrow">Cross-Paper</p>
+      <p class="eyebrow">Cross-Paper · Concept First</p>
       <h1>Topic Drill</h1>
-      <p class="sub" style="margin-bottom:0;">Pull questions by topic across all papers — duplicates skipped automatically.</p>
+      <p class="sub" style="margin-bottom:0;">Filter by real <strong>Subject → Chapter → Topic → Subtopic</strong> (probability, syllogisms, clocks &amp; calendars, family tree, missing number series, odd one out, computer aptitude, banking &amp; economy…) — Exam is optional.</p>
     </div>
+
     <div class="card">
       <div id="loadErr" class="err hidden" style="margin-bottom:10px;"></div>
 
+      <div class="pillar-tabs" id="pillarTabs" role="tablist" aria-label="Subjects">
+        <button type="button" class="pillar-tab active" data-p="ALL">All Subjects</button>
+        <button type="button" class="pillar-tab" data-p="quants">Quants &amp; DI</button>
+        <button type="button" class="pillar-tab" data-p="reasoning">Reasoning &amp; LR</button>
+        <button type="button" class="pillar-tab" data-p="english">English &amp; VALR</button>
+        <button type="button" class="pillar-tab" data-p="ga">GA, GK &amp; Computer</button>
+      </div>
+
+      <div id="activeFilterBar" class="active-filter-bar hidden">
+        <span>Selected: <strong id="activeFilterText"></strong></span>
+        <button type="button" class="btn btn-sm" id="btnClearFilters">Clear</button>
+      </div>
+
       <div class="grid">
-        <label class="fld">Pillar
-          <select id="fPillar">
-            <option value="ALL">All Pillars</option>
-            <option value="quants">Quants &amp; DI</option>
-            <option value="reasoning">Reasoning &amp; LR</option>
-            <option value="english">English &amp; VALR</option>
-            <option value="ga">GA / GK</option>
-          </select>
+        <label class="fld">Chapter
+          <select id="fChapter"><option value="ALL">All Chapters</option></select>
         </label>
         <label class="fld">Topic
           <select id="fTopic"><option value="ALL">All Topics</option></select>
         </label>
-        <label class="fld">Exam
+        <label class="fld">Subtopic
+          <select id="fSubtopic"><option value="ALL">All Subtopics</option></select>
+        </label>
+        <label class="fld">Exam (Optional)
           <select id="fExam"><option value="ALL">All Exams</option></select>
         </label>
-        <label class="fld">Difficulty
+        <label class="fld">Difficulty (Optional)
           <select id="fDiff">
             <option value="ALL">All</option>
             <option value="easy">Easy</option>
@@ -170,7 +209,7 @@
             <option value="hard">Hard</option>
           </select>
         </label>
-        <label class="fld">Count
+        <label class="fld">Questions
           <select id="fCount">
             <option value="10" selected>10 Qs</option>
             <option value="20">20 Qs</option>
@@ -196,15 +235,25 @@
           <label style="font-size:0.84rem;display:flex;gap:6px;align-items:center;cursor:pointer;">
             <input type="checkbox" id="fShuffle" checked /> Shuffle
           </label>
+          <span class="match-badge" id="matchCountBadge"></span>
         </div>
         <button class="btn btn-primary" id="btnStart">Start Drill</button>
       </div>
     </div>
 
     <div class="card">
-      <div style="font-weight:700;font-size:0.9rem;margin-bottom:4px;">Quick Topic Picker</div>
-      <div class="sub" style="margin-bottom:6px;">Tap any indexed topic chip to filter instantly.</div>
-      <div class="topic-chips" id="topicChips"></div>
+      <div class="row" style="justify-content:space-between;margin-bottom:8px;">
+        <div>
+          <div style="font-weight:700;font-size:0.95rem;">Browse All Topics &amp; Subtopics</div>
+          <div class="sub" style="margin-bottom:0;font-size:0.82rem;" id="explorerSubtitle">All 84 topics grouped by subject &amp; chapter — tap any chip to select instantly.</div>
+        </div>
+      </div>
+      <input type="search" id="topicSearch" placeholder="Search any topic or subtopic (e.g. probability, clocks, syllogism, family tree, missing number, odd one out, computer)…" style="width:100%;margin-bottom:12px;" />
+
+      <div class="sec-divider" id="popularLabel">Quick Subtopic &amp; Core Drills</div>
+      <div class="topic-chips" id="popularChips" style="margin-bottom:10px;"></div>
+
+      <div id="topicTree"></div>
     </div>
   </section>
 
@@ -268,9 +317,236 @@
 const THEME_KEY = "mockTestThemeV1";
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
-const fmtTopic = s => String(s || "").split("-").map(w => w ? w[0].toUpperCase() + w.slice(1) : "").join(" ");
 const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const normTita = v => String(v ?? "").trim().replace(/,/g,"").replace(/\s+/g,"").toLowerCase();
+
+const PILLAR_ORDER = ["quants", "reasoning", "english", "ga"];
+const PILLAR_LABELS = {
+  quants: "Quants & DI",
+  reasoning: "Reasoning & LR",
+  english: "English & VALR",
+  ga: "GA, GK & Computer"
+};
+const CHAPTER_LABELS = {
+  "arithmetic": "Arithmetic",
+  "algebra": "Algebra",
+  "geometry": "Geometry & Mensuration",
+  "number-system": "Number System",
+  "modern-maths": "Modern Maths",
+  "data-interpretation": "Data Interpretation (DI)",
+  "puzzles-seating": "Puzzles & Seating",
+  "verbal-logic": "Verbal & Banking Reasoning",
+  "analytical-lr": "Analytical LR",
+  "critical-reasoning": "Critical Reasoning",
+  "data-sufficiency": "Data Sufficiency",
+  "decision-making": "Decision Making (XAT)",
+  "reading-comprehension": "Reading Comprehension",
+  "grammar": "Grammar & Usage",
+  "para-logic": "Para Logic",
+  "vocabulary": "Vocabulary",
+  "awareness": "GA, Banking & Static GK",
+  "computer-aptitude": "Computer Aptitude"
+};
+const TOPIC_LABELS = {
+  "percentages": "Percentages",
+  "profit-loss-discount": "Profit, Loss & Discount",
+  "si-ci": "SI & CI",
+  "ratio-proportion": "Ratio & Proportion",
+  "averages": "Averages & Ages",
+  "mixtures-alligation": "Mixtures & Alligation",
+  "time-work-pipes": "Time, Work & Pipes",
+  "tsd-boats-races": "TSD, Trains, Boats & Races",
+  "linear-equations": "Linear Equations",
+  "quadratics": "Quadratic Equations",
+  "inequalities": "Inequalities",
+  "functions-graphs": "Functions & Graphs",
+  "logarithms": "Logarithms",
+  "sequences-series": "Sequences & Number Series",
+  "lines-angles-triangles": "Lines, Angles & Triangles",
+  "circles": "Circles",
+  "polygons-quadrilaterals": "Polygons & Quadrilaterals",
+  "coordinate-geometry": "Coordinate Geometry",
+  "mensuration-2d-3d": "Mensuration (2D & 3D)",
+  "trigonometry": "Trigonometry",
+  "divisibility-remainders": "Divisibility & Remainders",
+  "factors-lcm-hcf": "Factors, LCM & HCF",
+  "base-system": "Base System",
+  "unit-last-digit": "Simplification, Approx. & Unit Digit",
+  "pnc": "Permutations & Combinations (P&C)",
+  "probability": "Probability",
+  "set-theory-venn": "Set Theory & Venn Diagrams",
+  "statistics-hinges": "Statistics",
+  "tables": "Tables (DI)",
+  "bar-line-pie": "Bar, Line & Pie Charts (DI)",
+  "caselet-di": "Caselet DI",
+  "charts-scatter": "Radar & Scatter Charts (DI)",
+  "linear-seating": "Linear Seating",
+  "circular-seating": "Circular Seating",
+  "floor-flat": "Floor & Flat Puzzles",
+  "scheduling-box": "Scheduling, Month & Box Puzzles",
+  "syllogism": "Syllogisms",
+  "inequalities-coded": "Coded & Direct Inequalities",
+  "blood-relations": "Blood Relations & Family Tree",
+  "direction-sense": "Direction Sense",
+  "coding-decoding": "Coding–Decoding",
+  "alpha-numeric-series": "Alphanumeric & Letter Series",
+  "order-ranking": "Order, Ranking & Input–Output",
+  "games-tournaments": "Games & Tournaments",
+  "arrangements-grouping": "Arrangements & Grouping",
+  "routes-networks": "Routes, Networks, Clocks & Calendars",
+  "visual-reasoning": "Visual Reasoning (Cubes & Dice)",
+  "assumption": "Assumptions",
+  "inference": "Inference",
+  "strengthen-weaken": "Strengthen & Weaken",
+  "conclusion": "Statement–Conclusion & Cause–Effect",
+  "qa-ds": "Data Sufficiency (QA)",
+  "lr-ds": "Data Sufficiency (LR)",
+  "ethics-stakeholders": "Ethics & Stakeholders (DM)",
+  "business-strategy": "Business Strategy (DM)",
+  "hr-conflicts": "HR & Team Conflicts (DM)",
+  "quantitative-dm": "Quantitative DM",
+  "main-idea": "Main Idea & Summary (RC)",
+  "tone-attitude": "Tone & Attitude (RC)",
+  "detail-fact": "Specific Detail & Fact (RC)",
+  "poem-comprehension": "Poem Comprehension",
+  "cartoon-visual": "Cartoon / Visual RC",
+  "error-spotting": "Error Spotting",
+  "sentence-improvement": "Sentence Improvement",
+  "active-passive-narration": "Active/Passive & Narration",
+  "para-jumbles": "Para Jumbles, Word Swap & Matching",
+  "para-summary": "Para Summary",
+  "odd-one-out": "Odd Sentence Out",
+  "para-completion": "Para Completion",
+  "cloze-test": "Cloze Test",
+  "fill-in-blanks": "Fill in the Blanks",
+  "synonyms-antonyms": "Synonyms, Antonyms & Confusables",
+  "idioms-phrases": "Idioms & Phrasal Verbs",
+  "spellings": "Spellings & Word Usage",
+  "banking-finance": "Banking & Finance",
+  "economy-rbi": "Economy & RBI Policy",
+  "current-affairs-national": "Current Affairs — National",
+  "current-affairs-intl": "Current Affairs — International",
+  "static-gk": "Static GK",
+  "awards-sports": "Awards & Sports",
+  "books-authors": "Books & Authors",
+  "govt-schemes": "Government Schemes",
+  "science-tech": "Science & Technology",
+  "hardware-os": "Hardware, Memory & OS",
+  "networking-internet": "Networking & Internet",
+  "dbms-sql": "DBMS & SQL",
+  "ms-office-shortcuts": "MS Office & Shortcuts",
+  "cyber-security-protocols": "Cyber Security & Protocols",
+  "binary-logic": "Binary, Logic Gates & Flowcharts"
+};
+const SUB_LABELS = {
+  "number-series-missing-wrong": "Missing / Wrong Number Series",
+  "simplification-approximation": "Simplification & Approximation",
+  "clocks-calendar-lr": "Clocks & Calendars",
+  "clocks-calendars": "Clocks & Calendars",
+  "family-tree": "Family Tree",
+  "coded-blood-relations": "Coded Blood Relations",
+  "pointing-to": "Pointing-To Blood Relations",
+  "basic-syllogism": "Basic Syllogisms",
+  "coded-reverse-syllogism": "Coded / Reverse Syllogisms",
+  "either-or": "Either–Or",
+  "input-output": "Machine Input–Output",
+  "boats-streams": "Boats & Streams",
+  "trains": "Trains",
+  "relative-speed": "Relative Speed",
+  "word-swap": "Word Swap",
+  "match-columns": "Match the Columns",
+  "sentence-rearrangement": "Sentence Rearrangement",
+  "cubes-dice": "Cubes & Dice",
+  "two-set-venn": "2-Set Venn",
+  "three-set-venn": "3-Set Venn",
+  "cp-sp-mp": "CP / SP / MP",
+  "si-ci": "SI & CI",
+  "ap": "AP (Arithmetic Progression)",
+  "gp": "GP (Geometric Progression)",
+  "classical-probability": "Classical Probability",
+  "selections-combinations": "Combinations (Selection)",
+  "arrangements": "Permutations (Arrangement)",
+  "bar-chart": "Bar Chart",
+  "line-chart": "Line Chart",
+  "pie-chart": "Pie Chart",
+  "combo-chart": "Combo Chart",
+  "percentage-tables": "Percentage Tables",
+  "ratio-comparison-tables": "Ratio / Comparison Tables",
+  "missing-tables": "Missing Data Tables",
+  "text-caselet": "Text Caselet",
+  "radar-spider-chart": "Radar / Spider Chart",
+  "month-date-puzzle": "Month / Date Puzzle",
+  "day-week-puzzle": "Day / Week Puzzle",
+  "single-row": "Single Row",
+  "parallel-rows": "Parallel Rows",
+  "uncertain-number": "Uncertain Number Row",
+  "variable-linear": "Variable Linear",
+  "facing-center": "Facing Center",
+  "floor-only": "Floor Puzzle",
+  "age-problems": "Age Problems",
+  "new-pattern-coding": "New-Pattern Coding",
+  "chinese-substitution": "Chinese / Substitution Coding",
+  "letter-shift": "Letter Shift Coding",
+  "direct-inequality": "Direct Inequality",
+  "distance-direction": "Distance & Direction",
+  "coded-directions": "Coded Directions",
+  "puzzle-ds": "Puzzle DS",
+  "two-statement-ds": "2-Statement DS",
+  "subject-verb": "Subject–Verb & Grammar",
+  "phrase-replacement": "Phrase Replacement",
+  "misspelled-word": "Misspelled Word",
+  "inappropriate-word": "Inappropriate Word",
+  "single-filler": "Single Filler",
+  "double-filler": "Double Filler",
+  "triple-filler": "Triple Filler",
+  "multi-blank-cloze": "Multi-Blank Cloze",
+  "single-blank-cloze": "Single-Blank Cloze",
+  "contextual-synonym": "Contextual Synonym",
+  "contextual-antonym": "Contextual Antonym",
+  "homonyms-confusables": "Homonyms & Confusables",
+  "phrasal-verbs": "Phrasal Verbs",
+  "idioms": "Idioms",
+  "monetary-policy": "Monetary Policy & RBI",
+  "banking-terms": "Banking Terms & Bodies",
+  "geography-rivers-parks": "Geography, Rivers & Parks",
+  "polity-constitution": "Polity & Constitution",
+  "history-chronology": "History Chronology",
+  "culture-dances-festivals": "Culture, Dances & Festivals",
+  "nobel-booker-pulitzer": "Nobel, Booker & Pulitzer",
+  "national-awards": "National Awards",
+  "cricket-olympics-chess": "Cricket, Olympics & Chess",
+  "generations-history": "Generations, Hardware & OS",
+  "malware-attacks": "Malware & Cyber Attacks",
+  "osi-layers": "OSI Layers",
+  "ms-word-ppt": "MS Word / PPT",
+  "number-systems": "Number Systems"
+};
+// Highlighted specific drills that users look for by name (direct Topic or Topic+Subtopic jump)
+const POPULAR_SHORTCUTS = [
+  { label: "Probability", pillar: "quants", topic: "probability" },
+  { label: "P&C", pillar: "quants", topic: "pnc" },
+  { label: "Missing / Wrong Number Series", pillar: "quants", topic: "sequences-series", sub: "number-series-missing-wrong" },
+  { label: "Simplification & Approx.", pillar: "quants", topic: "unit-last-digit", sub: "simplification-approximation" },
+  { label: "Trains", pillar: "quants", topic: "tsd-boats-races", sub: "trains" },
+  { label: "Boats & Streams", pillar: "quants", topic: "tsd-boats-races", sub: "boats-streams" },
+  { label: "Clocks & Calendars", pillar: "reasoning", topic: "routes-networks", sub: "clocks-calendar-lr" },
+  { label: "Syllogisms", pillar: "reasoning", topic: "syllogism" },
+  { label: "Family Tree", pillar: "reasoning", topic: "blood-relations", sub: "family-tree" },
+  { label: "Input–Output", pillar: "reasoning", topic: "order-ranking", sub: "input-output" },
+  { label: "Cubes & Dice", pillar: "reasoning", topic: "visual-reasoning", sub: "cubes-dice" },
+  { label: "Odd Sentence Out", pillar: "english", topic: "odd-one-out" },
+  { label: "Word Swap", pillar: "english", topic: "para-jumbles", sub: "word-swap" },
+  { label: "Error Spotting", pillar: "english", topic: "error-spotting" },
+  { label: "Banking & Finance", pillar: "ga", topic: "banking-finance" },
+  { label: "Economy & RBI Policy", pillar: "ga", topic: "economy-rbi" },
+  { label: "Hardware & OS (Computer)", pillar: "ga", topic: "hardware-os" }
+];
+
+const titleCase = s => String(s || "").split("-").map(w => w ? w[0].toUpperCase() + w.slice(1) : "").join(" ");
+const fmtPillar = p => PILLAR_LABELS[p] || titleCase(p);
+const fmtChapter = c => CHAPTER_LABELS[c] || titleCase(c);
+const fmtTopic = t => TOPIC_LABELS[t] || titleCase(t);
+const fmtSub = s => SUB_LABELS[s] || titleCase(s);
 
 const SUN = '<svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></svg>';
 const MOON = '<svg class="ico" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>';
@@ -308,28 +584,54 @@ $("btnTheme").onclick = () => {
 };
 
 let topicIndex = null;
+let curPillar = "ALL";
+let examOptionsPopulated = false;
 const paperCache = {};
 let drill = null, timerId = null, qRem = 0;
+
+function syncUrlParams() {
+  try {
+    const p = new URLSearchParams();
+    if (curPillar !== "ALL") p.set("pillar", curPillar);
+    if ($("fChapter").value !== "ALL") p.set("chapter", $("fChapter").value);
+    if ($("fTopic").value !== "ALL") p.set("topic", $("fTopic").value);
+    if ($("fSubtopic").value !== "ALL") p.set("subtopic", $("fSubtopic").value);
+    if ($("fExam").value !== "ALL") p.set("exam", $("fExam").value);
+    if ($("fDiff").value !== "ALL") p.set("difficulty", $("fDiff").value);
+    const qs = p.toString();
+    const url = window.location.pathname + (qs ? "?" + qs : "") + window.location.hash;
+    history.replaceState(history.state, "", url);
+  } catch (e) {}
+}
 
 async function init() {
   try {
     const res = await fetch("data/topic-index.json");
     if (!res.ok) throw new Error("HTTP " + res.status);
     topicIndex = await res.json();
-    $("poolCountBadge").textContent = `${topicIndex.uniqueQuestions} unique`;
+    $("poolCountBadge").textContent = `${topicIndex.uniqueQuestions.toLocaleString("en-IN")} unique`;
+
     const params = new URLSearchParams(window.location.search);
     const pParam = params.get("pillar");
-    if (pParam && ["quants","reasoning","english","ga"].includes(pParam)) $("fPillar").value = pParam;
-    populateFilters();
+    if (pParam && PILLAR_ORDER.includes(pParam)) curPillar = pParam;
     const tParam = params.get("topic");
-    if (tParam && [...$("fTopic").options].some(o => o.value === tParam)) {
-      $("fTopic").value = tParam;
-      populateFilters();
+    const topicsObj = topicIndex.topics || {};
+    if (tParam && topicsObj[tParam] && curPillar === "ALL") {
+      curPillar = topicsObj[tParam].pillar;
     }
+
+    syncPillarTabs();
+    populateExams();
+    populateChaptersAndTopics(params.get("chapter") || "ALL", tParam || "ALL", params.get("subtopic") || "ALL");
+
     const eParam = params.get("exam");
     if (eParam && [...$("fExam").options].some(o => o.value === eParam)) $("fExam").value = eParam;
     const dParam = params.get("difficulty");
     if (dParam && ["easy","medium","hard"].includes(dParam)) $("fDiff").value = dParam;
+
+    updateMatchInfo();
+    renderPopularChips();
+    renderTopicTree();
     if (params.get("autostart") === "1") $("btnStart").click();
   } catch (e) {
     $("poolCountBadge").textContent = "Index unavailable";
@@ -338,41 +640,263 @@ async function init() {
   }
 }
 
-function getAllRefs() {
-  const out = [], seen = new Set();
+function syncPillarTabs() {
+  $("pillarTabs").querySelectorAll(".pillar-tab").forEach(b => {
+    b.classList.toggle("active", b.dataset.p === curPillar);
+  });
+}
+
+function populateExams() {
+  if (examOptionsPopulated) return;
+  const exams = new Set();
   Object.values((topicIndex && topicIndex.topics) || {}).forEach(t => {
-    (t.refs || []).forEach(r => {
-      if (seen.has(r.qid)) return;
-      seen.add(r.qid);
-      out.push({ ...r, pillar: t.pillar, topic: t.slug });
+    (t.refs || []).forEach(r => { if (r.exam) exams.add(r.exam); });
+  });
+  const sorted = [...exams].sort();
+  $("fExam").innerHTML = `<option value="ALL">All Exams</option>` + sorted.map(e => `<option value="${esc(e)}">${esc(e.toUpperCase())}</option>`).join("");
+  examOptionsPopulated = true;
+}
+
+// Returns matching refs without dropping secondary-tagged questions when a specific Topic is selected.
+function getMatchingRefs() {
+  if (!topicIndex) return [];
+  const topicsObj = topicIndex.topics || {};
+  const chapter = $("fChapter").value;
+  const topic = $("fTopic").value;
+  const subtopic = $("fSubtopic").value;
+  const exam = $("fExam").value;
+  const diff = $("fDiff").value;
+  const skipDup = $("fSkipDup").checked;
+
+  let source = [];
+  if (topic !== "ALL" && topicsObj[topic]) {
+    const tObj = topicsObj[topic];
+    source = (tObj.refs || []).map(r => ({ ...r, pillar: tObj.pillar, chapter: tObj.chapter, topic: tObj.slug }));
+  } else {
+    const seen = new Set();
+    Object.values(topicsObj).forEach(tObj => {
+      if (curPillar !== "ALL" && tObj.pillar !== curPillar) return;
+      if (chapter !== "ALL" && tObj.chapter !== chapter) return;
+      (tObj.refs || []).forEach(r => {
+        if (seen.has(r.qid)) return;
+        seen.add(r.qid);
+        source.push({ ...r, pillar: tObj.pillar, chapter: tObj.chapter, topic: tObj.slug });
+      });
+    });
+  }
+
+  return source.filter(r => {
+    if (subtopic !== "ALL" && r.sub !== subtopic) return false;
+    if (exam !== "ALL" && r.exam !== exam) return false;
+    if (diff !== "ALL" && r.difficulty !== diff) return false;
+    if (skipDup && r.dup) return false;
+    return true;
+  });
+}
+
+function populateChaptersAndTopics(keepChapter, keepTopic, keepSub) {
+  const topicsObj = (topicIndex && topicIndex.topics) || {};
+  const allTopics = Object.values(topicsObj);
+  const pTopics = allTopics.filter(t => curPillar === "ALL" || t.pillar === curPillar);
+
+  const chapMap = {};
+  pTopics.forEach(t => {
+    chapMap[t.chapter] = (chapMap[t.chapter] || 0) + t.unique;
+  });
+  const chapList = Object.keys(chapMap).sort((a, b) => fmtChapter(a).localeCompare(fmtChapter(b)));
+  $("fChapter").innerHTML = `<option value="ALL">All Chapters (${chapList.length})</option>` +
+    chapList.map(c => `<option value="${esc(c)}">${esc(fmtChapter(c))} (${chapMap[c]})</option>`).join("");
+  const chapVal = (keepChapter && keepChapter !== "ALL" && chapMap[keepChapter] !== undefined) ? keepChapter : "ALL";
+  $("fChapter").value = chapVal;
+
+  const tList = pTopics
+    .filter(t => chapVal === "ALL" || t.chapter === chapVal)
+    .sort((a, b) => fmtTopic(a.slug).localeCompare(fmtTopic(b.slug)));
+  $("fTopic").innerHTML = `<option value="ALL">All Topics (${tList.length})</option>` +
+    tList.map(t => `<option value="${esc(t.slug)}">${esc(fmtTopic(t.slug))} (${t.unique})</option>`).join("");
+  const topicVal = (keepTopic && keepTopic !== "ALL" && tList.some(t => t.slug === keepTopic)) ? keepTopic : "ALL";
+  $("fTopic").value = topicVal;
+
+  populateSubtopics(keepSub || "ALL");
+}
+
+function populateSubtopics(keepSub) {
+  const topicsObj = (topicIndex && topicIndex.topics) || {};
+  const chapter = $("fChapter").value;
+  const topic = $("fTopic").value;
+  const subCounts = {};
+  const list = topic !== "ALL" && topicsObj[topic]
+    ? [topicsObj[topic]]
+    : Object.values(topicsObj).filter(t => (curPillar === "ALL" || t.pillar === curPillar) && (chapter === "ALL" || t.chapter === chapter));
+
+  list.forEach(tObj => {
+    (tObj.refs || []).forEach(r => {
+      if (r.dup || !r.sub) return;
+      subCounts[r.sub] = (subCounts[r.sub] || 0) + 1;
     });
   });
-  return out;
+
+  const subs = Object.entries(subCounts).sort((a, b) => b[1] - a[1]);
+  $("fSubtopic").innerHTML = `<option value="ALL">All Subtopics${subs.length ? ` (${subs.length})` : ""}</option>` +
+    subs.map(([s, cnt]) => `<option value="${esc(s)}">${esc(fmtSub(s))} (${cnt})</option>`).join("");
+  $("fSubtopic").value = (keepSub && keepSub !== "ALL" && subCounts[keepSub] !== undefined) ? keepSub : "ALL";
 }
 
-function populateFilters() {
-  const topicsObj = topicIndex.topics || {};
-  const pillar = $("fPillar").value;
-  const tList = Object.values(topicsObj).filter(t => pillar === "ALL" || t.pillar === pillar)
-    .sort((a, b) => b.unique - a.unique);
+function updateMatchInfo() {
+  const refs = getMatchingRefs();
+  $("matchCountBadge").textContent = `${refs.length} matching Q${refs.length === 1 ? "" : "s"}`;
+  $("btnStart").disabled = refs.length === 0;
+
+  const parts = [];
+  if (curPillar !== "ALL") parts.push(fmtPillar(curPillar));
+  if ($("fChapter").value !== "ALL") parts.push(fmtChapter($("fChapter").value));
+  if ($("fTopic").value !== "ALL") parts.push(fmtTopic($("fTopic").value));
+  if ($("fSubtopic").value !== "ALL") parts.push(fmtSub($("fSubtopic").value));
+  if ($("fExam").value !== "ALL") parts.push(`Exam: ${$("fExam").value.toUpperCase()}`);
+  if ($("fDiff").value !== "ALL") parts.push(`Diff: ${titleCase($("fDiff").value)}`);
+
+  if (parts.length) {
+    $("activeFilterBar").classList.remove("hidden");
+    $("activeFilterText").textContent = parts.join(" → ");
+  } else {
+    $("activeFilterBar").classList.add("hidden");
+  }
+  syncUrlParams();
+}
+
+function countShortcutRefs(sc) {
+  const tObj = topicIndex && topicIndex.topics && topicIndex.topics[sc.topic];
+  if (!tObj) return 0;
+  return (tObj.refs || []).filter(r => !r.dup && (!sc.sub || r.sub === sc.sub)).length;
+}
+
+function renderPopularChips() {
+  if (!topicIndex) return;
+  const term = ($("topicSearch").value || "").trim().toLowerCase();
+  const visible = POPULAR_SHORTCUTS
+    .filter(sc => (curPillar === "ALL" || sc.pillar === curPillar) && (!term || sc.label.toLowerCase().includes(term)))
+    .map(sc => ({ ...sc, cnt: countShortcutRefs(sc) }))
+    .filter(sc => sc.cnt > 0);
+  $("popularLabel").classList.toggle("hidden", !visible.length);
+  $("popularChips").classList.toggle("hidden", !visible.length);
   const curTopic = $("fTopic").value;
-  $("fTopic").innerHTML = `<option value="ALL">All Topics (${tList.reduce((s,t)=>s+t.unique,0)})</option>` +
-    tList.map(t => `<option value="${esc(t.slug)}">${esc(fmtTopic(t.slug))} (${t.unique})</option>`).join("");
-  if (tList.some(t => t.slug === curTopic)) $("fTopic").value = curTopic;
-
-  const exams = [...new Set(getAllRefs().map(r => r.exam).filter(Boolean))].sort();
-  $("fExam").innerHTML = `<option value="ALL">All Exams</option>` + exams.map(e => `<option value="${esc(e)}">${esc(e.toUpperCase())}</option>`).join("");
-
-  $("topicChips").innerHTML = tList.slice(0, 36).map(t =>
-    `<button class="topic-chip ${$("fTopic").value === t.slug ? "active" : ""}" data-tk="${esc(t.slug)}">${esc(fmtTopic(t.slug))} (${t.unique})</button>`
-  ).join("");
-  $("topicChips").querySelectorAll(".topic-chip").forEach(b => {
-    b.onclick = () => { $("fTopic").value = b.dataset.tk; populateFilters(); };
+  const curSub = $("fSubtopic").value;
+  $("popularChips").innerHTML = visible.map((sc, i) => {
+    const active = curTopic === sc.topic && (sc.sub ? curSub === sc.sub : curSub === "ALL");
+    return `<button type="button" class="topic-chip sub-chip ${active ? "active" : ""}" data-pi="${i}">${esc(sc.label)} <span class="cnt">(${sc.cnt})</span></button>`;
+  }).join("");
+  $("popularChips").querySelectorAll("[data-pi]").forEach(b => {
+    b.onclick = () => {
+      const sc = visible[Number(b.dataset.pi)];
+      curPillar = sc.pillar;
+      syncPillarTabs();
+      const tObj = topicIndex.topics[sc.topic];
+      populateChaptersAndTopics(tObj ? tObj.chapter : "ALL", sc.topic, sc.sub || "ALL");
+      updateMatchInfo();
+      renderPopularChips();
+      renderTopicTree();
+      $("setupView").scrollIntoView({ behavior: "smooth", block: "start" });
+    };
   });
 }
 
-$("fPillar").onchange = populateFilters;
-$("fTopic").onchange = populateFilters;
+function renderTopicTree() {
+  if (!topicIndex) return;
+  const term = ($("topicSearch").value || "").trim().toLowerCase();
+  const topicsObj = topicIndex.topics || {};
+  const curTopic = $("fTopic").value;
+  const curSub = $("fSubtopic").value;
+
+  const grouped = {};
+  let totalShown = 0;
+  Object.values(topicsObj).forEach(tObj => {
+    if (curPillar !== "ALL" && tObj.pillar !== curPillar) return;
+    const tLabel = fmtTopic(tObj.slug);
+    const cLabel = fmtChapter(tObj.chapter);
+    // Find subtopics matching search term
+    const subCounts = {};
+    (tObj.refs || []).forEach(r => { if (!r.dup && r.sub) subCounts[r.sub] = (subCounts[r.sub] || 0) + 1; });
+    const matchingSubs = Object.entries(subCounts).filter(([s]) => !term || fmtSub(s).toLowerCase().includes(term) || s.toLowerCase().includes(term));
+    const matchesTopic = !term || tLabel.toLowerCase().includes(term) || tObj.slug.toLowerCase().includes(term) || cLabel.toLowerCase().includes(term);
+    if (!matchesTopic && !matchingSubs.length) return;
+    grouped[tObj.pillar] = grouped[tObj.pillar] || {};
+    grouped[tObj.pillar][tObj.chapter] = grouped[tObj.pillar][tObj.chapter] || [];
+    grouped[tObj.pillar][tObj.chapter].push({ tObj, subCounts, matchingSubs, matchesTopic });
+    totalShown++;
+  });
+
+  $("explorerSubtitle").textContent = term
+    ? `Showing ${totalShown} matching topic${totalShown === 1 ? "" : "s"} for “${term}”.`
+    : `All ${totalShown} topics grouped by subject & chapter — tap any chip to select instantly.`;
+
+  const html = PILLAR_ORDER.filter(p => grouped[p]).map(p => {
+    const chaps = Object.keys(grouped[p]).sort((a, b) => fmtChapter(a).localeCompare(fmtChapter(b)));
+    const pTopicCount = chaps.reduce((s, c) => s + grouped[p][c].length, 0);
+    const chapHtml = chaps.map(c => {
+      const items = grouped[p][c].sort((a, b) => b.tObj.unique - a.tObj.unique);
+      const chips = items.map(({ tObj, matchingSubs, matchesTopic }) => {
+        const isAct = curTopic === tObj.slug && curSub === "ALL";
+        let out = `<button type="button" class="topic-chip ${isAct ? "active" : ""}" data-t="${esc(tObj.slug)}" data-p="${esc(tObj.pillar)}" data-c="${esc(tObj.chapter)}">${esc(fmtTopic(tObj.slug))} <span class="cnt">(${tObj.unique})</span></button>`;
+        if (term && !matchesTopic && matchingSubs.length) {
+          out += matchingSubs.map(([s, cnt]) => {
+            const subAct = curTopic === tObj.slug && curSub === s;
+            return `<button type="button" class="topic-chip sub-chip ${subAct ? "active" : ""}" data-t="${esc(tObj.slug)}" data-s="${esc(s)}" data-p="${esc(tObj.pillar)}" data-c="${esc(tObj.chapter)}">↳ ${esc(fmtSub(s))} <span class="cnt">(${cnt})</span></button>`;
+          }).join("");
+        }
+        return out;
+      }).join("");
+      return `<div class="chap-block"><div class="chap-title">${esc(fmtChapter(c))}</div><div class="topic-chips">${chips}</div></div>`;
+    }).join("");
+    const openByDefault = (curPillar !== "ALL") || !!term || (p === "quants" || p === "reasoning" || p === "english");
+    return `<details class="pillar-group" ${openByDefault ? "open" : ""}>
+      <summary><span>${esc(fmtPillar(p))}</span><span class="pill">${pTopicCount} topics</span></summary>
+      <div class="pillar-group-body">${chapHtml}</div>
+    </details>`;
+  }).join("");
+
+  $("topicTree").innerHTML = html || `<div class="sub" style="padding:12px 0;">No topics or subtopics match “${esc(term)}”.</div>`;
+  $("topicTree").querySelectorAll("[data-t]").forEach(b => {
+    b.onclick = () => {
+      curPillar = b.dataset.p;
+      syncPillarTabs();
+      populateChaptersAndTopics(b.dataset.c, b.dataset.t, b.dataset.s || "ALL");
+      updateMatchInfo();
+      renderPopularChips();
+      renderTopicTree();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    };
+  });
+}
+
+// Event wiring
+$("pillarTabs").querySelectorAll(".pillar-tab").forEach(b => {
+  b.onclick = () => {
+    curPillar = b.dataset.p;
+    syncPillarTabs();
+    populateChaptersAndTopics("ALL", "ALL", "ALL");
+    updateMatchInfo();
+    renderPopularChips();
+    renderTopicTree();
+  };
+});
+$("fChapter").onchange = () => { populateChaptersAndTopics($("fChapter").value, "ALL", "ALL"); updateMatchInfo(); renderPopularChips(); renderTopicTree(); };
+$("fTopic").onchange = () => { populateSubtopics("ALL"); updateMatchInfo(); renderPopularChips(); renderTopicTree(); };
+$("fSubtopic").onchange = () => { updateMatchInfo(); renderPopularChips(); renderTopicTree(); };
+$("fExam").onchange = updateMatchInfo;
+$("fDiff").onchange = updateMatchInfo;
+$("fSkipDup").onchange = updateMatchInfo;
+$("topicSearch").oninput = () => { renderPopularChips(); renderTopicTree(); };
+$("btnClearFilters").onclick = () => {
+  curPillar = "ALL";
+  syncPillarTabs();
+  $("fExam").value = "ALL";
+  $("fDiff").value = "ALL";
+  $("topicSearch").value = "";
+  populateChaptersAndTopics("ALL", "ALL", "ALL");
+  updateMatchInfo();
+  renderPopularChips();
+  renderTopicTree();
+};
 
 async function loadPaper(file) {
   if (paperCache[file]) return paperCache[file];
@@ -450,21 +974,9 @@ async function startDrillFromRefs(refs, perQSec) {
 }
 
 $("btnStart").onclick = () => {
-  const pillar = $("fPillar").value;
-  const topic = $("fTopic").value;
-  const exam = $("fExam").value;
-  const diff = $("fDiff").value;
-  const skipDup = $("fSkipDup").checked;
   const shuf = $("fShuffle").checked;
   const count = Number($("fCount").value);
-  let refs = getAllRefs().filter(r => {
-    if (pillar !== "ALL" && r.pillar !== pillar) return false;
-    if (topic !== "ALL" && r.topic !== topic) return false;
-    if (exam !== "ALL" && r.exam !== exam) return false;
-    if (diff !== "ALL" && r.difficulty !== diff) return false;
-    if (skipDup && r.duplicateOf) return false;
-    return true;
-  });
+  let refs = getMatchingRefs();
   if (shuf) refs = shuffle(refs);
   if (count > 0) refs = refs.slice(0, count);
   startDrillFromRefs(refs, $("fTimer").value);
@@ -502,8 +1014,11 @@ function renderQ() {
   const ok = given !== undefined && isRight(q, given);
 
   $("dPos").textContent = `${drill.idx + 1} / ${drill.items.length}`;
-  $("dTopic").textContent = fmtTopic(q.primaryTopic || it.ref.topic);
-  $("dMeta").textContent = `${it.ref.exam.toUpperCase()} ${it.ref.year} · ${q.difficulty || "—"}`;
+  const tSlug = it.ref.topic || q.primaryTopic;
+  const tLbl = fmtTopic(tSlug);
+  const subSlug = it.ref.sub || q.subtopic;
+  $("dTopic").textContent = subSlug ? `${tLbl} · ${fmtSub(subSlug)}` : tLbl;
+  $("dMeta").textContent = `${(it.ref.exam || "").toUpperCase()} ${it.ref.year || ""} · ${q.difficulty || "—"}`;
 
   if (it.p && it.p.text) {
     $("dPassage").classList.remove("hidden");
@@ -594,7 +1109,8 @@ function finishDrill() {
   if (shareBtn) {
     shareBtn.textContent = "Share score";
     shareBtn.onclick = () => {
-      const txt = `I just scored ${ok}/${drill.items.length} (${acc}% accuracy) on a Topic Drill on Matter That Thinks — free 3,691 Q mock & drill portal: https://matterthathinks.github.io/mock-tests/topic-drill.html`;
+      const uCnt = (topicIndex && topicIndex.uniqueQuestions) ? topicIndex.uniqueQuestions.toLocaleString("en-IN") : "3,691";
+      const txt = `I just scored ${ok}/${drill.items.length} (${acc}% accuracy) on a Topic Drill on Matter That Thinks — free ${uCnt} Q mock & drill portal: https://matterthathinks.github.io/mock-tests/topic-drill.html`;
       const done = () => { shareBtn.textContent = "Copied!"; setTimeout(() => { shareBtn.textContent = "Share score"; }, 1800); };
       if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(done).catch(() => done());
       else done();

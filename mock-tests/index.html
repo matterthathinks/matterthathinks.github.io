@@ -1537,55 +1537,131 @@ function show(id) {
     $("palette-backdrop").classList.remove("open");
   }
 }
-/* ---------- Browser History (Mobile Back Button Support) ---------- */
+/* ---------- Browser History & Real Shareable Hash Routing ---------- */
 let isRestoringHistory = false;
+let pushedInSession = 0;
+function buildHashForState(st) {
+  const p = new URLSearchParams();
+  if (!st || st.mttView === "landing") {
+    if (st && st.folder) {
+      p.set("exam", st.folder);
+      if (st.stage && st.stage !== "all") p.set("stage", st.stage);
+    }
+  } else if (st.mttView === "instructions" && st.testId) {
+    p.set("paper", st.testId);
+  } else if (st.mttView === "exam" && st.testId) {
+    p.set("test", st.testId);
+    p.set("mode", st.mode || state.mode || "mock");
+  } else if (st.mttView === "results" && st.testId && st.attemptIdx >= 0) {
+    p.set("review", st.testId);
+    p.set("attempt", String(st.attemptIdx));
+    if (st.tab && st.tab !== "overview") p.set("tab", st.tab);
+  }
+  const s = p.toString();
+  return s ? "#" + s : "";
+}
+function parseHashState() {
+  const raw = (window.location.hash || "").replace(/^#/, "");
+  if (!raw) return { mttView: "landing", folder: null, stage: "all" };
+  const p = new URLSearchParams(raw);
+  if (p.get("review")) {
+    return {
+      mttView: "results",
+      testId: p.get("review"),
+      attemptIdx: Number(p.get("attempt") || 0),
+      tab: p.get("tab") || "overview"
+    };
+  }
+  if (p.get("test")) {
+    return { mttView: "exam", testId: p.get("test"), mode: p.get("mode") || "mock" };
+  }
+  if (p.get("paper")) {
+    return { mttView: "instructions", testId: p.get("paper") };
+  }
+  if (p.get("exam")) {
+    return { mttView: "landing", folder: p.get("exam"), stage: p.get("stage") || "all" };
+  }
+  return { mttView: "landing", folder: null, stage: "all" };
+}
 function pushNavState(st, replace) {
   if (isRestoringHistory) return;
   try {
     const payload = Object.assign({ mttMockNav: 1 }, st);
-    if (replace) history.replaceState(payload, "", window.location.href);
+    const targetHash = buildHashForState(payload);
+    const targetUrl = window.location.pathname + window.location.search + targetHash;
+    if (replace) history.replaceState(payload, "", targetUrl);
     else {
       const cur = history.state;
-      if (cur && cur.mttMockNav && cur.mttView === payload.mttView && cur.folder === payload.folder && cur.testId === payload.testId && cur.attemptIdx === payload.attemptIdx) return;
-      history.pushState(payload, "", window.location.href);
+      if (window.location.hash === targetHash && cur && cur.mttMockNav && cur.mttView === payload.mttView && cur.folder === payload.folder && cur.testId === payload.testId && cur.attemptIdx === payload.attemptIdx) return;
+      history.pushState(payload, "", targetUrl);
+      pushedInSession++;
     }
   } catch (e) {}
 }
-window.addEventListener("popstate", e => {
-  const st = e.state;
-  if (activeView === "exam") {
+async function applyRouteState(st) {
+  if (activeView === "exam" && (!st || st.mttView !== "exam")) {
     try { saveAutosave(); } catch (err) {}
     clearInterval(state.timerInterval);
   }
-  if (!st || !st.mttMockNav) {
-    isRestoringHistory = true;
+  isRestoringHistory = true;
+  try {
+    if (!st || st.mttView === "landing") {
+      activeFolder = (st && st.folder) || null;
+      activeStageFilter = (st && st.stage) || "all";
+      show("landing"); $("hdr-badge").textContent = "Banking & MBA";
+      checkAutosaveBanner(); renderTestList();
+      return;
+    }
+    if (st.mttView === "instructions" && st.testId) {
+      const paper = await ensurePaperLoaded(st.testId);
+      activeFolder = folderGroupKey(paper);
+      openInstructions(paper);
+      return;
+    }
+    if (st.mttView === "exam" && st.testId) {
+      const saved = safeGet(AUTOSAVE_KEY, null);
+      if (saved && saved.testId === st.testId && Array.isArray(saved.sections) && saved.sections.length) {
+        Object.assign(state, saved, { timerInterval: null, paused: false, questionEnteredAt: Date.now() });
+        $("hdr-badge").textContent = state.mode === "mock" ? "Real Mock" : "Practice";
+        show("exam"); runTimer(); renderQuestion(); renderNav();
+        return;
+      }
+      // No active autosave for this testId — land gracefully on that paper's instructions
+      const paper = await ensurePaperLoaded(st.testId);
+      activeFolder = folderGroupKey(paper);
+      openInstructions(paper);
+      isRestoringHistory = false;
+      pushNavState({ mttView: "instructions", folder: activeFolder, testId: paper.id }, true);
+      return;
+    }
+    if (st.mttView === "results" && st.testId && st.attemptIdx >= 0) {
+      const arr = loadHistory()[st.testId] || [];
+      if (arr[st.attemptIdx]) {
+        const meta = catalogPapers.find(p => p.id === st.testId);
+        if (meta) activeFolder = folderGroupKey(meta);
+        openAttemptReview(st.testId, st.attemptIdx, st.tab || "overview");
+        return;
+      }
+    }
     activeFolder = null; activeStageFilter = "all";
     show("landing"); $("hdr-badge").textContent = "Banking & MBA";
     checkAutosaveBanner(); renderTestList();
-    isRestoringHistory = false;
-    return;
-  }
-  isRestoringHistory = true;
-  try {
-    if (st.mttView === "landing") {
-      activeFolder = st.folder || null;
-      activeStageFilter = st.stage || "all";
-      show("landing"); $("hdr-badge").textContent = "Banking & MBA";
-      checkAutosaveBanner(); renderTestList();
-    } else if (st.mttView === "instructions" && st.testId && testsById[st.testId]) {
-      activeFolder = st.folder || activeFolder;
-      openInstructions(testsById[st.testId]);
-    } else if (st.mttView === "results" && st.testId && st.attemptIdx >= 0) {
-      activeFolder = st.folder || activeFolder;
-      openAttemptReview(st.testId, st.attemptIdx);
-    } else {
-      activeFolder = st.folder || null;
-      show("landing"); $("hdr-badge").textContent = "Banking & MBA";
-      checkAutosaveBanner(); renderTestList();
-    }
+  } catch (err) {
+    console.warn("Route restore fallback:", err);
+    activeFolder = null; activeStageFilter = "all";
+    show("landing"); $("hdr-badge").textContent = "Banking & MBA";
+    checkAutosaveBanner(); renderTestList();
   } finally {
     isRestoringHistory = false;
   }
+}
+window.addEventListener("popstate", e => {
+  const st = (e.state && e.state.mttMockNav) ? e.state : parseHashState();
+  applyRouteState(st);
+});
+window.addEventListener("hashchange", () => {
+  if (isRestoringHistory) return;
+  applyRouteState(parseHashState());
 });
 
 function goHomeSafe() {
@@ -1613,8 +1689,13 @@ async function loadTests() {
       const cat = await cres.json();
       if (cat && Array.isArray(cat.papers) && cat.papers.length) {
         catalogPapers = cat.papers.slice();
-        checkAutosaveBanner();
-        renderTestList();
+        const initial = parseHashState();
+        if (initial.mttView !== "landing" || initial.folder) {
+          await applyRouteState(initial);
+        } else {
+          checkAutosaveBanner();
+          renderTestList();
+        }
         return;
       }
     }
@@ -1685,6 +1766,7 @@ function resumeAutosave() {
   Object.assign(state, s, { timerInterval: null, paused: false, questionEnteredAt: Date.now() });
   $("hdr-badge").textContent = state.mode === "mock" ? "Real Mock" : "Practice";
   show("exam"); runTimer(); renderQuestion(); renderNav();
+  pushNavState({ mttView: "exam", folder: activeFolder, testId: state.testId, mode: state.mode });
 }
 function discardAutosave() {
   if (!confirm("Discard your unfinished in-progress session? This cannot be undone.")) return;
@@ -1699,34 +1781,58 @@ function discardLiveAttempt() {
   $("hdr-badge").textContent = "Banking & MBA";
   checkAutosaveBanner();
   renderTestList();
+  pushNavState({ mttView: "landing", folder: activeFolder, stage: activeStageFilter });
 }
 
+function folderGroupKey(t) {
+  const raw = String((t && t.examType) || "Other").trim();
+  if (/^SBI Clerk/i.test(raw)) return "SBI Clerk";
+  if (/^IBPS RRB Clerk/i.test(raw)) return "IBPS RRB Clerk";
+  if (/^IBPS RRB PO/i.test(raw)) return "IBPS RRB PO";
+  if (/^SBI PO/i.test(raw)) return "SBI PO";
+  return raw;
+}
 function folderLabel(cat) {
-  if (cat === "SBI Clerk") return "SBI Clerk Prelims";
   return cat;
 }
 function folderSub(items) {
-  const full = items.filter(p => p.stage === "full" || p.stage === "pre" || p.stage === "mains").length;
-  const pack = items.length - full;
-  if (full && pack) return `${full} full · ${pack} drill/GA`;
-  if (pack) return `${pack} drill pack${pack>1?"s":""}`;
-  return `${items.length} paper${items.length>1?"s":""}`;
+  const pre = items.filter(p => p.stage === "pre").length;
+  const mains = items.filter(p => p.stage === "mains").length;
+  const full = items.filter(p => p.stage === "full").length;
+  const extra = items.filter(p => p.stage === "training" || p.stage === "sectional").length;
+  const parts = [];
+  if (pre) parts.push(`${pre} Prelims`);
+  if (mains) parts.push(`${mains} Mains`);
+  if (full) parts.push(`${full} Full`);
+  if (!parts.length && extra) parts.push(`${extra} pack${extra>1?"s":""}`);
+  else if (extra) parts.push(`+${extra} set${extra>1?"s":""}`);
+  return parts.join(" · ") || `${items.length} paper${items.length>1?"s":""}`;
 }
 function shortPaperTitle(title, cat) {
   if (!activeFolder) return title;
   let s = String(title || "");
-  if (cat === "SBI Clerk") s = s.replace(/^SBI Clerk Prelims\s*/i, "");
-  else if (cat === "SBI Clerk Mains") s = s.replace(/^SBI Clerk Mains\s*/i, "").replace(/^GA\/FA\s*—\s*/i, "GA · ");
+  if (cat === "SBI Clerk") s = s.replace(/^SBI Clerk\s+(Prelims|Mains)\s*/i, "").replace(/^GA\/FA\s*—\s*/i, "GA · ");
+  else if (cat === "SBI PO") s = s.replace(/^SBI PO\s+(Prelims|Mains)\s*/i, "");
+  else if (cat === "IBPS RRB Clerk") s = s.replace(/^IBPS RRB Clerk\s+(Prelims|Mains)\s*/i, "").replace(/^GA\/FA\s*—\s*/i, "GA · ");
+  else if (cat === "IBPS RRB PO") s = s.replace(/^IBPS RRB PO\s+(Prelims|Mains)\s*/i, "");
   else if (cat === "SNAP") s = s.replace(/^SNAP\s*/i, "");
   else if (cat === "XAT") s = s.replace(/^XAT\s*/i, "");
   else if (cat === "CAT") s = s.replace(/^CAT\s*/i, "");
-  return s.replace(/^—\s*/, "").trim() || title;
+  return s.replace(/^[—–-]\s*/, "").trim() || title;
 }
 function stageLabel(st) {
-  if (st === "pre" || st === "mains" || st === "full") return "Full";
+  if (st === "pre") return "Prelims";
+  if (st === "mains") return "Mains";
+  if (st === "full") return "Full";
   if (st === "training") return "PET Mock";
   if (st === "sectional") return "Set";
   return st || "Mock";
+}
+function stageBadgeStyle(st) {
+  if (st === "pre") return "background:var(--accent-soft);color:var(--accent);border-color:transparent;";
+  if (st === "mains") return "background:var(--purple-bg);color:var(--purple);border-color:transparent;";
+  if (st === "training") return "background:var(--amber-bg);color:var(--amber);border-color:transparent;";
+  return "";
 }
 function buildPaperCard(t, hist) {
   const attempts = hist[t.id] || [];
@@ -1735,21 +1841,22 @@ function buildPaperCard(t, hist) {
     const best = Math.max(...attempts.map(a => (a.summary && a.summary.totalMarks) || 0));
     historyHtml = `<div class="test-history"><span>${attempts.length} run${attempts.length>1?"s":""} · best <strong>${best.toFixed(1)}</strong></span><button class="link-btn" data-hist="1">History</button></div>`;
   }
-  const cat = t.examType || "Mock";
+  const grp = folderGroupKey(t);
+  const stLbl = stageLabel(t.stage);
   const card = document.createElement("div");
   card.className = "test-card";
   card.style.cursor = "pointer";
   card.innerHTML = `
     <div class="test-card-main">
       <div style="flex:1;min-width:160px;">
-        <h3>${escapeHtml(shortPaperTitle(t.title, cat))}</h3>
+        <h3>${escapeHtml(shortPaperTitle(t.title, grp))}</h3>
         <div class="test-meta">
           <span>${t.sections} sec · ${t.questions} Qs · ${t.durationMinutes}m</span>
           ${t.hasExplanations ? '<span class="badge accent" style="font-size:0.65rem;padding:1px 7px;">Sol</span>' : ''}
         </div>
       </div>
       <div class="test-actions">
-        <span class="badge" style="font-size:0.66rem;">${escapeHtml(stageLabel(t.stage))}</span>
+        <span class="badge" style="font-size:0.66rem;${stageBadgeStyle(t.stage)}">${escapeHtml(stLbl)}</span>
       </div>
     </div>
     ${historyHtml}`;
@@ -1786,11 +1893,16 @@ function renderTestList() {
   const isTrainingPack = t => t.stage === "training" || t.stage === "sectional";
   const mainPapers = catalogPapers.filter(t => !isTrainingPack(t));
   const trainingPapers = catalogPapers.filter(isTrainingPack);
-  const groups = {}, order = [];
+  const groups = {}, allByGroup = {}, order = [];
   mainPapers.forEach(t => {
-    const cat = t.examType || "Other";
+    const cat = folderGroupKey(t);
     if (!groups[cat]) { groups[cat] = []; order.push(cat); }
     groups[cat].push(t);
+  });
+  catalogPapers.forEach(t => {
+    const cat = folderGroupKey(t);
+    if (!allByGroup[cat]) allByGroup[cat] = [];
+    allByGroup[cat].push(t);
   });
   order.sort((a, b) => folderLabel(a).localeCompare(folderLabel(b)));
 
@@ -1798,7 +1910,7 @@ function renderTestList() {
 
   // Mode 1: Global search across all papers (including training/sectional packs)
   if (q) {
-    const hits = catalogPapers.filter(t => `${t.title} ${t.examType || ""} ${t.year || ""}`.toLowerCase().includes(q));
+    const hits = catalogPapers.filter(t => `${t.title} ${t.examType || ""} ${folderGroupKey(t)} ${stageLabel(t.stage)} ${t.year || ""}`.toLowerCase().includes(q));
     if (!hits.length) { listEl.innerHTML = `<div class="empty-note">No papers match “${escapeHtml(q)}”.</div>`; return; }
     const h = document.createElement("div"); h.className = "cat-header"; h.textContent = `${hits.length} result${hits.length>1?"s":""}`; listEl.appendChild(h);
     const grid = document.createElement("div"); grid.className = "paper-grid";
@@ -1807,10 +1919,11 @@ function renderTestList() {
     return;
   }
 
-  // Mode 2: Opened Exam Folder
-  if (activeFolder && groups[activeFolder]) {
-    const items = groups[activeFolder].slice();
-    const hasMixedStages = new Set(items.map(x => stageLabel(x.stage))).size > 1;
+  // Mode 2: Opened Exam Folder (clearly split into Prelims / Mains / Full / Sets & PET)
+  if (activeFolder && allByGroup[activeFolder]) {
+    const items = (groups[activeFolder] || []).slice();
+    const extraPacks = (allByGroup[activeFolder] || []).filter(isTrainingPack);
+    const combinedStages = [...new Set(items.map(x => stageLabel(x.stage)))];
     const head = document.createElement("div");
     head.className = "folder-head";
     head.innerHTML = `
@@ -1820,27 +1933,60 @@ function renderTestList() {
         </button>
         <div>
           <h2>${escapeHtml(folderLabel(activeFolder))}</h2>
-          <div class="test-meta">${items.length} papers · ${items.reduce((s,p)=>s+(p.questions||0),0)} Qs</div>
+          <div class="test-meta">${escapeHtml(folderSub(allByGroup[activeFolder]))} · ${items.reduce((s,p)=>s+(p.questions||0),0)} Qs${extraPacks.length ? ` (+${extraPacks.reduce((s,p)=>s+(p.questions||0),0)} in sets)` : ""}</div>
         </div>
       </div>
-      ${hasMixedStages ? `<div class="tabs" id="stage-pills">
+      ${(combinedStages.length > 1 || (items.length && extraPacks.length)) ? `<div class="tabs" id="stage-pills">
         <button class="tab ${activeStageFilter==='all'?'active':''}" data-st="all">All</button>
-        <button class="tab ${activeStageFilter==='Full'?'active':''}" data-st="Full">Full</button>
-        <button class="tab ${activeStageFilter==='Set'?'active':''}" data-st="Set">Sets / Drills</button>
+        ${items.some(x => x.stage === "pre") ? `<button class="tab ${activeStageFilter==='Prelims'?'active':''}" data-st="Prelims">Prelims</button>` : ""}
+        ${items.some(x => x.stage === "mains") ? `<button class="tab ${activeStageFilter==='Mains'?'active':''}" data-st="Mains">Mains</button>` : ""}
+        ${extraPacks.length ? `<button class="tab ${activeStageFilter==='Sets'?'active':''}" data-st="Sets">Sets / PET (${extraPacks.length})</button>` : ""}
       </div>` : ""}`;
     listEl.appendChild(head);
     head.querySelector("#btn-folder-back").onclick = () => {
-      if (history.state && history.state.mttMockNav && history.state.folder) history.back();
-      else { activeFolder = null; activeStageFilter = "all"; renderTestList(); pushNavState({ mttView: "landing", folder: null, stage: "all" }); }
+      activeFolder = null; activeStageFilter = "all"; renderTestList();
+      pushNavState({ mttView: "landing", folder: null, stage: "all" });
     };
     head.querySelectorAll("[data-st]").forEach(b => {
-      b.onclick = () => { activeStageFilter = b.dataset.st; renderTestList(); };
+      b.onclick = () => {
+        activeStageFilter = b.dataset.st; renderTestList();
+        pushNavState({ mttView: "landing", folder: activeFolder, stage: activeStageFilter }, true);
+      };
     });
 
-    const filtered = activeStageFilter === "all" ? items : items.filter(x => stageLabel(x.stage) === activeStageFilter);
-    const grid = document.createElement("div"); grid.className = "paper-grid";
-    filtered.forEach(t => grid.appendChild(buildPaperCard(t, hist)));
-    listEl.appendChild(grid);
+    const renderSection = (label, arr) => {
+      if (!arr.length) return;
+      const sh = document.createElement("div");
+      sh.className = "cat-header";
+      sh.innerHTML = `${escapeHtml(label)} <span class="badge" style="font-size:0.65rem;">${arr.length}</span>`;
+      listEl.appendChild(sh);
+      const grid = document.createElement("div");
+      grid.className = "paper-grid";
+      arr.slice().sort((a, b) => (b.year || 0) - (a.year || 0) || a.title.localeCompare(b.title)).forEach(t => grid.appendChild(buildPaperCard(t, hist)));
+      listEl.appendChild(grid);
+    };
+
+    if (activeStageFilter === "Sets") {
+      renderSection("Sectional GA, Drills & PET Mocks", extraPacks);
+    } else if (activeStageFilter === "all") {
+      renderSection("Prelims", items.filter(x => x.stage === "pre"));
+      renderSection("Mains", items.filter(x => x.stage === "mains"));
+      renderSection("Full Papers", items.filter(x => x.stage === "full"));
+      if (extraPacks.length) {
+        const det = document.createElement("details");
+        det.style.cssText = "margin-top:16px;border:1px solid var(--border);border-radius:14px;background:var(--bg-card);padding:11px 15px;";
+        det.innerHTML = `<summary style="cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:0.86rem;color:var(--text-soft);"><span>Additional ${escapeHtml(activeFolder)} Sets / PET Mocks <small style="color:var(--text-muted);font-weight:500;">(${extraPacks.length})</small></span><span style="font-size:0.75rem;color:var(--accent);">Show / Hide ▾</span></summary>`;
+        const eGrid = document.createElement("div");
+        eGrid.className = "paper-grid";
+        eGrid.style.marginTop = "11px";
+        extraPacks.slice().sort((a, b) => a.title.localeCompare(b.title)).forEach(t => eGrid.appendChild(buildPaperCard(t, hist)));
+        det.appendChild(eGrid);
+        listEl.appendChild(det);
+      }
+    } else {
+      const filtered = items.filter(x => stageLabel(x.stage) === activeStageFilter);
+      renderSection(activeStageFilter, filtered);
+    }
     return;
   }
 
@@ -1849,6 +1995,7 @@ function renderTestList() {
   hubGrid.className = "hub-grid";
   order.forEach(cat => {
     const items = groups[cat];
+    const allItems = allByGroup[cat] || items;
     const qsSum = items.reduce((s, p) => s + (p.questions || 0), 0);
     const done = items.filter(p => (hist[p.id] || []).length > 0).length;
     const pct = items.length ? Math.round((done / items.length) * 100) : 0;
@@ -1858,7 +2005,7 @@ function renderTestList() {
     card.innerHTML = `
       <div>
         <h2>${escapeHtml(folderLabel(cat))}</h2>
-        <p>${escapeHtml(folderSub(items))} · ${qsSum} Qs</p>
+        <p>${escapeHtml(folderSub(allItems))} · ${qsSum} Qs</p>
       </div>
       <div class="hub-foot-row">
         <span>${done} / ${items.length} done</span>
@@ -1966,8 +2113,11 @@ function openInstructions(test) {
   pushNavState({ mttView: "instructions", folder: activeFolder, testId: test.id });
 }
 $("backBtn").onclick = () => {
-  if (history.state && history.state.mttMockNav && history.state.mttView === "instructions") history.back();
-  else { show("landing"); $("hdr-badge").textContent = "Banking & MBA"; }
+  if (pushedInSession > 0 && history.state && history.state.mttMockNav && history.state.mttView === "instructions") history.back();
+  else {
+    show("landing"); $("hdr-badge").textContent = "Banking & MBA"; renderTestList();
+    pushNavState({ mttView: "landing", folder: activeFolder, stage: activeStageFilter });
+  }
 };
 $("startBtn").onclick = () => beginSession(selectedTest, "mock", selectedTest.sections, "section", 60, false);
 
@@ -2002,7 +2152,7 @@ function beginSession(test, mode, sections, timerMode, perQSec, isSubset) {
   $("btn-pause").classList.remove("warn");
   $("hdr-badge").textContent = mode === "mock" ? "Mock" : "Practice";
   show("exam"); runTimer(); renderQuestion(); renderNav(); saveAutosave();
-  pushNavState({ mttView: "exam", folder: activeFolder, testId: test.id });
+  pushNavState({ mttView: "exam", folder: activeFolder, testId: test.id, mode });
 }
 
 /* ---------- Exam / Practice Engine ---------- */
@@ -2467,14 +2617,14 @@ function getEnrichedFlatQuestions() {
   return { flat, sum };
 }
 
-function openAttemptReview(testId, attemptIdx) {
+function openAttemptReview(testId, attemptIdx, initialTab) {
   const arr = loadHistory()[testId] || [];
   const a = arr[attemptIdx];
   if (!a) return;
   rev = {
     testId, testTitle: a.testTitle || testId, attemptIdx,
     sectionResults: a.sectionResults || [], skipPenalty: a.skipPenalty || null,
-    tab: "overview", viewMode: "focus", secFilter: "ALL", statusFilter: "all", savedFilter: "all",
+    tab: initialTab || "overview", viewMode: "focus", secFilter: "ALL", statusFilter: "all", savedFilter: "all",
     curQid: null, blind: false, blindPick: null,
     solReveal: { ans: true, hint: false, exp: false },
     listReveal: { ans: true, hint: false, exp: false },
@@ -2484,8 +2634,8 @@ function openAttemptReview(testId, attemptIdx) {
   $("hdr-badge").textContent = `Analysis #${attemptIdx + 1}`;
   $("f-section").innerHTML = `<option value="ALL">All Sections</option>` + rev.sectionResults.map(sr => `<option value="${escapeHtml(sr.id)}">${escapeHtml(sr.name)}</option>`).join("");
   show("results");
-  switchRevTab("overview");
-  pushNavState({ mttView: "results", folder: activeFolder, testId, attemptIdx });
+  pushNavState({ mttView: "results", folder: activeFolder, testId, attemptIdx, tab: rev.tab });
+  switchRevTab(rev.tab, true);
 }
 function deleteCurrentAttempt() {
   if (!rev.testId || rev.attemptIdx < 0) return;
@@ -2500,8 +2650,9 @@ function deleteCurrentAttempt() {
     saveHistory(hist);
   }
   show("landing"); $("hdr-badge").textContent = "Banking & MBA"; renderTestList();
+  pushNavState({ mttView: "landing", folder: activeFolder, stage: activeStageFilter });
 }
-function switchRevTab(tab) {
+function switchRevTab(tab, skipUrlSync) {
   rev.tab = tab;
   ["overview", "accuracy", "solutions", "bookmarks"].forEach(t => $("rev-tab-" + t).classList.toggle("hidden", t !== tab));
   document.querySelectorAll(".rev-tab").forEach(b => b.classList.toggle("active", b.dataset.rtab === tab));
@@ -2512,6 +2663,9 @@ function switchRevTab(tab) {
   if (tab === "accuracy") renderRevAccuracy();
   else if (tab === "solutions") { if (rev.viewMode === "focus") renderSolFocus(); else renderRevCards(); }
   else if (tab === "bookmarks") renderRevBookmarks();
+  if (!skipUrlSync && rev.testId && rev.attemptIdx >= 0) {
+    pushNavState({ mttView: "results", folder: activeFolder, testId: rev.testId, attemptIdx: rev.attemptIdx, tab }, true);
+  }
 }
 function printResults() {
   if (rev.tab === "solutions" && rev.viewMode === "focus") {
@@ -3238,7 +3392,6 @@ document.addEventListener("keydown", e => {
 initTheme();
 applyPrefs();
 show("landing");
-pushNavState({ mttView: "landing", folder: null, stage: "all" }, true);
 loadTests();
 </script>
 <script src="../mtt-sync.js" defer></script>
