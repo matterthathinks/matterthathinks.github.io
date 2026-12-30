@@ -238,10 +238,102 @@ window.SITE_COURSE = (function () {
               label: "Sports Anchors, Chess, Cinema &amp; Generations",
               html: "<strong>Hosts:</strong> Olympics (Paris 2024 → LA 2028 → Brisbane 2032) · CWG (KL 1998 1st in Asia → Delhi 2010 → <strong>Ahmedabad 2030</strong>) · FIFA (Qatar 2022 → USA/CAN/MEX 2026).<br><strong>Chess champions (latest first):</strong> Javokhir Sindarov (2026) ← Gukesh (2024) ← Ding Liren (2023) ← Magnus Carlsen (2013).<br><strong>Generations (oldest→youngest):</strong> Silent → Boomers → Gen X → Millennials → Gen Z → Gen Alpha.<br><strong>Classic Films:</strong> <em>Gandhi</em> (Attenborough), <em>Pather Panchali</em> (Ray), <em>Mughal-e-Azam</em> (K. Asif), <em>Mother India</em> (Mehboob Khan), <em>Pyaasa</em> (Guru Dutt), <em>Do Bigha Zamin</em> (Bimal Roy)."
             },
-            ...byId[2].formulas
+            ...byId[2].formulas.slice(0, 3)
           ],
           tip: "UEFA geography trap: Turkey, Israel, Kazakhstan, Azerbaijan, Georgia &amp; Armenia play in UEFA — <strong>Uzbekistan does NOT!</strong>"
         },
+      ]
+    },
+    {
+      id: 7,
+      title: "Oxford Words of the Year (2004–2026)",
+      summary: "23 years of culture, anxiety, memes, and AI — told through one word a year",
+      steps: [
+        {
+          kind: "story",
+          heading: "Language Is a Time Capsule",
+          text: [
+            "Read the Oxford Word of the Year list straight down and you are reading the <strong>emotional history of the 21st century</strong>. You don’t need to rote-memorise 23 random words — group them into <strong>five clear eras</strong> and they lock into memory permanently:",
+            "<strong>1. Analog Slang &amp; Puzzles (2004–2007):</strong> <em>chav</em> → <em>sudoku / podcast</em> → <em>bovvered / carbon-neutral</em> → <em>carbon footprint / locavore</em> (print puzzles give way to early iPod audio and the first green wave).",
+            "<strong>2. Crisis &amp; Social Networks (2008–2012):</strong> <em>credit crunch</em> (2008 GFC) → <em>unfriend</em> (2009 Facebook) → <em>squeezed middle</em> (2011) → <em>omnishambles / GIF as a verb</em> (2012).",
+            "<strong>3. Smartphone Mirror (2013–2015):</strong> <em>selfie</em> → <em>vape</em> → <strong>&#x1F602; emoji</strong> (2015 — the only non-word winner, marking visual speech).",
+            "<strong>4. Turmoil &amp; Pandemic (2016–2021):</strong> <em>post-truth</em> (2016, Brexit/US vote) → <em>youthquake</em> → <em>toxic</em> → <em>climate emergency</em> → <em>Unprecedented Year report</em> (2020) → <em>vax</em> (2021).",
+            "<strong>5. Dopamine &amp; AI Era (2022–2026):</strong> <em>goblin mode</em> (1st public vote!) → <em>rizz</em> → <em>brain rot</em> → <em>rage bait</em> → <em>slopaganda</em> (2026)."
+          ],
+          tip: "Interview bonus: citing <em>brain rot (2024) → rage bait (2025) → slopaganda (2026)</em> in one sentence shows razor-sharp awareness of the attention economy!"
+        },
+        {
+          kind: "cards",
+          heading: "Full Oxford WOTY Timeline (2004–2026)",
+          items: [byId[2].formulas[3]]
+        }
+      ]
+    },
+    {
+      id: 8,
+      title: "Nobel Prizes Story Map (Peace, Economics & India)",
+      summary: "Why they won, the big ideas behind each prize, and all 9 Indian/diaspora laureates",
+      steps: [
+        {
+          kind: "story",
+          heading: "Nobels Are Best Learned as Big Ideas, Not Names",
+          text: [
+            "Every Nobel Prize answers a question society was arguing about that decade. In <strong>Economics</strong>, watch the arc shift from <em>who gets the math right</em> to <em>how real humans behave</em>: <strong>Ostrom (2009, 1st woman)</strong> proved villagers share lakes and forests without privatisation; <strong>Shiller (2013)</strong> showed bubbles are real; <strong>Thaler (2017)</strong> gave us <em>Nudge</em>; <strong>Banerjee–Duflo–Kremer (2019)</strong> tested anti-poverty ideas like medicine via RCTs; <strong>Bernanke–Diamond–Dybvig (2022)</strong> decoded bank runs; <strong>Goldin (2023)</strong> mapped women’s work over 200 years; <strong>Acemoglu–Johnson–Robinson (2024)</strong> linked wealth to inclusive institutions; and <strong>Mokyr–Aghion–Howitt (2025)</strong> explained creative destruction.",
+            "In <strong>Peace</strong>, the pendulum swings between <em>treaties &amp; disarmament</em> (OPCW 2013, ICAN 2017, Nihon Hidankyo 2024) and <em>rights &amp; democracy defenders</em> (Satyarthi &amp; Malala 2014, Ressa &amp; Muratov 2021, Narges Mohammadi 2023, Machado 2025).",
+            "<strong>Memory spark for India’s 9 laureates:</strong> Tagore (1913) broke the European monopoly; C.V. Raman (1930) asked why the Mediterranean looks blue on his voyage home; Khorana (1968) cracked genetic triplets; Mother Teresa (1979); Chandrasekhar (1983) calculated the white-dwarf limit on a ship at age 19; Amartya Sen (1998) grew up witnessing the 1943 Bengal famine; Venki Ramakrishnan (2009) mapped the ribosome; Satyarthi (2014) rescued children from brick kilns; Abhijit Banerjee (2019) brought randomised trials to Indian schools."
+          ],
+          tip: "In GD/WAT/PI, naming the <em>idea</em> (e.g., “as Acemoglu and Robinson showed with inclusive institutions…”) sounds 10× more thoughtful than rattling off a date!"
+        },
+        {
+          kind: "cards",
+          heading: "Nobel Reference Tables",
+          items: [byId[2].formulas[4], byId[2].formulas[5], byId[2].formulas[6]]
+        }
+      ]
+    },
+    {
+      id: 9,
+      title: "Indian Lakes, 18 Biosphere Reserves & Classical Languages",
+      summary: "Every major freshwater, saline, lagoon, oxbow, crater & glacial lake + all 18 reserves",
+      steps: [
+        {
+          kind: "story",
+          heading: "How Geology Names Every Lake in India",
+          text: [
+            "Instead of cramming 20 random lakes, picture <strong>five physical shapes</strong> across India’s map:",
+            "<strong>• Fault &amp; Ice (North):</strong> Tectonic shifts gave J&amp;K <strong>Wular</strong> (largest freshwater) and <strong>Dal</strong>; glaciers carved Sikkim’s sky-high <strong>Cholamu</strong> &amp; <strong>Gurudongmar</strong>, Himachal’s crescent <strong>Chandra Taal</strong>, and Uttarakhand’s <strong>Roopkund</strong>.",
+            "<strong>• Inland Salt Basins (West):</strong> With no outlet to the sea, desert evaporation turns Rajasthan’s <strong>Sambhar</strong> into India’s largest inland saltwater lake (and Ladakh’s <strong>Pangong Tso</strong> &amp; <strong>Tso Moriri</strong> brackish).",
+            "<strong>• Coastal Lagoons (East &amp; West Coasts):</strong> Sandbars trapping sea water create Odisha’s <strong>Chilika</strong> (largest lagoon), AP–TN’s <strong>Pulicat</strong> (2nd largest), and Kerala’s <strong>Vembanad</strong> (longest lake, ~96.5 km!) &amp; 8-armed <strong>Ashtamudi</strong>.",
+            "<strong>• River Loops &amp; Meteors (Interior):</strong> Cut-off river bends form oxbow lakes like Bihar’s <strong>Kanwar / Kabartal</strong> (Asia’s largest freshwater oxbow) &amp; Odisha’s <strong>Ansupa</strong>; a meteorite slam carved Maharashtra’s saline–alkaline <strong>Lonar crater lake</strong>!"
+          ],
+          tip: "Superlative trio to never mix up: <strong>Wular</strong> = largest freshwater · <strong>Chilika</strong> = largest brackish/lagoon · <strong>Sambhar</strong> = largest inland saline · <strong>Vembanad</strong> = longest!"
+        },
+        {
+          kind: "cards",
+          heading: "Lakes, 18 Biosphere Reserves &amp; 11 Classical Languages",
+          items: [byId[1].formulas[7], byId[1].formulas[8], byId[1].formulas[9]]
+        }
+      ]
+    },
+    {
+      id: 10,
+      title: "Mountain Passes, Rivers, Sanctuaries & Sports Trophies",
+      summary: "Complete India geography map pack + flagship wildlife sanctuaries + trophy match tables",
+      steps: [
+        {
+          kind: "story",
+          heading: "Read India’s Relief Map Left-to-Right",
+          text: [
+            "Every Indian pass, peak, river, and sanctuary sits on a simple geological spine: <strong>Himalayan glaciers</strong> feed the Indus, Ganga, and Brahmaputra; the <strong>Satpura range</strong> traps Narmada &amp; Tapi in parallel west-flowing rift valleys; and the <strong>Western Ghats</strong> tilt the Deccan eastwards so Godavari, Krishna &amp; Kaveri build Bay of Bengal deltas.",
+            "<strong>Quick trophy traps:</strong> <em>Thomas Cup</em> = Men’s Badminton vs. <em>Uber Cup</em> = Women’s · <em>Durand Cup</em> = Asia’s oldest football tournament (1888) · <em>Nehru Trophy</em> is BOTH Hockey and Kerala’s Vembanad Boat Race (<em>Vallam Kali</em>)!"
+          ],
+          tip: "Western Ghats gaps north → south: <strong>Thal</strong> (Mumbai–Nashik) → <strong>Bhor</strong> (Mumbai–Pune) → <strong>Pal</strong> (KL–TN) → <strong>Shencottah</strong> (Madurai–Kollam)."
+        },
+        {
+          kind: "cards",
+          heading: "Passes, Rivers, Sanctuaries, Peaks &amp; Trophies",
+          items: [byId[1].formulas[10], byId[1].formulas[11], byId[1].formulas[12], byId[1].formulas[13], byId[2].formulas[7]]
+        }
       ]
     }
   ];
@@ -258,7 +350,8 @@ window.SITE_COURSE = (function () {
     }],
     chapters: [
       ["Geography, History & Polity", 1, 3],
-      ["World, Awards & Science", 4, 6]
+      ["World, Awards & Science", 4, 6],
+      ["Deep Dives & Stories", 7, 10]
     ],
     sessions
   };

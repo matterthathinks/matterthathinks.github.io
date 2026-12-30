@@ -117,6 +117,9 @@
     .active-filter-bar { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; padding: 9px 12px; border-radius: 11px; background: var(--accent-soft); margin-bottom: 12px; font-size: 0.83rem; }
     .active-filter-bar strong { color: var(--accent); }
     .match-badge { font-size: 0.8rem; font-weight: 600; color: var(--accent); font-variant-numeric: tabular-nums; }
+    .pill.repeat-pyq { background: #fef3c7; color: #92400e; border-color: #f59e0b; font-weight: 600; }
+    .pill.repeat-ov { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); font-weight: 600; }
+    [data-theme="dark"] .pill.repeat-pyq { background: rgba(245, 158, 11, 0.18); color: #fcd34d; border-color: rgba(245, 158, 11, 0.55); }
     .sec-divider { font-size: 0.72rem; text-transform: uppercase; letter-spacing: .07em; font-weight: 700; color: var(--muted); margin: 4px 0 2px; }
 
     .frac { display: inline-flex; flex-direction: column; align-items: center; vertical-align: middle; margin: 0 2px; font-size: 0.9em; line-height: 1.08; }
@@ -232,6 +235,9 @@
           <label style="font-size:0.84rem;display:flex;gap:6px;align-items:center;cursor:pointer;">
             <input type="checkbox" id="fSkipDup" checked /> Skip duplicates
           </label>
+          <label style="font-size:0.84rem;display:flex;gap:6px;align-items:center;cursor:pointer;" title="Show only questions that repeated across papers or years">
+            <input type="checkbox" id="fRepeatOnly" /> Repeated only
+          </label>
           <label style="font-size:0.84rem;display:flex;gap:6px;align-items:center;cursor:pointer;">
             <input type="checkbox" id="fShuffle" checked /> Shuffle
           </label>
@@ -264,6 +270,7 @@
           <strong id="dPos">1 / 10</strong>
           <span class="pill accent" id="dTopic"></span>
           <span class="pill" id="dMeta"></span>
+          <span class="pill hidden" id="dRepeat"></span>
         </div>
         <div class="row">
           <span class="pill" id="dTimer">Untimed</span>
@@ -667,6 +674,7 @@ function getMatchingRefs() {
   const exam = $("fExam").value;
   const diff = $("fDiff").value;
   const skipDup = $("fSkipDup").checked;
+  const repeatOnly = $("fRepeatOnly").checked;
 
   let source = [];
   if (topic !== "ALL" && topicsObj[topic]) {
@@ -690,6 +698,7 @@ function getMatchingRefs() {
     if (exam !== "ALL" && r.exam !== exam) return false;
     if (diff !== "ALL" && r.difficulty !== diff) return false;
     if (skipDup && r.dup) return false;
+    if (repeatOnly && !(r.alsoIn && r.alsoIn.length)) return false;
     return true;
   });
 }
@@ -885,12 +894,14 @@ $("fSubtopic").onchange = () => { updateMatchInfo(); renderPopularChips(); rende
 $("fExam").onchange = updateMatchInfo;
 $("fDiff").onchange = updateMatchInfo;
 $("fSkipDup").onchange = updateMatchInfo;
+$("fRepeatOnly").onchange = updateMatchInfo;
 $("topicSearch").oninput = () => { renderPopularChips(); renderTopicTree(); };
 $("btnClearFilters").onclick = () => {
   curPillar = "ALL";
   syncPillarTabs();
   $("fExam").value = "ALL";
   $("fDiff").value = "ALL";
+  $("fRepeatOnly").checked = false;
   $("topicSearch").value = "";
   populateChaptersAndTopics("ALL", "ALL", "ALL");
   updateMatchInfo();
@@ -1019,6 +1030,16 @@ function renderQ() {
   const subSlug = it.ref.sub || q.subtopic;
   $("dTopic").textContent = subSlug ? `${tLbl} · ${fmtSub(subSlug)}` : tLbl;
   $("dMeta").textContent = `${(it.ref.exam || "").toUpperCase()} ${it.ref.year || ""} · ${q.difficulty || "—"}`;
+  const alsoIn = it.ref.alsoIn || [];
+  if (alsoIn.length) {
+    $("dRepeat").className = it.ref.crossYear ? "pill repeat-pyq" : "pill repeat-ov";
+    $("dRepeat").textContent = it.ref.crossYear
+      ? `★ Repeated PYQ · Also in ${alsoIn.join(", ")}`
+      : `↻ Also in ${alsoIn.join(", ")}`;
+  } else {
+    $("dRepeat").className = "pill hidden";
+    $("dRepeat").textContent = "";
+  }
 
   if (it.p && it.p.text) {
     $("dPassage").classList.remove("hidden");
