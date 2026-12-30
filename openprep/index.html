@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OpenPrep — Free MBA &amp; Banking Exam Prep | No Signup, No Paywall</title>
+  <meta name="description" content="Free, open-access preparation hub for CAT, XAT, SNAP, SBI, IBPS RRB &amp; RBI exams. 59 papers (5,315 unique PYQs), cross-paper topic drills, 4 subject hubs, and clean printable A4 PDFs — no signup required." />
+  <link rel="canonical" href="https://matterthathinks.github.io/openprep/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="OpenPrep — Free MBA &amp; Banking Exam Prep" />
+  <meta property="og:description" content="59 timed mocks &amp; packs, 5,315 unique PYQs, topic-wise drills, 4 structured concept hubs, and clutter-free printable question papers." />
+  <meta property="og:url" content="https://matterthathinks.github.io/openprep/" />
+  <meta name="twitter:card" content="summary" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" /></noscript>
+  <style>
+    :root {
+      --bg: #f6f3ee; --card: #fffdfa; --subtle: #f1ece3; --ink: #1c2128;
+      --ink-soft: #4e5662; --muted: #6e7682; --line: #e4ded3; --line-strong: #cec6b8;
+      --accent: #1d5c56; --accent-soft: #e3efec; --on-accent: #fff;
+      --amber: #8f6200; --amber-soft: #f8f0dc;
+      --shadow: 0 1px 2px rgba(30,25,15,.04), 0 8px 24px rgba(30,25,15,.045);
+      --serif: Fraunces, "Iowan Old Style", Georgia, serif;
+      --sans: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, system-ui, sans-serif;
+    }
+    [data-theme="dark"] {
+      --bg: #101317; --card: #171b21; --subtle: #1e232b; --ink: #eae7e1;
+      --ink-soft: #b4bbc5; --muted: #8b93a0; --line: #282e37; --line-strong: #39414d;
+      --accent: #79c7bc; --accent-soft: #1a2d2d; --on-accent: #0c1716;
+      --amber: #e0b868; --amber-soft: #292214;
+      --shadow: none;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg); color: var(--ink); font-family: var(--sans);
+      font-size: 15px; line-height: 1.58; -webkit-font-smoothing: antialiased;
+      transition: background .18s ease, color .18s ease;
+    }
+    a { color: inherit; text-decoration: none; }
+    svg.ico { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; display: block; }
+    header.top {
+      position: sticky; top: 0; z-index: 20; background: var(--bg);
+      border-bottom: 1px solid var(--line); height: 58px; padding: 0 18px;
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    }
+    .brand { font-family: var(--serif); font-size: 1.28rem; font-weight: 600; letter-spacing: -.015em; display: inline-flex; align-items: center; gap: 8px; }
+    .brand span { font-size: 0.65rem; font-family: var(--sans); font-weight: 700; text-transform: uppercase; letter-spacing: .07em; padding: 2px 7px; border-radius: 99px; background: var(--accent-soft); color: var(--accent); }
+    .top-nav { display: flex; align-items: center; gap: 6px; }
+    .nav-link { font-size: 0.82rem; font-weight: 500; color: var(--ink-soft); padding: 6px 10px; border-radius: 8px; transition: background .13s, color .13s; }
+    .nav-link:hover { background: var(--subtle); color: var(--ink); }
+    .icon-btn {
+      width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--line);
+      background: var(--card); color: var(--ink-soft); display: inline-flex;
+      align-items: center; justify-content: center; cursor: pointer; transition: all .14s;
+    }
+    .icon-btn:hover { border-color: var(--accent); background: var(--subtle); color: var(--ink); }
+    main { max-width: 920px; margin: 0 auto; padding: 36px 20px 64px; }
+    .eyebrow { font-size: 11px; text-transform: uppercase; letter-spacing: .12em; color: var(--accent); font-weight: 700; margin-bottom: 10px; }
+    h1 { font-family: var(--serif); font-size: clamp(2.1rem, 5vw, 3.1rem); font-weight: 600; line-height: 1.1; letter-spacing: -.025em; margin-bottom: 12px; }
+    .lead { font-size: 1.02rem; color: var(--ink-soft); max-width: 640px; margin-bottom: 18px; }
+    .stats-row { display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 0.82rem; color: var(--muted); font-variant-numeric: tabular-nums; margin-bottom: 24px; }
+    .stats-row strong { color: var(--ink); }
+    .cta-row { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 34px; }
+    .btn {
+      padding: 10px 18px; border-radius: 11px; border: 1px solid var(--line);
+      background: var(--card); color: var(--ink); font-size: 0.88rem; font-weight: 600;
+      display: inline-flex; align-items: center; gap: 7px; transition: all .14s;
+    }
+    .btn:hover { border-color: var(--accent); background: var(--subtle); }
+    .btn-primary { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+    .btn-primary:hover { filter: brightness(0.95); background: var(--accent); }
+    .sec-label {
+      font-size: 11px; text-transform: uppercase; letter-spacing: .1em;
+      color: var(--muted); font-weight: 700; margin: 28px 2px 12px;
+      display: flex; align-items: center; gap: 10px;
+    }
+    .sec-label::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+    .exam-strip { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 9px; }
+    @media (max-width: 820px) { .exam-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+    @media (max-width: 520px) { .exam-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    .exam-pill {
+      background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+      padding: 13px 14px; box-shadow: var(--shadow); transition: all .14s;
+      display: flex; flex-direction: column; gap: 2px;
+    }
+    .exam-pill:hover { border-color: var(--accent); background: var(--accent-soft); transform: translateY(-1px); }
+    .exam-pill strong { font-family: var(--serif); font-size: 1.08rem; font-weight: 600; }
+    .exam-pill span { font-size: 0.72rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+    .exam-pill small { font-size: 0.66rem; text-transform: uppercase; letter-spacing: .06em; color: var(--accent); font-weight: 700; }
+    .pillar-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    @media (max-width: 640px) { .pillar-grid { grid-template-columns: 1fr; } .top-nav .nav-link { display: none; } }
+    .pillar-card {
+      background: var(--card); border: 1px solid var(--line); border-radius: 18px;
+      padding: 20px 22px; box-shadow: var(--shadow); display: flex;
+      flex-direction: column; justify-content: space-between; gap: 10px;
+      transition: all .15s;
+    }
+    .pillar-card:hover { border-color: var(--accent); background: var(--subtle); transform: translateY(-1px); }
+    .pillar-card.accent { border-color: var(--accent); background: var(--accent-soft); }
+    .pillar-cat { font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; color: var(--amber); margin-bottom: 4px; }
+    .pillar-card h2 { font-family: var(--serif); font-size: 1.28rem; font-weight: 600; margin-bottom: 4px; line-height: 1.25; }
+    .pillar-card p { font-size: 0.84rem; color: var(--ink-soft); line-height: 1.55; }
+    .pillar-go { font-size: 0.78rem; font-weight: 600; color: var(--accent); }
+    .mtt-essay-strip {
+      display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+      background: var(--card); border: 1px solid var(--line); border-left: 3px solid var(--accent);
+      border-radius: 12px; padding: 12px 16px; margin-top: 32px; transition: all .14s;
+    }
+    .mtt-essay-strip:hover { border-color: var(--accent); background: var(--subtle); }
+    .mtt-essay-strip .es-meta { font-size: 0.72rem; text-transform: uppercase; letter-spacing: .07em; color: var(--accent); font-weight: 700; margin-right: 8px; }
+    .mtt-essay-strip .es-title { font-family: var(--serif); font-size: 0.98rem; font-weight: 600; }
+    .mtt-essay-strip .es-cta { font-size: 0.78rem; font-weight: 600; color: var(--accent); white-space: nowrap; }
+    footer {
+      border-top: 1px solid var(--line); padding: 20px; text-align: center;
+      font-size: 0.78rem; color: var(--muted);
+    }
+    footer a { color: var(--ink-soft); text-decoration: underline; text-underline-offset: 2px; }
+    footer a:hover { color: var(--accent); }
+  </style>
+  <script data-goatcounter="https://ashutoshnayak.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="./">OpenPrep <span>Free</span></a>
+    <nav class="top-nav">
+      <a class="nav-link" href="mock-tests/">Mocks</a>
+      <a class="nav-link" href="mock-tests/topic-drill.html">Topic Drill</a>
+      <a class="nav-link" href="mock-tests/print.html">Printable PDFs</a>
+      <button type="button" class="icon-btn" id="btnTheme" title="Toggle theme" aria-label="Toggle theme"></button>
+    </nav>
+  </header>
+
+  <main>
+    <p class="eyebrow">Open-Access · Zero Signup · No Paywall</p>
+    <h1>MBA &amp; Banking prep, minus the clutter.</h1>
+    <p class="lead">Clean, timed exam simulators, topic-wise PYQ drills, structured concept hubs, and printable A4 question papers — built to stay free and distraction-free.</p>
+
+    <div class="stats-row">
+      <span><strong>59</strong> Papers &amp; GA sets</span>
+      <span><strong>5,315</strong> Unique PYQs</span>
+      <span><strong>86</strong> Indexed topics</span>
+      <span><strong>4</strong> Concept &amp; formula hubs</span>
+    </div>
+
+    <div class="cta-row">
+      <a class="btn btn-primary" href="mock-tests/">Open Mock Portal →</a>
+      <a class="btn" href="mock-tests/topic-drill.html">Topic-Wise Drill</a>
+      <a class="btn" href="mock-tests/print.html">Download / Print PYQs</a>
+    </div>
+
+    <div class="sec-label">Jump straight into an exam</div>
+    <div class="exam-strip">
+      <a class="exam-pill" href="mock-tests/#family=cat">
+        <small>MBA</small><strong>CAT</strong><span>24 official slots</span>
+      </a>
+      <a class="exam-pill" href="mock-tests/#family=xat">
+        <small>MBA</small><strong>XAT</strong><span>4 official papers</span>
+      </a>
+      <a class="exam-pill" href="mock-tests/#family=snap">
+        <small>MBA</small><strong>SNAP</strong><span>6 full + 1 drill</span>
+      </a>
+      <a class="exam-pill" href="mock-tests/#family=sbi">
+        <small>Banking</small><strong>SBI</strong><span>Clerk &amp; PO · 15 sets</span>
+      </a>
+      <a class="exam-pill" href="mock-tests/#family=ibps-rrb">
+        <small>Banking</small><strong>IBPS RRB</strong><span>Clerk &amp; PO · 5 pre</span>
+      </a>
+      <a class="exam-pill" href="mock-tests/#family=rbi">
+        <small>Regulatory</small><strong>RBI Grade A</strong><span>2 Paper-I mocks</span>
+      </a>
+    </div>
+
+    <div class="sec-label">Study pillars &amp; resources</div>
+    <div class="pillar-grid">
+      <a class="pillar-card accent" href="mock-tests/">
+        <div>
+          <div class="pillar-cat">Simulator · 5,384 Qs</div>
+          <h2>Mock Test Portal</h2>
+          <p>TCS iON-style split-pane mocks with sectional timers, Blind Retry, What-If score simulator, mistake notes, and per-exam Topic Practice.</p>
+        </div>
+        <span class="pillar-go">Open Mock Portal →</span>
+      </a>
+
+      <a class="pillar-card" href="mock-tests/print.html">
+        <div>
+          <div class="pillar-cat">Zero Signup · A4 PDF</div>
+          <h2>Printable PYQ Archive</h2>
+          <p>Clean, watermark-free question papers ready to print or Save as PDF — pick Questions Only, Questions + Answer Key, or Full Solutions.</p>
+        </div>
+        <span class="pillar-go">Browse Printable Papers →</span>
+      </a>
+
+      <a class="pillar-card" href="quants/">
+        <div>
+          <div class="pillar-cat">1,875 Unique PYQs</div>
+          <h2>Quants Hub</h2>
+          <p>Arithmetic, Algebra, Geometry, Number System, Modern Maths &amp; DI — active-recall formulas, SVG charts, and Speed Maths trainer.</p>
+        </div>
+        <span class="pillar-go">Open Quants →</span>
+      </a>
+
+      <a class="pillar-card" href="reasoning/">
+        <div>
+          <div class="pillar-cat">1,537 Unique PYQs</div>
+          <h2>Reasoning Hub</h2>
+          <p>Puzzles, Seating, Verbal &amp; Banking Logic, Analytical LR, Critical Reasoning, Data Sufficiency, and XAT Decision Making.</p>
+        </div>
+        <span class="pillar-go">Open Reasoning →</span>
+      </a>
+
+      <a class="pillar-card" href="english/">
+        <div>
+          <div class="pillar-cat">1,360 Unique PYQs</div>
+          <h2>English Hub</h2>
+          <p>Root-based vocabulary (685 words), grammar rules, idioms &amp; collocations, reading &amp; logic, plus the Descriptive Writing Lab.</p>
+        </div>
+        <span class="pillar-go">Open English →</span>
+      </a>
+
+      <a class="pillar-card" href="gk/">
+        <div>
+          <div class="pillar-cat">543 PYQs · 2 Past-Year GA Sets</div>
+          <h2>GA, GK &amp; Computer Hub</h2>
+          <p>Banking/RBI/SEBI frameworks, government schemes, static &amp; XAT GK tables, Computer Aptitude cheat sheets, and Mains GA question sets.</p>
+        </div>
+        <span class="pillar-go">Open GA &amp; GK →</span>
+      </a>
+    </div>
+
+    <a class="mtt-essay-strip" data-mtt-essay="mocks" href="https://matterthathinks.substack.com/p/the-cost-of-having-an-exit?utm_source=mtt_mocks&utm_medium=curated_link" target="_blank" rel="noopener">
+      <span><span class="es-meta">Read this week</span><span class="es-title">The Cost of Having an Exit — Why escaping failing public institutions makes them harder to fix</span></span>
+      <span class="es-cta">Read essay ↗</span>
+    </a>
+  </main>
+
+  <footer>
+    OpenPrep — free, open-access exam prep · Optional cross-device sync saves locally first · Quietly hosted alongside <a href="../">Matter That Thinks</a>
+  </footer>
+
+  <script>
+    const SUN = '<svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></svg>';
+    const MOON = '<svg class="ico" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>';
+    function applyTheme(t) {
+      document.documentElement.dataset.theme = t;
+      document.getElementById("btnTheme").innerHTML = t === "dark" ? SUN : MOON;
+    }
+    let initT = "light";
+    try {
+      const raw = localStorage.getItem("mockTestThemeV1") || localStorage.getItem("mtt-theme") || "light";
+      initT = raw.replace(/"/g, "").trim();
+    } catch (e) {}
+    applyTheme(initT === "dark" ? "dark" : "light");
+    document.getElementById("btnTheme").onclick = () => {
+      const nx = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+      applyTheme(nx);
+      try { localStorage.setItem("mockTestThemeV1", JSON.stringify(nx)); } catch (e) {}
+    };
+  </script>
+  <script src="../mtt-sync.js" defer></script>
+</body>
+</html>

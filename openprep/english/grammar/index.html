@@ -1,0 +1,86 @@
+﻿<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grammar Practice — Rules, Error Spotting &amp; Quizzes | Matter That Thinks</title>
+  <meta name="description" content="Free English grammar guide and 230 basic-to-advanced practice questions covering error spotting, phrase replacement, tenses, conditionals, voice, speech, prepositions, modifiers, and inversion for CAT, SNAP &amp; banking exams." />
+  <link rel="canonical" href="https://matterthathinks.github.io/openprep/english/grammar/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Grammar Practice — Rules, Error Spotting &amp; Quizzes" />
+  <meta property="og:description" content="Interactive grammar rules and 230 timed MCQ questions with explanations, elimination, retry drills, and topic tracking." />
+  <meta property="og:url" content="https://matterthathinks.github.io/openprep/english/grammar/" />
+  <meta name="twitter:card" content="summary" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script data-goatcounter="https://ashutoshnayak.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body>
+  <div id="app"></div>
+  <script src="data/rules.js"></script>
+  <script src="data/questions.js"></script>
+  <script src="data/course.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+    startSite({
+      key: "grammar.v1",
+      legacyKey: "varc_hub_grammar",
+      title: "Grammar",
+      questions: window.GRAMMAR_QUESTIONS,
+      rules: window.SITE_RULES,
+      course: window.SITE_COURSE,
+      topicOrder: [
+        "Pair Nouns & Verbs",
+        "Pronoun Case (Who/Whom)",
+        "Parts of Speech & -ly Traps",
+        "Word-Spacing Traps",
+        "Articles & Few/Little",
+        "Comparatives & Superlatives",
+        "Gerund vs Infinitive",
+        "Tenses & Sequence",
+        "Conditionals",
+        "Modals & Mixed Conditionals",
+        "Direct & Indirect Speech",
+        "Active & Passive Voice",
+        "Prepositions & Conjunctions",
+        "Modifiers & Parallelism",
+        "Question Tags & Inversion",
+        "Hardly, Scarcely & Inversion",
+        "Agreement & Sentence Errors",
+        "Phrase Replacement",
+        "Mixed Error Spotting"
+      ],
+      levels: [
+        { id: "all", label: "All" },
+        { id: "basic", label: "Basic" },
+        { id: "advanced", label: "Advanced" }
+      ],
+      flashcards: false,
+      ruleMap: {
+        "Pair Nouns & Verbs": [1],
+        "Pronoun Case (Who/Whom)": [2, 36],
+        "Parts of Speech & -ly Traps": [3],
+        "Word-Spacing Traps": [4],
+        "Direct & Indirect Speech": [5],
+        "Active & Passive Voice": [5, 28],
+        "Conditionals": [8, 24],
+        "Tenses & Sequence": [9],
+        "Articles & Few/Little": [10],
+        "Prepositions & Conjunctions": [22, 35],
+        "Modifiers & Parallelism": [12],
+        "Question Tags & Inversion": [13, 27],
+        "Agreement & Sentence Errors": [22, 25, 28, 36],
+        "Comparatives & Superlatives": [24],
+        "Modals & Mixed Conditionals": [24, 28],
+        "Gerund vs Infinitive": [24],
+        "Hardly, Scarcely & Inversion": [27],
+        "Phrase Replacement": [29],
+        "Mixed Error Spotting": [30, 35, 36]
+      }
+    });
+  </script>
+<script src="../../../mtt-sync.js" defer></script>
+</body>
+</html>

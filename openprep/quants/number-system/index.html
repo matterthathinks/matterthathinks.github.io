@@ -1,0 +1,40 @@
+﻿<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Number System — Formulas, Tricks &amp; Practice | Matter That Thinks</title>
+  <meta name="description" content="Guided Number System chapter covering LCM &amp; HCF, factors of composite numbers, Euler totient, Fermat theorem, and divisibility rules — 21 offline HTML formulas." />
+  <link rel="canonical" href="https://matterthathinks.github.io/openprep/quants/number-system/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Number System — Formulas, Tricks &amp; Practice" />
+  <meta property="og:description" content="3 guided sessions and 21 crisp formulas covering factors, HCF-LCM, Euler, Fermat, and divisibility." />
+  <meta property="og:url" content="https://matterthathinks.github.io/openprep/quants/number-system/" />
+  <meta name="twitter:card" content="summary" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <script data-goatcounter="https://ashutoshnayak.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body>
+  <div id="app"></div>
+  <script src="data/rules.js"></script>
+  <script src="data/questions.js"></script>
+  <script src="data/course.js"></script>
+  <script src="../js/app.js"></script>
+  <script>
+    startQuantSite({
+      key: "quants.number-system.v1",
+      title: "Number System",
+      chapterLabel: "Chapter 04",
+      homeUrl: "../index.html",
+      questions: window.NUMBER_SYSTEM_QUESTIONS,
+      rules: window.SITE_RULES,
+      course: window.SITE_COURSE,
+      ruleMap: Object.fromEntries(window.SITE_RULES.map(r => [r.title, [r.id]]))
+    });
+  </script>
+<script src="../../../mtt-sync.js" defer></script>
+</body>
+</html>

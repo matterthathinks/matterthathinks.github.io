@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Printable PYQ PDFs — Free, No Signup | OpenPrep</title>
+  <meta name="description" content="Clean, clutter-free printable question papers for CAT, XAT, SNAP, SBI, IBPS RRB &amp; RBI. Zero signup, zero watermarks — choose Questions Only, Answer Key, or Full Solutions and Save as PDF." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'" />
+  <style>
+    :root {
+      --bg: #f6f3ee; --card: #fffdfa; --subtle: #f1ece3; --ink: #1c2128;
+      --ink-soft: #4e5662; --muted: #6e7682; --line: #e4ded3;
+      --accent: #1d5c56; --accent-soft: #e3efec; --on-accent: #fff;
+      --ok: #1c7a47; --ok-soft: #e7f3ec;
+      --serif: Fraunces, Georgia, serif;
+      --sans: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    [data-theme="dark"] {
+      --bg: #101317; --card: #171b21; --subtle: #1e232b; --ink: #eae7e1;
+      --ink-soft: #b4bbc5; --muted: #8b93a0; --line: #282e37;
+      --accent: #79c7bc; --accent-soft: #1a2d2d; --on-accent: #0c1716;
+      --ok: #6fd39a; --ok-soft: #16291f;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background: var(--bg); color: var(--ink); font-family: var(--sans); font-size: 14.5px; line-height: 1.55; -webkit-font-smoothing: antialiased; }
+    svg.ico { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; display: block; }
+    header.toolbar {
+      position: sticky; top: 0; z-index: 20; background: var(--bg); border-bottom: 1px solid var(--line);
+      padding: 10px 18px; display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+    }
+    .tb-left, .tb-right { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .brand { font-family: var(--serif); font-size: 1.12rem; font-weight: 600; color: var(--ink); text-decoration: none; }
+    .icon-btn {
+      width: 32px; height: 32px; border-radius: 50%; border: 1px solid var(--line); background: var(--card);
+      color: var(--ink-soft); display: inline-flex; align-items: center; justify-content: center; cursor: pointer; text-decoration: none;
+    }
+    .icon-btn:hover { border-color: var(--accent); background: var(--subtle); color: var(--ink); }
+    .btn {
+      padding: 7px 13px; border-radius: 9px; border: 1px solid var(--line); background: var(--card);
+      color: var(--ink); font-size: 0.82rem; font-weight: 500; cursor: pointer; font-family: inherit;
+      display: inline-flex; align-items: center; gap: 6px; text-decoration: none;
+    }
+    .btn:hover { border-color: var(--accent); background: var(--subtle); }
+    .btn-primary { background: var(--accent); border-color: var(--accent); color: var(--on-accent); font-weight: 600; }
+    .mode-seg { display: inline-flex; background: var(--subtle); border: 1px solid var(--line); border-radius: 10px; padding: 2px; gap: 2px; }
+    .mode-seg button {
+      border: none; background: transparent; color: var(--muted); font-family: inherit;
+      font-size: 0.78rem; font-weight: 600; padding: 5px 10px; border-radius: 8px; cursor: pointer;
+    }
+    .mode-seg button.active { background: var(--card); color: var(--accent); box-shadow: 0 1px 2px rgba(0,0,0,.08); }
+    .wrap { max-width: 860px; margin: 0 auto; padding: 24px 20px 60px; }
+    .hidden { display: none !important; }
+
+    /* Directory View */
+    .eyebrow { font-size: 11px; text-transform: uppercase; letter-spacing: .09em; color: var(--muted); font-weight: 600; margin-bottom: 4px; }
+    h1.dir-h1 { font-family: var(--serif); font-size: 2rem; font-weight: 600; letter-spacing: -.02em; margin-bottom: 6px; }
+    .dir-sub { color: var(--muted); font-size: 0.92rem; margin-bottom: 16px; }
+    .filter-bar { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-bottom: 16px; }
+    .ctrl {
+      padding: 8px 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--card);
+      color: var(--ink); font-size: 0.85rem; font-family: inherit; outline: none;
+    }
+    .ctrl:focus { border-color: var(--accent); }
+    .fam-head { font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); font-weight: 700; margin: 20px 0 8px; }
+    .dir-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(265px, 1fr)); gap: 10px; }
+    .dir-card {
+      background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px;
+      display: flex; flex-direction: column; justify-content: space-between; gap: 10px;
+    }
+    .dir-card h3 { font-family: var(--serif); font-size: 0.98rem; font-weight: 600; line-height: 1.3; margin-bottom: 3px; }
+    .dir-meta { font-size: 0.75rem; color: var(--muted); }
+    .dir-links { display: flex; gap: 6px; flex-wrap: wrap; }
+    .dir-links a {
+      font-size: 0.72rem; font-weight: 600; padding: 3px 9px; border-radius: 7px;
+      border: 1px solid var(--line); background: var(--bg); color: var(--ink); text-decoration: none;
+    }
+    .dir-links a:hover { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); }
+    .dir-links a.pri { background: var(--accent-soft); border-color: transparent; color: var(--accent); }
+
+    /* Paper Print Sheet */
+    .paper-sheet {
+      background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 32px 36px;
+    }
+    .sheet-head { border-bottom: 2px solid var(--ink); padding-bottom: 14px; margin-bottom: 22px; }
+    .sheet-brand { font-size: 0.72rem; text-transform: uppercase; letter-spacing: .12em; color: var(--muted); font-weight: 700; margin-bottom: 4px; }
+    .sheet-head h1 { font-family: var(--serif); font-size: 1.65rem; font-weight: 600; line-height: 1.2; margin-bottom: 6px; }
+    .sheet-meta { font-size: 0.82rem; color: var(--ink-soft); display: flex; gap: 14px; flex-wrap: wrap; }
+    .sec-head {
+      margin: 26px 0 12px; padding: 7px 12px; background: var(--subtle);
+      border-left: 3px solid var(--accent); font-family: var(--serif); font-size: 1.15rem; font-weight: 600;
+      display: flex; justify-content: space-between; align-items: baseline; break-after: avoid;
+    }
+    .sec-head small { font-family: var(--sans); font-size: 0.76rem; color: var(--muted); font-weight: 500; }
+    .passage-box {
+      border: 1px solid var(--line); background: var(--bg); border-radius: 8px;
+      padding: 13px 16px; margin: 14px 0 12px; font-size: 0.88rem; line-height: 1.62;
+      break-inside: avoid;
+    }
+    .passage-lbl { font-size: 0.72rem; text-transform: uppercase; letter-spacing: .07em; font-weight: 700; color: var(--accent); margin-bottom: 6px; }
+    .q-block {
+      margin: 0 0 15px; padding-bottom: 12px; border-bottom: 1px solid var(--line);
+      break-inside: avoid; page-break-inside: avoid;
+    }
+    .q-stem { font-size: 0.92rem; line-height: 1.56; margin-bottom: 7px; }
+    .q-num { font-weight: 700; margin-right: 5px; }
+    .opts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px 18px; margin: 6px 0 4px 20px; font-size: 0.86rem; }
+    .opts.single-col { grid-template-columns: 1fr; }
+    .opt-row { display: flex; gap: 6px; align-items: flex-start; }
+    .opt-row b { min-width: 18px; }
+    .tita-line { margin: 6px 0 2px 20px; font-size: 0.82rem; color: var(--muted); font-style: italic; }
+    .sol-box {
+      margin: 8px 0 0 20px; padding: 8px 11px; border-left: 3px solid var(--ok);
+      background: var(--ok-soft); border-radius: 0 6px 6px 0; font-size: 0.83rem; line-height: 1.52;
+    }
+    .key-section { margin-top: 28px; break-before: page; page-break-before: always; }
+    .key-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 6px; margin-top: 10px; }
+    .key-cell {
+      border: 1px solid var(--line); border-radius: 6px; padding: 5px 8px;
+      font-size: 0.78rem; display: flex; justify-content: space-between; font-variant-numeric: tabular-nums;
+    }
+    .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: 0.85em; margin: 0 2px; }
+    .frac > span:first-child { border-bottom: 1px solid currentColor; padding: 0 3px; }
+    .frac > span:last-child { padding: 0 3px; }
+    table { width: 100%; border-collapse: collapse; margin: 8px 0; font-size: 0.82rem; }
+    th, td { border: 1px solid var(--line); padding: 5px 8px; text-align: left; }
+    th { background: var(--subtle); font-weight: 600; }
+    .table-wrap { overflow-x: auto; }
+    .diagram-wrap { text-align: center; margin: 8px 0; break-inside: avoid; }
+    .diagram-wrap svg, .passage-box svg, .q-stem svg { max-width: 100%; height: auto; }
+    .sheet-foot { margin-top: 24px; padding-top: 10px; border-top: 1px solid var(--line); font-size: 0.72rem; color: var(--muted); display: flex; justify-content: space-between; }
+
+    @media (max-width: 640px) {
+      .paper-sheet { padding: 20px 18px; }
+      .opts { grid-template-columns: 1fr; }
+    }
+    @media print {
+      @page { size: A4; margin: 14mm 12mm; }
+      body { background: #fff !important; color: #000 !important; font-size: 10.5pt; line-height: 1.42; }
+      header.toolbar, .no-print { display: none !important; }
+      .wrap { max-width: none !important; padding: 0 !important; margin: 0 !important; }
+      .paper-sheet { border: none !important; border-radius: 0 !important; padding: 0 !important; background: #fff !important; }
+      .passage-box { background: #fafafa !important; border-color: #bbb !important; }
+      .sec-head { background: #f2f2f2 !important; border-left-color: #222 !important; color: #000 !important; }
+      .sol-box { background: #f5f5f5 !important; border-left-color: #222 !important; color: #000 !important; }
+      th { background: #f0f0f0 !important; }
+      th, td, .key-cell { border-color: #999 !important; }
+      a { color: #000 !important; text-decoration: none !important; }
+    }
+  </style>
+  <script data-goatcounter="https://ashutoshnayak.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body>
+<header class="toolbar no-print">
+  <div class="tb-left">
+    <a class="icon-btn" href="../" title="OpenPrep Home" aria-label="OpenPrep Home">
+      <svg class="ico" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h5v-6h4v6h5V9.5"/></svg>
+    </a>
+    <a class="icon-btn" href="index.html" title="Mock Tests" aria-label="Back to Mock Tests">
+      <svg class="ico" viewBox="0 0 24 24"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+    </a>
+    <a class="brand" href="print.html">Printable PYQs</a>
+  </div>
+  <div class="tb-right">
+    <div class="mode-seg hidden" id="modeSeg" role="group" aria-label="Print mode">
+      <button type="button" data-mode="questions">Questions</button>
+      <button type="button" data-mode="key">Q + Key</button>
+      <button type="button" data-mode="solutions">Full Solutions</button>
+    </div>
+    <button type="button" class="btn btn-primary hidden" id="btnPrint" onclick="window.print()">
+      <svg class="ico" viewBox="0 0 24 24"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+      Print / Save PDF
+    </button>
+    <button type="button" class="icon-btn" id="btnTheme" title="Toggle theme" aria-label="Toggle theme"></button>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="dirView">
+    <p class="eyebrow">OpenPrep · Zero Signup · Clutter-Free A4</p>
+    <h1 class="dir-h1">Printable PYQs &amp; Mocks</h1>
+    <p class="dir-sub">Pick any paper below and choose <strong>Questions only</strong>, <strong>Questions + Answer Key</strong>, or <strong>Full Solutions</strong>. Hit <em>Print / Save PDF</em> — no login, no watermark, no spam.</p>
+    <div class="filter-bar">
+      <input type="search" id="dirSearch" class="ctrl" style="flex:1;min-width:200px;" placeholder="Search exam, year, or paper…" />
+      <select id="dirFam" class="ctrl"><option value="ALL">All Exams</option></select>
+    </div>
+    <div id="dirContent"><p class="dir-sub">Loading catalog…</p></div>
+  </section>
+
+  <section id="sheetView" class="hidden">
+    <div class="no-print" style="margin-bottom:12px;">
+      <a class="btn" href="print.html">← All Printable Papers</a>
+    </div>
+    <article class="paper-sheet" id="sheetContent"></article>
+  </section>
+</main>
+
+<script>
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+const LETTERS = ["A","B","C","D","E"];
+const FAM_LABELS = { cat:"CAT", xat:"XAT", snap:"SNAP", sbi:"SBI", "ibps-rrb":"IBPS RRB", ibps:"IBPS", rbi:"RBI" };
+const SUN = '<svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></svg>';
+const MOON = '<svg class="ico" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>';
+
+function applyTheme(t) {
+  document.documentElement.dataset.theme = t;
+  $("btnTheme").innerHTML = t === "dark" ? SUN : MOON;
+}
+let initT = "light";
+try { initT = (localStorage.getItem("mockTestThemeV1") || "light").replace(/"/g,"").trim(); } catch (e) {}
+applyTheme(initT === "dark" ? "dark" : "light");
+$("btnTheme").onclick = () => {
+  const nx = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+  applyTheme(nx); try { localStorage.setItem("mockTestThemeV1", JSON.stringify(nx)); } catch (e) {}
+};
+
+function renderRich(str) {
+  if (!str) return "";
+  let s = String(str);
+  const hasHtml = /<(?:p|br|table|svg|div|span|strong|em|u|ul|ol|li|sup|sub|blockquote)\b/i.test(s);
+  s = s.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
+  if (!hasHtml) s = s.replace(/\n/g, "<br>");
+  return s;
+}
+function isTita(q) { return q && (q.type === "tita" || q.isTita || !Array.isArray(q.options) || !q.options.length); }
+function ansLabel(q) { return isTita(q) ? String(q.correctValue ?? q.answerText ?? q.answer ?? "") : (LETTERS[q.correctIndex] || "?"); }
+
+let catalog = [];
+let curPaper = null;
+let curMode = "key";
+
+function syncModeBtns() {
+  $("modeSeg").querySelectorAll("button").forEach(b => b.classList.toggle("active", b.dataset.mode === curMode));
+}
+
+function renderPaper(paper) {
+  curPaper = paper;
+  $("dirView").classList.add("hidden");
+  $("sheetView").classList.remove("hidden");
+  $("modeSeg").classList.remove("hidden");
+  $("btnPrint").classList.remove("hidden");
+  syncModeBtns();
+  document.title = `${paper.title} (${curMode === "solutions" ? "Solutions" : curMode === "key" ? "Questions + Key" : "Question Paper"}) | OpenPrep`;
+
+  const totalQs = (paper.sections || []).reduce((s, sec) => s + (sec.questions || []).length, 0);
+  const dur = paper.partDurations
+    ? Object.values(paper.partDurations).reduce((a, v) => a + Number(v || 0), 0)
+    : (paper.sections || []).reduce((a, sec) => a + (sec.durationMinutes || 0), 0);
+
+  let html = `<div class="sheet-head">
+    <div class="sheet-brand">OpenPrep · Free &amp; Open-Access Exam Archive</div>
+    <h1>${esc(paper.title)}</h1>
+    <div class="sheet-meta">
+      <span><strong>${totalQs}</strong> Questions</span>
+      <span><strong>${(paper.sections || []).length}</strong> Section${(paper.sections || []).length === 1 ? "" : "s"}</span>
+      ${dur ? `<span><strong>${dur}</strong> min</span>` : ""}
+      <span>Mode: <strong>${curMode === "solutions" ? "Full Solutions" : curMode === "key" ? "Questions + Answer Key" : "Questions Only"}</strong></span>
+    </div>
+  </div>`;
+
+  const keyEntries = [];
+  let globalNum = 0;
+
+  (paper.sections || []).forEach(sec => {
+    const qs = sec.questions || [];
+    html += `<div class="sec-head"><span>${esc(sec.name)}</span><small>${qs.length} Qs${sec.durationMinutes ? ` · ${sec.durationMinutes} min` : ""}</small></div>`;
+    const pMap = {};
+    (sec.passages || []).forEach(p => { pMap[p.id] = p; });
+    const shownPassages = new Set();
+
+    qs.forEach(q => {
+      globalNum++;
+      if (q.passageId && pMap[q.passageId] && !shownPassages.has(q.passageId)) {
+        shownPassages.add(q.passageId);
+        const p = pMap[q.passageId];
+        const siblings = qs.filter(x => x.passageId === q.passageId).length;
+        html += `<div class="passage-box"><div class="passage-lbl">${esc(p.title || "Passage / Common Data")}${siblings > 1 ? ` · ${siblings} Questions` : ""}</div>${p.image ? `<img src="${p.image}" alt="" style="max-width:100%;margin-bottom:8px;">` : ""}${renderRich(p.text || "")}</div>`;
+      }
+      const marksStr = isTita(q) ? `[+${q.marks ?? 3} / 0]` : `[+${q.marks ?? 1} / −${q.negativeMarks ?? 0.25}]`;
+      const longOpt = (q.options || []).some(o => String(o).replace(/<[^>]+>/g,"").length > 52);
+      html += `<div class="q-block"><div class="q-stem"><span class="q-num">${globalNum}.</span>${q.image ? `<img src="${q.image}" alt="" style="max-width:100%;display:block;margin:6px 0;">` : ""}${renderRich(q.text)} <small style="color:var(--muted);font-size:0.75em;">${marksStr}</small></div>`;
+      if (isTita(q)) {
+        html += `<div class="tita-line">Answer (Type-in): ___________________</div>`;
+      } else {
+        html += `<div class="opts ${longOpt ? "single-col" : ""}">` +
+          (q.options || []).map((o, i) => `<div class="opt-row"><b>(${LETTERS[i] || i+1})</b><span>${renderRich(o)}</span></div>`).join("") + `</div>`;
+      }
+      if (curMode === "solutions") {
+        html += `<div class="sol-box"><strong>Answer: ${esc(ansLabel(q))}</strong>${q.explanation ? `<div style="margin-top:4px;">${renderRich(q.explanation)}</div>` : ""}${q.shortcut ? `<div style="margin-top:4px;"><strong>Shortcut:</strong> ${renderRich(q.shortcut)}</div>` : ""}</div>`;
+      }
+      html += `</div>`;
+      keyEntries.push({ n: globalNum, sec: sec.name, a: ansLabel(q) });
+    });
+  });
+
+  if (curMode === "key") {
+    html += `<div class="key-section"><div class="sec-head"><span>Answer Key</span><small>${keyEntries.length} Qs</small></div><div class="key-grid">` +
+      keyEntries.map(k => `<div class="key-cell"><span>Q${k.n}</span><strong>${esc(k.a)}</strong></div>`).join("") + `</div></div>`;
+  }
+
+  html += `<div class="sheet-foot"><span>OpenPrep — Free, no-signup exam prep archive</span><span>${esc(paper.title)}</span></div>`;
+  $("sheetContent").innerHTML = html;
+}
+
+function renderDir() {
+  const term = ($("dirSearch").value || "").trim().toLowerCase();
+  const fam = $("dirFam").value;
+  const filtered = catalog.filter(p => {
+    if (fam !== "ALL" && (p.family || p.exam) !== fam) return false;
+    if (term && !`${p.title} ${p.examType || ""} ${p.year || ""} ${p.kind || ""}`.toLowerCase().includes(term)) return false;
+    return true;
+  });
+  const byFam = {};
+  filtered.forEach(p => {
+    const f = p.family || p.exam || "other";
+    (byFam[f] = byFam[f] || []).push(p);
+  });
+  const order = ["cat","xat","snap","sbi","ibps-rrb","ibps","rbi"];
+  const fams = Object.keys(byFam).sort((a, b) => (order.indexOf(a) === -1 ? 99 : order.indexOf(a)) - (order.indexOf(b) === -1 ? 99 : order.indexOf(b)));
+  if (!fams.length) { $("dirContent").innerHTML = `<p class="dir-sub">No matching papers.</p>`; return; }
+  $("dirContent").innerHTML = fams.map(f => {
+    const items = byFam[f].slice().sort((a, b) => (b.year || 0) - (a.year || 0) || a.title.localeCompare(b.title));
+    const cards = items.map(p => `<div class="dir-card">
+      <div>
+        <h3>${esc(p.title)}</h3>
+        <div class="dir-meta">${p.questions} Qs · ${p.durationMinutes} min${p.kind === "ga-pack" ? " · GA Set" : ""}</div>
+      </div>
+      <div class="dir-links">
+        <a class="pri" href="print.html?paper=${encodeURIComponent(p.id)}&mode=questions">Questions</a>
+        <a href="print.html?paper=${encodeURIComponent(p.id)}&mode=key">Q + Key</a>
+        ${p.hasExplanations ? `<a href="print.html?paper=${encodeURIComponent(p.id)}&mode=solutions">Solutions</a>` : ""}
+      </div>
+    </div>`).join("");
+    return `<div class="fam-head">${esc(FAM_LABELS[f] || f.toUpperCase())} (${items.length})</div><div class="dir-grid">${cards}</div>`;
+  }).join("");
+}
+
+$("modeSeg").addEventListener("click", e => {
+  const b = e.target.closest("button[data-mode]");
+  if (!b) return;
+  curMode = b.dataset.mode;
+  const p = new URLSearchParams(window.location.search);
+  p.set("mode", curMode);
+  history.replaceState(null, "", window.location.pathname + "?" + p.toString());
+  if (curPaper) renderPaper(curPaper);
+});
+$("dirSearch").oninput = renderDir;
+$("dirFam").onchange = renderDir;
+
+(async function init() {
+  try {
+    const res = await fetch("data/catalog.json");
+    if (!res.ok) throw new Error("HTTP " + res.status);
+    const data = await res.json();
+    catalog = data.papers || [];
+    const fams = [...new Set(catalog.map(p => p.family || p.exam))].sort();
+    $("dirFam").innerHTML = `<option value="ALL">All Exams (${catalog.length})</option>` +
+      fams.map(f => `<option value="${esc(f)}">${esc(FAM_LABELS[f] || f.toUpperCase())}</option>`).join("");
+
+    const params = new URLSearchParams(window.location.search);
+    const pid = params.get("paper");
+    const mode = params.get("mode");
+    if (mode && ["questions","key","solutions"].includes(mode)) curMode = mode;
+    if (pid) {
+      const meta = catalog.find(x => x.id === pid);
+      if (!meta) throw new Error("Paper not found: " + pid);
+      const pr = await fetch(meta.file);
+      if (!pr.ok) throw new Error("HTTP " + pr.status);
+      renderPaper(await pr.json());
+      if (params.get("autoprint") === "1") setTimeout(() => window.print(), 300);
+    } else {
+      renderDir();
+    }
+  } catch (e) {
+    $("dirContent").innerHTML = `<p style="color:#b23b2e;">Could not load catalog/paper: ${esc(e.message)}</p>`;
+  }
+})();
+</script>
+<script src="../../mtt-sync.js" defer></script>
+</body>
+</html>
