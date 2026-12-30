@@ -80,9 +80,7 @@
   document.getElementById("app").innerHTML = `
     <header class="top">
       <div class="top-left">
-        <a class="icon-btn" href="index.html" title="Back to English" aria-label="Back to English" style="width:32px;height:32px;"><svg viewBox="0 0 24 24"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg></a>
-        <a class="icon-btn" href="../" title="OpenPrep" aria-label="OpenPrep Home" style="width:32px;height:32px;"><svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h5v-6h4v6h5V9.5"/></svg></a>
-        <a class="brand" href="index.html">English</a>
+        <nav class="op-bc" aria-label="Breadcrumb"><a class="op-root" href="../">OpenPrep</a><span class="sep">/</span><a class="op-mid" href="index.html">English</a><span class="sep">/</span><span class="cur">Mock</span></nav>
       </div>
       <div class="top-center"></div>
       <div class="top-right">

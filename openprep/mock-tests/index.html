@@ -138,6 +138,12 @@
     text-decoration: none;
     white-space: nowrap;
   }
+  .op-bc { display: inline-flex; align-items: center; gap: 6px; min-width: 0; white-space: nowrap; overflow: hidden; }
+  .op-bc a.op-root { font-family: var(--serif); font-size: 1.15rem; font-weight: 600; letter-spacing: -.015em; color: var(--text-main); text-decoration: none; }
+  .op-bc a.op-root:hover { color: var(--accent); }
+  .op-bc .sep { color: var(--text-muted); font-size: 0.9rem; opacity: 0.55; }
+  .op-bc .cur { font-family: var(--serif); font-size: 1.08rem; font-weight: 500; color: var(--text-soft); text-decoration: none; }
+  .op-bc a.cur:hover { color: var(--accent); }
   .hdr-controls { display: flex; align-items: center; gap: 6px; flex-wrap: nowrap; }
   .icon-btn {
     width: 34px; height: 34px; border-radius: 50%;
@@ -838,13 +844,11 @@
 
 <header class="app-header">
   <div class="brand">
-    <a class="brand-home" href="../" title="Back to OpenPrep" aria-label="Back to OpenPrep">
-      <svg class="ico" viewBox="0 0 24 24"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
-    </a>
-    <a class="brand-home" href="../" title="OpenPrep" aria-label="OpenPrep Home">
-      <svg class="ico" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h5v-6h4v6h5V9.5"/></svg>
-    </a>
-    <a class="brand-name" href="javascript:void(0)" onclick="goHomeSafe()">Mocks</a>
+    <nav class="op-bc" aria-label="Breadcrumb">
+      <a class="op-root" href="../">OpenPrep</a>
+      <span class="sep">/</span>
+      <a class="cur" href="javascript:void(0)" onclick="goHomeSafe()">Mocks</a>
+    </nav>
     <span class="badge hdr-badge-pill" id="hdr-badge">Banking &amp; MBA</span>
   </div>
   <div class="hdr-controls no-print">

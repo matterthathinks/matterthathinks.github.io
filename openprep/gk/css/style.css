@@ -129,6 +129,12 @@ a { color: inherit; text-decoration: none; }
   padding: 20px 18px 110px;
 }
 .page.hub-page { max-width: 920px; padding: 22px 20px 72px; }
+.op-bc { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+.op-bc a.op-root { font-family: var(--serif); font-size: 18px; font-weight: 600; color: var(--ink); letter-spacing: -.015em; }
+.op-bc a.op-root:hover, .op-bc a.op-mid:hover { color: var(--accent); }
+.op-bc .sep { color: var(--muted); font-size: 14px; opacity: 0.55; }
+.op-bc a.op-mid { font-family: var(--serif); font-size: 16.5px; font-weight: 500; color: var(--ink-soft, var(--ink)); }
+.op-bc .cur { font-family: var(--serif); font-size: 16.5px; font-weight: 500; color: var(--muted); }
 .hub-grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
 .hub-grid-2 .hub-card { margin-bottom: 0; }
 .hub-grid-2 .hub-card:last-child:nth-child(odd) { grid-column: 1 / -1; }

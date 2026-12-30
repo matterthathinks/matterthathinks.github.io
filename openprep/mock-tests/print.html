@@ -32,6 +32,13 @@
     }
     .tb-left, .tb-right { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
     .brand { font-family: var(--serif); font-size: 1.12rem; font-weight: 600; color: var(--ink); text-decoration: none; }
+    .op-bc { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+    .op-bc a.op-root { font-family: var(--serif); font-size: 1.15rem; font-weight: 600; color: var(--ink); text-decoration: none; letter-spacing: -.015em; }
+    .op-bc a.op-root:hover, .op-bc a.op-mid:hover { color: var(--accent); }
+    .op-bc .sep { color: var(--muted); font-size: 0.9rem; opacity: 0.55; }
+    .op-bc a.op-mid { font-family: var(--serif); font-size: 1.05rem; font-weight: 500; color: var(--ink-soft); text-decoration: none; }
+    .op-bc .cur { font-family: var(--serif); font-size: 1.05rem; font-weight: 500; color: var(--muted); text-decoration: none; }
+    @media (max-width: 520px) { .op-bc .op-mid-wrap { display: none; } }
     .icon-btn {
       width: 32px; height: 32px; border-radius: 50%; border: 1px solid var(--line); background: var(--card);
       color: var(--ink-soft); display: inline-flex; align-items: center; justify-content: center; cursor: pointer; text-decoration: none;
@@ -167,13 +174,12 @@
 <body>
 <header class="toolbar no-print">
   <div class="tb-left">
-    <a class="icon-btn" href="index.html" title="Back to Mock Portal" aria-label="Back to Mock Portal">
-      <svg class="ico" viewBox="0 0 24 24"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
-    </a>
-    <a class="icon-btn" href="../" title="OpenPrep" aria-label="OpenPrep Home">
-      <svg class="ico" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h5v-6h4v6h5V9.5"/></svg>
-    </a>
-    <a class="brand" href="print.html">Printable PYQs</a>
+    <nav class="op-bc" aria-label="Breadcrumb">
+      <a class="op-root" href="../">OpenPrep</a>
+      <span class="op-mid-wrap"><span class="sep">/</span> <a class="op-mid" href="index.html">Mocks</a></span>
+      <span class="sep">/</span>
+      <a class="cur" href="print.html">Printable PYQs</a>
+    </nav>
   </div>
   <div class="tb-right">
     <div class="mode-seg hidden" id="modeSeg" role="group" aria-label="Print mode">
