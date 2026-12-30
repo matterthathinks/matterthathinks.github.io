@@ -41,13 +41,14 @@ Every paper JSON inside `data/papers/*.json` is the **single source of truth** a
 
 ## Banking Tracks (Kept Strictly Separate)
 - `sbi` (**SBI**, independent): `sbi-clerk`, `sbi-po`
-- `ibps` (**IBPS (PSB)**, public-sector banks): `ibps-clerk`, `ibps-po` (reserved — card shown as *Coming soon* until papers are added)
+- `ibps` (**IBPS (PSB)**, public-sector banks): `ibps-clerk` (2 Mains live), `ibps-po` (*coming soon*)
 - `ibps-rrb` (**IBPS RRB**, regional rural banks): `ibps-rrb-clerk`, `ibps-rrb-po`
 - `rbi` (**RBI**): `rbi-grade-a` (live), `rbi-grade-b` (*soon*), `rbi-assistant` (*soon*)
 
 ## Current Corpus & GA Separation
-- **57 real papers** (`5,154` total Qs · `5,085` unique Qs · `69` duplicates · `86` topics) in `data/papers/*.json`
-- Both GA-only packs (`sbi-clerk-mains-2025-ga-pack`, `ibps-rrb-mains-2025-ga-pack`) were absorbed into `../gk/*/data/questions.js` (**296 offline GK MCQs total**) and sent to Recycle Bin.
+- **61 real papers** (`5,609` total Qs · `5,540` unique Qs · `69` duplicates · `86` topics) in `data/papers/*.json`
+- Unique PYQs by pillar: Quants `2,014` · Reasoning `1,691` · English `1,522` · GA `313`
+- Both GA-only packs (`sbi-clerk-mains-2025-ga-pack`, `ibps-rrb-mains-2025-ga-pack`) were absorbed into `../gk/*/data/questions.js` (**346 built-in GK MCQs total**) and sent to Recycle Bin.
 
 ## Rebuilding Catalog & Topic Index
 After adding or editing any paper JSON, run:

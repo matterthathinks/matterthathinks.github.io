@@ -109,8 +109,19 @@ function playTone(kind) {
 }
 
 /* ===================== THEME & SOUND TOGGLES ===================== */
+function readSharedTheme() {
+  try {
+    const raw = localStorage.getItem('mtt-theme') || localStorage.getItem('mockTestThemeV1') || localStorage.getItem('quants.theme') || localStorage.getItem('english.theme');
+    if (raw) {
+      const clean = raw.replace(/"/g, '').trim();
+      if (clean === 'dark' || clean === 'light') return clean;
+    }
+  } catch (e) {}
+  return state.theme || 'light';
+}
 function applyTheme() {
-  const mode = state.theme || 'dark';
+  const mode = readSharedTheme();
+  state.theme = mode;
   document.documentElement.setAttribute('data-theme', mode);
   document.querySelector('.theme-icon').textContent = mode === 'dark' ? '☀' : '☾';
 }
@@ -121,9 +132,18 @@ function applySound() {
   btn.querySelector('.sound-icon').textContent = state.sound ? '🔊' : '🔇';
 }
 document.getElementById('themeToggle').addEventListener('click', () => {
-  state.theme = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+  const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+  state.theme = next;
   saveState();
-  applyTheme();
+  try {
+    ['mtt-theme', 'quants.theme', 'english.theme', 'reasoning.theme', 'gk.theme', 'wordTrainer.theme'].forEach(k => localStorage.setItem(k, next));
+    localStorage.setItem('mockTestThemeV1', JSON.stringify(next));
+  } catch (e) {}
+  document.documentElement.setAttribute('data-theme', next);
+  document.querySelector('.theme-icon').textContent = next === 'dark' ? '☀' : '☾';
+});
+addEventListener('storage', (e) => {
+  if (['mtt-theme', 'mockTestThemeV1', 'quants.theme', 'english.theme'].includes(e.key)) applyTheme();
 });
 document.getElementById('soundToggle').addEventListener('click', () => {
   state.sound = !state.sound;

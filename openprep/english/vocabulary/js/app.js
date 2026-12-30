@@ -65,8 +65,9 @@ function setTheme(theme) {
 }
 function firstTheme() {
   try {
-    const t = localStorage.getItem('english.theme') || localStorage.getItem('wordTrainer.theme');
-    if (t === 'dark' || t === 'light') return t;
+    const t = localStorage.getItem('english.theme') || localStorage.getItem('mtt-theme') || localStorage.getItem('mockTestThemeV1') || localStorage.getItem('wordTrainer.theme');
+    const clean = t ? t.replace(/"/g, '').trim() : '';
+    if (clean === 'dark' || clean === 'light') return clean;
   } catch (e) {}
   return 'light';
 }
@@ -170,8 +171,11 @@ function show() {
   const tab = session || name.startsWith('read-') ? 'sessions' : SCREENS[name] || name === 'sessions' || name === 'review' ? name : 'home';
   $('tabs').innerHTML = Object.entries(TABS).map(([k, v]) => `<a href="#${k}" class="${k === tab ? 'on' : ''}">${v}</a>`).join('');
   applyScale(firstScale());
-  $('back').style.visibility = 'visible';
-  $('back').setAttribute('aria-label', name === 'home' ? 'Back to English' : 'Back');
+  const isHome = name === 'home' || !name;
+  const crumb = document.querySelector('.crumb-nav');
+  if (crumb) crumb.style.display = isHome ? 'inline-flex' : 'none';
+  $('back').style.display = isHome ? 'none' : 'inline-grid';
+  $('back').setAttribute('aria-label', 'Back');
   scrollTo(0, 0);
 }
 SCREENS.sessions = () => showSessionList();
@@ -190,8 +194,8 @@ document.addEventListener('click', (e) => {
     const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
     setTheme(next);
     try {
-      localStorage.setItem('english.theme', next);
-      localStorage.setItem('wordTrainer.theme', next);
+      ['mtt-theme', 'english.theme', 'quants.theme', 'reasoning.theme', 'gk.theme', 'wordTrainer.theme'].forEach((k) => localStorage.setItem(k, next));
+      localStorage.setItem('mockTestThemeV1', JSON.stringify(next));
     } catch (err) {}
   }
   else if (d.say) speak(d.say);

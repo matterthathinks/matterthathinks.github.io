@@ -46,7 +46,7 @@
 
   function getTheme() {
     try {
-      const t = localStorage.getItem(THEME_KEY) || localStorage.getItem(FALLBACK_THEME_KEY);
+      const t = (localStorage.getItem("mtt-theme") || localStorage.getItem("mockTestThemeV1") || localStorage.getItem(THEME_KEY) || localStorage.getItem(FALLBACK_THEME_KEY) || "").replace(/"/g, "").trim();
       if (t === "dark" || t === "light") return t;
     } catch (e) {}
     return "light";
@@ -59,7 +59,7 @@
   function toggleTheme() {
     const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
     applyTheme(next);
-    try { localStorage.setItem(THEME_KEY, next); } catch (e) {}
+    try { ["mtt-theme", "english.theme", "quants.theme", "reasoning.theme", "gk.theme", "wordTrainer.theme"].forEach(k => localStorage.setItem(k, next)); localStorage.setItem("mockTestThemeV1", JSON.stringify(next)); } catch (e) {}
   }
 
   function getScale() {
@@ -147,7 +147,12 @@
     document.getElementById("app").innerHTML = `
       <header class="top">
         <div class="top-left">
-          <button class="icon-btn round" id="btnBack" type="button" aria-label="Back to Reasoning">${ICON.back}</button>
+          <nav class="crumb-nav" id="crumbNav" style="display:inline-flex;align-items:center;gap:6px;white-space:nowrap;" aria-label="Breadcrumb">
+            <a href="../../" style="font-family:var(--serif);font-size:18px;font-weight:600;color:var(--ink);text-decoration:none;">OpenPrep</a>
+            <span style="color:var(--muted);opacity:0.55;">/</span>
+            <a href="../index.html" style="font-family:var(--serif);font-size:16.5px;font-weight:500;color:var(--muted);text-decoration:none;">Reasoning</a>
+          </nav>
+          <button class="icon-btn round" id="btnBack" type="button" aria-label="Back" style="display:none;">${ICON.back}</button>
         </div>
         <div class="top-center">
           <a class="brand" href="#home" id="brandHome">${esc(cfg.title)}</a>
@@ -1230,6 +1235,10 @@
         const el = document.getElementById(v + "View");
         if (el) el.style.display = S.ui.view === v ? "" : "none";
       });
+      const _cn = document.getElementById("crumbNav"); const _bb = document.getElementById("btnBack");
+      const _root = (view === "home" && !navStack.length);
+      if (_cn) _cn.style.display = _root ? "inline-flex" : "none";
+      if (_bb) _bb.style.display = _root ? "none" : "inline-grid";
       document.querySelectorAll("#bottomTabs [data-tab]").forEach(b => {
         const active = b.dataset.tab === S.ui.view || (b.dataset.tab === "topics" && S.ui.view === "topic") || (b.dataset.tab === "review" && S.ui.view === "practice");
         b.classList.toggle("active", active);

@@ -58,7 +58,7 @@
       <section id="setupView">
         <div class="book-intro">
           <h1>Concept Sprint</h1>
-          <p>Timed checks across ${totalPool} offline GA, Static GK &amp; Computer Aptitude drill &amp; PYQ questions — or launch the full 313-Q exam PYQ pool below.</p>
+          <p>Timed checks across ${totalPool} built-in GA, Static GK &amp; Computer Aptitude drill &amp; PYQ questions — or launch the full 313-Q exam PYQ pool below.</p>
         </div>
 
         <div class="preset-grid">

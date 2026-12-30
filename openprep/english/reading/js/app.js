@@ -32,7 +32,7 @@
   }
   function getTheme() {
     try {
-      const t = localStorage.getItem(THEME_KEY) || localStorage.getItem(LEGACY_THEME_KEY);
+      const t = (localStorage.getItem("mtt-theme") || localStorage.getItem("mockTestThemeV1") || localStorage.getItem(THEME_KEY) || localStorage.getItem(LEGACY_THEME_KEY) || "").replace(/"/g, "").trim();
       if (t === "dark" || t === "light") return t;
     } catch (e) {}
     return "light";
@@ -46,8 +46,8 @@
     const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
     applyTheme(next);
     try {
-      localStorage.setItem(THEME_KEY, next);
-      localStorage.setItem(LEGACY_THEME_KEY, next);
+      ["mtt-theme", "english.theme", "quants.theme", "reasoning.theme", "gk.theme", "wordTrainer.theme"].forEach(k => localStorage.setItem(k, next));
+      localStorage.setItem("mockTestThemeV1", JSON.stringify(next));
     } catch (e) {}
   }
   function getScale() {
@@ -116,7 +116,12 @@
     document.getElementById("app").innerHTML = `
       <header class="top">
         <div class="top-left">
-          <button class="icon-btn round" id="btnBack" type="button" aria-label="Back to English">${ICON.back}</button>
+          <nav class="crumb-nav" id="crumbNav" style="display:inline-flex;align-items:center;gap:6px;white-space:nowrap;" aria-label="Breadcrumb">
+            <a href="../../" style="font-family:var(--serif);font-size:18px;font-weight:600;color:var(--ink);text-decoration:none;">OpenPrep</a>
+            <span style="color:var(--muted);opacity:0.55;">/</span>
+            <a href="../index.html" style="font-family:var(--serif);font-size:16.5px;font-weight:500;color:var(--muted);text-decoration:none;">English</a>
+          </nav>
+          <button class="icon-btn round" id="btnBack" type="button" aria-label="Back" style="display:none;">${ICON.back}</button>
         </div>
         <div class="top-center">
           <a class="brand" href="#home" id="brandHome">${esc(cfg.title)}</a>
@@ -1103,7 +1108,10 @@
       const activeTab = view === "topic" ? "topics" : view === "practice" ? "review" : view;
       document.querySelectorAll("[data-tab]").forEach(b => b.classList.toggle("on", b.dataset.tab === activeTab));
       const backBtn = document.getElementById("btnBack");
-      if (backBtn) backBtn.setAttribute("aria-label", view === "home" && !navStack.length ? "Back to English" : "Back");
+      const crumbNav = document.getElementById("crumbNav");
+      const isRootView = view === "home" && !navStack.length;
+      if (crumbNav) crumbNav.style.display = isRootView ? "inline-flex" : "none";
+      if (backBtn) { backBtn.style.display = isRootView ? "none" : "inline-grid"; backBtn.setAttribute("aria-label", "Back"); }
       if (view === "home") { renderHome(); return; }
       if (view === "topics") { renderTopics(); return; }
       if (view === "topic") { renderTopicLesson(); return; }

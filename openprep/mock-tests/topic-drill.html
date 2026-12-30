@@ -4,11 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Cross-Paper Topic Drill — Matter That Thinks</title>
-  <meta name="description" content="Practice real topic-wise &amp; subtopic-wise PYQs across 59 mock papers (5,340 unique Qs) in a full-width TCS iON split-pane workspace with collapsible question palette, set grouping, timers, and post-drill analysis." />
+  <meta name="description" content="Practice real topic-wise &amp; subtopic-wise PYQs across 63 mock papers (5,740 unique Qs) in a full-width TCS iON split-pane workspace with collapsible question palette, set grouping, timers, and post-drill analysis." />
   <link rel="canonical" href="https://matterthathinks.github.io/openprep/mock-tests/topic-drill.html" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Cross-Paper Topic Drill — Matter That Thinks" />
-  <meta property="og:description" content="Practice topic-wise PYQs across 59 mock papers (5,340 unique Qs) with split-pane passage view, set grouping, question palette, timers, and analysis." />
+  <meta property="og:description" content="Practice topic-wise PYQs across 63 mock papers (5,740 unique Qs) with split-pane passage view, set grouping, question palette, timers, and analysis." />
   <meta property="og:url" content="https://matterthathinks.github.io/openprep/mock-tests/topic-drill.html" />
   <meta name="twitter:card" content="summary" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -404,6 +404,7 @@
       </div>
 
       <div class="exam-chips-row" id="examChips" role="group" aria-label="Filter by one or more exams"></div>
+      <div class="exam-chips-row hidden" id="subtopicChips" role="group" aria-label="Filter by one or more subtopics" style="margin-top:8px;"></div>
 
       <div id="activeFilterBar" class="active-filter-bar hidden">
         <span>Selected: <strong id="activeFilterText"></strong></span>
@@ -833,6 +834,7 @@ let topicIndex = null;
 let curPillar = "ALL";
 let availableExams = []; // ordered list of leaf exam slugs
 let selectedExams = new Set(); // empty = All Exams
+let selectedSubtopics = new Set(); // empty = All Subtopics
 let examOptionsPopulated = false;
 const paperCache = {};
 let drill = null, timerId = null, revFilter = "ALL";
@@ -843,6 +845,7 @@ const STAGE_LABELS = { pre: "Prelims", mains: "Mains", full: "Full Paper", secti
 const EXAM_LABELS = {
   cat: "CAT", xat: "XAT", snap: "SNAP",
   "sbi-clerk": "SBI Clerk", "sbi-po": "SBI PO",
+  "ibps-clerk": "IBPS Clerk", "ibps-po": "IBPS PO",
   "ibps-rrb-clerk": "IBPS RRB Clerk", "ibps-rrb-po": "IBPS RRB PO", "ibps-rrb": "IBPS RRB (Combined GA)",
   "rbi-grade-a": "RBI Grade A", "rbi-grade-b": "RBI Grade B", "rbi-assistant": "RBI Assistant"
 };
@@ -915,7 +918,8 @@ function syncUrlParams() {
     if (curPillar !== "ALL") p.set("pillar", curPillar);
     if ($("fChapter").value !== "ALL") p.set("chapter", $("fChapter").value);
     if ($("fTopic").value !== "ALL") p.set("topic", $("fTopic").value);
-    if ($("fSubtopic").value !== "ALL") p.set("subtopic", $("fSubtopic").value);
+    if (selectedSubtopics.size === 1) p.set("subtopic", [...selectedSubtopics][0]);
+    else if (selectedSubtopics.size > 1) p.set("subtopics", [...selectedSubtopics].join(","));
     if (selectedExams.size === 1) p.set("exam", [...selectedExams][0]);
     else if (selectedExams.size > 1) p.set("exams", [...selectedExams].join(","));
     if ($("fStage").value !== "ALL") p.set("stage", $("fStage").value);
@@ -972,7 +976,10 @@ async function init() {
     if (sParam && [...$("fStage").options].some(o => o.value === sParam)) $("fStage").value = sParam;
     if (dParam && ["easy","medium","hard"].includes(dParam)) $("fDiff").value = dParam;
 
-    populateChaptersAndTopics(params.get("chapter") || "ALL", tParam || "ALL", params.get("subtopic") || "ALL");
+    const subInit = params.get("subtopics") || params.get("subtopic") || "ALL";
+    selectedSubtopics.clear();
+    if (subInit && subInit !== "ALL") subInit.split(",").map(s => s.trim()).filter(Boolean).forEach(s => selectedSubtopics.add(s));
+    populateChaptersAndTopics(params.get("chapter") || "ALL", tParam || "ALL", selectedSubtopics.size === 1 ? [...selectedSubtopics][0] : "ALL");
 
     updateMatchInfo();
     renderPopularChips();
@@ -999,7 +1006,7 @@ function syncExamChips() {
 }
 function populateExams() {
   if (examOptionsPopulated) return;
-  const order = ["cat", "xat", "snap", "sbi-clerk", "sbi-po", "ibps-rrb-clerk", "ibps-rrb-po", "rbi-grade-a"];
+  const order = ["cat", "xat", "snap", "sbi-clerk", "sbi-po", "ibps-clerk", "ibps-po", "ibps-rrb-clerk", "ibps-rrb-po", "rbi-grade-a"];
   const found = new Set();
   Object.values((topicIndex && topicIndex.papers) || {}).forEach(pm => { if (pm.e) found.add(pm.e); });
   if (!found.size) Object.values(hydratedTopics || {}).forEach(t => (t.refs || []).forEach(r => { if (r.exam) found.add(r.exam); }));
@@ -1045,7 +1052,7 @@ function getMatchingRefs() {
     });
   }
   return source.filter(r => {
-    if (subtopic !== "ALL" && r.sub !== subtopic) return false;
+    if (selectedSubtopics.size > 0 && !selectedSubtopics.has(r.sub)) return false;
     return refMatchesContext(r);
   });
 }
@@ -1077,9 +1084,35 @@ function populateSubtopics(keepSub) {
     : Object.values(hydratedTopics || {}).filter(t => (curPillar === "ALL" || t.pillar === curPillar) && (chapter === "ALL" || t.chapter === chapter));
   list.forEach(tObj => (tObj.refs || []).forEach(r => { if (refMatchesContext(r) && r.sub) subCounts[r.sub] = (subCounts[r.sub] || 0) + 1; }));
   const subs = Object.entries(subCounts).sort((a, b) => b[1] - a[1]);
-  $("fSubtopic").innerHTML = `<option value="ALL">All Subtopics${subs.length ? ` (${subs.length})` : ""}</option>` +
+  // Prune any selected subtopics no longer valid in this scope
+  [...selectedSubtopics].forEach(s => { if (subCounts[s] === undefined) selectedSubtopics.delete(s); });
+  if (keepSub && keepSub !== "ALL" && subCounts[keepSub] !== undefined && selectedSubtopics.size === 0) selectedSubtopics.add(keepSub);
+
+  const multiOpt = selectedSubtopics.size > 1 ? `<option value="__MULTI__">${selectedSubtopics.size} subtopics selected</option>` : "";
+  $("fSubtopic").innerHTML = `<option value="ALL">All Subtopics${subs.length ? ` (${subs.length})` : ""}</option>` + multiOpt +
     subs.map(([s, cnt]) => `<option value="${esc(s)}">${esc(fmtSub(s))} (${cnt})</option>`).join("");
-  $("fSubtopic").value = (keepSub && keepSub !== "ALL" && subCounts[keepSub] !== undefined) ? keepSub : "ALL";
+  $("fSubtopic").value = selectedSubtopics.size === 0 ? "ALL" : (selectedSubtopics.size === 1 ? [...selectedSubtopics][0] : "__MULTI__");
+
+  // Multi-select subtopic chip bar (shown when topic/chapter has subtopics)
+  const wrap = $("subtopicChips");
+  if (!wrap) return;
+  if (!subs.length) { wrap.classList.add("hidden"); wrap.innerHTML = ""; return; }
+  wrap.classList.remove("hidden");
+  wrap.innerHTML = `<span class="exam-chips-lbl">Subtopics</span>` +
+    `<button type="button" class="exam-chip ${selectedSubtopics.size === 0 ? "active" : ""}" data-sub="ALL">All</button>` +
+    subs.map(([s, cnt]) => `<button type="button" class="exam-chip ${selectedSubtopics.has(s) ? "active" : ""}" data-sub="${esc(s)}">${esc(fmtSub(s))} <span style="opacity:0.7;">(${cnt})</span></button>`).join("");
+  wrap.querySelectorAll(".exam-chip").forEach(b => {
+    b.onclick = () => {
+      const val = b.dataset.sub;
+      if (val === "ALL") selectedSubtopics.clear();
+      else {
+        if (selectedSubtopics.has(val)) selectedSubtopics.delete(val);
+        else selectedSubtopics.add(val);
+      }
+      populateSubtopics("ALL");
+      updateMatchInfo(); renderPopularChips(); renderTopicTree();
+    };
+  });
 }
 
 function updateMatchInfo() {
@@ -1092,7 +1125,8 @@ function updateMatchInfo() {
   if (curPillar !== "ALL") parts.push(fmtPillar(curPillar));
   if ($("fChapter").value !== "ALL") parts.push(fmtChapter($("fChapter").value));
   if ($("fTopic").value !== "ALL") parts.push(fmtTopic($("fTopic").value));
-  if ($("fSubtopic").value !== "ALL") parts.push(fmtSub($("fSubtopic").value));
+  if (selectedSubtopics.size === 1) parts.push(fmtSub([...selectedSubtopics][0]));
+  else if (selectedSubtopics.size > 1) parts.push([...selectedSubtopics].map(fmtSub).join(" + "));
   if ($("fDiff").value !== "ALL") parts.push(`Diff: ${titleCase($("fDiff").value)}`);
   $("activeFilterBar").classList.toggle("hidden", !parts.length);
   $("activeFilterText").textContent = parts.join(" → ");
@@ -1119,6 +1153,7 @@ function renderPopularChips() {
     b.onclick = () => {
       const sc = visible[Number(b.dataset.pi)];
       curPillar = sc.pillar; syncPillarTabs();
+      selectedSubtopics.clear();
       const tObj = hydratedTopics[sc.topic];
       populateChaptersAndTopics(tObj ? tObj.chapter : "ALL", sc.topic, sc.sub || "ALL");
       updateMatchInfo(); renderPopularChips(); renderTopicTree();
@@ -1173,6 +1208,7 @@ function renderTopicTree() {
   $("topicTree").querySelectorAll("[data-t]").forEach(b => {
     b.onclick = () => {
       curPillar = b.dataset.p; syncPillarTabs();
+      selectedSubtopics.clear();
       populateChaptersAndTopics(b.dataset.c, b.dataset.t, b.dataset.s || "ALL");
       updateMatchInfo(); renderPopularChips(); renderTopicTree();
       window.scrollTo({ top: 0, behavior: "smooth" });
@@ -1188,15 +1224,22 @@ $("pillarTabs").querySelectorAll(".pillar-tab").forEach(b => {
   b.onclick = () => { curPillar = b.dataset.p; syncPillarTabs(); populateChaptersAndTopics("ALL", "ALL", "ALL"); updateMatchInfo(); renderPopularChips(); renderTopicTree(); };
 });
 $("fChapter").onchange = () => { populateChaptersAndTopics($("fChapter").value, "ALL", "ALL"); updateMatchInfo(); renderPopularChips(); renderTopicTree(); };
-$("fTopic").onchange = () => { populateSubtopics("ALL"); updateMatchInfo(); renderPopularChips(); renderTopicTree(); };
-$("fSubtopic").onchange = () => { updateMatchInfo(); renderPopularChips(); renderTopicTree(); };
+$("fTopic").onchange = () => { selectedSubtopics.clear(); populateSubtopics("ALL"); updateMatchInfo(); renderPopularChips(); renderTopicTree(); };
+$("fSubtopic").onchange = () => {
+  const v = $("fSubtopic").value;
+  if (v === "__MULTI__") return;
+  selectedSubtopics.clear();
+  if (v !== "ALL") selectedSubtopics.add(v);
+  populateSubtopics("ALL");
+  updateMatchInfo(); renderPopularChips(); renderTopicTree();
+};
 $("fStage").onchange = refreshAllScope;
 $("fDiff").onchange = refreshAllScope;
 $("fSkipDup").onchange = refreshAllScope;
 $("fRepeatOnly").onchange = refreshAllScope;
 $("topicSearch").oninput = () => { renderPopularChips(); renderTopicTree(); };
 $("btnClearFilters").onclick = () => {
-  curPillar = "ALL"; syncPillarTabs(); selectedExams.clear(); syncExamChips(); $("fStage").value = "ALL"; $("fDiff").value = "ALL";
+  curPillar = "ALL"; syncPillarTabs(); selectedExams.clear(); selectedSubtopics.clear(); syncExamChips(); $("fStage").value = "ALL"; $("fDiff").value = "ALL";
   $("fRepeatOnly").checked = false; $("topicSearch").value = "";
   populateChaptersAndTopics("ALL", "ALL", "ALL"); updateMatchInfo(); renderPopularChips(); renderTopicTree();
 };
@@ -1647,7 +1690,7 @@ function finishDrill() {
   if (subEmbed && !subEmbed.getAttribute("src") && subEmbed.dataset.src) subEmbed.setAttribute("src", subEmbed.dataset.src);
   $("btnShareDrill").textContent = "Share score";
   $("btnShareDrill").onclick = () => {
-    const uCnt = (topicIndex && topicIndex.uniqueQuestions) ? topicIndex.uniqueQuestions.toLocaleString("en-IN") : "5,340";
+    const uCnt = (topicIndex && topicIndex.uniqueQuestions) ? topicIndex.uniqueQuestions.toLocaleString("en-IN") : "5,740";
     const txt = `I scored ${ok}/${drill.items.length} (${acc}% accuracy) on a Topic Drill on Matter That Thinks — free ${uCnt} Q mock & drill portal: https://matterthathinks.github.io/openprep/mock-tests/topic-drill.html`;
     const done = () => { $("btnShareDrill").textContent = "Copied!"; setTimeout(() => { $("btnShareDrill").textContent = "Share score"; }, 1800); };
     if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(done).catch(done);

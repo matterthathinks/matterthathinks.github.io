@@ -1009,6 +1009,13 @@
       </div>
     </div>
   </div>
+  <div class="card hidden" id="instrHistoryCard" style="margin-top:14px;">
+    <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px;flex-wrap:wrap;">
+      <strong style="font-size:0.95rem;">Previous Attempts</strong>
+      <span class="badge" id="instrHistoryCount">0 runs</span>
+    </div>
+    <div id="instrHistoryBody"></div>
+  </div>
 </section>
 
 <!-- ============ EXAM / PRACTICE WORKSPACE ============ -->
@@ -2432,14 +2439,13 @@ function renderTestList() {
   listEl.appendChild(extras);
 }
 
-function toggleHistoryBox(card, testId) {
-  const existing = card.querySelector(".history-box");
-  if (existing) { existing.remove(); return; }
+function renderHistoryRows(container, testId, onMutated) {
   const all = loadHistory()[testId] || [];
-  const box = document.createElement("div");
-  box.className = "history-box";
-  if (!all.length) { box.innerHTML = `<div style="font-size:0.8rem;color:var(--text-muted);">No attempts saved.</div>`; card.appendChild(box); return; }
-  box.innerHTML = all.slice().reverse().map((a, revI) => {
+  if (!all.length) {
+    container.innerHTML = `<div style="font-size:0.82rem;color:var(--text-muted);">No attempts saved yet for this paper. Finished Mock and Practice runs appear here automatically.</div>`;
+    return;
+  }
+  container.innerHTML = all.slice().reverse().map((a, revI) => {
     const realIdx = all.length - 1 - revI;
     const d = new Date(a.timestamp || Date.now());
     const sm = a.summary || { totalMarks: 0, maxMarks: 0, correct: 0, wrong: 0 };
@@ -2457,23 +2463,46 @@ function toggleHistoryBox(card, testId) {
     </div>`;
   }).join("") + `<div style="margin-top:6px;text-align:right;"><button class="link-btn" style="color:var(--red);" data-clear="1">Clear all</button></div>`;
 
-  box.querySelectorAll("button[data-view]").forEach(btn => {
+  container.querySelectorAll("button[data-view]").forEach(btn => {
     btn.onclick = () => openAttemptReview(testId, Number(btn.dataset.view));
   });
-  box.querySelectorAll("button[data-del]").forEach(btn => {
+  container.querySelectorAll("button[data-del]").forEach(btn => {
     btn.onclick = () => {
       const idx = Number(btn.dataset.del);
       if (!confirm(`Delete Attempt #${idx + 1} permanently?`)) return;
       const hist = loadHistory();
       if (hist[testId]) { hist[testId].splice(idx, 1); if (!hist[testId].length) delete hist[testId]; saveHistory(hist); }
-      renderTestList();
+      if (onMutated) onMutated();
     };
   });
-  box.querySelector("[data-clear]").onclick = () => {
-    if (!confirm("Clear ALL saved attempts for this test?")) return;
-    const hist = loadHistory(); delete hist[testId]; saveHistory(hist); renderTestList();
-  };
+  const clr = container.querySelector("[data-clear]");
+  if (clr) {
+    clr.onclick = () => {
+      if (!confirm("Clear ALL saved attempts for this test?")) return;
+      const hist = loadHistory(); delete hist[testId]; saveHistory(hist);
+      if (onMutated) onMutated();
+    };
+  }
+}
+
+function toggleHistoryBox(card, testId) {
+  const existing = card.querySelector(".history-box");
+  if (existing) { existing.remove(); return; }
+  const box = document.createElement("div");
+  box.className = "history-box";
+  renderHistoryRows(box, testId, () => renderTestList());
   card.appendChild(box);
+}
+
+function renderInstrHistory(testId) {
+  const card = $("instrHistoryCard");
+  const body = $("instrHistoryBody");
+  const count = $("instrHistoryCount");
+  if (!card || !body || !count) return;
+  const all = loadHistory()[testId] || [];
+  card.classList.remove("hidden");
+  count.textContent = all.length ? `${all.length} run${all.length > 1 ? "s" : ""}` : "No runs yet";
+  renderHistoryRows(body, testId, () => { renderInstrHistory(testId); renderTestList(); });
 }
 
 /* ---------- Instructions & Session Start ---------- */
@@ -2487,6 +2516,7 @@ function openInstructions(test) {
   $("instrList").innerHTML = instrs.map(i => `<li>${renderText(i)}</li>`).join("");
   $("prac-sec").innerHTML = `<option value="ALL">All Sections (${test.sections.reduce((a,s)=>a+s.questions.length,0)} Qs)</option>` +
     test.sections.map(s => `<option value="${escapeHtml(s.id)}">${escapeHtml(s.name)} (${s.questions.length} Qs)</option>`).join("");
+  renderInstrHistory(test.id);
   show("instructions");
   pushNavState({ mttView: "instructions", family: activeFamily, post: activePost, testId: test.id });
 }
