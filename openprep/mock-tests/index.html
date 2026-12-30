@@ -1808,7 +1808,7 @@ const FAMILY_DESC = {
   sbi: "Clerk & PO · Prelims, Mains & PET",
   "ibps-rrb": "Regional Rural Banks · Clerk & PO",
   rbi: "Grade A, Grade B & Assistant",
-  ibps: "PO & Clerk exams"
+  ibps: "Public Sector Banks · PO & Clerk"
 };
 const POST_NAMES = { clerk: "Clerk", po: "PO", "grade-a": "Grade A", "grade-b": "Grade B", assistant: "Assistant", combined: "Combined" };
 const KIND_LABELS = { pyq: "PYQ", mock: "Mock", pet: "PET Mock", drill: "Drill", "ga-pack": "GA Pack" };
@@ -2217,8 +2217,8 @@ function renderTestList() {
   if (activeFamily) {
     const famAll = shelfPapers.filter(t => t.family === activeFamily);
     const famGaPacks = catalogPapers.filter(t => t.family === activeFamily && isGaPack(t));
-    if (famAll.length || famGaPacks.length) {
-      const definedPosts = activeFamily === "rbi" ? ["grade-a", "grade-b", "assistant"] : [];
+    if (famAll.length || famGaPacks.length || activeFamily === "ibps") {
+      const definedPosts = activeFamily === "rbi" ? ["grade-a", "grade-b", "assistant"] : (activeFamily === "ibps" ? ["po", "clerk"] : []);
       const posts = [...new Set([...definedPosts, ...famAll.map(t => t.post).filter(Boolean)])];
       if (activePost !== "all" && !posts.includes(activePost)) activePost = "all";
       const scopedByPost = activePost === "all" ? famAll : famAll.filter(t => t.post === activePost);
@@ -2344,7 +2344,7 @@ function renderTestList() {
         emp.innerHTML = `No <strong>${escapeHtml(fmtFam(activeFamily))} ${escapeHtml(fmtPost(activePost))}</strong> papers added yet — coming soon.`;
         listEl.appendChild(emp);
       }
-      if (activeFamily === "sbi" || activeFamily === "ibps-rrb" || activeFamily === "rbi") {
+      if (activeFamily === "sbi" || activeFamily === "ibps-rrb" || activeFamily === "ibps" || activeFamily === "rbi") {
         const note = document.createElement("div");
         note.className = "gk-ga-note";
         note.innerHTML = `<span>Looking for Banking, Economy &amp; General Awareness practice?</span><a href="../gk/">Open GK Hub →</a>`;
@@ -2362,7 +2362,7 @@ function renderTestList() {
     byFam[f].push(t);
   });
   const mbaFams = FAMILY_ORDER_MBA.filter(f => byFam[f]);
-  const bankFams = FAMILY_ORDER_BANK.filter(f => byFam[f]);
+  const bankFams = FAMILY_ORDER_BANK.filter(f => byFam[f] || f === "ibps");
   const otherFams = Object.keys(byFam).filter(f => !mbaFams.includes(f) && !bankFams.includes(f)).sort();
 
   const renderFamGroup = (heading, fams) => {
@@ -2374,21 +2374,23 @@ function renderTestList() {
     const hubGrid = document.createElement("div");
     hubGrid.className = "hub-grid";
     fams.forEach(f => {
-      const items = byFam[f];
+      const items = byFam[f] || [];
       const qsSum = items.reduce((s, p) => s + (p.questions || 0), 0);
       const done = items.filter(p => (hist[p.id] || []).length > 0).length;
       const pct = items.length ? Math.round((done / items.length) * 100) : 0;
+      const label = f === "ibps" ? "IBPS (PSB)" : fmtFam(f);
       const card = document.createElement("button");
       card.type = "button";
       card.className = "hub-card";
+      if (!items.length) card.style.opacity = "0.75";
       card.innerHTML = `
         <div>
-          <h2>${escapeHtml(fmtFam(f))}</h2>
-          <p>${escapeHtml(folderSub(items))} · ${qsSum.toLocaleString()} Qs</p>
+          <h2>${escapeHtml(label)}</h2>
+          <p>${items.length ? `${escapeHtml(folderSub(items))} · ${qsSum.toLocaleString()} Qs` : "PO &amp; Clerk · Coming soon"}</p>
           ${FAMILY_DESC[f] ? `<p style="margin-top:3px;font-size:0.73rem;opacity:0.85;">${escapeHtml(FAMILY_DESC[f])}</p>` : ""}
         </div>
         <div class="hub-foot-row">
-          <span>${done} / ${items.length} done</span>
+          <span>${items.length ? `${done} / ${items.length} done` : "0 papers yet"}</span>
           <div class="hub-bar"><i style="width:${pct}%"></i></div>
         </div>`;
       card.onclick = () => {

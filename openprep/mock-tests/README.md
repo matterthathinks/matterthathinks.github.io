@@ -39,6 +39,16 @@ Every paper JSON inside `data/papers/*.json` is the **single source of truth** a
 - Zero raw LaTeX commands in JSON/HTML — use semantic HTML + Unicode + inline SVG/tables.
 - `kind: "ga-pack"` files stay in `data/papers/` for Topic Drill & `print.html`, while being hidden from the main Mock Tests shelf and surfaced inside `../gk/#ga-sets`.
 
+## Banking Tracks (Kept Strictly Separate)
+- `sbi` (**SBI**, independent): `sbi-clerk`, `sbi-po`
+- `ibps` (**IBPS (PSB)**, public-sector banks): `ibps-clerk`, `ibps-po` (reserved — card shown as *Coming soon* until papers are added)
+- `ibps-rrb` (**IBPS RRB**, regional rural banks): `ibps-rrb-clerk`, `ibps-rrb-po`
+- `rbi` (**RBI**): `rbi-grade-a` (live), `rbi-grade-b` (*soon*), `rbi-assistant` (*soon*)
+
+## Current Corpus & GA Separation
+- **57 real papers** (`5,154` total Qs · `5,085` unique Qs · `69` duplicates · `86` topics) in `data/papers/*.json`
+- Both GA-only packs (`sbi-clerk-mains-2025-ga-pack`, `ibps-rrb-mains-2025-ga-pack`) were absorbed into `../gk/*/data/questions.js` (**296 offline GK MCQs total**) and sent to Recycle Bin.
+
 ## Rebuilding Catalog & Topic Index
 After adding or editing any paper JSON, run:
 ```powershell

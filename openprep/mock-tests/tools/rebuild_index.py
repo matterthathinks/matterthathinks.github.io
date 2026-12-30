@@ -176,6 +176,20 @@ def infer_hierarchy(paper: dict[str, Any]) -> dict[str, Any]:
             "family": "ibps-rrb", "post": "combined", "stage": stage,
             "kind": kind, "exam": "ibps-rrb", "examType": "IBPS RRB", "slot": slot,
         }
+    if pid.startswith("ibps-clerk-"):
+        stage = "pre" if "-pre-" in pid else "mains"
+        kind = "mock" if "mock" in pid else "pyq"
+        return {
+            "family": "ibps", "post": "clerk", "stage": stage,
+            "kind": kind, "exam": "ibps-clerk", "examType": "IBPS Clerk", "slot": slot,
+        }
+    if pid.startswith("ibps-po-"):
+        stage = "pre" if "-pre-" in pid else "mains"
+        kind = "mock" if "mock" in pid else "pyq"
+        return {
+            "family": "ibps", "post": "po", "stage": stage,
+            "kind": kind, "exam": "ibps-po", "examType": "IBPS PO", "slot": slot,
+        }
     if pid.startswith("rbi-grade-a-"):
         kind = "mock" if "mock" in pid else "pyq"
         return {
