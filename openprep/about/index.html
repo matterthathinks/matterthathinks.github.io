@@ -4,11 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>About &amp; Guide — OpenPrep | Free MBA &amp; Banking Exam Prep</title>
-  <meta name="description" content="Why OpenPrep exists, who built it, and a complete guide to the Mock Portal, multi-exam Topic Drill, Printable A4 PYQs, Quants, Reasoning, Decision Making, Word Power Made Easy-style Vocabulary, GK, and optional cloud sync." />
+  <meta name="description" content="Why OpenPrep exists, how to use the Mock Portal, Topic Drill, Printable PYQs, Quants, Reasoning, English Vocabulary, and GK hubs, and how to get in touch." />
   <link rel="canonical" href="https://matterthathinks.github.io/openprep/about/" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="About &amp; Guide — OpenPrep" />
-  <meta property="og:description" content="No signup, no spam calls, no paywall. Philosophy, complete feature guide, and contact details for OpenPrep." />
+  <meta property="og:description" content="A free, ad-free hub for MBA and banking exams. No sign-ups, no paywalls, just real past papers and concepts in one calm place." />
   <meta property="og:url" content="https://matterthathinks.github.io/openprep/about/" />
   <meta name="twitter:card" content="summary" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -33,6 +33,7 @@
       --shadow: none;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
     body {
       background: var(--bg); color: var(--ink); font-family: var(--sans);
       font-size: 15px; line-height: 1.65; -webkit-font-smoothing: antialiased;
@@ -41,6 +42,7 @@
     a { color: var(--accent); text-decoration: none; }
     a:hover { text-decoration: underline; text-underline-offset: 2px; }
     svg.ico { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; display: block; }
+
     header.top {
       position: sticky; top: 0; z-index: 20; background: var(--bg);
       border-bottom: 1px solid var(--line); height: 58px; padding: 0 18px;
@@ -64,39 +66,73 @@
     .icon-btn:hover { border-color: var(--accent); background: var(--subtle); color: var(--ink); }
     @media (max-width: 680px) { .top-nav { display: none; } }
 
-    main { max-width: 880px; margin: 0 auto; padding: 34px 22px 72px; }
+    /* Layout with sticky left section rail */
+    .about-shell {
+      max-width: 1060px; margin: 0 auto; padding: 36px 22px 76px;
+      display: grid; grid-template-columns: 185px minmax(0, 1fr); gap: 42px; align-items: start;
+    }
+    aside.side-rail {
+      position: sticky; top: 88px; display: flex; flex-direction: column; gap: 2px;
+      border-left: 1px solid var(--line); padding-left: 0;
+    }
+    .rail-link {
+      position: relative; display: flex; align-items: center; gap: 10px;
+      padding: 8px 10px 8px 16px; margin-left: -1px;
+      border-left: 2px solid transparent;
+      font-size: 0.83rem; font-weight: 500; color: var(--muted);
+      text-decoration: none; transition: color .15s, border-color .15s;
+    }
+    .rail-link .dot {
+      width: 7px; height: 7px; border-radius: 50%;
+      background: var(--line-strong); flex-shrink: 0; transition: background .15s, transform .15s;
+    }
+    .rail-link:hover { color: var(--ink); text-decoration: none; }
+    .rail-link:hover .dot { background: var(--ink-soft); }
+    .rail-link.active { color: var(--accent); font-weight: 600; border-left-color: var(--accent); }
+    .rail-link.active .dot { background: var(--accent); transform: scale(1.25); }
+
+    @media (max-width: 860px) {
+      .about-shell { grid-template-columns: 1fr; gap: 20px; padding-top: 26px; }
+      aside.side-rail {
+        position: static; flex-direction: row; flex-wrap: wrap; gap: 6px;
+        border-left: none; padding-left: 0;
+      }
+      .rail-link {
+        margin-left: 0; border-left: none; padding: 6px 11px;
+        border: 1px solid var(--line); border-radius: 99px; background: var(--card);
+        font-size: 0.78rem;
+      }
+      .rail-link.active { border-color: var(--accent); background: var(--accent-soft); }
+    }
+
+    main.about-main { min-width: 0; width: 100%; }
+    section.anchor-sec { scroll-margin-top: 80px; }
+
     .eyebrow { font-size: 11px; text-transform: uppercase; letter-spacing: .12em; color: var(--accent); font-weight: 700; margin-bottom: 10px; }
-    h1 { font-family: var(--serif); font-size: clamp(2rem, 4.6vw, 2.85rem); font-weight: 600; line-height: 1.12; letter-spacing: -.02em; margin-bottom: 14px; }
+    h1 { font-family: var(--serif); font-size: clamp(2rem, 4.4vw, 2.75rem); font-weight: 600; line-height: 1.12; letter-spacing: -.02em; margin-bottom: 14px; }
     h2 { font-family: var(--serif); font-size: 1.45rem; font-weight: 600; line-height: 1.25; margin-bottom: 10px; }
-    h3 { font-family: var(--serif); font-size: 1.1rem; font-weight: 600; margin-bottom: 4px; }
-    p + p { margin-top: 10px; }
-    .lead { font-size: 1.02rem; color: var(--ink-soft); max-width: 680px; }
+    h3 { font-family: var(--serif); font-size: 1.08rem; font-weight: 600; margin-bottom: 4px; }
+    p + p { margin-top: 11px; }
+    .lead { font-size: 1.02rem; color: var(--ink-soft); line-height: 1.68; margin-bottom: 26px; }
 
     .sec-label {
       font-size: 11px; text-transform: uppercase; letter-spacing: .1em;
-      color: var(--muted); font-weight: 700; margin: 36px 2px 14px;
+      color: var(--muted); font-weight: 700; margin: 38px 2px 14px;
       display: flex; align-items: center; gap: 10px;
     }
     .sec-label::after { content: ""; flex: 1; height: 1px; background: var(--line); }
 
-    .quote-box {
-      background: var(--card); border: 1px solid var(--line); border-left: 3px solid var(--accent);
-      border-radius: 14px; padding: 18px 22px; margin: 24px 0; box-shadow: var(--shadow);
-    }
-    .quote-box blockquote { font-family: var(--serif); font-style: italic; font-size: 1.12rem; line-height: 1.5; color: var(--ink); }
-    .quote-box cite { display: block; margin-top: 6px; font-style: normal; font-size: 0.78rem; color: var(--muted); letter-spacing: .04em; text-transform: uppercase; }
-
     .card {
       background: var(--card); border: 1px solid var(--line); border-radius: 16px;
-      padding: 20px 22px; box-shadow: var(--shadow);
+      padding: 22px 24px; box-shadow: var(--shadow);
     }
-    .card p { color: var(--ink-soft); font-size: 0.93rem; }
+    .card p { color: var(--ink-soft); font-size: 0.94rem; line-height: 1.68; }
     .card p strong { color: var(--ink); }
 
     .wip-note {
       display: flex; gap: 10px; align-items: flex-start;
       background: var(--amber-soft); border: 1px solid var(--line); border-radius: 12px;
-      padding: 12px 15px; font-size: 0.87rem; color: var(--ink-soft); margin-top: 14px;
+      padding: 12px 15px; font-size: 0.87rem; color: var(--ink-soft); margin-top: 16px; line-height: 1.58;
     }
     .wip-note strong { color: var(--amber); }
 
@@ -110,18 +146,10 @@
     .guide-card p { font-size: 0.87rem; color: var(--ink-soft); line-height: 1.58; }
     .guide-card .go { margin-top: auto; padding-top: 6px; font-size: 0.8rem; font-weight: 600; color: var(--accent); }
 
-    .toc-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
-    .toc-pill {
-      font-size: 0.78rem; font-weight: 600; padding: 5px 12px; border-radius: 99px;
-      background: var(--card); border: 1px solid var(--line); color: var(--ink-soft);
-      text-decoration: none;
-    }
-    .toc-pill:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
-
     .steps-list { list-style: none; display: grid; gap: 10px; margin-top: 12px; }
     .steps-list li {
       display: grid; grid-template-columns: 28px 1fr; gap: 10px; align-items: start;
-      font-size: 0.9rem; color: var(--ink-soft);
+      font-size: 0.9rem; color: var(--ink-soft); line-height: 1.58;
     }
     .step-n {
       width: 26px; height: 26px; border-radius: 50%; background: var(--accent-soft);
@@ -130,7 +158,7 @@
     }
 
     details.support-toggle {
-      margin-top: 14px; background: var(--card); border: 1px solid var(--line);
+      margin-top: 16px; background: var(--card); border: 1px solid var(--line);
       border-radius: 14px; padding: 12px 16px;
     }
     details.support-toggle summary {
@@ -149,7 +177,7 @@
       font-size: 0.88rem; font-weight: 600; color: var(--ink); background: var(--subtle);
       border: 1px solid var(--line); border-radius: 8px; padding: 3px 10px; user-select: all;
     }
-    .links-row { display: flex; flex-wrap: wrap; gap: 10px 18px; margin-top: 12px; font-size: 0.88rem; font-weight: 600; }
+    .links-row { display: flex; flex-wrap: wrap; gap: 10px 18px; margin-top: 13px; font-size: 0.89rem; font-weight: 600; }
     footer {
       border-top: 1px solid var(--line); padding: 20px; text-align: center;
       font-size: 0.78rem; color: var(--muted);
@@ -176,133 +204,138 @@
     </div>
   </header>
 
-  <main>
-    <p class="eyebrow">Mission · Guide · Contact</p>
-    <h1>Knowledge shouldn&rsquo;t cost you your privacy.</h1>
-    <p class="lead">OpenPrep is a free, ad-free, open-access preparation hub for MBA and Banking exams — built so serious aspirants can study real previous-year questions without handing over their phone number to coaching centres or wading through spam calls and pop-ups.</p>
+  <div class="about-shell">
+    <aside class="side-rail" aria-label="On this page">
+      <a class="rail-link active" href="#why"><span class="dot"></span><span>Why it exists</span></a>
+      <a class="rail-link" href="#guide"><span class="dot"></span><span>How to use</span></a>
+      <a class="rail-link" href="#builder"><span class="dot"></span><span>Who built this</span></a>
+      <a class="rail-link" href="#contact"><span class="dot"></span><span>Contact</span></a>
+    </aside>
 
-    <div class="toc-row">
-      <a class="toc-pill" href="#philosophy">Philosophy</a>
-      <a class="toc-pill" href="#guide">How to Use OpenPrep</a>
-      <a class="toc-pill" href="#builder">Who Built This</a>
-      <a class="toc-pill" href="#contact">Contact &amp; Support</a>
-    </div>
+    <main class="about-main">
+      <section class="anchor-sec" id="why">
+        <p class="eyebrow">About OpenPrep</p>
+        <h1>Knowledge shouldn&rsquo;t cost you.</h1>
+        <p class="lead">OpenPrep is a free, ad-free hub for MBA and banking exams. Built for aspirants who just want to practise real past papers and concepts in one clean, distraction-free place.</p>
 
-    <div class="quote-box" id="philosophy">
-      <blockquote>&ldquo;Education is the most powerful weapon which you can use to change the world.&rdquo;</blockquote>
-      <cite>— Nelson Mandela</cite>
-    </div>
-
-    <div class="card">
-      <h2>Why OpenPrep exists</h2>
-      <p>Preparing for competitive exams in India often means creating five accounts just to download one past-year paper — only to wake up to endless sales calls, WhatsApp blasts, locked answer keys, and cluttered interfaces.</p>
-      <p><strong>OpenPrep takes the opposite path:</strong> no mandatory login, no ads, no paywalls, and no data harvesting. Every mock, explanation, concept sheet, and printable PDF opens cleanly right in your browser. Your progress saves locally first, and cross-device sync is strictly optional.</p>
-      <div class="wip-note">
-        <span><strong>Under active construction:</strong> OpenPrep is continuously updated — more past-year papers (especially Banking 2018–2025, XAT, and SNAP archives) and deeper step-by-step explanations are being added steadily.</span>
-      </div>
-    </div>
-
-    <div class="sec-label" id="guide">How to Use OpenPrep (Quick Guide)</div>
-
-    <div class="card" style="margin-bottom:14px;">
-      <h3>Fastest way to start</h3>
-      <ul class="steps-list">
-        <li><span class="step-n">1</span><span><strong>Pick an exam from the home page</strong> (CAT, XAT, SNAP, SBI, IBPS (PSB), IBPS RRB, or RBI) to open its papers and exam-scoped Topic-Wise Practice.</span></li>
-        <li><span class="step-n">2</span><span><strong>Build muscle on weak topics</strong> in <em>Topic Drill</em> — filter by subject, chapter, topic, <strong>multiple exams</strong>, and <strong>multiple subtopics</strong> at once (from Current Affairs &amp; Static GK to XAT Decision Making and Quant).</span></li>
-        <li><span class="step-n">3</span><span><strong>Prefer studying on paper?</strong> Use <em>Printable PYQs</em> to generate clean, watermark-free A4 PDFs (Questions Only, Questions + Key, or Full Solutions) with zero signup.</span></li>
-        <li><span class="step-n">4</span><span><strong>Keep attempts across devices (optional):</strong> Click the floating sync button at the corner of any page to sign in via <strong>Email verification</strong> or <strong>Google</strong>. Skipping it still saves everything safely in your browser.</span></li>
-      </ul>
-    </div>
-
-    <div class="guide-grid">
-      <div class="guide-card">
-        <div class="tag">61 Papers · 5,540 Unique PYQs (5,609 Total)</div>
-        <h3>Mock Test Portal</h3>
-        <p>TCS iON-style split-pane simulator with sectional timers, Real Mock vs flexible Practice mode, Blind Retry, What-If score simulator, mistake notes, and full attempt history both on the exam list and right inside every paper&rsquo;s start screen.</p>
-        <a class="go" href="../mock-tests/">Open Mock Portal →</a>
-      </div>
-
-      <div class="guide-card">
-        <div class="tag">86 Topics · Multi-Exam &amp; Multi-Subtopic</div>
-        <h3>Cross-Paper Topic Drill</h3>
-        <p>Practice real PYQs by subject, chapter, topic, difficulty, or stage. Toggle <strong>multiple exams</strong> (e.g., CAT + XAT) and <strong>multiple subtopics</strong> together — cross-paper duplicates are automatically skipped so drills stay fresh.</p>
-        <a class="go" href="../mock-tests/topic-drill.html">Open Topic Drill →</a>
-      </div>
-
-      <div class="guide-card">
-        <div class="tag">Zero Signup · Clean A4 PDF</div>
-        <h3>Printable PYQ Archive</h3>
-        <p>Clean, clutter-free question papers ready to print or Save as PDF in three modes: <strong>Questions Only</strong>, <strong>Questions + Answer Key</strong>, or <strong>Full Solutions</strong> — no login gates, no coaching watermarks.</p>
-        <a class="go" href="../mock-tests/print.html">Browse Printable PDFs →</a>
-      </div>
-
-      <div class="guide-card">
-        <div class="tag">2,014 Unique PYQs</div>
-        <h3>Quants Hub &amp; Speed Maths</h3>
-        <p>Active-recall formula sheets across Arithmetic, Algebra, Geometry, Number System, Modern Maths, and Data Interpretation (with offline SVG charts), plus the daily <strong>Speed Maths</strong> trainer for tables, squares, cubes, fractions, CI multipliers, and primes.</p>
-        <a class="go" href="../quants/">Open Quants Hub →</a>
-      </div>
-
-      <div class="guide-card">
-        <div class="tag">1,691 Unique PYQs</div>
-        <h3>Reasoning &amp; Decision Making</h3>
-        <p>Structured frameworks and practice sets across Puzzles &amp; Seating, Verbal &amp; Banking Logic (including direct &amp; coded inequalities and syllogisms), Analytical LR &amp; Data Sufficiency, Critical Reasoning, and dedicated <strong>XAT Decision Making</strong>.</p>
-        <a class="go" href="../reasoning/">Open Reasoning Hub →</a>
-      </div>
-
-      <div class="guide-card">
-        <div class="tag">1,522 Unique PYQs · 685 Words</div>
-        <h3>English Hub &amp; Vocabulary</h3>
-        <p>Features a root-based <strong>Vocabulary</strong> builder inspired by Norman Lewis&rsquo;s <em>Word Power Made Easy</em> — 685 words split into 44 guided sessions with spaced-repetition review, quizzes, pronunciation, and mixed tests — plus Grammar rules, Idioms, Reading &amp; Logic, and the <strong>Descriptive Writing Lab</strong>.</p>
-        <a class="go" href="../english/">Open English Hub →</a>
-      </div>
-
-      <div class="guide-card">
-        <div class="tag">346 Built-in MCQs · 313 Full-Paper PYQs</div>
-        <h3>GA, GK &amp; Computer Hub</h3>
-        <p>Covers Banking/RBI/SEBI frameworks, government schemes, budget &amp; macro indicators, static &amp; XAT GK memory hooks, and Computer Aptitude — including absorbed Mains GA sets in clean, searchable concept banks.</p>
-        <a class="go" href="../gk/">Open GA, GK &amp; Computer Hub →</a>
-      </div>
-
-      <div class="guide-card">
-        <div class="tag">Local-First · Optional</div>
-        <h3>Sync, Themes &amp; Navigation</h3>
-        <p>Every subject hub shares one synced Light/Dark theme and one consistent <strong>OpenPrep / Section</strong> breadcrumb bar. Sign in via Email or Google only if you want attempts, vocabulary progress, and notes synced across laptop and phone.</p>
-        <a class="go" href="../">Back to OpenPrep Home →</a>
-      </div>
-    </div>
-
-    <div class="sec-label" id="builder">Who Built This</div>
-    <div class="card">
-      <p>Hi, I&rsquo;m <strong>Ashutosh Nayak</strong> — a Physics postgraduate from NISER Bhubaneswar who also writes long-form essays on economics, policy, science, and culture at <em>Matter That Thinks</em>, and builds small open browser tools alongside my writing.</p>
-      <p>OpenPrep started as my own clean study desk while preparing for MBA and banking exams — and grew into something I wanted every aspirant to have for free.</p>
-      <div class="links-row">
-        <a href="https://nayakashutosh.github.io/" target="_blank" rel="noopener">Portfolio (nayakashutosh.github.io) ↗</a>
-        <a href="https://matterthathinks.github.io/" target="_blank" rel="noopener">Matter That Thinks (essays &amp; tools) ↗</a>
-        <a href="https://matterthathinks.substack.com/" target="_blank" rel="noopener">Substack Newsletter ↗</a>
-      </div>
-    </div>
-
-    <div class="sec-label" id="contact">Contact &amp; Support</div>
-    <div class="card">
-      <p>Spotted a wrong answer key, a typo, a broken chart, or have a past-year paper you&rsquo;d like added? Please write anytime — your feedback directly improves this archive for everyone:</p>
-      <div class="links-row">
-        <a href="mailto:matterthathinks@gmail.com">matterthathinks@gmail.com</a>
-        <a href="mailto:heyashunayak@gmail.com">heyashunayak@gmail.com</a>
-      </div>
-
-      <details class="support-toggle">
-        <summary>Optional support</summary>
-        <div class="sup-body">
-          <p>OpenPrep is and will stay completely free — you never owe anything to use it. If it saved you time or money and you&rsquo;d like to support hosting and upkeep (or buy me a chai):</p>
-          <p>You can subscribe for free to my <a href="https://matterthathinks.substack.com/" target="_blank" rel="noopener">Substack</a> to read my essays. Since Substack pledges rely on Stripe (which doesn&rsquo;t work smoothly in India), direct UPI support is also open at <span class="upi-chip">9078368929</span>.</p>
+        <div class="card">
+          <h2>Why OpenPrep exists</h2>
+          <p>When I started preparing, downloading one clean past paper felt like an obstacle course. Too many links, cluttered pages, ads, and sign-ups just to read a handful of questions.</p>
+          <p>Studying is already hard enough. Finding decent material shouldn&rsquo;t be. So I put together everything I wished I had in one quiet corner of the internet: no accounts needed, no paywalls, and no distractions. Everything saves right inside your browser, and syncing across devices is completely optional.</p>
+          <div class="wip-note">
+            <span><strong>Under active construction:</strong> OpenPrep is still growing. More past papers (especially Banking 2018&ndash;2025, XAT, and SNAP) and fuller step-by-step explanations are being added steadily.</span>
+          </div>
         </div>
-      </details>
-    </div>
-  </main>
+      </section>
+
+      <section class="anchor-sec" id="guide">
+        <div class="sec-label">How to Use OpenPrep</div>
+
+        <div class="card" style="margin-bottom:14px;">
+          <h3>Fastest way to start</h3>
+          <ul class="steps-list">
+            <li><span class="step-n">1</span><span><strong>Pick an exam from the home page</strong> (CAT, XAT, SNAP, SBI, IBPS (PSB), IBPS RRB, or RBI) to open its papers and exam-scoped Topic-Wise Practice.</span></li>
+            <li><span class="step-n">2</span><span><strong>Build muscle on weak topics</strong> in <em>Topic Drill</em>. Filter by subject, chapter, topic, <strong>multiple exams</strong>, and <strong>multiple subtopics</strong> together, covering everything from Current Affairs and Static GK to XAT Decision Making and Quant.</span></li>
+            <li><span class="step-n">3</span><span><strong>Prefer studying on paper?</strong> Use <em>Printable PYQs</em> to get clean, watermark-free A4 PDFs (Questions Only, Questions + Key, or Full Solutions) with zero signup.</span></li>
+            <li><span class="step-n">4</span><span><strong>Keep attempts across devices (optional):</strong> Click the floating sync button at the corner of any page to sign in with <strong>Email</strong> or <strong>Google</strong>. Skipping it still saves everything safely in your browser.</span></li>
+          </ul>
+        </div>
+
+        <div class="guide-grid">
+          <div class="guide-card">
+            <div class="tag">Full Papers &amp; Mocks</div>
+            <h3>Mock Test Portal</h3>
+            <p>Split-pane exam simulator with sectional timers, Real Mock vs flexible Practice mode, Blind Retry, What-If score simulator, mistake notes, and full attempt history both on the exam list and right inside every paper&rsquo;s start screen.</p>
+            <a class="go" href="../mock-tests/">Open Mock Portal →</a>
+          </div>
+
+          <div class="guide-card">
+            <div class="tag">86 Topics · Multi-Exam &amp; Multi-Subtopic</div>
+            <h3>Cross-Paper Topic Drill</h3>
+            <p>Practise real PYQs by subject, chapter, topic, difficulty, or stage. Pick <strong>multiple exams</strong> (like CAT + XAT) and <strong>multiple subtopics</strong> at once. Cross-paper repeats are skipped automatically so drills stay fresh.</p>
+            <a class="go" href="../mock-tests/topic-drill.html">Open Topic Drill →</a>
+          </div>
+
+          <div class="guide-card">
+            <div class="tag">No Signup · Clean A4 PDF</div>
+            <h3>Printable PYQ Archive</h3>
+            <p>Clean, clutter-free question papers ready to print or Save as PDF in three modes: <strong>Questions Only</strong>, <strong>Questions + Answer Key</strong>, or <strong>Full Solutions</strong>. No login gates and no watermarks.</p>
+            <a class="go" href="../mock-tests/print.html">Browse Printable PDFs →</a>
+          </div>
+
+          <div class="guide-card">
+            <div class="tag">Concepts &amp; Daily Speed</div>
+            <h3>Quants Hub &amp; Speed Maths</h3>
+            <p>Active-recall formula sheets across Arithmetic, Algebra, Geometry, Number System, Modern Maths, and Data Interpretation (with clean charts), plus the daily <strong>Speed Maths</strong> trainer for tables, squares, cubes, fractions, CI multipliers, and primes.</p>
+            <a class="go" href="../quants/">Open Quants Hub →</a>
+          </div>
+
+          <div class="guide-card">
+            <div class="tag">Logic, LR &amp; Decision Making</div>
+            <h3>Reasoning &amp; Decision Making</h3>
+            <p>Structured frameworks and practice sets across Puzzles &amp; Seating, Verbal &amp; Banking Logic (including direct and coded inequalities and syllogisms), Analytical LR &amp; Data Sufficiency, Critical Reasoning, and dedicated <strong>XAT Decision Making</strong>.</p>
+            <a class="go" href="../reasoning/">Open Reasoning Hub →</a>
+          </div>
+
+          <div class="guide-card">
+            <div class="tag">685 Root Words · Grammar · Writing</div>
+            <h3>English Hub &amp; Vocabulary</h3>
+            <p>Includes a root-based <strong>Vocabulary</strong> builder inspired by Norman Lewis&rsquo;s <em>Word Power Made Easy</em> (685 words split into 44 guided sessions with spaced review, quizzes, pronunciation, and mixed tests), plus Grammar rules, Idioms, Reading &amp; Logic, and the <strong>Descriptive Writing Lab</strong>.</p>
+            <a class="go" href="../english/">Open English Hub →</a>
+          </div>
+
+          <div class="guide-card">
+            <div class="tag">346 Built-in MCQs · Full-Paper PYQs</div>
+            <h3>GA, GK &amp; Computer Hub</h3>
+            <p>Covers Banking/RBI/SEBI frameworks, government schemes, budget and macro indicators, static and XAT GK memory hooks, and Computer Aptitude, including absorbed Mains GA sets in clean searchable concept banks.</p>
+            <a class="go" href="../gk/">Open GA, GK &amp; Computer Hub →</a>
+          </div>
+
+          <div class="guide-card">
+            <div class="tag">Local-First · Optional</div>
+            <h3>Sync, Themes &amp; Navigation</h3>
+            <p>Every subject hub shares one synced Light/Dark theme and one consistent <strong>OpenPrep / Section</strong> breadcrumb bar. Sign in via Email or Google only if you want attempts, vocabulary progress, and notes synced across laptop and phone.</p>
+            <a class="go" href="../">Back to OpenPrep Home →</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="anchor-sec" id="builder">
+        <div class="sec-label">Who Built This</div>
+        <div class="card">
+          <p>Hi, I&rsquo;m <strong>Ashutosh</strong>, a physics postgraduate from NISER Bhubaneswar. I write essays on economics, policy, science, and culture at <em>Matter That Thinks</em>, and build small open browser tools on the side.</p>
+          <p>OpenPrep started as my own clean study desk while preparing for MBA and banking exams. I figured it might save someone else the same hassle, so I left the doors open.</p>
+          <div class="links-row">
+            <a href="https://nayakashutosh.github.io/" target="_blank" rel="noopener">Portfolio (nayakashutosh.github.io) ↗</a>
+            <a href="https://matterthathinks.github.io/" target="_blank" rel="noopener">Matter That Thinks (essays &amp; tools) ↗</a>
+            <a href="https://matterthathinks.substack.com/" target="_blank" rel="noopener">Substack Newsletter ↗</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="anchor-sec" id="contact">
+        <div class="sec-label">Contact &amp; Support</div>
+        <div class="card">
+          <p>Spotted a wrong answer key, a typo, a broken chart, or have a past-year paper you&rsquo;d like added?</p>
+          <p>Please write anytime. Your feedback directly improves this archive for everyone.</p>
+          <div class="links-row">
+            <a href="mailto:matterthathinks@gmail.com">matterthathinks@gmail.com</a>
+          </div>
+
+          <details class="support-toggle">
+            <summary>Optional support</summary>
+            <div class="sup-body">
+              <p>OpenPrep is and will stay completely free. You never owe anything to use it. If it saved you time or money and you&rsquo;d like to help keep it going (or buy me a chai):</p>
+              <p>You can subscribe for free to my <a href="https://matterthathinks.substack.com/" target="_blank" rel="noopener">Substack</a> to read my essays. Since Substack pledges rely on Stripe (which doesn&rsquo;t work smoothly in India), direct UPI support is also open at <span class="upi-chip">9078368929</span>.</p>
+            </div>
+          </details>
+        </div>
+      </section>
+    </main>
+  </div>
 
   <footer>
-    OpenPrep — free, open-access exam prep · Built by Ashutosh Nayak · <a href="../">Home</a> · <a href="https://matterthathinks.github.io/">Matter That Thinks</a>
+    OpenPrep · Free, open-access exam prep · <a href="../">Home</a> · <a href="https://matterthathinks.github.io/">Matter That Thinks</a>
   </footer>
 
   <script>
@@ -327,6 +360,29 @@
         localStorage.setItem("mockTestThemeV1", JSON.stringify(nx));
       } catch (e) {}
     };
+
+    // Scroll-spy for left section rail
+    (function initRailSpy() {
+      const links = Array.from(document.querySelectorAll(".side-rail .rail-link"));
+      const sections = links.map(l => document.querySelector(l.getAttribute("href"))).filter(Boolean);
+      if (!sections.length) return;
+      function setActive(id) {
+        links.forEach(l => l.classList.toggle("active", l.getAttribute("href") === "#" + id));
+      }
+      function onScroll() {
+        const nearBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 40;
+        if (nearBottom) { setActive(sections[sections.length - 1].id); return; }
+        const marker = window.scrollY + 140;
+        let current = sections[0].id;
+        for (const s of sections) {
+          if (s.offsetTop <= marker) current = s.id;
+        }
+        setActive(current);
+      }
+      window.addEventListener("scroll", onScroll, { passive: true });
+      links.forEach(l => l.addEventListener("click", () => setActive(l.getAttribute("href").slice(1))));
+      onScroll();
+    })();
   </script>
   <script src="../../mtt-sync.js" defer></script>
 </body>
