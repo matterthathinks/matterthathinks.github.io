@@ -265,13 +265,21 @@
     }
 
     /* Pillar tabs & Topic explorer */
-    .pillar-tabs { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 14px; }
+    .pillar-tabs { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 10px; }
     .pillar-tab {
       padding: 6px 13px; border-radius: 999px; border: 1px solid var(--line); background: var(--bg);
       color: var(--ink-soft); font-size: 0.82rem; font-weight: 600; cursor: pointer; font-family: inherit; transition: all .14s;
     }
     .pillar-tab:hover { border-color: var(--accent); color: var(--ink); }
     .pillar-tab.active { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+    .exam-chips-row { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; margin-bottom: 13px; }
+    .exam-chips-lbl { font-size: 0.69rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin-right: 2px; }
+    .exam-chip {
+      padding: 4px 10px; border-radius: 999px; border: 1px solid var(--line); background: var(--bg);
+      color: var(--ink-soft); font-size: 0.76rem; font-weight: 600; cursor: pointer; font-family: inherit; transition: all .13s;
+    }
+    .exam-chip:hover { border-color: var(--accent); color: var(--ink); }
+    .exam-chip.active { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
     .topic-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
     .topic-chip {
       padding: 5px 11px; border-radius: 99px; border: 1px solid var(--line); background: var(--bg);
@@ -347,11 +355,11 @@
 <body>
 <header>
   <div class="row">
+    <a class="icon-btn" href="index.html" id="btnBackHeader" title="Back" aria-label="Back to Mock Portal" onclick="return goBackSmart(event)">
+      <svg class="ico ico-sm" viewBox="0 0 24 24"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+    </a>
     <a class="icon-btn" href="../" title="OpenPrep" aria-label="OpenPrep Home">
       <svg class="ico ico-sm" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h5v-6h4v6h5V9.5"/></svg>
-    </a>
-    <a class="icon-btn" href="index.html" title="Mock Portal" aria-label="Back to Mock Portal">
-      <svg class="ico ico-sm" viewBox="0 0 24 24"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
     </a>
     <span class="brand">Topic Drill</span>
   </div>
@@ -386,6 +394,8 @@
         <button type="button" class="pillar-tab" data-p="ga">GA, GK &amp; Computer</button>
       </div>
 
+      <div class="exam-chips-row" id="examChips" role="group" aria-label="Filter by one or more exams"></div>
+
       <div id="activeFilterBar" class="active-filter-bar hidden">
         <span>Selected: <strong id="activeFilterText"></strong></span>
         <button type="button" class="btn btn-sm" id="btnClearFilters">Clear</button>
@@ -400,9 +410,6 @@
         </label>
         <label class="fld">Subtopic
           <select id="fSubtopic"><option value="ALL">All Subtopics</option></select>
-        </label>
-        <label class="fld">Exam / Post
-          <select id="fExam"><option value="ALL">All Exams</option></select>
         </label>
         <label class="fld">Stage
           <select id="fStage">
@@ -801,8 +808,22 @@ $("btnTheme").onclick = () => {
   });
 })();
 
+function goBackSmart(ev) {
+  try {
+    const ref = document.referrer || "";
+    if (ref && ref.startsWith(window.location.origin) && ref.includes("/mock-tests/") && !ref.includes("topic-drill.html") && !ref.includes("print.html") && history.length > 1) {
+      ev.preventDefault();
+      history.back();
+      return false;
+    }
+  } catch (e) {}
+  return true;
+}
+
 let topicIndex = null;
 let curPillar = "ALL";
+let availableExams = []; // ordered list of leaf exam slugs
+let selectedExams = new Set(); // empty = All Exams
 let examOptionsPopulated = false;
 const paperCache = {};
 let drill = null, timerId = null, revFilter = "ALL";
@@ -855,19 +876,21 @@ function buildHydratedTopics() {
     };
   });
 }
-function refMatchesExamStage(r, examVal, stageVal) {
+function selectedExamsLabel() {
+  if (!selectedExams.size) return "All Exams";
+  return [...selectedExams].map(e => fmtExam(e)).join(" + ");
+}
+function refMatchesExamStage(r, stageVal) {
   if (stageVal && stageVal !== "ALL" && r.stage !== stageVal) return false;
-  if (!examVal || examVal === "ALL") return true;
-  if (examVal.startsWith("fam:")) return r.family === examVal.slice(4);
-  return r.exam === examVal;
+  if (!selectedExams.size) return true;
+  return selectedExams.has(r.exam);
 }
 function refMatchesContext(r) {
-  const examVal = $("fExam").value;
   const stageVal = $("fStage").value;
   const diffVal = $("fDiff").value;
   const skipDup = $("fSkipDup").checked;
   const repeatOnly = $("fRepeatOnly").checked;
-  if (!refMatchesExamStage(r, examVal, stageVal)) return false;
+  if (!refMatchesExamStage(r, stageVal)) return false;
   if (diffVal !== "ALL" && r.difficulty !== diffVal) return false;
   if (skipDup && r.dup) return false;
   if (repeatOnly && !(r.alsoIn && r.alsoIn.length)) return false;
@@ -884,11 +907,8 @@ function syncUrlParams() {
     if ($("fChapter").value !== "ALL") p.set("chapter", $("fChapter").value);
     if ($("fTopic").value !== "ALL") p.set("topic", $("fTopic").value);
     if ($("fSubtopic").value !== "ALL") p.set("subtopic", $("fSubtopic").value);
-    const ev = $("fExam").value;
-    if (ev !== "ALL") {
-      if (ev.startsWith("fam:")) p.set("family", ev.slice(4));
-      else p.set("exam", ev);
-    }
+    if (selectedExams.size === 1) p.set("exam", [...selectedExams][0]);
+    else if (selectedExams.size > 1) p.set("exams", [...selectedExams].join(","));
     if ($("fStage").value !== "ALL") p.set("stage", $("fStage").value);
     if ($("fDiff").value !== "ALL") p.set("difficulty", $("fDiff").value);
     const qs = p.toString();
@@ -913,26 +933,33 @@ async function init() {
     syncPillarTabs();
     populateExams();
 
-    // Resolve hierarchical URL params (?family=sbi&post=clerk&stage=pre or legacy ?exam=cat)
+    // Resolve hierarchical / multi-exam URL params (?exams=cat,xat | ?exam=cat | ?family=cat | ?family=sbi&post=clerk)
+    const examsParam = params.get("exams");
+    const eParam = params.get("exam");
     const famParam = params.get("family");
     const postParam = params.get("post");
-    const eParam = params.get("exam");
     const sParam = params.get("stage");
     const dParam = params.get("difficulty");
+    const availSet = new Set(availableExams);
+    const papersArr = Object.values(topicIndex.papers || {});
 
-    let targetExam = "ALL";
-    if (eParam) {
-      targetExam = eParam;
+    selectedExams.clear();
+    if (examsParam) {
+      examsParam.split(",").map(s => s.trim()).filter(s => availSet.has(s)).forEach(s => selectedExams.add(s));
+    } else if (eParam) {
+      if (availSet.has(eParam)) selectedExams.add(eParam);
+      else papersArr.filter(pm => pm.fam === eParam).forEach(pm => { if (availSet.has(pm.e)) selectedExams.add(pm.e); });
     } else if (famParam) {
       if (postParam && postParam !== "all") {
-        // Find matching exam slug for (family, post)
-        const match = Object.values(topicIndex.papers || {}).find(pm => pm.fam === famParam && pm.post === postParam);
-        targetExam = match ? match.e : `fam:${famParam}`;
+        papersArr.filter(pm => pm.fam === famParam && pm.post === postParam).forEach(pm => { if (availSet.has(pm.e)) selectedExams.add(pm.e); });
       } else {
-        targetExam = `fam:${famParam}`;
+        papersArr.filter(pm => pm.fam === famParam).forEach(pm => { if (availSet.has(pm.e)) selectedExams.add(pm.e); });
       }
+      // Single-post fallback if exam slug == family (e.g., cat, xat, snap)
+      if (!selectedExams.size && availSet.has(famParam)) selectedExams.add(famParam);
     }
-    if (targetExam !== "ALL" && [...$("fExam").options].some(o => o.value === targetExam)) $("fExam").value = targetExam;
+    syncExamChips();
+
     if (sParam && [...$("fStage").options].some(o => o.value === sParam)) $("fStage").value = sParam;
     if (dParam && ["easy","medium","hard"].includes(dParam)) $("fDiff").value = dParam;
 
@@ -952,34 +979,41 @@ async function init() {
 function syncPillarTabs() {
   $("pillarTabs").querySelectorAll(".pillar-tab").forEach(b => b.classList.toggle("active", b.dataset.p === curPillar));
 }
+function syncExamChips() {
+  const wrap = $("examChips");
+  if (!wrap) return;
+  wrap.querySelectorAll(".exam-chip").forEach(b => {
+    const val = b.dataset.exam;
+    if (val === "ALL") b.classList.toggle("active", selectedExams.size === 0);
+    else b.classList.toggle("active", selectedExams.has(val));
+  });
+}
 function populateExams() {
   if (examOptionsPopulated) return;
-  const papers = Object.values((topicIndex && topicIndex.papers) || {});
-  if (papers.length) {
-    const byFam = {};
-    papers.forEach(pm => {
-      if (!byFam[pm.fam]) byFam[pm.fam] = new Set();
-      byFam[pm.fam].add(pm.e);
-    });
-    const mba = ["cat", "xat", "snap", "nmat", "pgdba"].filter(f => byFam[f]);
-    const bank = ["sbi", "ibps-rrb", "ibps", "rbi", "sebi", "nabard"].filter(f => byFam[f]);
-    const other = Object.keys(byFam).filter(f => !mba.includes(f) && !bank.includes(f)).sort();
-    const renderGrp = (label, fams) => {
-      if (!fams.length) return "";
-      const opts = [];
-      fams.forEach(f => {
-        const es = [...byFam[f]].sort();
-        if (es.length > 1) opts.push(`<option value="fam:${esc(f)}">${esc(FAMILY_LABELS[f] || titleCase(f))} — All Posts</option>`);
-        es.forEach(e => opts.push(`<option value="${esc(e)}">${esc(EXAM_LABELS[e] || titleCase(e))}</option>`));
-      });
-      return `<optgroup label="${esc(label)}">${opts.join("")}</optgroup>`;
+  const order = ["cat", "xat", "snap", "sbi-clerk", "sbi-po", "ibps-rrb-clerk", "ibps-rrb-po", "rbi-grade-a"];
+  const found = new Set();
+  Object.values((topicIndex && topicIndex.papers) || {}).forEach(pm => { if (pm.e) found.add(pm.e); });
+  if (!found.size) Object.values(hydratedTopics || {}).forEach(t => (t.refs || []).forEach(r => { if (r.exam) found.add(r.exam); }));
+  availableExams = [...found].sort((a, b) => {
+    const ia = order.indexOf(a), ib = order.indexOf(b);
+    return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib) || a.localeCompare(b);
+  });
+  const wrap = $("examChips");
+  wrap.innerHTML = `<span class="exam-chips-lbl">Exams</span>` +
+    `<button type="button" class="exam-chip active" data-exam="ALL">All Exams</button>` +
+    availableExams.map(e => `<button type="button" class="exam-chip" data-exam="${esc(e)}">${esc(EXAM_LABELS[e] || titleCase(e))}</button>`).join("");
+  wrap.querySelectorAll(".exam-chip").forEach(b => {
+    b.onclick = () => {
+      const val = b.dataset.exam;
+      if (val === "ALL") selectedExams.clear();
+      else {
+        if (selectedExams.has(val)) selectedExams.delete(val);
+        else selectedExams.add(val);
+      }
+      syncExamChips();
+      refreshAllScope();
     };
-    $("fExam").innerHTML = `<option value="ALL">All Exams</option>` + renderGrp("MBA Entrance", mba) + renderGrp("Banking & Regulatory", bank) + renderGrp("Other", other);
-  } else {
-    const exams = new Set();
-    Object.values(hydratedTopics || {}).forEach(t => (t.refs || []).forEach(r => { if (r.exam) exams.add(r.exam); }));
-    $("fExam").innerHTML = `<option value="ALL">All Exams</option>` + [...exams].sort().map(e => `<option value="${esc(e)}">${esc(fmtExam(e))}</option>`).join("");
-  }
+  });
   examOptionsPopulated = true;
 }
 
@@ -1044,7 +1078,7 @@ function updateMatchInfo() {
   $("matchCountBadge").textContent = `${refs.length} matching Q${refs.length === 1 ? "" : "s"}`;
   $("btnStart").disabled = refs.length === 0;
   const parts = [];
-  if ($("fExam").value !== "ALL") parts.push(fmtExam($("fExam").value));
+  if (selectedExams.size) parts.push(selectedExamsLabel());
   if ($("fStage").value !== "ALL") parts.push(STAGE_LABELS[$("fStage").value] || titleCase($("fStage").value));
   if (curPillar !== "ALL") parts.push(fmtPillar(curPillar));
   if ($("fChapter").value !== "ALL") parts.push(fmtChapter($("fChapter").value));
@@ -1088,7 +1122,7 @@ function renderTopicTree() {
   if (!hydratedTopics) return;
   const term = ($("topicSearch").value || "").trim().toLowerCase();
   const curTopic = $("fTopic").value, curSub = $("fSubtopic").value;
-  const examVal = $("fExam").value, stageVal = $("fStage").value;
+  const stageVal = $("fStage").value;
   const grouped = {}; let totalShown = 0;
   Object.values(hydratedTopics).forEach(tObj => {
     if (curPillar !== "ALL" && tObj.pillar !== curPillar) return;
@@ -1104,8 +1138,8 @@ function renderTopicTree() {
     grouped[tObj.pillar][tObj.chapter].push({ tObj, count: scopedRefs.length, matchingSubs, matchesTopic });
     totalShown++;
   });
-  const scopeDesc = (examVal !== "ALL" || stageVal !== "ALL")
-    ? ` in ${fmtExam(examVal)}${stageVal !== "ALL" ? " · " + (STAGE_LABELS[stageVal] || stageVal) : ""}`
+  const scopeDesc = (selectedExams.size || stageVal !== "ALL")
+    ? ` in ${selectedExamsLabel()}${stageVal !== "ALL" ? " · " + (STAGE_LABELS[stageVal] || stageVal) : ""}`
     : "";
   $("explorerSubtitle").textContent = term
     ? `Showing ${totalShown} matching topic${totalShown === 1 ? "" : "s"} for “${term}”${scopeDesc}.`
@@ -1123,7 +1157,7 @@ function renderTopicTree() {
       }).join("");
       return `<div class="chap-block"><div class="chap-title">${esc(fmtChapter(c))}</div><div class="topic-chips">${chips}</div></div>`;
     }).join("");
-    const openByDefault = (curPillar !== "ALL") || !!term || examVal !== "ALL" || (p === "quants" || p === "reasoning" || p === "english");
+    const openByDefault = (curPillar !== "ALL") || !!term || selectedExams.size > 0 || (p === "quants" || p === "reasoning" || p === "english");
     return `<details class="pillar-group" ${openByDefault ? "open" : ""}><summary><span>${esc(fmtPillar(p))}</span><span class="pill">${pCount} topics</span></summary><div class="pillar-group-body">${chapHtml}</div></details>`;
   }).join("");
   $("topicTree").innerHTML = html || `<div class="sub" style="padding:12px 0;">No topics match those filters.</div>`;
@@ -1147,14 +1181,13 @@ $("pillarTabs").querySelectorAll(".pillar-tab").forEach(b => {
 $("fChapter").onchange = () => { populateChaptersAndTopics($("fChapter").value, "ALL", "ALL"); updateMatchInfo(); renderPopularChips(); renderTopicTree(); };
 $("fTopic").onchange = () => { populateSubtopics("ALL"); updateMatchInfo(); renderPopularChips(); renderTopicTree(); };
 $("fSubtopic").onchange = () => { updateMatchInfo(); renderPopularChips(); renderTopicTree(); };
-$("fExam").onchange = refreshAllScope;
 $("fStage").onchange = refreshAllScope;
 $("fDiff").onchange = refreshAllScope;
 $("fSkipDup").onchange = refreshAllScope;
 $("fRepeatOnly").onchange = refreshAllScope;
 $("topicSearch").oninput = () => { renderPopularChips(); renderTopicTree(); };
 $("btnClearFilters").onclick = () => {
-  curPillar = "ALL"; syncPillarTabs(); $("fExam").value = "ALL"; $("fStage").value = "ALL"; $("fDiff").value = "ALL";
+  curPillar = "ALL"; syncPillarTabs(); selectedExams.clear(); syncExamChips(); $("fStage").value = "ALL"; $("fDiff").value = "ALL";
   $("fRepeatOnly").checked = false; $("topicSearch").value = "";
   populateChaptersAndTopics("ALL", "ALL", "ALL"); updateMatchInfo(); renderPopularChips(); renderTopicTree();
 };
