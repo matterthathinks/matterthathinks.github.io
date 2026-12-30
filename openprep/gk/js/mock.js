@@ -49,13 +49,8 @@
 
   document.getElementById("app").innerHTML = `
     <header class="top">
-      <div class="top-left"><a class="icon-btn" href="../" title="Matter That Thinks" aria-label="Matter That Thinks Home" style="width:32px;height:32px;"><svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h5v-6h4v6h5V9.5"/></svg></a><a class="brand" href="index.html">GA &amp; GK</a></div>
-      <div class="top-center">
-        <div class="seg">
-          <a href="index.html" style="padding:4px 12px; border-radius:7px; color:var(--muted); font-size:13px; font-weight:500;">Overview</a>
-          <a href="mock.html" style="padding:4px 12px; border-radius:7px; background:var(--card); color:var(--ink); font-size:13px; font-weight:600; box-shadow:0 1px 2px rgba(0,0,0,.06);">Test</a>
-        </div>
-      </div>
+      <div class="top-left"><a class="icon-btn" href="index.html" title="Back to GA &amp; GK" aria-label="Back to GA &amp; GK" style="width:32px;height:32px;"><svg viewBox="0 0 24 24"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg></a><a class="icon-btn" href="../" title="OpenPrep" aria-label="OpenPrep Home" style="width:32px;height:32px;"><svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h5v-6h4v6h5V9.5"/></svg></a><a class="brand" href="index.html">GA &amp; GK</a></div>
+      <div class="top-center"></div>
       <div class="top-right"><button class="icon-btn round" id="btnTheme" aria-label="Toggle theme"></button></div>
     </header>
 
@@ -63,14 +58,14 @@
       <section id="setupView">
         <div class="book-intro">
           <h1>Concept Sprint</h1>
-          <p>Timed checks across ${totalPool} offline GA, Static GK &amp; Computer Aptitude drill questions — or launch the full 543-Q exam PYQ pool below.</p>
+          <p>Timed checks across ${totalPool} offline GA, Static GK &amp; Computer Aptitude drill &amp; PYQ questions — or launch the full 313-Q exam PYQ pool below.</p>
         </div>
 
         <div class="preset-grid">
           <button class="preset" data-n="10" data-s="30"><strong>10 questions</strong><span>5 min · rapid recall</span></button>
           <button class="preset" data-n="20" data-s="30"><strong>20 questions</strong><span>10 min · mixed sprint</span></button>
           <button class="preset" data-n="${totalPool}" data-s="35"><strong>All ${totalPool} questions</strong><span>Full concept deck</span></button>
-          <a class="preset" href="../mock-tests/topic-drill.html?pillar=ga" style="border-color:var(--accent);background:var(--accent-soft);"><strong>543 Exam PYQs →</strong><span>SBI, RRB, RBI &amp; XAT live pool</span></a>
+          <a class="preset" href="../mock-tests/topic-drill.html?pillar=ga" style="border-color:var(--accent);background:var(--accent-soft);"><strong>313 Exam PYQs →</strong><span>CAT, XAT, SBI &amp; RBI live pool</span></a>
         </div>
 
         <details class="chapter">
@@ -255,4 +250,21 @@
     if (ses.left > 0) { ses.left--; document.getElementById("eTimer").textContent = fmt(ses.left); }
     else finishMock();
   }, 1000);
+
+  // URL auto-launch from unified GA & GK hub
+  const _qp = new URLSearchParams(window.location.search);
+  if (_qp.get("history") === "1") {
+    document.getElementById("btnHist").click();
+  } else if (_qp.get("autostart") === "1") {
+    const reqPools = (_qp.get("pools") || "be,cs,sx,ca").split(",").map(s => s.trim());
+    let pick = [];
+    if (reqPools.includes("be")) pick = pick.concat(pools.banking);
+    if (reqPools.includes("cs")) pick = pick.concat(pools.current);
+    if (reqPools.includes("sx")) pick = pick.concat(pools.staticGk);
+    if (reqPools.includes("ca")) pick = pick.concat(pools.computer);
+    const n = Number(_qp.get("n") || 20);
+    const t = _qp.has("s") ? Number(_qp.get("s")) : 30;
+    const chosen = shuffle(pick).slice(0, Math.min(n, pick.length));
+    if (chosen.length) startMock(chosen, t, `Mixed ${chosen.length}Q`);
+  }
 })();

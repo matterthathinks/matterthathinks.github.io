@@ -80,15 +80,11 @@
   document.getElementById("app").innerHTML = `
     <header class="top">
       <div class="top-left">
-        <a class="icon-btn" href="../" title="Matter That Thinks" aria-label="Matter That Thinks Home" style="width:32px;height:32px;"><svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h5v-6h4v6h5V9.5"/></svg></a>
+        <a class="icon-btn" href="index.html" title="Back to English" aria-label="Back to English" style="width:32px;height:32px;"><svg viewBox="0 0 24 24"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg></a>
+        <a class="icon-btn" href="../" title="OpenPrep" aria-label="OpenPrep Home" style="width:32px;height:32px;"><svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h5v-6h4v6h5V9.5"/></svg></a>
         <a class="brand" href="index.html">English</a>
       </div>
-      <div class="top-center">
-        <div class="seg">
-          <a href="index.html" style="padding:4px 12px; border-radius:7px; color:var(--muted); font-size:13px; font-weight:500;">Overview</a>
-          <a href="mock.html" style="padding:4px 12px; border-radius:7px; background:var(--card); color:var(--ink); font-size:13px; font-weight:600; box-shadow:0 1px 2px rgba(0,0,0,.06);">Test</a>
-        </div>
-      </div>
+      <div class="top-center"></div>
       <div class="top-right">
         <button class="icon-btn round" id="btnTheme" aria-label="Toggle theme"></button>
       </div>
@@ -497,4 +493,21 @@
       : `<p style="color:var(--muted); font-size:0.88rem;">No mocks yet.</p>`;
     document.getElementById("repModal").classList.add("open");
   };
+
+  // URL auto-launch from unified English hub
+  const _qp = new URLSearchParams(window.location.search);
+  if (_qp.get("history") === "1") {
+    document.getElementById("btnHist").click();
+  } else if (_qp.get("autostart") === "1") {
+    const reqPools = (_qp.get("pools") || "g,i,r,w").split(",").map(s => s.trim());
+    const pool = [];
+    if (reqPools.includes("g")) pool.push(...pools.grammar);
+    if (reqPools.includes("i")) pool.push(...pools.idioms);
+    if (reqPools.includes("r")) pool.push(...pools.reading);
+    if (reqPools.includes("w")) pool.push(...wordQs);
+    const n = parseInt(_qp.get("n") || "25", 10);
+    const pace = _qp.has("s") ? parseInt(_qp.get("s"), 10) : 45;
+    const chosen = shuffle(pool).slice(0, Math.min(n, pool.length));
+    if (chosen.length) start(`${chosen.length} questions`, chosen, pace * chosen.length);
+  }
 })();

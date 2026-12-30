@@ -128,7 +128,13 @@ a { color: inherit; text-decoration: none; }
   margin: 0 auto;
   padding: 20px 18px 110px;
 }
-.page.hub-page { max-width: 640px; padding: 20px 18px 72px; }
+.page.hub-page { max-width: 920px; padding: 22px 20px 72px; }
+.hub-grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.hub-grid-2 .hub-card { margin-bottom: 0; }
+.hub-grid-2 .hub-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+@media (max-width: 640px) { .hub-grid-2 { grid-template-columns: 1fr; } .hub-grid-2 .hub-card:last-child:nth-child(odd) { grid-column: auto; } }
+.preset-grid.cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (max-width: 720px) { .preset-grid.cols-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .page.has-tabs { padding-bottom: 112px; }
 
 /* ===== VOCAB-STYLE BOTTOM TAB BAR ===== */

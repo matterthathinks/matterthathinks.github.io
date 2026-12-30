@@ -4,11 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>OpenPrep — Free MBA &amp; Banking Exam Prep | No Signup, No Paywall</title>
-  <meta name="description" content="Free, open-access preparation hub for CAT, XAT, SNAP, SBI, IBPS RRB &amp; RBI exams. 59 papers (5,315 unique PYQs), cross-paper topic drills, 4 subject hubs, and clean printable A4 PDFs — no signup required." />
+  <meta name="description" content="Free, open-access preparation hub for CAT, XAT, SNAP, SBI, IBPS RRB &amp; RBI exams. 57 papers (5,085 unique PYQs), cross-paper topic drills, 4 subject hubs (incl. 296 offline GA MCQs), and clean printable A4 PDFs — no signup required." />
   <link rel="canonical" href="https://matterthathinks.github.io/openprep/" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="OpenPrep — Free MBA &amp; Banking Exam Prep" />
-  <meta property="og:description" content="59 timed mocks &amp; packs, 5,315 unique PYQs, topic-wise drills, 4 structured concept hubs, and clutter-free printable question papers." />
+  <meta property="og:description" content="57 timed mocks &amp; PYQs, 5,085 unique Qs, topic-wise drills, 4 structured concept hubs, and clutter-free printable question papers." />
   <meta property="og:url" content="https://matterthathinks.github.io/openprep/" />
   <meta name="twitter:card" content="summary" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -56,7 +56,7 @@
       align-items: center; justify-content: center; cursor: pointer; transition: all .14s;
     }
     .icon-btn:hover { border-color: var(--accent); background: var(--subtle); color: var(--ink); }
-    main { max-width: 920px; margin: 0 auto; padding: 36px 20px 64px; }
+    main { max-width: 1080px; margin: 0 auto; padding: 34px 22px 60px; }
     .eyebrow { font-size: 11px; text-transform: uppercase; letter-spacing: .12em; color: var(--accent); font-weight: 700; margin-bottom: 10px; }
     h1 { font-family: var(--serif); font-size: clamp(2.1rem, 5vw, 3.1rem); font-weight: 600; line-height: 1.1; letter-spacing: -.025em; margin-bottom: 12px; }
     .lead { font-size: 1.02rem; color: var(--ink-soft); max-width: 640px; margin-bottom: 18px; }
@@ -89,7 +89,8 @@
     .exam-pill strong { font-family: var(--serif); font-size: 1.08rem; font-weight: 600; }
     .exam-pill span { font-size: 0.72rem; color: var(--muted); font-variant-numeric: tabular-nums; }
     .exam-pill small { font-size: 0.66rem; text-transform: uppercase; letter-spacing: .06em; color: var(--accent); font-weight: 700; }
-    .pillar-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    .pillar-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    @media (max-width: 920px) { .pillar-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
     @media (max-width: 640px) { .pillar-grid { grid-template-columns: 1fr; } .top-nav .nav-link { display: none; } }
     .pillar-card {
       background: var(--card); border: 1px solid var(--line); border-radius: 18px;
@@ -138,10 +139,10 @@
     <p class="lead">Clean, timed exam simulators, topic-wise PYQ drills, structured concept hubs, and printable A4 question papers — built to stay free and distraction-free.</p>
 
     <div class="stats-row">
-      <span><strong>59</strong> Papers &amp; GA sets</span>
-      <span><strong>5,315</strong> Unique PYQs</span>
+      <span><strong>57</strong> Papers &amp; mocks</span>
+      <span><strong>5,085</strong> Unique PYQs</span>
       <span><strong>86</strong> Indexed topics</span>
-      <span><strong>4</strong> Concept &amp; formula hubs</span>
+      <span><strong>296</strong> Offline GA MCQs</span>
     </div>
 
     <div class="cta-row">
@@ -168,7 +169,7 @@
         <small>Banking</small><strong>IBPS RRB</strong><span>Clerk &amp; PO · 5 pre</span>
       </a>
       <a class="exam-pill" href="mock-tests/#family=rbi">
-        <small>Regulatory</small><strong>RBI Grade A</strong><span>2 Paper-I mocks</span>
+        <small>Regulatory</small><strong>RBI</strong><span>Grade A, B &amp; Asst</span>
       </a>
     </div>
 
@@ -176,7 +177,7 @@
     <div class="pillar-grid">
       <a class="pillar-card accent" href="mock-tests/">
         <div>
-          <div class="pillar-cat">Simulator · 5,384 Qs</div>
+          <div class="pillar-cat">Simulator · 5,154 Qs</div>
           <h2>Mock Test Portal</h2>
           <p>TCS iON-style split-pane mocks with sectional timers, Blind Retry, What-If score simulator, mistake notes, and per-exam Topic Practice.</p>
         </div>
@@ -221,9 +222,9 @@
 
       <a class="pillar-card" href="gk/">
         <div>
-          <div class="pillar-cat">543 PYQs · 2 Past-Year GA Sets</div>
+          <div class="pillar-cat">296 Offline MCQs · 313 PYQs</div>
           <h2>GA, GK &amp; Computer Hub</h2>
-          <p>Banking/RBI/SEBI frameworks, government schemes, static &amp; XAT GK tables, Computer Aptitude cheat sheets, and Mains GA question sets.</p>
+          <p>Banking/RBI/SEBI frameworks, government schemes, static &amp; XAT GK tables, Computer Aptitude, and absorbed Mains GA PYQs.</p>
         </div>
         <span class="pillar-go">Open GA &amp; GK →</span>
       </a>

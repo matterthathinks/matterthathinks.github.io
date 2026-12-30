@@ -20,15 +20,11 @@
 <body>
   <header class="top">
     <div class="top-left">
+      <a class="icon-btn" href="../" onclick="if(history.length>1){history.back();return false;}" title="Back" aria-label="Go back" style="width:32px;height:32px;"><svg viewBox="0 0 24 24"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg></a>
       <a class="icon-btn" href="../" title="OpenPrep" aria-label="OpenPrep Home" style="width:32px;height:32px;"><svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h5v-6h4v6h5V9.5"/></svg></a>
       <a class="brand" href="index.html">Quants</a>
     </div>
-    <div class="top-center">
-      <div class="seg">
-        <a href="index.html" style="padding:4px 12px; border-radius:7px; background:var(--card); color:var(--ink); font-size:13px; font-weight:600; box-shadow:0 1px 2px rgba(0,0,0,.06);">Overview</a>
-        <a href="mock.html" style="padding:4px 12px; border-radius:7px; color:var(--muted); font-size:13px; font-weight:500;">Test</a>
-      </div>
-    </div>
+    <div class="top-center"></div>
     <div class="top-right">
       <button class="icon-btn round" id="btnTheme" aria-label="Toggle theme"></button>
     </div>
@@ -39,6 +35,7 @@
     <h1 class="hub-h1">Quants</h1>
     <p class="hub-sub">Six focused chapters, daily speed maths, and mixed timed tests.</p>
 
+    <div class="hub-grid-2">
     <a class="hub-card" href="speed-maths/index.html">
       <div>
         <h2>Speed Maths</h2>
@@ -114,28 +111,56 @@
         <div class="hub-bar"><i id="barDi" style="width:0%"></i></div>
       </div>
     </a>
+    </div>
 
     <div class="hub-divider">Mixed Practice</div>
 
-    <a class="hub-card accent" href="mock.html">
-      <div>
-        <h2>Mock Tests</h2>
-        <p>Timed tests pulled live from all six chapters</p>
-      </div>
-      <div class="hub-meta">
-        <div id="stMocks">0 done</div>
-      </div>
-    </a>
+    <div class="preset-grid cols-4" style="margin-bottom:10px;">
+      <a class="preset" href="mock.html?n=10&amp;s=90&amp;autostart=1"><strong>10 questions</strong><span>15 min · mixed</span></a>
+      <a class="preset" href="mock.html?n=22&amp;s=109&amp;autostart=1"><strong>22 Qs (CAT QA)</strong><span>40 min · pattern</span></a>
+      <a class="preset" href="mock.html?n=30&amp;s=90&amp;autostart=1"><strong>30 questions</strong><span>45 min · drill</span></a>
+      <a class="preset" href="mock.html?n=50&amp;s=90&amp;autostart=1"><strong>50 questions</strong><span>75 min · full</span></a>
+    </div>
 
-    <a class="hub-card" href="../mock-tests/topic-drill.html?pillar=quants">
-      <div>
-        <h2>Exam PYQ Drill</h2>
-        <p>1,875 unique CAT, XAT, SNAP, SBI, IBPS RRB &amp; RBI Quant/DI PYQs</p>
+    <details class="chapter" style="margin-bottom:10px;">
+      <summary>Custom mix</summary>
+      <div class="chapter-body">
+        <div style="display:flex; flex-wrap:wrap; gap:12px; margin-bottom:12px;">
+          <label class="chk"><input type="checkbox" id="cxAr" checked /> Arithmetic</label>
+          <label class="chk"><input type="checkbox" id="cxAl" checked /> Algebra</label>
+          <label class="chk"><input type="checkbox" id="cxGe" checked /> Geometry</label>
+          <label class="chk"><input type="checkbox" id="cxNs" checked /> Number System</label>
+          <label class="chk"><input type="checkbox" id="cxMm" checked /> Modern Maths</label>
+          <label class="chk"><input type="checkbox" id="cxDi" checked /> DI</label>
+        </div>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom:12px;">
+          <select id="cxN" class="select"><option value="10">10 Qs</option><option value="22" selected>22 Qs</option><option value="30">30 Qs</option><option value="50">50 Qs</option></select>
+          <select id="cxS" class="select"><option value="60">60s / Q</option><option value="90" selected>90s / Q</option><option value="120">120s / Q</option><option value="0">Untimed</option></select>
+        </div>
+        <button type="button" class="btn btn-primary" onclick="(function(){var p=[];if(cxAr.checked)p.push('ar');if(cxAl.checked)p.push('al');if(cxGe.checked)p.push('ge');if(cxNs.checked)p.push('ns');if(cxMm.checked)p.push('mm');if(cxDi.checked)p.push('di');if(!p.length)return;location.href='mock.html?pools='+p.join(',')+'&n='+cxN.value+'&s='+cxS.value+'&autostart=1';})()">Start custom test</button>
       </div>
-      <div class="hub-meta">
-        <div id="stPortalQa">Topic Drill →</div>
-      </div>
-    </a>
+    </details>
+
+    <div class="hub-grid-2">
+      <a class="hub-card accent" href="../mock-tests/topic-drill.html?pillar=quants">
+        <div>
+          <h2>Exam PYQ Drill</h2>
+          <p>1,875 unique CAT, XAT, SNAP, SBI, IBPS RRB &amp; RBI Quant/DI PYQs</p>
+        </div>
+        <div class="hub-meta">
+          <div id="stPortalQa">Topic Drill →</div>
+        </div>
+      </a>
+      <a class="hub-card" href="mock.html?history=1">
+        <div>
+          <h2>Past Mocks</h2>
+          <p>Review scores &amp; accuracy from previous mixed sprints</p>
+        </div>
+        <div class="hub-meta">
+          <div id="stMocks">0 done</div>
+        </div>
+      </a>
+    </div>
 
     <div class="hub-foot">
       <div class="daily-row">

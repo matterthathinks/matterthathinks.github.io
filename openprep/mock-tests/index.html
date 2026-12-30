@@ -838,6 +838,9 @@
 
 <header class="app-header">
   <div class="brand">
+    <a class="brand-home" href="../" onclick="if(history.length>1){history.back();return false;}" title="Back" aria-label="Go back">
+      <svg class="ico" viewBox="0 0 24 24"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+    </a>
     <a class="brand-home" href="../" title="OpenPrep" aria-label="OpenPrep Home">
       <svg class="ico" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h5v-6h4v6h5V9.5"/></svg>
     </a>
@@ -1800,7 +1803,7 @@ const FAMILY_DESC = {
   snap: "Speed mocks, PYQs & P&C/Prob drill",
   sbi: "Clerk & PO · Prelims, Mains & PET",
   "ibps-rrb": "Regional Rural Banks · Clerk & PO",
-  rbi: "Grade A Paper-I mock papers",
+  rbi: "Grade A, Grade B & Assistant",
   ibps: "PO & Clerk exams"
 };
 const POST_NAMES = { clerk: "Clerk", po: "PO", "grade-a": "Grade A", "grade-b": "Grade B", assistant: "Assistant", combined: "Combined" };
@@ -2189,7 +2192,7 @@ function renderTestList() {
   const totalQs = shelfPapers.reduce((s, p) => s + (p.questions || 0), 0);
   const donePapers = shelfPapers.filter(p => (hist[p.id] || []).length > 0).length;
   if (statsEl) {
-    statsEl.textContent = `${shelfPapers.length} papers · ${totalQs.toLocaleString()} Qs${donePapers ? ` · ${donePapers} attempted` : ""}${gaPackCount ? ` (+${gaPackCount} GA sets in GK Hub)` : ""}`;
+    statsEl.textContent = `${shelfPapers.length} papers · ${totalQs.toLocaleString()} Qs${donePapers ? ` · ${donePapers} attempted` : ""}`;
   }
 
   const q = ($("landing-search").value || "").toLowerCase().trim();
@@ -2211,7 +2214,8 @@ function renderTestList() {
     const famAll = shelfPapers.filter(t => t.family === activeFamily);
     const famGaPacks = catalogPapers.filter(t => t.family === activeFamily && isGaPack(t));
     if (famAll.length || famGaPacks.length) {
-      const posts = [...new Set(famAll.map(t => t.post).filter(Boolean))].sort();
+      const definedPosts = activeFamily === "rbi" ? ["grade-a", "grade-b", "assistant"] : [];
+      const posts = [...new Set([...definedPosts, ...famAll.map(t => t.post).filter(Boolean)])];
       if (activePost !== "all" && !posts.includes(activePost)) activePost = "all";
       const scopedByPost = activePost === "all" ? famAll : famAll.filter(t => t.post === activePost);
       const stages = [...new Set(scopedByPost.map(t => t.stage))].sort((a, b) => ["pre","mains","full","sectional"].indexOf(a) - ["pre","mains","full","sectional"].indexOf(b));
@@ -2243,7 +2247,7 @@ function renderTestList() {
           </button>
           <div>
             <h2>${escapeHtml(fmtFam(activeFamily))}${activePost !== "all" ? " · " + escapeHtml(fmtPost(activePost)) : ""}</h2>
-            <div class="test-meta">${scoped.length} paper${scoped.length === 1 ? "" : "s"} · ${scoped.reduce((s,p)=>s+(p.questions||0),0).toLocaleString()} Qs${famGaPacks.length ? ` · +${famGaPacks.length} GA set in GK Hub` : ""}</div>
+            <div class="test-meta">${scoped.length} paper${scoped.length === 1 ? "" : "s"} · ${scoped.reduce((s,p)=>s+(p.questions||0),0).toLocaleString()} Qs</div>
           </div>
         </div>`;
       head.querySelector("#btn-folder-back").onclick = () => {
@@ -2274,7 +2278,10 @@ function renderTestList() {
         let html = "";
         if (posts.length > 1) {
           html += `<div class="tabs"><button type="button" class="tab ${activePost === "all" ? "active" : ""}" data-post="all">All Posts</button>` +
-            posts.map(p => `<button type="button" class="tab ${activePost === p ? "active" : ""}" data-post="${escapeHtml(p)}">${escapeHtml(fmtPost(p))}</button>`).join("") + `</div>`;
+            posts.map(p => {
+              const cnt = famAll.filter(x => x.post === p).length;
+              return `<button type="button" class="tab ${activePost === p ? "active" : ""}" data-post="${escapeHtml(p)}"${cnt === 0 ? ' style="opacity:0.6;"' : ''}>${escapeHtml(fmtPost(p))}${cnt === 0 ? ' <small>(soon)</small>' : ''}</button>`;
+            }).join("") + `</div>`;
         }
         if (stages.length > 1) {
           html += `<div class="tabs"><button type="button" class="tab ${activeStageFilter === "all" ? "active" : ""}" data-st="all">All Stages</button>` +
@@ -2327,10 +2334,16 @@ function renderTestList() {
       renderSection("PET Practice Mocks", petMocks);
       renderSection("Sectional Drills", drills);
 
-      if (famGaPacks.length) {
+      if (!scoped.length && activePost !== "all") {
+        const emp = document.createElement("div");
+        emp.className = "empty-note";
+        emp.innerHTML = `No <strong>${escapeHtml(fmtFam(activeFamily))} ${escapeHtml(fmtPost(activePost))}</strong> papers added yet — coming soon.`;
+        listEl.appendChild(emp);
+      }
+      if (activeFamily === "sbi" || activeFamily === "ibps-rrb" || activeFamily === "rbi") {
         const note = document.createElement("div");
         note.className = "gk-ga-note";
-        note.innerHTML = `<span><strong>${famGaPacks.length}</strong> past-year GA/FA pack${famGaPacks.length > 1 ? "s" : ""} (${famGaPacks.reduce((s,p)=>s+(p.questions||0),0)} Qs) moved to the GK Hub for cleaner study.</span><a href="../gk/#ga-sets">Open in GK Hub →</a>`;
+        note.innerHTML = `<span>Looking for Banking, Economy &amp; General Awareness practice?</span><a href="../gk/">Open GK Hub →</a>`;
         listEl.appendChild(note);
       }
       return;

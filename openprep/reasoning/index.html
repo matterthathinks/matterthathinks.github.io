@@ -21,15 +21,11 @@
 <body>
   <header class="top">
     <div class="top-left">
+      <a class="icon-btn" href="../" onclick="if(history.length>1){history.back();return false;}" title="Back" aria-label="Go back" style="width:32px;height:32px;"><svg viewBox="0 0 24 24"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg></a>
       <a class="icon-btn" href="../" title="OpenPrep" aria-label="OpenPrep Home" style="width:32px;height:32px;"><svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h5v-6h4v6h5V9.5"/></svg></a>
       <a class="brand" href="index.html">Reasoning</a>
     </div>
-    <div class="top-center">
-      <div class="seg">
-        <a href="index.html" style="padding:4px 12px; border-radius:7px; background:var(--card); color:var(--ink); font-size:13px; font-weight:600; box-shadow:0 1px 2px rgba(0,0,0,.06);">Overview</a>
-        <a href="mock.html" style="padding:4px 12px; border-radius:7px; color:var(--muted); font-size:13px; font-weight:500;">Test</a>
-      </div>
-    </div>
+    <div class="top-center"></div>
     <div class="top-right">
       <button class="icon-btn round" id="btnTheme" aria-label="Toggle theme"></button>
     </div>
@@ -40,6 +36,7 @@
     <h1 class="hub-h1">Reasoning</h1>
     <p class="hub-sub">Five focused chapters, active-recall frameworks, and 1,537 unique linked exam PYQs.</p>
 
+    <div class="hub-grid-2">
     <a class="hub-card" href="puzzles-seating/index.html">
       <div>
         <h2>Puzzles &amp; Seating</h2>
@@ -94,28 +91,54 @@
         <div class="hub-bar"><i id="barDm" style="width:0%"></i></div>
       </div>
     </a>
+    </div>
 
     <div class="hub-divider">Mixed Practice</div>
 
-    <a class="hub-card accent" href="../mock-tests/topic-drill.html?pillar=reasoning">
-      <div>
-        <h2>Exam PYQ Drill</h2>
-        <p>1,537 real CAT, XAT, SNAP, SBI, IBPS RRB &amp; RBI reasoning questions</p>
-      </div>
-      <div class="hub-meta">
-        <div>Topic Drill →</div>
-      </div>
-    </a>
+    <div class="preset-grid" style="grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:10px;">
+      <a class="preset" href="mock.html?n=5&amp;s=60&amp;autostart=1"><strong>5 questions</strong><span>5 min · warm-up</span></a>
+      <a class="preset" href="mock.html?n=10&amp;s=60&amp;autostart=1"><strong>10 questions</strong><span>10 min · sprint</span></a>
+      <a class="preset" href="mock.html?n=999&amp;s=75&amp;autostart=1"><strong>Full concept deck</strong><span>All chapter Qs</span></a>
+    </div>
 
-    <a class="hub-card" href="mock.html">
-      <div>
-        <h2>Concept Sprint</h2>
-        <p>Quick timed test from chapter drills (works offline)</p>
+    <details class="chapter" style="margin-bottom:10px;">
+      <summary>Custom mix</summary>
+      <div class="chapter-body">
+        <div style="display:flex; flex-wrap:wrap; gap:12px; margin-bottom:12px;">
+          <label class="chk"><input type="checkbox" id="cxPs" checked /> Puzzles</label>
+          <label class="chk"><input type="checkbox" id="cxVl" checked /> Verbal</label>
+          <label class="chk"><input type="checkbox" id="cxAl" checked /> LR/DS</label>
+          <label class="chk"><input type="checkbox" id="cxCr" checked /> CR</label>
+          <label class="chk"><input type="checkbox" id="cxDm" checked /> DM</label>
+        </div>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom:12px;">
+          <select id="cxN" class="select"><option value="5">5 Qs</option><option value="10" selected>10 Qs</option><option value="20">20 Qs</option><option value="999">All</option></select>
+          <select id="cxS" class="select"><option value="45">45s / Q</option><option value="60" selected>60s / Q</option><option value="90">90s / Q</option><option value="0">Untimed</option></select>
+        </div>
+        <button type="button" class="btn btn-primary" onclick="(function(){var p=[];if(cxPs.checked)p.push('ps');if(cxVl.checked)p.push('vl');if(cxAl.checked)p.push('al');if(cxCr.checked)p.push('cr');if(cxDm.checked)p.push('dm');if(!p.length)return;location.href='mock.html?pools='+p.join(',')+'&n='+cxN.value+'&s='+cxS.value+'&autostart=1';})()">Start custom sprint</button>
       </div>
-      <div class="hub-meta">
-        <div id="stMocks">0 done</div>
-      </div>
-    </a>
+    </details>
+
+    <div class="hub-grid-2">
+      <a class="hub-card accent" href="../mock-tests/topic-drill.html?pillar=reasoning">
+        <div>
+          <h2>Exam PYQ Drill</h2>
+          <p>1,537 real CAT, XAT, SNAP, SBI, IBPS RRB &amp; RBI reasoning PYQs</p>
+        </div>
+        <div class="hub-meta">
+          <div>Topic Drill →</div>
+        </div>
+      </a>
+      <a class="hub-card" href="mock.html?history=1">
+        <div>
+          <h2>Past Sprints</h2>
+          <p>Review scores &amp; accuracy from previous concept sprints</p>
+        </div>
+        <div class="hub-meta">
+          <div id="stMocks">0 done</div>
+        </div>
+      </a>
+    </div>
 
     <div class="hub-foot">
       <div class="daily-row">
