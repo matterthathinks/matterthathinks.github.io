@@ -1,4 +1,4 @@
-// Static GK & XAT — 64 offline MCQs & PYQs
+// Static GK & XAT — 74 offline MCQs & PYQs
 window.STATIC_XAT_QUESTIONS = [
   {
     "id": "sx-01",
@@ -1361,5 +1361,215 @@ window.STATIC_XAT_QUESTIONS = [
     ],
     "hook": "Mirabai Chanu = Weightlifting (49 kg).",
     "subtopic": "nobel-booker-pulitzer"
+  },
+  {
+    "id": "sx-ibps24-07",
+    "topic": "Static GK",
+    "examTag": "IBPS Clerk Mains 2024",
+    "prompt": "The headquarters of the Financial Action Task Force (FATF) is located in which city?",
+    "options": [
+      "Washington D.C., USA",
+      "Geneva, Switzerland",
+      "Paris, France",
+      "London, United Kingdom",
+      "Brussels, Belgium"
+    ],
+    "answer": 2,
+    "explanation": "FATF sets global AML/CFT standards and evaluates compliance via grey and black lists. <strong>Sweep:</strong> FATF has 40 members (38 jurisdictions + EC &amp; GCC); India’s AML law: PMLA, 2002; FIU-IND.",
+    "hook": "FATF est. 1989, HQ: Paris, France.",
+    "type": "mcq",
+    "topics": [
+      "static-gk"
+    ],
+    "subtopic": "polity-constitution"
+  },
+  {
+    "id": "sx-ibps24-13",
+    "topic": "Static GK",
+    "examTag": "IBPS Clerk Mains 2024",
+    "prompt": "Maramadi (Kalappoottu / Pothottam), a traditional bull race after harvest, is held in which Indian state?",
+    "options": [
+      "Tamil Nadu",
+      "Karnataka",
+      "Kerala",
+      "Andhra Pradesh",
+      "Maharashtra"
+    ],
+    "answer": 2,
+    "explanation": "Held in freshly ploughed paddy fields (kandams), famously at Anandhapalli (Pathanamthitta) around Onam. <strong>Sweep:</strong> Compare: Jallikattu = Tamil Nadu · Kambala = Karnataka (buffalo race) · Maramadi = Kerala (bull race).",
+    "hook": "State: Kerala (Capital: Thiruvananthapuram).",
+    "type": "mcq",
+    "topics": [
+      "static-gk"
+    ],
+    "subtopic": "culture-dances-festivals"
+  },
+  {
+    "id": "sx-ibps24-14",
+    "topic": "Static GK",
+    "examTag": "IBPS Clerk Mains 2024",
+    "prompt": "The Animal Welfare Board of India (AWBI) is headquartered in which state?",
+    "options": [
+      "Uttar Pradesh",
+      "Maharashtra",
+      "Tamil Nadu",
+      "Haryana",
+      "Karnataka"
+    ],
+    "answer": 3,
+    "explanation": "Statutory advisory body established in 1962 under Rukmini Devi Arundale (shifted HQ from Chennai to Ballabhgarh, Haryana). <strong>Sweep:</strong> PCA Act, 1960; Wild Life (Protection) Act, 1972; Environment (Protection) Act, 1986.",
+    "hook": "Ballabhgarh, Haryana; Section 4 of PCA Act, 1960 (est. 1962).",
+    "type": "mcq",
+    "topics": [
+      "static-gk"
+    ],
+    "subtopic": "geography-rivers-parks"
+  },
+  {
+    "id": "sx-ibps24-15",
+    "topic": "Static GK",
+    "examTag": "IBPS Clerk Mains 2024",
+    "prompt": "The ‘Karthumbi’ umbrella highlighted in Mann Ki Baat is made by tribal women from which state?",
+    "options": [
+      "Tamil Nadu",
+      "Karnataka",
+      "Kerala",
+      "Andhra Pradesh",
+      "Odisha"
+    ],
+    "answer": 2,
+    "explanation": "Livelihood initiative started in 2014 empowering tribal women in Attappadi, Palakkad district. <strong>Sweep:</strong> Compare Kerala vs Odisha crafts (Sambalpuri ikat, Pattachitra, Pipili applique, Cuttack silver filigree).",
+    "hook": "Attappadi, Palakkad district, Kerala.",
+    "type": "mcq",
+    "topics": [
+      "static-gk"
+    ],
+    "subtopic": "culture-dances-festivals"
+  },
+  {
+    "id": "sx-ibps24-17",
+    "topic": "Awards & Sports",
+    "examTag": "IBPS Clerk Mains 2024",
+    "prompt": "Which Indian sportsperson is correctly matched with their sport for the Paris 2024 Olympic Games?",
+    "options": [
+      "Praveen Chitravel – Weightlifting",
+      "Manika Batra – Archery",
+      "Bhavani Devi – Badminton",
+      "Jeswin Aldrin – Boxing",
+      "Aman Sehrawat – Wrestling"
+    ],
+    "answer": 4,
+    "explanation": "Correct pairings: Praveen Chitravel = Triple Jump, Manika Batra = Table Tennis, Bhavani Devi = Fencing, Jeswin Aldrin = Long Jump. <strong>Sweep:</strong> Paris 2024 Olympics; IOA HQ: New Delhi; IOC HQ: Lausanne.",
+    "hook": "Aman Sehrawat — Wrestling (Paris 2024 bronze medalist).",
+    "type": "mcq",
+    "topics": [
+      "awards-sports"
+    ],
+    "subtopic": "cricket-olympics-chess"
+  },
+  {
+    "id": "sx-ibps24-24",
+    "topic": "Static GK",
+    "examTag": "IBPS Clerk Mains 2024",
+    "prompt": "Which Indian state has the highest total area covered by wetlands?",
+    "options": [
+      "West Bengal",
+      "Gujarat",
+      "Assam",
+      "Uttar Pradesh",
+      "Madhya Pradesh"
+    ],
+    "answer": 1,
+    "explanation": "Extensive coastline plus Great Rann of Kutch, Marine NP, and Nalsarovar give Gujarat India’s largest wetland area. <strong>Sweep:</strong> Ramsar Convention (1971) protects wetlands of international importance; National Parks under WLPA 1972.",
+    "hook": "State: Gujarat (Capital: Gandhinagar).",
+    "type": "mcq",
+    "topics": [
+      "static-gk"
+    ],
+    "subtopic": "geography-rivers-parks"
+  },
+  {
+    "id": "sx-ibps24-25",
+    "topic": "Static GK",
+    "examTag": "IBPS Clerk Mains 2024",
+    "prompt": "Which country was NOT among the world’s top 5 zinc-producing countries as of 2023?",
+    "options": [
+      "China",
+      "Peru",
+      "Australia",
+      "India",
+      "Russia"
+    ],
+    "answer": 4,
+    "explanation": "2023 reference top 5 zinc producers: China, Peru, Australia, India, and the United States. <strong>Sweep:</strong> Zinc is essential for galvanization and brass; Rajasthan leads Indian zinc output. [Pattern Only — Verify Current Figures]",
+    "hook": "Ministry of Mines, Government of India.",
+    "type": "mcq",
+    "topics": [
+      "static-gk"
+    ],
+    "subtopic": "geography-rivers-parks"
+  },
+  {
+    "id": "sx-ibps24-27",
+    "topic": "Static GK",
+    "examTag": "IBPS Clerk Mains 2024",
+    "prompt": "Where was the 2,492-carat rough diamond (second-largest ever found) unearthed in 2024?",
+    "options": [
+      "South Africa",
+      "Namibia",
+      "Botswana",
+      "Angola",
+      "Sierra Leone"
+    ],
+    "answer": 2,
+    "explanation": "Unearthed at Karowe mine (owned by Lucara Diamond); #1 remains the 3,106-carat Cullinan diamond (South Africa, 1905). <strong>Sweep:</strong> Botswana accounts for ~20% of global diamond output; Capital: Gaborone.",
+    "hook": "Karowe mine, Botswana.",
+    "type": "mcq",
+    "topics": [
+      "static-gk"
+    ],
+    "subtopic": "geography-rivers-parks"
+  },
+  {
+    "id": "sx-ibps24-40",
+    "topic": "Static GK",
+    "examTag": "IBPS Clerk Mains 2024",
+    "prompt": "In August 2024, India named three Indian Ocean underwater features: Ashoka seamount, Chandragupt ridge, and ______.",
+    "options": [
+      "Sagar Kanya seamount",
+      "Raman ridge",
+      "Panikkar ridge",
+      "Kalpataru ridge",
+      "Maurya ridge"
+    ],
+    "answer": 3,
+    "explanation": "Names approved by IHO and UNESCO-IOC following research involving NCPOR (Goa). Ashoka &amp; Kalpataru discovered 2012; Chandragupt 2020. <strong>Sweep:</strong> Earlier Indian-named structures: Sagar Kanya seamount, Raman ridge, Panikkar seamount.",
+    "hook": "IHO, UNESCO-IOC &amp; NCPOR (Goa).",
+    "type": "mcq",
+    "topics": [
+      "static-gk"
+    ],
+    "subtopic": "geography-rivers-parks"
+  },
+  {
+    "id": "sx-ibps24-50",
+    "topic": "Current Affairs — International",
+    "examTag": "IBPS Clerk Mains 2024",
+    "prompt": "In May 2024, India agreed with which country to conclude a Local Currency Settlement System Agreement for bilateral trade?",
+    "options": [
+      "South Africa",
+      "Nigeria",
+      "Brazil",
+      "Russia",
+      "Kenya"
+    ],
+    "answer": 1,
+    "explanation": "Agreed at the 2nd India–Nigeria Joint Trade Committee session in Abuja to settle trade in INR and Nigerian Naira (plus UPI talks). <strong>Sweep:</strong> Nigeria capital: Abuja · Currency: Naira · Largest African economy historically. [Pattern Only — Verify Current Figures]",
+    "hook": "India–Nigeria JTC, Abuja.",
+    "type": "mcq",
+    "topics": [
+      "current-affairs-intl"
+    ],
+    "subtopic": "treaties-orgs"
   }
 ];

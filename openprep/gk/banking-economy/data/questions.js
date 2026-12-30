@@ -1,4 +1,4 @@
-// Banking & Economy — 136 offline MCQs & PYQs
+// Banking & Economy — 153 offline MCQs & PYQs
 window.BANKING_ECONOMY_QUESTIONS = [
   {
     "id": "be-01",
@@ -2992,5 +2992,362 @@ window.BANKING_ECONOMY_QUESTIONS = [
     ],
     "hook": "CEA serves in Dept. of Economic Affairs & leads Economic Survey.",
     "subtopic": "monetary-policy"
+  },
+  {
+    "id": "be-ibps24-01",
+    "topic": "Banking & Finance",
+    "examTag": "IBPS Clerk Mains 2024",
+    "prompt": "The Reserve Bank of India (RBI) approved Tata Capital Limited’s (TCL) conversion from an NBFC-Core Investment Company (CIC) to which category?",
+    "options": [
+      "NBFC-microfinance company (MFC)",
+      "NBFC-asset finance company (AFC)",
+      "NBFC-investment credit company (ICC)",
+      "NBFC-leasing finance company (LFC)",
+      "NBFC-factoring company (FC)"
+    ],
+    "answer": 2,
+    "explanation": "Following merger of Tata Cleantech Capital and Tata Capital Financial Services with TCL, converting from CIC to ICC shifts focus from group holding to active lending and investing ahead of a potential listing. <strong>Sweep:</strong> NBFC categories: ICC, MFI, IDF, IFC, CIC, Factor; RBI Scale-Based Regulation tiers: Base, Middle, Upper, Top. [Pattern Only — Verify Current Figures]",
+    "hook": "RBI Act, 1934 (Chapter III-B); RBI HQ: Mumbai; NBFC-ICC unified Feb 2019.",
+    "type": "mcq",
+    "topics": [
+      "banking-finance"
+    ],
+    "subtopic": "financial-markets"
+  },
+  {
+    "id": "be-ibps24-02",
+    "topic": "Banking & Finance",
+    "examTag": "IBPS Clerk Mains 2024",
+    "prompt": "Which public sector insurance companies continue to be identified as Domestic Systemically Important Insurers (D-SIIs) by IRDAI?<br>1. LIC &emsp; 2. GIC Re &emsp; 3. United India Insurance &emsp; 4. New India Assurance",
+    "options": [
+      "1, 2, and 3 only",
+      "2, 3, and 4 only",
+      "1, 2, and 4 only",
+      "1 and 2 only",
+      "1, 3, and 4 only"
+    ],
+    "answer": 2,
+    "explanation": "LIC (life), GIC Re (sole Indian reinsurer), and New India Assurance (largest general insurer) are deemed too big/important to fail and face heightened governance &amp; risk supervision. <strong>Sweep:</strong> 4 PSU general insurers: New India Assurance (Mumbai), National Insurance (Kolkata), Oriental Insurance (New Delhi), United India Insurance (Chennai). [Pattern Only — Verify Current Figures]",
+    "hook": "IRDAI HQ: Hyderabad; Insurance Act, 1938 &amp; IRDA Act, 1999.",
+    "type": "mcq",
+    "topics": [
+      "banking-finance"
+    ],
+    "subtopic": "financial-markets"
+  },
+  {
+    "id": "be-ibps24-03",
+    "topic": "Banking & Finance",
+    "examTag": "IBPS Clerk Mains 2024",
+    "prompt": "NPCI incorporated NBSL as its wholly owned subsidiary. What does ‘B’ stand for in NBSL?",
+    "options": [
+      "Bharat",
+      "Banking",
+      "Business",
+      "Blockchain",
+      "BHIM"
+    ],
+    "answer": 4,
+    "explanation": "NBSL = <strong>NPCI BHIM Services Ltd.</strong>, incorporated to scale the BHIM app and accelerate retail digital payment innovation. <strong>Sweep:</strong> NPCI subsidiaries: NBSL, NIPL; core systems: UPI, RuPay, IMPS, AePS, NACH, NETC.",
+    "hook": "NPCI est. 2008, HQ: Mumbai; Payment and Settlement Systems Act, 2007.",
+    "type": "mcq",
+    "topics": [
+      "banking-finance"
+    ],
+    "subtopic": "upi-payments"
+  },
+  {
+    "id": "be-ibps24-05",
+    "topic": "Economy & RBI Policy",
+    "examTag": "IBPS Clerk Mains 2024",
+    "prompt": "RBI increased the bulk fixed deposit threshold for SCBs (excl. RRBs) and SFBs to ₹3 crore. What was the previous threshold?",
+    "options": [
+      "₹1 crore",
+      "₹1.5 crore",
+      "₹2 crore",
+      "₹2.25 crore",
+      "₹2.5 crore"
+    ],
+    "answer": 2,
+    "explanation": "Bulk single-rupee term deposits were revised from ₹2 crore to ₹3 crore to streamline liquidity management. <strong>Sweep:</strong> Bulk deposit limit for RRBs &amp; Local Area Banks: ₹1 crore; DICGC cover: ₹5 lakh per depositor per bank. [Pattern Only — Verify Current Figures]",
+    "hook": "Banking Regulation Act, 1949; RBI HQ: Mumbai.",
+    "type": "mcq",
+    "topics": [
+      "economy-rbi"
+    ],
+    "subtopic": "monetary-policy"
+  },
+  {
+    "id": "be-ibps24-09",
+    "topic": "Banking & Finance",
+    "examTag": "IBPS Clerk Mains 2024",
+    "prompt": "As per RBI’s October 2024 update, what is the revised per-transaction limit for UPI Lite?",
+    "options": [
+      "₹500",
+      "₹1,000",
+      "₹2,000",
+      "₹5,000",
+      "₹10,000"
+    ],
+    "answer": 1,
+    "explanation": "Raised from ₹500 to ₹1,000 per transaction (and wallet cap from ₹2,000 to ₹5,000) to speed up small-ticket offline-friendly payments. <strong>Sweep:</strong> UPI Lite: ₹1,000/txn, ₹5,000 wallet; UPI 123Pay: ₹10,000/txn; Standard P2P UPI: ₹1 lakh/txn. [Pattern Only — Verify Current Figures]",
+    "hook": "NPCI &amp; RBI under Payment and Settlement Systems Act, 2007.",
+    "type": "mcq",
+    "topics": [
+      "banking-finance"
+    ],
+    "subtopic": "upi-payments"
+  },
+  {
+    "id": "be-ibps24-11",
+    "topic": "Banking & Finance",
+    "examTag": "IBPS Clerk Mains 2024",
+    "prompt": "Tata Power Solar Systems Ltd (TPSSL) partnered with which bank for solar unit financing to residential and corporate customers?",
+    "options": [
+      "HDFC Bank",
+      "Axis Bank",
+      "ICICI Bank",
+      "State Bank of India",
+      "Kotak Mahindra Bank"
+    ],
+    "answer": 2,
+    "explanation": "Enables loans up to ₹90 lakh (collateral-free up to 5 years; collateralized tenures up to 20 years). <strong>Sweep:</strong> Paired with PM Surya Ghar: Muft Bijli Yojana &amp; National Green Hydrogen Mission. [Pattern Only — Verify Current Figures]",
+    "hook": "ICICI Bank HQ: Mumbai; Banking Regulation Act, 1949.",
+    "type": "mcq",
+    "topics": [
+      "banking-finance"
+    ],
+    "subtopic": "banking-terms"
+  },
+  {
+    "id": "be-ibps24-20",
+    "topic": "Economy & RBI Policy",
+    "examTag": "IBPS Clerk Mains 2024",
+    "prompt": "Under which Act does the Reserve Bank of India (RBI) derive its authority to regulate India’s financial market?",
+    "options": [
+      "Reserve Bank of India Act, 1934",
+      "Banking Regulation Act, 1949",
+      "Payment and Settlement Systems Act, 2007",
+      "Securities Contract (Regulation) Act, 1956",
+      "Companies Act, 2013"
+    ],
+    "answer": 0,
+    "explanation": "RBI Act, 1934 establishes RBI (est. April 1, 1935) and empowers financial-market/monetary/FX regulation. <strong>Sweep:</strong> BR Act 1949 = bank licensing/supervision · PSS Act 2007 = payment systems · FEMA 1999 = forex.",
+    "hook": "RBI Act, 1934; RBI HQ: Mumbai.",
+    "type": "mcq",
+    "topics": [
+      "economy-rbi"
+    ],
+    "subtopic": "monetary-policy"
+  },
+  {
+    "id": "be-ibps24-23",
+    "topic": "Banking & Finance",
+    "examTag": "IBPS Clerk Mains 2024",
+    "prompt": "Under revised RBI norms, deposit-taking HFCs must maintain what % of public deposits as liquid assets by January 1, 2025?",
+    "options": [
+      "10%",
+      "12%",
+      "13%",
+      "14%",
+      "15%"
+    ],
+    "answer": 3,
+    "explanation": "Stepped up from 13% → <strong>14%</strong> (Jan 1, 2025) → 15% (July 2025). Deposit ceiling cut from 3× to 1.5× NOF; tenure capped at 12–60 months. <strong>Sweep:</strong> HFC supervision shifted from NHB to RBI in 2019; aligned toward NBFC regulations. [Pattern Only — Verify Current Figures]",
+    "hook": "RBI &amp; NHB Act, 1987 framework; RBI HQ: Mumbai.",
+    "type": "mcq",
+    "topics": [
+      "banking-finance"
+    ],
+    "subtopic": "npa-basel"
+  },
+  {
+    "id": "be-ibps24-26",
+    "topic": "Banking & Finance",
+    "examTag": "IBPS Clerk Mains 2024",
+    "prompt": "What is the enhanced upper per-transaction UPI limit for tax payments (effective Sept 16, 2024)?",
+    "options": [
+      "₹1 lakh",
+      "₹2 lakh",
+      "₹3 lakh",
+      "₹4 lakh",
+      "₹5 lakh"
+    ],
+    "answer": 4,
+    "explanation": "Raised to ₹5 lakh/txn for tax payments, verified hospitals, educational institutions, and select capital-market investments. <strong>Sweep:</strong> Standard P2P UPI: ₹1 lakh · High-value categories: ₹5 lakh · UPI 123Pay: ₹10,000 · UPI Lite: ₹1,000. [Pattern Only — Verify Current Figures]",
+    "hook": "NPCI &amp; RBI under PSS Act, 2007.",
+    "type": "mcq",
+    "topics": [
+      "banking-finance"
+    ],
+    "subtopic": "upi-payments"
+  },
+  {
+    "id": "be-ibps24-28",
+    "topic": "Economy & RBI Policy",
+    "examTag": "IBPS Clerk Mains 2024",
+    "prompt": "In an August 2024 RBI study, total private sector investment was projected to rise by what percentage in FY25 vs FY24?",
+    "options": [
+      "34%",
+      "45%",
+      "54%",
+      "65%",
+      "70%"
+    ],
+    "answer": 2,
+    "explanation": "Projected rise from ₹1.59 trillion (FY24) to ₹2.45 trillion (FY25) across bank/FI loans, ECBs, and rights issues; infrastructure held ~60% share. <strong>Sweep:</strong> Infrastructure capex led by power, roads/bridges, ports, and airports. [Pattern Only — Verify Current Figures]",
+    "hook": "Reserve Bank of India (RBI), HQ: Mumbai.",
+    "type": "mcq",
+    "topics": [
+      "economy-rbi"
+    ],
+    "subtopic": "inflation-gdp"
+  },
+  {
+    "id": "be-ibps24-29",
+    "topic": "Banking & Finance",
+    "examTag": "IBPS Clerk Mains 2024",
+    "prompt": "How many core promoter banks initially formed the consortium establishing NPCI?",
+    "options": [
+      "8",
+      "10",
+      "12",
+      "15",
+      "20"
+    ],
+    "answer": 1,
+    "explanation": "10 initial promoters: SBI, PNB, Canara Bank, BoB, Union Bank, BoI, ICICI, HDFC, Citibank, and HSBC. <strong>Sweep:</strong> Expanded to 56 banks in 2016 and later to SFBs, payments banks, and PSOs.",
+    "hook": "NPCI incorporated 2008, HQ: Mumbai; PSS Act, 2007.",
+    "type": "mcq",
+    "topics": [
+      "banking-finance"
+    ],
+    "subtopic": "upi-payments"
+  },
+  {
+    "id": "be-ibps24-31",
+    "topic": "Banking & Finance",
+    "examTag": "IBPS Clerk Mains 2024",
+    "prompt": "NSFE (2020–2025) was prepared by NCFE in consultation with which financial regulators?",
+    "options": [
+      "Reserve Bank of India (RBI)",
+      "Securities and Exchange Board of India (SEBI)",
+      "Insurance Regulatory and Development Authority of India (IRDAI)",
+      "Pension Fund Regulatory and Development Authority (PFRDA)",
+      "All of the above"
+    ],
+    "answer": 4,
+    "explanation": "Follows the ‘5 C’ strategy (Content, Capacity, Community, Communication, Collaboration) promoted jointly by all four regulators. <strong>Sweep:</strong> HQs: RBI/SEBI = Mumbai · IRDAI = Hyderabad · PFRDA = New Delhi. NCFE is a Section 8 company.",
+    "hook": "NCFE &amp; TGFIFL (chaired by RBI Deputy Governor).",
+    "type": "mcq",
+    "topics": [
+      "banking-finance"
+    ],
+    "subtopic": "financial-markets"
+  },
+  {
+    "id": "be-ibps24-37",
+    "topic": "Economy & RBI Policy",
+    "examTag": "IBPS Clerk Mains 2024",
+    "prompt": "Revised private-sector employer NPS contribution deduction limit (% of basic salary) under the New Tax Regime?",
+    "options": [
+      "8%",
+      "10%",
+      "12%",
+      "14%",
+      "15%"
+    ],
+    "answer": 3,
+    "explanation": "Raised from 10% to <strong>14%</strong> under Section 80CCD(2) under the New Tax Regime (Old Regime remains 10%). <strong>Sweep:</strong> Sec 80CCD(1) employee, 80CCD(1B) extra ₹50k, 80CCD(2) employer contribution. [Pattern Only — Verify Current Figures]",
+    "hook": "PFRDA Act, 2013 &amp; Income-tax Act, 1961.",
+    "type": "mcq",
+    "topics": [
+      "economy-rbi"
+    ],
+    "subtopic": "budget-survey"
+  },
+  {
+    "id": "be-ibps24-43",
+    "topic": "Banking & Finance",
+    "examTag": "IBPS Clerk Mains 2024",
+    "prompt": "At what annual interest rate did SEBI direct BSE to pay on unpaid, delayed, or short-paid differential regulatory fees?",
+    "options": [
+      "10% per annum",
+      "12% per annum",
+      "15% per annum",
+      "18% per annum",
+      "20% per annum"
+    ],
+    "answer": 2,
+    "explanation": "Triggered by calculating options regulatory turnover fees on <em>notional value</em> rather than premium turnover alone. <strong>Sweep:</strong> BSE (est. 1875) &amp; NSE; SEBI regulates capital markets and exchanges. [Pattern Only — Verify Current Figures]",
+    "hook": "SEBI Act, 1992; SEBI HQ: Mumbai.",
+    "type": "mcq",
+    "topics": [
+      "banking-finance"
+    ],
+    "subtopic": "financial-markets"
+  },
+  {
+    "id": "be-ibps24-44",
+    "topic": "Banking & Finance",
+    "examTag": "IBPS Clerk Mains 2024",
+    "prompt": "How many foreign banks operating under the wholly owned subsidiary (WOS) model have been appointed as RBI agency banks (as of 2023)?",
+    "options": [
+      "None",
+      "One",
+      "Two",
+      "Three",
+      "Five"
+    ],
+    "answer": 1,
+    "explanation": "<strong>DBS Bank India Limited</strong> is the sole foreign bank under the WOS model listed as an RBI agency bank to handle government business. <strong>Sweep:</strong> Agency banks include scheduled PSBs, eligible private banks, and WOS foreign bank DBS Bank India. [Pattern Only — Verify Current Figures]",
+    "hook": "Section 45, RBI Act, 1934; RBI HQ: Mumbai.",
+    "type": "mcq",
+    "topics": [
+      "banking-finance"
+    ],
+    "subtopic": "banking-terms"
+  },
+  {
+    "id": "be-ibps24-45",
+    "topic": "Banking & Finance",
+    "examTag": "IBPS Clerk Mains 2024",
+    "prompt": "Which of the following is NOT a term related to mutual funds?",
+    "options": [
+      "Net Asset Value (NAV)",
+      "Systematic Investment Plan (SIP)",
+      "Expense Ratio",
+      "Moratorium Period",
+      "Asset Under Management (AUM)"
+    ],
+    "answer": 3,
+    "explanation": "<strong>Moratorium Period</strong> refers to a loan repayment holiday, whereas NAV, SIP, Expense Ratio, and AUM are core mutual fund terms. <strong>Sweep:</strong> Mutual funds regulated under SEBI (MF) Regulations, 1996; industry body: AMFI.",
+    "hook": "SEBI HQ: Mumbai.",
+    "type": "mcq",
+    "topics": [
+      "banking-finance"
+    ],
+    "subtopic": "financial-markets"
+  },
+  {
+    "id": "be-ibps24-46",
+    "topic": "Government Schemes",
+    "examTag": "IBPS Clerk Mains 2024",
+    "prompt": "Under the Differential Rate of Interest (DRI) Scheme, banks provide credit up to ______ at 4% p.a. to eligible weaker sections.",
+    "options": [
+      "₹10,000",
+      "₹12,000",
+      "₹15,000",
+      "₹18,000",
+      "₹20,000"
+    ],
+    "answer": 2,
+    "explanation": "Concessional 4% p.a. lending up to ₹15,000 for productive/self-employment activities, with ≥40% earmarked for SC/ST borrowers. <strong>Sweep:</strong> Financial inclusion / priority-sector social-equity lending norm.",
+    "hook": "RBI DRI Guidelines; RBI HQ: Mumbai.",
+    "type": "mcq",
+    "topics": [
+      "govt-schemes"
+    ],
+    "subtopic": "central-schemes"
   }
 ];

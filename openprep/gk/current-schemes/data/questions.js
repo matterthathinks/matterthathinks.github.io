@@ -1,4 +1,4 @@
-// Current Affairs & Schemes — 56 offline MCQs & PYQs
+// Current Affairs & Schemes — 79 offline MCQs & PYQs
 window.CURRENT_SCHEMES_QUESTIONS = [
   {
     "id": "cs-01",
@@ -1190,5 +1190,488 @@ window.CURRENT_SCHEMES_QUESTIONS = [
     ],
     "hook": "WGES = Dubai, UAE.",
     "subtopic": "global-summits"
+  },
+  {
+    "id": "cs-ibps24-04",
+    "topic": "Current Affairs — International",
+    "examTag": "IBPS Clerk Mains 2024",
+    "prompt": "Which organization approved a $1.5-billion loan to accelerate India’s low-carbon energy development (green hydrogen, electrolysers, renewables)?",
+    "options": [
+      "World Bank",
+      "International Monetary Fund",
+      "Asian Development Bank",
+      "United Nations Development Programme",
+      "European Investment Bank"
+    ],
+    "answer": 0,
+    "explanation": "Second Low-Carbon Energy Programmatic DPO supporting green hydrogen, electrolysers, renewable grid integration, and India’s national carbon credit market. <strong>Sweep:</strong> World Bank Group: IBRD, IDA, IFC, MIGA, ICSID; India targets: 500 GW non-fossil by 2030, Net Zero by 2070. [Pattern Only — Verify Current Figures]",
+    "hook": "World Bank est. 1944, HQ: Washington, D.C.",
+    "type": "mcq",
+    "topics": [
+      "current-affairs-intl"
+    ],
+    "subtopic": "treaties-orgs"
+  },
+  {
+    "id": "cs-ibps24-06",
+    "topic": "Current Affairs — International",
+    "examTag": "IBPS Clerk Mains 2024",
+    "prompt": "GoI signed a $200 million loan with which institution for solid waste management and sanitation across 100 cities in 8 states?",
+    "options": [
+      "World Bank",
+      "Asian Infrastructure Investment Bank (AIIB)",
+      "International Monetary Fund (IMF)",
+      "Asian Development Bank (ADB)",
+      "European Investment Bank (EIB)"
+    ],
+    "answer": 3,
+    "explanation": "Supports waste segregation, composting/bio-methanation, plastic waste processing, and inclusive sanitation under SBM-U 2.0. <strong>Sweep:</strong> ADB est. 1966, HQ: Manila (68 members); AIIB HQ: Beijing; NDB HQ: Shanghai. [Pattern Only — Verify Current Figures]",
+    "hook": "ADB HQ: Manila, Philippines.",
+    "type": "mcq",
+    "topics": [
+      "current-affairs-intl"
+    ],
+    "subtopic": "treaties-orgs"
+  },
+  {
+    "id": "cs-ibps24-08",
+    "topic": "Current Affairs — National",
+    "examTag": "IBPS Clerk Mains 2024",
+    "prompt": "What was the theme for India’s first National Space Day (August 23, 2024)?",
+    "options": [
+      "Exploring the Lunar Surface: A Journey to the Moon and Beyond",
+      "India’s Moon Mission: Celebrating New Frontiers in Space Exploration",
+      "Touching Lives while Touching the Moon: India’s Space Saga",
+      "Space for National Progress: Advancing Technology and Innovation",
+      "India’s Leap in Space Exploration: From Earth to the Moon"
+    ],
+    "answer": 2,
+    "explanation": "Marks Chandrayaan-3 Vikram lander’s soft landing on Aug 23, 2023 (Shiv Shakti Point), highlighting societal benefits of space tech. <strong>Sweep:</strong> India became the 4th nation to soft-land on the Moon and 1st near the lunar south pole. [Pattern Only — Verify Current Figures]",
+    "hook": "National Space Day: August 23; ISRO est. 1969, HQ: Bengaluru.",
+    "type": "mcq",
+    "topics": [
+      "current-affairs-national"
+    ],
+    "subtopic": "defence-isro"
+  },
+  {
+    "id": "cs-ibps24-10",
+    "topic": "Economy & RBI Policy",
+    "examTag": "IBPS Clerk Mains 2024",
+    "prompt": "In the 2024 IMD World Competitiveness Ranking, which country was NOT in the top 5?",
+    "options": [
+      "Singapore",
+      "Switzerland",
+      "Denmark",
+      "Ireland",
+      "China"
+    ],
+    "answer": 4,
+    "explanation": "2024 top 5: Singapore, Switzerland, Denmark, Ireland, Hong Kong SAR. India ranked 39th. <strong>Sweep:</strong> Four pillars: Economic Performance, Government Efficiency, Business Efficiency, Infrastructure. [Pattern Only — Verify Current Figures]",
+    "hook": "IMD HQ: Lausanne, Switzerland.",
+    "type": "mcq",
+    "topics": [
+      "economy-rbi"
+    ],
+    "subtopic": "indices-reports"
+  },
+  {
+    "id": "cs-ibps24-12",
+    "topic": "Government Schemes",
+    "examTag": "IBPS Clerk Mains 2024",
+    "prompt": "How many digits are in the unique ABHA (Ayushman Bharat Health Account) number under ABDM?",
+    "options": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "answer": 2,
+    "explanation": "14-digit portable health ID enabling consent-based digital linking of prescriptions, lab reports, and EHRs. <strong>Sweep:</strong> ABDM pillars: ABHA Number &amp; Address, HPR, HFR, UHI; implemented by NHA.",
+    "hook": "National Health Authority (NHA), MoHFW, HQ: New Delhi.",
+    "type": "mcq",
+    "topics": [
+      "govt-schemes"
+    ],
+    "subtopic": "central-schemes"
+  },
+  {
+    "id": "cs-ibps24-16",
+    "topic": "Current Affairs — National",
+    "examTag": "IBPS Clerk Mains 2024",
+    "prompt": "Which PSU signed an MoU with US-based Petron Scientech to explore a JV for a bio-ethylene plant in India?",
+    "options": [
+      "ONGC",
+      "Indian Oil Corporation",
+      "GAIL",
+      "NTPC",
+      "Bharat Petroleum Corporation Limited"
+    ],
+    "answer": 2,
+    "explanation": "Assesses a 500 KTA bio-ethylene plant using biomass/grain biorefinery technology. <strong>Sweep:</strong> Maharatna energy PSUs: GAIL, IOCL, ONGC, NTPC (all New Delhi), BPCL (Mumbai). [Pattern Only — Verify Current Figures]",
+    "hook": "GAIL (India) Ltd HQ: New Delhi.",
+    "type": "mcq",
+    "topics": [
+      "current-affairs-national"
+    ],
+    "subtopic": "infrastructure"
+  },
+  {
+    "id": "cs-ibps24-18",
+    "topic": "Government Schemes",
+    "examTag": "IBPS Clerk Mains 2024",
+    "prompt": "What is the dedicated mobile app by the Central Pension Accounting Office (CPAO) for pensioners?",
+    "options": [
+      "Pension Sathi",
+      "CPAO Connect",
+      "Dirghayu",
+      "Vriddh Ashray",
+      "Pension Samriddhi"
+    ],
+    "answer": 2,
+    "explanation": "Lets pensioners register via PPO number + DOB + retirement date for seamless digital access to pension services. <strong>Sweep:</strong> CPAO (Dept. of Expenditure, MoF), PFRDA (NPS/APY), Jeevan Pramaan. [Pattern Only — Verify Current Figures]",
+    "hook": "CPAO, Ministry of Finance, New Delhi.",
+    "type": "mcq",
+    "topics": [
+      "govt-schemes"
+    ],
+    "subtopic": "central-schemes"
+  },
+  {
+    "id": "cs-ibps24-19",
+    "topic": "Government Schemes",
+    "examTag": "IBPS Clerk Mains 2024",
+    "prompt": "BioE3 Policy promotes high-performance biomanufacturing. Which of the following is NOT one of the three core themes in ‘BioE3’?",
+    "options": [
+      "Economy",
+      "Environment",
+      "Employment",
+      "Energy",
+      "None of the above"
+    ],
+    "answer": 3,
+    "explanation": "BioE3 stands for <strong>Biotechnology for Economy, Environment and Employment</strong> — Energy is not one of the three Es. <strong>Sweep:</strong> Focus areas: bio-based chemicals, smart proteins, precision biotherapeutics, climate-resilient agri, carbon capture.",
+    "hook": "Department of Biotechnology (DBT), Ministry of Science &amp; Technology.",
+    "type": "mcq",
+    "topics": [
+      "govt-schemes"
+    ],
+    "subtopic": "central-schemes"
+  },
+  {
+    "id": "cs-ibps24-21",
+    "topic": "Current Affairs — National",
+    "examTag": "IBPS Clerk Mains 2024",
+    "prompt": "What is the emergency case capacity of each BHISHM Cube presented by India to Ukraine?",
+    "options": [
+      "Around 50 cases",
+      "Around 100 cases",
+      "Around 200 cases",
+      "Around 300 cases",
+      "Around 400 cases"
+    ],
+    "answer": 2,
+    "explanation": "BHISHM (Bharat Health Initiative for Sahyog Hita &amp; Maitri) is a modular, self-powered trauma/emergency medical cube handling ~200 cases (10–15 basic surgeries/day). <strong>Sweep:</strong> Supports disaster/trauma care with portable power and oxygen generation. [Pattern Only — Verify Current Figures]",
+    "hook": "BHISHM Cube capacity: ~200 emergency cases.",
+    "type": "mcq",
+    "topics": [
+      "current-affairs-national"
+    ],
+    "subtopic": "defence-isro"
+  },
+  {
+    "id": "cs-ibps24-22",
+    "topic": "Economy & RBI Policy",
+    "examTag": "IBPS Clerk Mains 2024",
+    "prompt": "Maximum annual total income for salaried resident individuals eligible to file ITR-1 (Sahaj)?",
+    "options": [
+      "Rs 25 lakh",
+      "Rs 50 lakh",
+      "Rs 75 lakh",
+      "Rs 1 crore",
+      "Rs 1.5 crore"
+    ],
+    "answer": 1,
+    "explanation": "Applies to resident individuals up to ₹50 lakh from salary/pension, 1 house property, and permitted other sources (no foreign assets/income). <strong>Sweep:</strong> ITR-1 (Sahaj ≤₹50L), ITR-2 (capital gains/multiple houses), ITR-3 (business), ITR-4 (Sugam presumptive). [Pattern Only — Verify Current Figures]",
+    "hook": "Income-tax Act, 1961; CBDT, Ministry of Finance.",
+    "type": "mcq",
+    "topics": [
+      "economy-rbi"
+    ],
+    "subtopic": "budget-survey"
+  },
+  {
+    "id": "cs-ibps24-30",
+    "topic": "Government Schemes",
+    "examTag": "IBPS Clerk Mains 2024",
+    "prompt": "What is the maximum annual turnover limit for Micro Enterprises under the 2020 MSME classification?",
+    "options": [
+      "Rs. 1 crore",
+      "Rs. 2 crore",
+      "Rs. 3 crore",
+      "Rs. 5 crore",
+      "Rs. 10 crore"
+    ],
+    "answer": 3,
+    "explanation": "Micro: inv ≤₹1 cr &amp; turnover ≤₹5 cr · Small: inv ≤₹10 cr &amp; turnover ≤₹50 cr · Medium: inv ≤₹50 cr &amp; turnover ≤₹250 cr. <em>(Note: Union Budget 2025 later revised MSME thresholds upward — verify current figures!)</em> <strong>Sweep:</strong> Registered via Udyam Portal under MSMED Act, 2006. [Pattern Only — Verify Current Figures]",
+    "hook": "MSMED Act, 2006; Ministry of MSME.",
+    "type": "mcq",
+    "topics": [
+      "govt-schemes"
+    ],
+    "subtopic": "central-schemes"
+  },
+  {
+    "id": "cs-ibps24-32",
+    "topic": "Economy & RBI Policy",
+    "examTag": "IBPS Clerk Mains 2024",
+    "prompt": "In the 4th States’ Startup Ecosystem Ranking, which state was ‘Best Performer’ in Category B (population &lt;1 crore)?",
+    "options": [
+      "Arunachal Pradesh",
+      "Himachal Pradesh",
+      "Meghalaya",
+      "Nagaland",
+      "Goa"
+    ],
+    "answer": 1,
+    "explanation": "Assessed 33 States/UTs under Startup India (launched Jan 16, 2016) split into Category A (&gt;1 cr pop.) and Category B (&lt;1 cr pop.). <strong>Sweep:</strong> DPIIT also runs Stand-Up India, Fund of Funds for Startups, and PMEGP context. [Pattern Only — Verify Current Figures]",
+    "hook": "DPIIT, Ministry of Commerce &amp; Industry.",
+    "type": "mcq",
+    "topics": [
+      "economy-rbi"
+    ],
+    "subtopic": "indices-reports"
+  },
+  {
+    "id": "cs-ibps24-33",
+    "topic": "Government Schemes",
+    "examTag": "IBPS Clerk Mains 2024",
+    "prompt": "Under the revamped Model Skill Loan Scheme (limit raised ₹1.5L → ₹7.5L), what percentage is backed by credit guarantee cover?",
+    "options": [
+      "50%",
+      "60%",
+      "75%",
+      "85%",
+      "90%"
+    ],
+    "answer": 2,
+    "explanation": "Expanded lender network now includes NBFCs, MFIs, and SFBs alongside scheduled banks to boost skilling loans. <strong>Sweep:</strong> Part of Skill India Mission; supported via CGFSSD guarantee fund. [Pattern Only — Verify Current Figures]",
+    "hook": "Ministry of Skill Development &amp; Entrepreneurship (MSDE).",
+    "type": "mcq",
+    "topics": [
+      "govt-schemes"
+    ],
+    "subtopic": "central-schemes"
+  },
+  {
+    "id": "cs-ibps24-34",
+    "topic": "Science & Tech",
+    "examTag": "IBPS Clerk Mains 2024",
+    "prompt": "Which institute’s scientists built a computational model detecting cervical dysplasia with 98.02% accuracy?",
+    "options": [
+      "Indian Institute of Science (IISc)",
+      "Tata Institute of Fundamental Research (TIFR)",
+      "Institute of Advanced Study in Science and Technology (IASST)",
+      "Indian Council of Medical Research (ICMR)",
+      "National Institute of Biomedical Imaging and Bioengineering"
+    ],
+    "answer": 2,
+    "explanation": "Led by Dr. Lipi B. Mahanta at IASST (Guwahati) using NSCT and YCbCr color-model image processing. <strong>Sweep:</strong> IASST is an autonomous research institute under the Department of Science &amp; Technology (DST). [Pattern Only — Verify Current Figures]",
+    "hook": "IASST, Guwahati, Assam (DST).",
+    "type": "mcq",
+    "topics": [
+      "science-tech"
+    ],
+    "subtopic": "ai-space-biotech"
+  },
+  {
+    "id": "cs-ibps24-35",
+    "topic": "Economy & RBI Policy",
+    "examTag": "IBPS Clerk Mains 2024",
+    "prompt": "What was the Union Budget 2024–25 allocation for the Nirbhaya Fund?",
+    "options": [
+      "Rs 100 crore",
+      "Rs 150 crore",
+      "Rs 200 crore",
+      "Rs 250 crore",
+      "Rs 300 crore"
+    ],
+    "answer": 2,
+    "explanation": "Doubled from ₹100 crore (FY24) to ₹200 crore (FY25) for women safety &amp; security initiatives. <strong>Sweep:</strong> Linked with Mission Shakti, One Stop Centres, Women Helpline (181), ERSS (112). [Pattern Only — Verify Current Figures]",
+    "hook": "Union Budget 2024–25; Ministry of Finance.",
+    "type": "mcq",
+    "topics": [
+      "economy-rbi"
+    ],
+    "subtopic": "budget-survey"
+  },
+  {
+    "id": "cs-ibps24-36",
+    "topic": "Government Schemes",
+    "examTag": "IBPS Clerk Mains 2024",
+    "prompt": "In a joint Senior Citizen Savings Scheme (SCSS) account, what is the age limit for the second applicant (spouse)?",
+    "options": [
+      "Above 50 years",
+      "Above 55 years",
+      "Above 60 years",
+      "No age limit",
+      "Above 65 years"
+    ],
+    "answer": 3,
+    "explanation": "Joint account allowed only with spouse, with no age limit for the spouse; deposit counts toward primary holder. Max ₹30 lakh, 5-yr tenure (+3 yr extension). <strong>Sweep:</strong> Primary eligibility: 60+ (55–60 retired civilian; 50–60 retired defence). NRIs/HUFs ineligible.",
+    "hook": "Government Savings Promotion Act, 1873; Ministry of Finance.",
+    "type": "mcq",
+    "topics": [
+      "govt-schemes"
+    ],
+    "subtopic": "central-schemes"
+  },
+  {
+    "id": "cs-ibps24-38",
+    "topic": "Government Schemes",
+    "examTag": "IBPS Clerk Mains 2024",
+    "prompt": "Which organization issues the Certificate of Coverage (COC) to Indian workers under Social Security Agreements (SSAs)?",
+    "options": [
+      "Ministry of Labour and Employment",
+      "Employees’ Provident Fund Organisation (EPFO)",
+      "National Skill Development Corporation (NSDC)",
+      "Ministry of External Affairs",
+      "Labour Welfare Board"
+    ],
+    "answer": 1,
+    "explanation": "EPFO acts as India’s liaison agency to prevent double social-security deductions for workers deputed abroad in SSA countries. <strong>Sweep:</strong> EPFO administers EPF, EPS, and EDLI under EPF &amp; MP Act, 1952.",
+    "hook": "EPFO HQ: New Delhi; Ministry of Labour &amp; Employment.",
+    "type": "mcq",
+    "topics": [
+      "govt-schemes"
+    ],
+    "subtopic": "central-schemes"
+  },
+  {
+    "id": "cs-ibps24-39",
+    "topic": "Awards & Sports",
+    "examTag": "IBPS Clerk Mains 2024",
+    "prompt": "Under how many categories were the National Awards for e-Governance (NAeG) 2024 conferred?",
+    "options": [
+      "Three",
+      "Four",
+      "Five",
+      "Six",
+      "Seven"
+    ],
+    "answer": 2,
+    "explanation": "Five categories covering process re-engineering, emerging tech, district initiatives, academic research, and replication. Gold ₹10L / Silver ₹5L. <strong>Sweep:</strong> Presented annually to promote citizen-centric digital governance. [Pattern Only — Verify Current Figures]",
+    "hook": "DARPG, Ministry of Personnel, Public Grievances &amp; Pensions.",
+    "type": "mcq",
+    "topics": [
+      "awards-sports"
+    ],
+    "subtopic": "national-awards"
+  },
+  {
+    "id": "cs-ibps24-41",
+    "topic": "Static GK",
+    "examTag": "IBPS Clerk Mains 2024",
+    "prompt": "Which of the following are sources of revenue/receipts for the Consolidated Fund of India?<br>1. Direct taxes &emsp; 2. Indirect taxes &emsp; 3. PSU dividends/profits &emsp; 4. Govt service earnings &emsp; 5. Disinvestment, borrowings &amp; loan recoveries",
+    "options": [
+      "1, 2, and 3 only",
+      "2, 3, and 4 only",
+      "1, 3, 4, and 5 only",
+      "1, 2, 3, and 4 only",
+      "All of the above"
+    ],
+    "answer": 4,
+    "explanation": "All five flow into the Consolidated Fund of India; Parliamentary approval (Appropriation Bill) is mandatory for withdrawal. <strong>Sweep:</strong> Constitutional funds: Art. 266(1) Consolidated Fund · Art. 266(2) Public Account · Art. 267 Contingency Fund.",
+    "hook": "Article 266(1), Constitution of India.",
+    "type": "mcq",
+    "topics": [
+      "static-gk"
+    ],
+    "subtopic": "polity-constitution"
+  },
+  {
+    "id": "cs-ibps24-42",
+    "topic": "Awards & Sports",
+    "examTag": "IBPS Clerk Mains 2024",
+    "prompt": "Who won the Golden Lotus (Swarna Kamal) for Best Direction (Hindi film) at the 70th National Film Awards (for 2022)?",
+    "options": [
+      "Vivek Agnihotri",
+      "Sooraj R. Barjatya",
+      "R. Madhavan",
+      "Sanjay Leela Bhansali",
+      "Prashanth Neel"
+    ],
+    "answer": 1,
+    "explanation": "Won Swarna Kamal + ₹3 lakh for directing <em>Uunchai</em> (Neena Gupta won Best Supporting Actress). <strong>Sweep:</strong> 70th National Film Awards presented Oct 8, 2024 at Vigyan Bhawan by President Droupadi Murmu.",
+    "hook": "Ministry of Information &amp; Broadcasting.",
+    "type": "mcq",
+    "topics": [
+      "awards-sports"
+    ],
+    "subtopic": "national-awards"
+  },
+  {
+    "id": "cs-ibps24-47",
+    "topic": "Government Schemes",
+    "examTag": "IBPS Clerk Mains 2024",
+    "prompt": "What is the maximum capital subsidy per beneficiary under the Self Employment Scheme for Rehabilitation of Manual Scavengers (SRMS)?",
+    "options": [
+      "Rs. 3 lakh",
+      "Rs. 3.25 lakh",
+      "Rs. 4 lakh",
+      "Rs. 5 lakh",
+      "Rs. 5.5 lakh"
+    ],
+    "answer": 3,
+    "explanation": "Raised from ₹3.25 lakh to <strong>₹5 lakh</strong> upfront capital subsidy (also covers sanitation workers and dependents). <strong>Sweep:</strong> Channelized by NSKFDC; paired with NAMASTE &amp; Ayushman Bharat ₹5L cover. [Pattern Only — Verify Current Figures]",
+    "hook": "Ministry of Social Justice &amp; Empowerment; NSKFDC.",
+    "type": "mcq",
+    "topics": [
+      "govt-schemes"
+    ],
+    "subtopic": "central-schemes"
+  },
+  {
+    "id": "cs-ibps24-48",
+    "topic": "Government Schemes",
+    "examTag": "IBPS Clerk Mains 2024",
+    "prompt": "Agri-Clinics under the ACABC Scheme provide advisory support in which areas?",
+    "options": [
+      "Soil health and plant protection",
+      "Crop insurance and post-harvest technology",
+      "Clinical services for animals and feed management",
+      "Prices of various crops in the market",
+      "All of the above"
+    ],
+    "answer": 4,
+    "explanation": "Agri-Clinics &amp; Agribusiness Centres (launched Apr 2002) train agri-preneurs to offer end-to-end farm extension services. <strong>Sweep:</strong> Training via MANAGE (Hyderabad); subsidy &amp; refinance linked with NABARD.",
+    "hook": "Ministry of Agriculture &amp; Farmers Welfare; MANAGE; NABARD.",
+    "type": "mcq",
+    "topics": [
+      "govt-schemes"
+    ],
+    "subtopic": "central-schemes"
+  },
+  {
+    "id": "cs-ibps24-49",
+    "topic": "Awards & Sports",
+    "examTag": "IBPS Clerk Mains 2024",
+    "prompt": "Shikhar Dhawan retired from international cricket in August 2024. Which record did he set on his Test debut?",
+    "options": [
+      "Highest score in a debut Test inning",
+      "Most sixes in a debut match",
+      "Fastest Test century on debut",
+      "Most fours in a debut match",
+      "Highest strike rate on debut"
+    ],
+    "answer": 2,
+    "explanation": "Scored an 85-ball hundred on Test debut vs Australia at Mohali (March 2013), finishing with 187. <strong>Sweep:</strong> Also top scorer in the 2013 ICC Champions Trophy triumph.",
+    "hook": "Fastest Test century on debut — 85 balls (Mohali, 2013).",
+    "type": "mcq",
+    "topics": [
+      "awards-sports"
+    ],
+    "subtopic": "cricket-olympics-chess"
   }
 ];
