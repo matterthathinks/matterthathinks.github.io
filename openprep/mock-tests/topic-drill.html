@@ -55,6 +55,18 @@
     .op-bc a.op-mid { font-family: var(--serif); font-size: 1.04rem; font-weight: 500; color: var(--ink-soft); text-decoration: none; }
     .op-bc .cur { font-family: var(--serif); font-size: 1.04rem; font-weight: 500; color: var(--muted); }
     @media (max-width: 520px) { .op-bc .op-mid-wrap { display: none; } }
+    @media (max-width: 640px) {
+      header { padding: 0 10px; gap: 6px; }
+      header .row { flex-wrap: nowrap; gap: 5px; }
+      #poolCountBadge { display: none; }
+      .op-bc { gap: 4px; }
+      .op-bc a.op-root { font-size: 1rem; }
+      .op-bc .cur { font-size: 0.9rem; }
+      .font-seg button { min-width: 21px; padding: 0 4px; font-size: 10px; }
+    }
+    @media (max-width: 390px) {
+      header .font-seg { display: none; }
+    }
     .icon-btn {
       width: 32px; height: 32px; border-radius: 50%; border: 1px solid var(--line); background: var(--card);
       color: var(--ink-soft); display: inline-flex; align-items: center; justify-content: center; cursor: pointer; text-decoration: none; transition: all .14s; flex-shrink: 0;

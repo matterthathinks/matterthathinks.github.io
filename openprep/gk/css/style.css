@@ -1066,3 +1066,32 @@ a { color: inherit; text-decoration: none; }
   padding: 1px 5px;
   border-radius: 5px;
 }
+
+/* Mobile header collision fix (OpenPrep breadcrumb + long chapter titles) */
+@media (max-width: 640px) {
+  header.top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 8px 12px;
+    min-height: 54px;
+  }
+  .top-left { flex: 0 0 auto; max-width: 48%; min-width: 0; }
+  .top-center { flex: 1 1 auto; min-width: 0; text-align: center; overflow: hidden; }
+  .top-right { flex: 0 0 auto; }
+  header.top .crumb-nav { gap: 4px !important; }
+  header.top .crumb-nav a { font-size: 14px !important; }
+  header.top .brand {
+    display: block;
+    font-size: 15.5px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}
+@media (max-width: 430px) {
+  header.top .crumb-nav a:last-child,
+  header.top .crumb-nav span { display: none; }
+  header.top .brand { font-size: 15px; }
+}

@@ -567,7 +567,12 @@
         cursor: pointer; box-shadow: 0 6px 20px rgba(0,0,0,.14); transition: transform .14s, border-color .14s;
         padding: 0;
       }
-      body.has-bottom-tabs #mtt-sync-fab, body:has(.bottom-tabs) #mtt-sync-fab { bottom: 68px; }
+      body.has-bottom-tabs #mtt-sync-fab, body:has(.bottom-tabs) #mtt-sync-fab, body:has(#tabs) #mtt-sync-fab { bottom: 68px; }
+      body.in-drill #mtt-sync-fab, body:has(.drill-footer) #mtt-sync-fab { bottom: 72px; right: 12px; }
+      @media (max-width: 640px) {
+        body.has-bottom-tabs #mtt-sync-fab, body:has(.bottom-tabs) #mtt-sync-fab, body:has(#tabs) #mtt-sync-fab { bottom: 72px; right: 12px; }
+        body.in-drill #mtt-sync-fab, body:has(.drill-footer) #mtt-sync-fab { bottom: 76px; right: 10px; width: 36px; height: 36px; }
+      }
       body.locked-viewport #mtt-sync-fab { display: none; }
       #mtt-sync-fab:hover { border-color: var(--mtt-sync-acc); transform: translateY(-1px); }
       #mtt-sync-fab svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
@@ -636,7 +641,7 @@
         display: none; flex-direction: column; gap: 9px;
         font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
       }
-      body.has-bottom-tabs #mtt-sub-nudge, body:has(.bottom-tabs) #mtt-sub-nudge { bottom: 118px; }
+      body.has-bottom-tabs #mtt-sub-nudge, body:has(.bottom-tabs) #mtt-sub-nudge, body:has(#tabs) #mtt-sub-nudge, body.in-drill #mtt-sub-nudge { bottom: 122px; }
       body.locked-viewport #mtt-sub-nudge { display: none !important; }
       #mtt-sub-nudge.show { display: flex; }
       .msn-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }

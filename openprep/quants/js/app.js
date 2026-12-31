@@ -1236,7 +1236,7 @@
         if (el) el.style.display = S.ui.view === v ? "" : "none";
       });
       const _cn = document.getElementById("crumbNav"); const _bb = document.getElementById("btnBack");
-      const _root = (view === "home" && !navStack.length);
+      const _root = (S.ui.view === "home" && !navStack.length);
       if (_cn) _cn.style.display = _root ? "inline-flex" : "none";
       if (_bb) _bb.style.display = _root ? "none" : "inline-grid";
       document.querySelectorAll("#bottomTabs [data-tab]").forEach(b => {

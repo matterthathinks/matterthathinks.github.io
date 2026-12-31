@@ -2747,6 +2747,10 @@ function renderQuestion() {
   }
 
   $("prevBtn").disabled = state.qIndex === 0;
+  const _isMarked = state.status[q.id] === "marked" || state.status[q.id] === "marked-answered";
+  $("markBtn").textContent = _isMarked ? "Unmark" : "Mark & Next";
+  $("markBtn").title = _isMarked ? "Remove review mark (M)" : "Mark for review & next (M)";
+  $("markBtn").classList.toggle("btn-primary", false);
   $("palette-sec-label").textContent = sec.name;
 
   state.questionEnteredAt = Date.now();
@@ -2817,6 +2821,12 @@ function clearResp() {
 function markReviewNext() {
   logTimeForPreviousQuestion();
   const q = currentQuestion();
+  const isMarked = state.status[q.id] === "marked" || state.status[q.id] === "marked-answered";
+  if (isMarked) {
+    state.status[q.id] = state.answers[q.id] !== undefined ? "answered" : "not-answered";
+    renderQuestion();
+    return;
+  }
   state.status[q.id] = state.answers[q.id] !== undefined ? "marked-answered" : "marked";
   const sec = currentSection();
   if (state.qIndex < sec.questions.length - 1) { state.qIndex++; if (state.timerMode === "per_q") state.perQRem = state.perQSec; renderQuestion(); }
