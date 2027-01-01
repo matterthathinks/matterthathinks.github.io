@@ -676,6 +676,40 @@
   .bucket-card .b-sub { font-size: 0.72rem; color: var(--text-muted); margin-top: 2px; }
   .whatif-row { display: flex; gap: 10px; align-items: center; padding: 9px 12px; border-radius: 10px; background: var(--bg-main); border: 1px solid var(--border); margin-top: 7px; font-size: 0.83rem; cursor: pointer; }
   .whatif-row input { accent-color: var(--accent); transform: scale(1.08); cursor: pointer; }
+  .txa-legend { display: flex; gap: 8px 12px; flex-wrap: wrap; font-size: 0.72rem; color: var(--text-muted); align-items: center; }
+  .txa-legend > span { display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; }
+  .txa-dot { width: 10px; height: 10px; border-radius: 3px; display: inline-block; flex-shrink: 0; border: 1px solid transparent; }
+  .txa-sec-lbl { font-size: 0.69rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--text-muted); margin: 9px 0 5px; }
+  .txa-sec-lbl:first-child { margin-top: 0; }
+  .txa-grid { display: flex; flex-wrap: wrap; gap: 4px; }
+  .txa-tile {
+    min-width: 28px; height: 26px; padding: 0 5px; border-radius: 6px;
+    border: 1px solid transparent; font-size: 0.7rem; font-weight: 700;
+    font-family: var(--sans); font-variant-numeric: tabular-nums;
+    cursor: pointer; display: inline-flex; align-items: center; justify-content: center;
+    transition: transform .08s ease, box-shadow .12s ease;
+  }
+  .txa-tile:hover { transform: translateY(-1px); box-shadow: 0 0 0 2px var(--accent); z-index: 1; }
+  .txa-tile:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+  .txa-tile.fast-ok, .txa-dot.fast-ok { background: var(--green); color: #fff; }
+  .txa-tile.slow-ok, .txa-dot.slow-ok { background: #d99a08; color: #fff; }
+  .txa-tile.wrong, .txa-dot.wrong { background: var(--red); color: #fff; }
+  .txa-tile.skip, .txa-dot.skip { background: var(--bg-elevated); color: var(--text-muted); border-color: var(--border-strong); }
+  [data-theme="dark"] .txa-tile.fast-ok, [data-theme="dark"] .txa-dot.fast-ok { color: #0b1911; }
+  [data-theme="dark"] .txa-tile.slow-ok, [data-theme="dark"] .txa-dot.slow-ok { background: #e0b868; color: #1f1705; }
+  [data-theme="dark"] .txa-tile.wrong, [data-theme="dark"] .txa-dot.wrong { color: #260e0c; }
+  .wt-list { display: flex; flex-direction: column; gap: 6px; }
+  .wt-row {
+    display: flex; justify-content: space-between; align-items: center; gap: 8px 12px; flex-wrap: wrap;
+    padding: 8px 11px; border-radius: 10px; border: 1px solid var(--border);
+    background: var(--bg-main); color: var(--text-main); text-decoration: none;
+    font-size: 0.82rem; transition: border-color .13s, background .13s;
+  }
+  .wt-row:hover { border-color: var(--accent); background: var(--accent-soft); }
+  .wt-left { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; min-width: 0; }
+  .wt-right { display: flex; align-items: center; gap: 8px; flex-shrink: 0; font-variant-numeric: tabular-nums; font-size: 0.78rem; }
+  .wt-diff { font-size: 0.66rem; font-weight: 600; text-transform: capitalize; padding: 1px 6px; border-radius: 999px; background: var(--bg-elevated); border: 1px solid var(--border); color: var(--text-muted); }
+  .wt-drill { color: var(--accent); font-weight: 600; white-space: nowrap; }
 
   /* ---------- Substack & Curated Essay Hooks ---------- */
   .mtt-essay-strip {
@@ -1211,6 +1245,19 @@
       <div style="font-size:0.79rem;color:var(--text-muted);">Tap a bucket to inspect those questions.</div>
       <div class="bucket-grid" id="rev-buckets"></div>
     </div>
+    <div class="card" id="rev-txa-card">
+      <div style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:6px 12px;">
+        <h3 style="margin:0;font-family:var(--serif);font-size:1.08rem;">Time × Accuracy Grid</h3>
+        <div class="txa-legend">
+          <span><i class="txa-dot fast-ok"></i>Fast &amp; Right</span>
+          <span><i class="txa-dot slow-ok"></i>Slow &amp; Right (&gt;1.6× avg)</span>
+          <span><i class="txa-dot wrong"></i>Wrong</span>
+          <span><i class="txa-dot skip"></i>Skipped</span>
+        </div>
+      </div>
+      <div style="font-size:0.78rem;color:var(--text-muted);margin:2px 0 10px;">Tap any tile to jump straight to that question in Solutions Split View.</div>
+      <div id="rev-txa-grid"></div>
+    </div>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;">
       <div class="card" style="margin:0;"><h3 style="margin:0 0 8px;font-family:var(--serif);font-size:1.08rem;">Avg Time</h3><div id="rev-time-bars"></div></div>
       <div class="card" style="margin:0;"><h3 style="margin:0 0 8px;font-family:var(--serif);font-size:1.08rem;">Mistake Tags</h3><div id="rev-tag-breakdown"></div></div>
@@ -1227,6 +1274,11 @@
     <div class="card" id="rev-compare-card" style="display:none;">
       <h3 style="margin:0 0 6px;font-family:var(--serif);font-size:1.08rem;">vs. Previous Attempt</h3>
       <div id="rev-compare-box"></div>
+    </div>
+    <div class="card" id="rev-weak-topics-card" style="margin-top:14px;">
+      <h3 style="margin:0 0 2px;font-family:var(--serif);font-size:1.08rem;">Weak Topics <span style="font-weight:400;font-size:0.84rem;color:var(--text-muted);">(across attempts)</span></h3>
+      <div style="font-size:0.78rem;color:var(--text-muted);margin-bottom:8px;">Top 5 lowest-accuracy topic + difficulty pairs with ≥3 attempts across your saved history.</div>
+      <div id="rev-weak-topics"></div>
     </div>
   </div>
 
@@ -3282,6 +3334,81 @@ function updateRevOverview() {
     }).join("");
 }
 
+function resolveFamilyForTestId(testId, testTitle) {
+  const meta = (catalogPapers || []).find(p => p.id === testId);
+  if (meta && meta.family) return meta.family;
+  const live = testsById && testsById[testId];
+  if (live) {
+    if (live.family) return live.family;
+    if (live.examType || live.exam) {
+      const fp = legacyExamToFamilyPost(live.examType || live.exam);
+      if (fp && fp.family && FAMILY_NAMES[fp.family]) return fp.family;
+    }
+  }
+  const s = `${testId || ""} ${testTitle || ""}`.toLowerCase();
+  if (/\bibps[- ]?rrb\b/.test(s)) return "ibps-rrb";
+  if (/\bibps\b/.test(s)) return "ibps";
+  if (/\bsbi\b/.test(s)) return "sbi";
+  if (/\brbi\b/.test(s)) return "rbi";
+  if (/\bcat\b/.test(s)) return "cat";
+  if (/\bxat\b/.test(s)) return "xat";
+  if (/\bsnap\b/.test(s)) return "snap";
+  return "";
+}
+
+function computeWeakTopicsFromHistory() {
+  const hist = loadHistory();
+  if (!hist || typeof hist !== "object") return [];
+  const groups = {};
+  Object.keys(hist).forEach(testId => {
+    const attempts = hist[testId];
+    if (!Array.isArray(attempts) || !attempts.length) return;
+    const liveTest = (testsById && testsById[testId]) || null;
+    attempts.forEach(att => {
+      if (!att || !Array.isArray(att.sectionResults)) return;
+      const fam = resolveFamilyForTestId(testId, att.testTitle);
+      att.sectionResults.forEach(sr => {
+        if (!sr || !Array.isArray(sr.questions)) return;
+        const liveSec = liveTest && Array.isArray(liveTest.sections)
+          ? liveTest.sections.find(x => x.id === sr.id)
+          : null;
+        sr.questions.forEach(q => {
+          if (!q || !q.attempted) return;
+          const liveQ = liveSec && Array.isArray(liveSec.questions)
+            ? liveSec.questions.find(x => x.id === q.id)
+            : null;
+          const rawTopic = q.topic || (liveQ && (liveQ.primaryTopic || liveQ.topic)) || "";
+          const topic = String(rawTopic).trim();
+          if (!topic) return;
+          const diff = String(q.difficulty || (liveQ && liveQ.difficulty) || "unspecified").trim().toLowerCase() || "unspecified";
+          const key = `${topic}::${diff}`;
+          if (!groups[key]) groups[key] = { topic, difficulty: diff, attempted: 0, correct: 0, wrong: 0, families: {} };
+          const g = groups[key];
+          g.attempted++;
+          if (q.correct) g.correct++; else g.wrong++;
+          if (fam) g.families[fam] = (g.families[fam] || 0) + 1;
+        });
+      });
+    });
+  });
+  return Object.values(groups)
+    .filter(g => g.attempted >= 3)
+    .map(g => {
+      const topFam = Object.entries(g.families).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))[0];
+      return {
+        topic: g.topic,
+        difficulty: g.difficulty,
+        attempted: g.attempted,
+        correct: g.correct,
+        wrong: g.wrong,
+        acc: (g.correct / g.attempted) * 100,
+        family: topFam ? topFam[0] : ""
+      };
+    })
+    .sort((a, b) => a.acc - b.acc || b.wrong - a.wrong || b.attempted - a.attempted || a.topic.localeCompare(b.topic))
+    .slice(0, 5);
+}
+
 function renderRevAccuracy() {
   const { flat, sum } = getEnrichedFlatQuestions();
   const n = flat.length || 1, sumS = arr => arr.reduce((a, b) => a + b.timeSec, 0);
@@ -3292,6 +3419,38 @@ function renderRevAccuracy() {
     { k: "slow_wrong", l: "Slow Wrong", sub: "Time sinks!", arr: flat.filter(x=>x.isWrong&&x.isSlow), c: "var(--red)" },
     { k: "skip", l: "Skipped", sub: "Unattempted", arr: flat.filter(x=>x.isSkip), c: "#ca8a04" }
   ].map(b => `<button class="bucket-card" onclick="jumpSolPreset('${b.k}')"><div class="b-cnt" style="color:${b.c};">${b.arr.length}</div><div class="b-lbl">${b.l}</div><div class="b-sub">${((b.arr.length/n)*100).toFixed(0)}% · ${formatSec(sumS(b.arr))}</div><div class="b-sub">${b.sub} →</div></button>`).join("");
+
+  const txaEl = $("rev-txa-grid");
+  if (txaEl) {
+    if (!flat.length) {
+      txaEl.innerHTML = `<div style="font-size:0.8rem;color:var(--text-muted);">No questions recorded for this attempt.</div>`;
+    } else {
+      const showSecLbl = sum.secStats.length > 1;
+      const bySec = {};
+      const secOrder = [];
+      flat.forEach(x => {
+        if (!bySec[x.secId]) { bySec[x.secId] = { name: x.secName, qs: [] }; secOrder.push(x.secId); }
+        bySec[x.secId].qs.push(x);
+      });
+      txaEl.innerHTML = secOrder.map(sid => {
+        const grp = bySec[sid];
+        const tiles = grp.qs.map(x => {
+          let cls = "skip", stateLbl = "Skipped";
+          if (x.isCorr && x.isOverTime) { cls = "slow-ok"; stateLbl = "Slow & Right (>1.6× avg)"; }
+          else if (x.isCorr) { cls = "fast-ok"; stateLbl = "Fast & Right"; }
+          else if (x.isWrong) { cls = "wrong"; stateLbl = x.isOverTime ? "Wrong (>1.6× avg)" : "Wrong"; }
+          const tLbl = x.topic ? (HUB_TOPIC_LABELS[x.topic] || fmtTitle(x.topic)) : "";
+          const tip = `Q${x.gNum}${tLbl ? " · " + tLbl : ""} · ${x.timeSec}s${x.secAvgSec ? " (avg " + x.secAvgSec + "s)" : ""} — ${stateLbl}`;
+          return `<button type="button" class="txa-tile ${cls}" data-qid="${escapeHtml(x.id)}" title="${escapeHtml(tip)}" aria-label="${escapeHtml(tip)}">${x.gNum}</button>`;
+        }).join("");
+        return `${showSecLbl ? `<div class="txa-sec-lbl">${escapeHtml(grp.name)}</div>` : ""}<div class="txa-grid">${tiles}</div>`;
+      }).join("");
+      txaEl.onclick = e => {
+        const btn = e.target.closest("[data-qid]");
+        if (btn) jumpSolToQ(btn.dataset.qid);
+      };
+    }
+  }
 
   const cap = Math.max(60, ...sum.secStats.map(s => (s.avgMs / 1000) * 2));
   $("rev-time-bars").innerHTML = sum.secStats.map(s => {
@@ -3380,6 +3539,26 @@ function renderRevAccuracy() {
       <div class="insight-card gain"><div class="ins-label">Fixed Mistakes</div><div class="ins-val" style="color:var(--green);">${fixed}</div><div class="ins-sub">Now correct</div></div>
       <div class="insight-card leak"><div class="ins-label">Repeat / New Errors</div><div class="ins-val">${stillBad} repeat · ${newBad} new</div><div class="ins-sub">Target repeats first</div></div></div>`;
   } else cmp.style.display = "none";
+
+  const wtEl = $("rev-weak-topics");
+  if (wtEl) {
+    const weakTopics = computeWeakTopicsFromHistory();
+    if (!weakTopics.length) {
+      wtEl.innerHTML = `<div style="font-size:0.8rem;color:var(--text-muted);">No topic + difficulty pairs with ≥3 attempts yet across your history. Complete more attempts to surface recurring weak spots.</div>`;
+    } else {
+      wtEl.innerHTML = `<div class="wt-list">` + weakTopics.map(row => {
+        const lbl = HUB_TOPIC_LABELS[row.topic] || fmtTitle(row.topic);
+        const accColor = row.acc < 50 ? "var(--red)" : row.acc < 75 ? "var(--amber)" : "var(--green)";
+        const qs = new URLSearchParams({ topic: row.topic });
+        if (row.family) qs.set("exam", row.family);
+        const famBadge = row.family ? `<span class="wt-diff" style="text-transform:none;">${escapeHtml(fmtFam(row.family))}</span>` : "";
+        return `<a class="wt-row" href="topic-drill.html?${qs.toString()}">
+          <span class="wt-left"><strong>${escapeHtml(lbl)}</strong><span class="wt-diff">${escapeHtml(row.difficulty)}</span>${famBadge}</span>
+          <span class="wt-right"><span style="color:${accColor};font-weight:700;">${row.acc.toFixed(0)}%</span><span style="color:var(--text-muted);">${row.correct}/${row.attempted}</span><span class="wt-drill">Drill →</span></span>
+        </a>`;
+      }).join("") + `</div>`;
+    }
+  }
 }
 
 function matchSolFilter(x, f) {
