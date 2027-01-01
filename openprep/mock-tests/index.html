@@ -727,6 +727,8 @@
   .sol-leg-dot.b { background: var(--bg-elevated); border: 1.5px solid #d97706; color: #d97706; }
   .sol-pal-head { flex-shrink: 0; padding: 8px 10px; background: var(--bg-elevated); border-bottom: 1px solid var(--border); color: var(--text-main); font-size: 0.75rem; font-weight: 600; display: flex; flex-direction: column; gap: 6px; }
   .sol-pal-chips { display: flex; gap: 4px; flex-wrap: wrap; }
+  .sol-pal-filters { display: grid; grid-template-columns: 1fr 1fr; gap: 5px; }
+  .sol-pal-filters .ctrl { width: 100%; min-width: 0; padding: 4px 6px; font-size: 0.71rem; border-radius: 7px; }
   .pal-chip { font-size: 0.67rem; font-weight: 600; padding: 2px 7px; border-radius: 999px; border: 1px solid var(--border); background: var(--bg-card); color: var(--text-muted); cursor: pointer; font-family: var(--sans); }
   .pal-chip.active { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
   .sol-pal-scroll { flex: 1; min-height: 0; overflow-y: auto; padding: 10px 11px; }
@@ -1295,6 +1297,15 @@
                 </button>
               </div>
               <div class="sol-pal-chips" id="sol-pal-chips"></div>
+              <div class="sol-pal-filters">
+                <select id="sol-f-diff" class="ctrl" aria-label="Filter by difficulty" onchange="setSolDiff(this.value)">
+                  <option value="all">All Diff</option><option value="easy">Easy</option><option value="medium">Medium</option><option value="hard">Hard</option>
+                </select>
+                <select id="sol-f-tag" class="ctrl" aria-label="Filter by tag" onchange="setSolTag(this.value)">
+                  <option value="all">All Tags</option><option value="Silly Mistake">Silly Mistake</option><option value="Concept Gap">Concept Gap</option>
+                  <option value="Time Pressure">Time Pressure</option><option value="Misread">Misread</option><option value="Guess">Guess</option>
+                </select>
+              </div>
             </div>
             <div class="sol-pal-scroll"><div class="sol-pal-grid" id="sol-pal-grid"></div></div>
             <div class="sol-pal-foot">
@@ -1442,7 +1453,7 @@ let state = {
 // Active review state
 let rev = {
   testId: null, testTitle: "", attemptIdx: -1, sectionResults: [], skipPenalty: null,
-  tab: "overview", viewMode: "focus", secFilter: "ALL", statusFilter: "all",
+  tab: "overview", viewMode: "focus", secFilter: "ALL", statusFilter: "all", diffFilter: "all", tagFilter: "all",
   curQid: null, blind: false, blindPick: null,
   solReveal: { ans: true, hint: false, exp: false },
   listReveal: { ans: true, hint: false, exp: false },
@@ -3048,7 +3059,7 @@ function openAttemptReview(testId, attemptIdx, initialTab) {
   rev = {
     testId, testTitle: a.testTitle || testId, attemptIdx,
     sectionResults: a.sectionResults || [], skipPenalty: a.skipPenalty || null,
-    tab: initialTab || "overview", viewMode: "focus", secFilter: "ALL", statusFilter: "all", savedFilter: "all",
+    tab: initialTab || "overview", viewMode: "focus", secFilter: "ALL", statusFilter: "all", diffFilter: "all", tagFilter: "all", savedFilter: "all",
     curQid: null, blind: false, blindPick: null,
     solReveal: { ans: true, hint: false, exp: false },
     listReveal: { ans: true, hint: false, exp: false },
@@ -3112,16 +3123,18 @@ function setSolViewMode(m) {
   if (rev.tab === "solutions") switchRevTab("solutions");
 }
 function jumpSolPreset(status, secId) {
-  rev.secFilter = secId || "ALL"; rev.statusFilter = status || "all";
+  rev.secFilter = secId || "ALL"; rev.diffFilter = "all"; rev.tagFilter = "all";
+  if (status && status.startsWith("tag:")) { rev.statusFilter = "all"; rev.tagFilter = status.slice(4); }
+  else rev.statusFilter = status || "all";
   rev.blind = false; rev.blindPick = null; rev.viewMode = "focus";
   $("rev-sol-focus").classList.remove("hidden"); $("rev-sol-list").classList.add("hidden");
   const { flat } = getEnrichedFlatQuestions();
-  const filt = flat.filter(x => (rev.secFilter === "ALL" || x.secId === rev.secFilter) && matchSolFilter(x, rev.statusFilter));
+  const filt = flat.filter(x => (rev.secFilter === "ALL" || x.secId === rev.secFilter) && matchSolAll(x));
   if (filt.length) rev.curQid = filt[0].id;
   switchRevTab("solutions");
 }
 function jumpSolToQ(qid) {
-  rev.secFilter = "ALL"; rev.statusFilter = "all"; rev.curQid = qid;
+  rev.secFilter = "ALL"; rev.statusFilter = "all"; rev.diffFilter = "all"; rev.tagFilter = "all"; rev.curQid = qid;
   rev.blind = false; rev.blindPick = null; rev.viewMode = "focus";
   $("rev-sol-focus").classList.remove("hidden"); $("rev-sol-list").classList.add("hidden");
   switchRevTab("solutions");
@@ -3349,6 +3362,7 @@ function matchSolFilter(x, f) {
   if (f === "wrong") return x.isWrong;
   if (f === "skip") return x.isSkip;
   if (f === "corr") return x.isCorr;
+  if (f === "mistake_book") return x.isWrong || x.isSkip;
   if (f === "bm") return x.bookmarked || x.tags.length || !!x.note;
   if (f === "fast_corr") return x.isCorr && !x.isSlow;
   if (f === "slow_corr") return x.isCorr && x.isSlow;
@@ -3357,12 +3371,21 @@ function matchSolFilter(x, f) {
   if (f.startsWith("tag:")) return x.tags.includes(f.slice(4));
   return true;
 }
+function matchSolAll(x) {
+  if (!matchSolFilter(x, rev.statusFilter)) return false;
+  if (rev.diffFilter && rev.diffFilter !== "all" && x.difficulty !== rev.diffFilter) return false;
+  if (rev.tagFilter && rev.tagFilter !== "all" && !x.tags.includes(rev.tagFilter)) return false;
+  return true;
+}
 function setSolSec(s) { rev.secFilter = s; rev.blindPick = null; renderSolFocus(); }
 function setSolStatus(s) { rev.statusFilter = s; rev.blindPick = null; renderSolFocus(); }
+function setSolDiff(d) { rev.diffFilter = d; rev.blindPick = null; renderSolFocus(); }
+function setSolTag(t) { rev.tagFilter = t; rev.blindPick = null; renderSolFocus(); }
+function resetSolFilters() { rev.statusFilter = "all"; rev.diffFilter = "all"; rev.tagFilter = "all"; rev.blindPick = null; renderSolFocus(); }
 function selectSolQ(qid) { rev.curQid = qid; rev.blindPick = null; $("sol-pal-wrap").classList.remove("mob-open"); $("sol-pal-backdrop").classList.remove("mob-open"); renderSolFocus(); }
 function solStep(d) {
   const { flat } = getEnrichedFlatQuestions();
-  const filt = flat.filter(x => (rev.secFilter === "ALL" || x.secId === rev.secFilter) && matchSolFilter(x, rev.statusFilter));
+  const filt = flat.filter(x => (rev.secFilter === "ALL" || x.secId === rev.secFilter) && matchSolAll(x));
   if (!filt.length) return;
   let pos = filt.findIndex(x => x.id === rev.curQid); if (pos < 0) pos = 0;
   const nxt = pos + d; if (nxt >= 0 && nxt < filt.length) selectSolQ(filt[nxt].id);
@@ -3385,7 +3408,7 @@ function toggleSolReveal(k) {
 function syncSolRevealOnly() {
   const { flat } = getEnrichedFlatQuestions();
   const secItems = rev.secFilter === "ALL" ? flat : flat.filter(x => x.secId === rev.secFilter);
-  const filtered = secItems.filter(x => matchSolFilter(x, rev.statusFilter));
+  const filtered = secItems.filter(x => matchSolAll(x));
   const cur = filtered.find(x => x.id === rev.curQid);
   if (!cur) return renderSolFocus();
   const hideTruth = rev.blind && rev.blindPick === null;
@@ -3462,8 +3485,9 @@ function renderSolFocus() {
     }).join("");
 
   const secItems = rev.secFilter === "ALL" ? flat : flat.filter(x => x.secId === rev.secFilter);
-  const filtered = secItems.filter(x => matchSolFilter(x, rev.statusFilter));
+  const filtered = secItems.filter(x => matchSolAll(x));
   const nC = secItems.filter(x=>x.isCorr).length, nW = secItems.filter(x=>x.isWrong).length, nS = secItems.filter(x=>x.isSkip).length;
+  const nM = nW + nS;
   const nB = secItems.filter(x=>x.bookmarked||x.tags.length||x.note).length;
 
   $("sol-legend").innerHTML = `
@@ -3473,17 +3497,22 @@ function renderSolFocus() {
     <div class="sol-leg-row"><span class="sol-leg-left"><span class="sol-leg-dot b">★</span> Saved</span><strong>${nB}</strong></div>`;
   const curSecObj = rev.sectionResults.find(s => s.id === rev.secFilter);
   $("sol-pal-title").textContent = curSecObj ? curSecObj.name : "All Questions";
-  $("sol-pal-chips").innerHTML = [["all", `All (${secItems.length})`], ["wrong", `✗ ${nW}`], ["skip", `— ${nS}`], ["corr", `✓ ${nC}`], ["bm", `★ ${nB}`]]
+  const hasExtra = (rev.diffFilter && rev.diffFilter !== "all") || (rev.tagFilter && rev.tagFilter !== "all");
+  $("sol-pal-chips").innerHTML = [["all", `All (${secItems.length})`], ["wrong", `✗ ${nW}`], ["skip", `— ${nS}`], ["corr", `✓ ${nC}`], ["bm", `★ ${nB}`], ["mistake_book", `Mistake Book (${nM})`]]
     .map(([k, l]) => `<button class="pal-chip ${rev.statusFilter===k?'active':''}" onclick="setSolStatus('${k}')">${l}</button>`).join("") +
     ((rev.statusFilter.startsWith("fast_") || rev.statusFilter.startsWith("slow_") || rev.statusFilter.startsWith("tag:"))
-      ? `<button class="pal-chip active" onclick="setSolStatus('all')">${escapeHtml(rev.statusFilter.replace("tag:","#"))} ✕</button>` : "");
+      ? `<button class="pal-chip active" onclick="setSolStatus('all')">${escapeHtml(rev.statusFilter.replace("tag:","#"))} ✕</button>` : "") +
+    (hasExtra ? `<button class="pal-chip" onclick="resetSolFilters()" title="Clear difficulty &amp; tag filters">Reset ✕</button>` : "");
+  const sd = $("sol-f-diff"), st = $("sol-f-tag");
+  if (sd) sd.value = rev.diffFilter || "all";
+  if (st) st.value = rev.tagFilter || "all";
 
   if (!filtered.length) {
     $("sol-pal-grid").innerHTML = `<div style="grid-column:1/-1;font-size:0.8rem;color:var(--text-muted);text-align:center;padding:14px 0;">No questions match.</div>`;
     $("sol-pal-summary").innerHTML = `<span>0 shown</span>`;
     $("sol-passage-pane").classList.add("hidden");
     $("sol-q-meta").innerHTML = `<strong>No questions match this filter</strong>`;
-    $("sol-q-img").innerHTML = ""; $("sol-q-stem").innerHTML = `<p style="color:var(--text-muted);">Clear a filter chip in the right palette.</p>`;
+    $("sol-q-img").innerHTML = ""; $("sol-q-stem").innerHTML = `<p style="color:var(--text-muted);">Adjust or reset the palette filters.</p><button class="btn btn-sm" onclick="resetSolFilters()">Reset filters</button>`;
     $("sol-q-opts").innerHTML = ""; $("sol-pos-badge").textContent = "0 / 0";
     ["sol-ans-box","sol-hint-box","sol-exp-box","sol-blind-msg"].forEach(id => $(id).classList.add("hidden"));
     $("sol-meta-editor").innerHTML = "";
@@ -3496,7 +3525,7 @@ function renderSolFocus() {
 
   $("sol-pal-grid").innerHTML = secItems.map(x => {
     const cls = x.isCorr ? "corr" : x.isWrong ? "wrong" : "skip";
-    const inF = matchSolFilter(x, rev.statusFilter);
+    const inF = matchSolAll(x);
     return `<button class="sp-btn ${cls} ${x.id===cur.id?'current':''} ${(x.bookmarked||x.tags.length||x.note)?'bm':''} ${x.isOverTime?'ot':''} ${inF?'':'dimmed'}" onclick="selectSolQ('${escapeHtml(x.id)}')" title="Q${x.gNum} • ${x.timeSec}s">${x.gNum}</button>`;
   }).join("");
   $("sol-pal-summary").innerHTML = `<span>Showing <strong>${filtered.length}</strong> of ${secItems.length}</span><span>${escapeHtml(cur.secName)}</span>`;
@@ -3709,7 +3738,7 @@ function reattemptFiltered() {
   const { flat } = getEnrichedFlatQuestions();
   let items;
   if (rev.tab === "solutions" && rev.viewMode === "focus") {
-    items = flat.filter(x => (rev.secFilter === "ALL" || x.secId === rev.secFilter) && matchSolFilter(x, rev.statusFilter));
+    items = flat.filter(x => (rev.secFilter === "ALL" || x.secId === rev.secFilter) && matchSolAll(x));
   } else {
     items = rev.lastFiltered.length ? rev.lastFiltered : flat.filter(x => !x.isCorr);
   }
