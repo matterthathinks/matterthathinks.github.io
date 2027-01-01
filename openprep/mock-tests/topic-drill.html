@@ -4,11 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Cross-Paper Topic Drill — Matter That Thinks</title>
-  <meta name="description" content="Practice real topic-wise &amp; subtopic-wise PYQs across 77 mock papers (7,198 unique Qs) in a full-width TCS iON split-pane workspace with collapsible question palette, set grouping, timers, and post-drill analysis." />
+  <meta name="description" content="Practice real topic-wise &amp; subtopic-wise PYQs across 83 mock papers (7,721 unique Qs) in a full-width TCS iON split-pane workspace with collapsible question palette, set grouping, timers, and post-drill analysis." />
   <link rel="canonical" href="https://matterthathinks.github.io/openprep/mock-tests/topic-drill.html" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Cross-Paper Topic Drill — Matter That Thinks" />
-  <meta property="og:description" content="Practice topic-wise PYQs across 77 mock papers (7,198 unique Qs) with split-pane passage view, set grouping, question palette, timers, and analysis." />
+  <meta property="og:description" content="Practice topic-wise PYQs across 83 mock papers (7,721 unique Qs) with split-pane passage view, set grouping, question palette, timers, and analysis." />
   <meta property="og:url" content="https://matterthathinks.github.io/openprep/mock-tests/topic-drill.html" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -1708,7 +1708,7 @@ function finishDrill() {
   if (subEmbed && !subEmbed.getAttribute("src") && subEmbed.dataset.src) subEmbed.setAttribute("src", subEmbed.dataset.src);
   $("btnShareDrill").textContent = "Share score";
   $("btnShareDrill").onclick = () => {
-    const uCnt = (topicIndex && topicIndex.uniqueQuestions) ? topicIndex.uniqueQuestions.toLocaleString("en-IN") : "7,198";
+    const uCnt = (topicIndex && topicIndex.uniqueQuestions) ? topicIndex.uniqueQuestions.toLocaleString("en-IN") : "7,721";
     const txt = `I scored ${ok}/${drill.items.length} (${acc}% accuracy) on a Topic Drill on Matter That Thinks — free ${uCnt} Q mock & drill portal: https://matterthathinks.github.io/openprep/mock-tests/topic-drill.html`;
     const done = () => { $("btnShareDrill").textContent = "Copied!"; setTimeout(() => { $("btnShareDrill").textContent = "Share score"; }, 1800); };
     if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(done).catch(done);
