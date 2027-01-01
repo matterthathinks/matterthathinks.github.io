@@ -58,14 +58,14 @@
       <section id="setupView">
         <div class="book-intro">
           <h1>Concept Sprint</h1>
-          <p>Timed checks across ${totalPool} built-in GA, Static GK &amp; Computer Aptitude drill &amp; PYQ questions — or launch the full 523-Q exam PYQ pool below.</p>
+          <p>Timed checks across ${totalPool} built-in GA, Static GK &amp; Computer Aptitude drill &amp; PYQ questions — or launch the full 588-Q exam PYQ pool below.</p>
         </div>
 
         <div class="preset-grid">
           <button class="preset" data-n="10" data-s="30"><strong>10 questions</strong><span>5 min · rapid recall</span></button>
           <button class="preset" data-n="20" data-s="30"><strong>20 questions</strong><span>10 min · mixed sprint</span></button>
           <button class="preset" data-n="${totalPool}" data-s="35"><strong>All ${totalPool} questions</strong><span>Full concept deck</span></button>
-          <a class="preset" href="../mock-tests/topic-drill.html?pillar=ga" style="border-color:var(--accent);background:var(--accent-soft);"><strong>523 Exam PYQs →</strong><span>CAT, XAT, SBI &amp; RBI live pool</span></a>
+          <a class="preset" href="../mock-tests/topic-drill.html?pillar=ga" style="border-color:var(--accent);background:var(--accent-soft);"><strong>588 Exam PYQs →</strong><span>CAT, XAT, SNAP, SBI &amp; RBI live pool</span></a>
         </div>
 
         <details class="chapter">
