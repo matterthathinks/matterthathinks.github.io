@@ -1,0 +1,3011 @@
+{
+  "id": "sbi-po-pre-2026-0801-slot-2",
+  "exam": "sbi-po",
+  "family": "sbi",
+  "post": "po",
+  "stage": "pre",
+  "kind": "pyq",
+  "examType": "SBI PO",
+  "year": 2026,
+  "date": "2026-08-01",
+  "slot": "slot-2",
+  "title": "SBI PO Prelims 2026 (1 Aug, Shift 2)",
+  "shortTitle": "SBI PO Pre 2026 · 1 Aug S2",
+  "durationMinutes": 60,
+  "totalMarks": 100,
+  "markingScheme": "+1 / −0.25",
+  "hasOfficialKey": false,
+  "sections": [
+    {
+      "id": "en",
+      "name": "English Language",
+      "durationMinutes": 20,
+      "passages": [
+        {
+          "id": "en-p1",
+          "title": "Directions (10–14): Para Jumble — Water Vole Conservation",
+          "text": "<p>Rearrange (A–F) into a coherent paragraph:</p><ol style='margin:6px 0;padding-left:20px;list-style-type:upper-alpha;'><li>By the 1980s, surveys estimated that the population had fallen by nearly 90%, primarily because wetlands were drained and riverbanks were altered for agriculture.</li><li>Conservation programmes were later introduced to restore river habitats and control invasive predators, leading to gradual recovery in some regions.</li><li>Despite these improvements, conservationists continue to stress that long-term habitat protection is necessary to ensure the species does not face another severe decline.</li><li>The water vole, once one of the United Kingdom’s most widespread mammals, occupied almost every suitable river, canal, and wetland until the early twentieth century.</li><li>The reduction in suitable habitat was further intensified by the spread of the American mink, an invasive predator that preyed heavily on water voles.</li><li>Recent monitoring indicates that although local populations have recovered in a few protected landscapes, the species remains absent from many areas where it was once abundant.</li></ol>"
+        },
+        {
+          "id": "en-p2",
+          "title": "Directions (23–28): Cloze Test — The Orange Economy",
+          "text": "<p>The Orange Economy encompasses activities where ideas are transformed ____________ <strong>(A)</strong> cultural goods and services, whose value is determined by their intellectual property content. From filmmaking and video games to design and architecture, this sector has become a major engine of global growth. It does not merely generate revenue; it also fosters ____________ <strong>(B)</strong> by encouraging individuals to push traditional boundaries.</p><p>However, many creative entrepreneurs struggle to ____________ <strong>(C)</strong> their ideas due to a lack of formal business training and inadequate access to financing. Furthermore, protecting intellectual property remains a ____________ <strong>(D)</strong> challenge in digital spaces where unauthorized distribution is widespread. Despite these obstacles, investments in infrastructure and education can significantly ____________ <strong>(E)</strong> local talent and drive economic resilience. Ultimately, countries that successfully ____________ <strong>(F)</strong> their creative assets will position themselves at the forefront of the modern global economy.</p>"
+        },
+        {
+          "id": "en-p3",
+          "title": "Directions (31–40): Reading Comprehension — National History Museum Architecture",
+          "text": "<p>Standing before the grand stone façade of the National History Museum, one might assume its imposing columns and weathered walls tell the story of centuries long past. Yet the museum itself, constructed a mere century and a half ago, is remarkably young when measured against the very history it was built to house. This curious contrast — a relatively modern structure dedicated entirely to eras far older than itself — has fascinated architects, historians, and visitors alike since its doors first opened.</p><p>The museum was erected in the mid-1800s, during a period when grand institutions began to emerge across Europe as nations raced to construct buildings capable of showcasing artifacts gathered from distant expeditions and archaeological digs. Its architects designed soaring halls and vaulted ceilings meant to evoke a sense of timelessness, deliberately crafting a building that felt ancient even though it was, in truth, freshly built. Ironically, this architectural illusion has led many visitors to mistakenly believe the structure itself predates the very artifacts displayed within it.</p><p>What makes the museum truly remarkable, however, is not its own age but the sheer depth of historical study conducted within its walls. Scholars have spent generations examining relics that stretch back thousands of years — ancient pottery, weathered manuscripts, fossils, and tools crafted by civilizations long vanished, each piece offering fresh <strong>evidence</strong> of how earlier humans lived, worked, and worshipped. The building, despite being barely a hundred and fifty years old, has become a custodian of stories far older than its foundation stones. In this sense, the history studied inside the museum vastly outweighs the history of the museum’s own existence.</p><p>Researchers often point out an interesting paradox: while the structure itself is a product of relatively recent architectural ambition, the knowledge accumulated within it spans an incomparably longer timeline. Entire academic careers have been built studying objects that existed thousands of years before the museum’s cornerstone was ever laid — and entire fields of specialised research have emerged as a <strong>spin off</strong> of this deeper inquiry. This has led some scholars to <strong>spring up</strong> that the museum should be seen less as a historical artifact itself, and more as a vessel — a relatively modern container built specifically to hold and interpret a past far more ancient than its own walls, while continuing to <strong>engage</strong> new generations of visitors with stories they might otherwise never encounter.</p><p>Ultimately, the museum stands as a quiet reminder that structures need not be old to safeguard old things. Sometimes, the most profound task of preservation lies not in a building’s own age, but in its ability to protect and interpret histories that stretch far beyond living memory — histories older than the very roof that shelters them.</p>"
+        }
+      ],
+      "questions": [
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__en-01",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Identify the grammatically <strong>incorrect</strong> sentence:",
+          "image": null,
+          "options": [
+            "The opposition bloc walked out after the bill was tabled.",
+            "The rescue helicopter located the missing trekkers.",
+            "Neither the prosecutor nor the witnesses was present during the hearing.",
+            "The coastal warning system detected the storm in advance.",
+            "All are correct"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "primaryTopic": "sentence-improvement",
+          "topic": "sentence-improvement",
+          "subtopic": "correct-incorrect-set",
+          "topics": [
+            "sentence-improvement"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Nearest subject “witnesses” is plural → requires <strong>were</strong>. Hence <strong>(c)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__en-02",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Identify the grammatically <strong>incorrect</strong> sentence:",
+          "image": null,
+          "options": [
+            "The leaked cable triggered a formal protest.",
+            "The newly appointed governor and the chief secretary has inspected the camps.",
+            "Survivors were shifted to a temporary shelter.",
+            "The freight train derailed near the junction.",
+            "All are correct"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "primaryTopic": "sentence-improvement",
+          "topic": "sentence-improvement",
+          "subtopic": "correct-incorrect-set",
+          "topics": [
+            "sentence-improvement"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Compound subject takes plural verb: <strong>have</strong> inspected. Hence <strong>(b)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__en-03",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Identify the grammatically <strong>incorrect</strong> sentence:",
+          "image": null,
+          "options": [
+            "The landslide severed two major internet cables.",
+            "The sanctions were lifted after compliance.",
+            "The stranded passengers waited at the terminal since more than six hours.",
+            "The election commission postponed the by-poll.",
+            "All are correct"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "primaryTopic": "sentence-improvement",
+          "topic": "sentence-improvement",
+          "subtopic": "correct-incorrect-set",
+          "topics": [
+            "sentence-improvement"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Duration (“more than six hours”) requires <strong>for</strong>, not “since”. Hence <strong>(c)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__en-04",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Identify the grammatically <strong>incorrect</strong> sentence:",
+          "image": null,
+          "options": [
+            "The fugitive was apprehended near the border.",
+            "The trade delegation departed early this morning.",
+            "She have been representing the constituency for over a decade.",
+            "The pipeline inspection was completed smoothly.",
+            "All are correct"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "primaryTopic": "sentence-improvement",
+          "topic": "sentence-improvement",
+          "subtopic": "correct-incorrect-set",
+          "topics": [
+            "sentence-improvement"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Singular subject “She” takes <strong>has</strong> been representing. Hence <strong>(c)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__en-05",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Rearrange A–E:<br>A. withstand extreme · B. loads without any · C. the engineer insisted · D. that the bridge · E. visible structural strain",
+          "image": null,
+          "options": [
+            "DBACE",
+            "BDCAE",
+            "CAEBD",
+            "CDABE",
+            "No rearrangement required"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "primaryTopic": "para-jumbles",
+          "topic": "para-jumbles",
+          "subtopic": "sentence-rearrangement",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>CDABE</strong>. Hence <strong>(d)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__en-06",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Rearrange A–E:<br>A. significantly improves · B. complete recovery · C. the chances of · D. that early diagnosis · E. the physician explained",
+          "image": null,
+          "options": [
+            "EDACB",
+            "DEACB",
+            "ECADB",
+            "ACEBD",
+            "No rearrangement required"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "primaryTopic": "para-jumbles",
+          "topic": "para-jumbles",
+          "subtopic": "sentence-rearrangement",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>EDACB</strong>. Hence <strong>(a)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__en-07",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Rearrange A–E:<br>A. that seemed to · B. detected a faint signal · C. originate from a · D. scientists at the observatory · E. distant galaxy",
+          "image": null,
+          "options": [
+            "DBACE",
+            "DBAEC",
+            "BDCAE",
+            "ACEBD",
+            "No rearrangement required"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "primaryTopic": "para-jumbles",
+          "topic": "para-jumbles",
+          "subtopic": "sentence-rearrangement",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>DBACE</strong>. Hence <strong>(a)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__en-08",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Word swap:<br>Karnataka <strong>canteens (A)</strong> junk food sales in school <strong>promote (B)</strong> to <strong>restricted (C)</strong> healthier eating habits.",
+          "image": null,
+          "options": [
+            "BAC",
+            "BCA",
+            "CBA",
+            "CAB",
+            "No rearrangement required"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "primaryTopic": "para-jumbles",
+          "topic": "para-jumbles",
+          "subtopic": "word-swap",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>CAB</strong>: “Karnataka <strong>restricted</strong> junk food sales in school <strong>canteens</strong> to <strong>promote</strong> healthier habits.” Hence <strong>(d)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__en-09",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Word swap:<br>Punjab <strong>introduced (A)</strong> yoga sessions in government colleges to <strong>concentration (B)</strong> <strong>enhance (C)</strong> and student well-being.",
+          "image": null,
+          "options": [
+            "CBA",
+            "ACB",
+            "BCA",
+            "CAB",
+            "No rearrangement required"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "primaryTopic": "para-jumbles",
+          "topic": "para-jumbles",
+          "subtopic": "word-swap",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>ACB</strong>: “introduced … to <strong>enhance</strong> <strong>concentration</strong>.” Hence <strong>(b)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__en-10",
+          "passageId": "en-p1",
+          "type": "mcq",
+          "text": "FIRST sentence after rearrangement?",
+          "image": null,
+          "options": [
+            "D",
+            "B",
+            "C",
+            "F",
+            "A"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "primaryTopic": "para-jumbles",
+          "topic": "para-jumbles",
+          "subtopic": "sentence-rearrangement",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Sequence: <strong>D → A → E → B → F → C</strong>. First = <strong>D</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__en-11",
+          "passageId": "en-p1",
+          "type": "mcq",
+          "text": "THIRD sentence after rearrangement?",
+          "image": null,
+          "options": [
+            "A",
+            "F",
+            "D",
+            "B",
+            "E"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "primaryTopic": "para-jumbles",
+          "topic": "para-jumbles",
+          "subtopic": "sentence-rearrangement",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Sequence: <strong>D–A–E–B–F–C</strong>. Third = <strong>E</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__en-12",
+          "passageId": "en-p1",
+          "type": "mcq",
+          "text": "SECOND sentence after rearrangement?",
+          "image": null,
+          "options": [
+            "D",
+            "C",
+            "A",
+            "E",
+            "B"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "primaryTopic": "para-jumbles",
+          "topic": "para-jumbles",
+          "subtopic": "sentence-rearrangement",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Sequence: <strong>D–A–E–B–F–C</strong>. Second = <strong>A</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__en-13",
+          "passageId": "en-p1",
+          "type": "mcq",
+          "text": "LAST sentence after rearrangement?",
+          "image": null,
+          "options": [
+            "F",
+            "B",
+            "E",
+            "D",
+            "C"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "primaryTopic": "para-jumbles",
+          "topic": "para-jumbles",
+          "subtopic": "sentence-rearrangement",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Sequence: <strong>D–A–E–B–F–C</strong>. Last = <strong>C</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__en-14",
+          "passageId": "en-p1",
+          "type": "mcq",
+          "text": "PENULTIMATE (fifth) sentence after rearrangement?",
+          "image": null,
+          "options": [
+            "C",
+            "E",
+            "B",
+            "F",
+            "D"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "primaryTopic": "para-jumbles",
+          "topic": "para-jumbles",
+          "subtopic": "sentence-rearrangement",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Sequence: <strong>D–A–E–B–F–C</strong>. Fifth = <strong>F</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__en-15",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Correct usage of phrasal verb <strong>pull together</strong>?<br>(A) Team pulled together to finish.<br>(B) Pulled herself together after shocking news.<br>(C) Pulled together the curtains to let sunlight in.",
+          "image": null,
+          "options": [
+            "Only (A)",
+            "Only (A) and (B)",
+            "Only (B)",
+            "Only (C)",
+            "All (A), (B) and (C)"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "primaryTopic": "idioms-phrases",
+          "topic": "idioms-phrases",
+          "subtopic": "phrasal-verbs",
+          "topics": [
+            "idioms-phrases"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Pulling curtains <em>apart</em> lets sunlight in (C fails). Hence <strong>(b) Only (A) and (B)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__en-16",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Match columns:<br>I: (A) While your net-of-inflation real return ought to be positive, · (B) Confidence needs to be developed that rightly staffed apex · (C) The need for a comprehensive National Security Strategy to<br>II: (D) guide the services develop capacities required in their respective domains. · (E) your portfolio allocation should not be distorted when inflation is high. · (F) have more exposure to wild species",
+          "image": null,
+          "options": [
+            "(A)-(E) and (C)-(F)",
+            "(A)-(D) and (C)-(E)",
+            "(C)-(D) and (A)-(E)",
+            "(A)-(E) and (B)-(D)",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "primaryTopic": "para-jumbles",
+          "topic": "para-jumbles",
+          "subtopic": "match-columns",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>(C)–(D)</strong> and <strong>(A)–(E)</strong> connect cleanly. Hence <strong>(c)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__en-17",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Match columns:<br>I: (A) In order to estimate the cost accurately, the contractor must evaluate · (B) The scope of work, material and labor costs, and unforeseen expenses during · (C) In today’s globalized world, companies must expand into new markets,<br>II: (D) adapt to local preferences and regulations to remain competitive… · (E) familiarizing yourself with cutting-edge technologies… · (F) crucial in order to remain competitive…",
+          "image": null,
+          "options": [
+            "A-F & C-E",
+            "B-D",
+            "B-F & A-E",
+            "C-D",
+            "None of these"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "primaryTopic": "para-jumbles",
+          "topic": "para-jumbles",
+          "subtopic": "match-columns",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Only <strong>(d) C–D</strong> connects grammatically and contextually."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__en-18",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Double filler:<br>The scientist used a microscope to ______ the specimen and ______ its internal structure.",
+          "image": null,
+          "options": [
+            "respect, glance",
+            "predict, prepare",
+            "dissect, examine",
+            "contract, crash",
+            "suspect, spin"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "primaryTopic": "fill-in-blanks",
+          "topic": "fill-in-blanks",
+          "subtopic": "double-filler",
+          "topics": [
+            "fill-in-blanks"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>dissect, examine</strong>. Hence <strong>(c)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__en-19",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Double filler:<br>Finding her childhood diary the same day as her unexpected ______ felt like more than a ______.",
+          "image": null,
+          "options": [
+            "resemblance, courage",
+            "intelligence, kindness",
+            "inheritance, coincidence",
+            "confidence, tolerance",
+            "surveillance, persistence"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "primaryTopic": "fill-in-blanks",
+          "topic": "fill-in-blanks",
+          "subtopic": "double-filler",
+          "topics": [
+            "fill-in-blanks"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>inheritance, coincidence</strong>. Hence <strong>(c)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__en-20",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Double filler:<br>Forex reserves hit a record ______, giving the central bank sufficient ______ to manage currency volatility.",
+          "image": null,
+          "options": [
+            "low, difficulty",
+            "deficit, pressure",
+            "high, ammunition",
+            "decline, confusion",
+            "loss, uncertainty"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "primaryTopic": "fill-in-blanks",
+          "topic": "fill-in-blanks",
+          "subtopic": "double-filler",
+          "topics": [
+            "fill-in-blanks"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Record <strong>high</strong> + sufficient <strong>ammunition</strong>. Hence <strong>(c)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__en-21",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Double filler:<br>Coastal regions remained on high ______ as authorities worked to ______ thousands to safer locations.",
+          "image": null,
+          "options": [
+            "spirits, retain",
+            "alert, evacuate",
+            "demand, shift",
+            "ground, relocate",
+            "tide, prevent"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "primaryTopic": "fill-in-blanks",
+          "topic": "fill-in-blanks",
+          "subtopic": "double-filler",
+          "topics": [
+            "fill-in-blanks"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "High <strong>alert</strong> + <strong>evacuate</strong>. Hence <strong>(b)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__en-22",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Double filler:<br>The governor was ______ as a reformist expected to bring ______ change.",
+          "image": null,
+          "options": [
+            "rejected, little",
+            "criticised, negative",
+            "hailed, transformative",
+            "dismissed, superficial",
+            "viewed, disruptive"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "primaryTopic": "fill-in-blanks",
+          "topic": "fill-in-blanks",
+          "subtopic": "double-filler",
+          "topics": [
+            "fill-in-blanks"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>hailed, transformative</strong>. Hence <strong>(c)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__en-23",
+          "passageId": "en-p2",
+          "type": "mcq",
+          "text": "Blank (A):",
+          "image": null,
+          "options": [
+            "into",
+            "onto",
+            "towards",
+            "with",
+            "along"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "primaryTopic": "cloze-test",
+          "topic": "cloze-test",
+          "subtopic": "multi-blank-cloze",
+          "topics": [
+            "cloze-test"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "“transformed <strong>into</strong>”. Hence <strong>(a)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__en-24",
+          "passageId": "en-p2",
+          "type": "mcq",
+          "text": "Blank (B):",
+          "image": null,
+          "options": [
+            "stagnation",
+            "innovation",
+            "reluctance",
+            "conformity",
+            "hesitation"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "primaryTopic": "cloze-test",
+          "topic": "cloze-test",
+          "subtopic": "multi-blank-cloze",
+          "topics": [
+            "cloze-test"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Pushing boundaries fosters <strong>innovation</strong>. Hence <strong>(b)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__en-25",
+          "passageId": "en-p2",
+          "type": "mcq",
+          "text": "Blank (C):",
+          "image": null,
+          "options": [
+            "abandon",
+            "dismantle",
+            "monetize",
+            "suppress",
+            "disregard"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "primaryTopic": "cloze-test",
+          "topic": "cloze-test",
+          "subtopic": "multi-blank-cloze",
+          "topics": [
+            "cloze-test"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Entrepreneurs struggle to <strong>monetize</strong> ideas. Hence <strong>(c)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__en-26",
+          "passageId": "en-p2",
+          "type": "mcq",
+          "text": "Blank (D):",
+          "image": null,
+          "options": [
+            "ascent",
+            "transient",
+            "negligible",
+            "persistent",
+            "fleeting"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "primaryTopic": "cloze-test",
+          "topic": "cloze-test",
+          "subtopic": "multi-blank-cloze",
+          "topics": [
+            "cloze-test"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>persistent</strong> (ongoing) challenge. Hence <strong>(d)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__en-27",
+          "passageId": "en-p2",
+          "type": "mcq",
+          "text": "Blank (E):",
+          "image": null,
+          "options": [
+            "review",
+            "hamper",
+            "restrict",
+            "undermine",
+            "nurture"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "primaryTopic": "cloze-test",
+          "topic": "cloze-test",
+          "subtopic": "multi-blank-cloze",
+          "topics": [
+            "cloze-test"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>nurture</strong> local talent. Hence <strong>(e)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__en-28",
+          "passageId": "en-p2",
+          "type": "mcq",
+          "text": "Blank (F):",
+          "image": null,
+          "options": [
+            "harness",
+            "neglect",
+            "forfeit",
+            "squander",
+            "overlook"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "primaryTopic": "cloze-test",
+          "topic": "cloze-test",
+          "subtopic": "multi-blank-cloze",
+          "topics": [
+            "cloze-test"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>harness</strong> creative assets. Hence <strong>(a)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__en-29",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Replace:<br>Neither the driver <strong>nor the passengers was hurt</strong> during the collision.",
+          "image": null,
+          "options": [
+            "or the passengers were hurt",
+            "nor the passengers were hurt",
+            "nor the passengers had hurt",
+            "or the passengers was hurt",
+            "No replacement required"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "primaryTopic": "sentence-improvement",
+          "topic": "sentence-improvement",
+          "subtopic": "phrase-replacement",
+          "topics": [
+            "sentence-improvement",
+            "subject-verb"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Nearest subject “passengers” is plural → <strong>nor the passengers were hurt</strong>. Hence <strong>(b)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__en-30",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Replace:<br>The train <strong>arrived late in the platform</strong> due to signal problems.",
+          "image": null,
+          "options": [
+            "arrived late at the platform",
+            "arrived late on the platform",
+            "was arriving late into the platform",
+            "has arrived late at the platform",
+            "No replacement required"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "primaryTopic": "sentence-improvement",
+          "topic": "sentence-improvement",
+          "subtopic": "phrase-replacement",
+          "topics": [
+            "sentence-improvement",
+            "prepositions"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Correct collocation: <strong>arrived late at the platform</strong>. Hence <strong>(a)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__en-31",
+          "passageId": "en-p3",
+          "type": "mcq",
+          "text": "Central irony regarding the National History Museum’s architecture?",
+          "image": null,
+          "options": [
+            "Made modern despite ancient artifacts",
+            "Architects deliberately made a new building appear ancient, misleading visitors on its age",
+            "Designed for another purpose",
+            "True age hidden for politics",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "primaryTopic": "inference",
+          "topic": "inference",
+          "subtopic": "implied-meaning",
+          "topics": [
+            "inference"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Paragraph 2 explicitly notes the deliberate ancient illusion. Hence <strong>(b)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__en-32",
+          "passageId": "en-p3",
+          "type": "mcq",
+          "text": "What does the “paradox” pointed out by researchers refer to?",
+          "image": null,
+          "options": [
+            "Contrast between modern architectural ambition and far older timeline of knowledge housed within",
+            "More visitors than older museums",
+            "Disagreement between architects and historians",
+            "Stated age vs construction date",
+            "None of these"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "primaryTopic": "detail-fact",
+          "topic": "detail-fact",
+          "subtopic": "specific-detail",
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Directly quoted in Paragraph 4. Hence <strong>(a)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__en-33",
+          "passageId": "en-p3",
+          "type": "mcq",
+          "text": "Why describe the museum as a “vessel” rather than a “historical artifact”?",
+          "image": null,
+          "options": [
+            "Recycled ancient materials",
+            "Container preserving and interpreting histories far older than its own walls",
+            "Changed locations",
+            "Similar shape",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "primaryTopic": "detail-fact",
+          "topic": "detail-fact",
+          "subtopic": "specific-detail",
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Explicitly explained in Paragraph 4. Hence <strong>(b)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__en-34",
+          "passageId": "en-p3",
+          "type": "mcq",
+          "text": "What can be inferred about the museum’s founding period and European context?",
+          "image": null,
+          "options": [
+            "First of its kind",
+            "Grand institutions emerged across Europe in a race to showcase expedition artifacts",
+            "Exclusively for tourism revenue",
+            "Built in isolation",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "primaryTopic": "inference",
+          "topic": "inference",
+          "subtopic": "author-agree",
+          "topics": [
+            "inference"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Paragraph 2 describes Europe’s mid-1800s museum race. Hence <strong>(b)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__en-35",
+          "passageId": "en-p3",
+          "type": "mcq",
+          "text": "TRUE statement(s)?<br>(A) Vaulted ceilings meant to evoke timelessness.<br>(B) Knowledge spans a shorter timeline than the building.<br>(C) Careers built studying objects older than the museum.",
+          "image": null,
+          "options": [
+            "Only (A)",
+            "Only (A) and (C)",
+            "Only (B)",
+            "Only (C)",
+            "All (A), (B) and (C)"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "primaryTopic": "detail-fact",
+          "topic": "detail-fact",
+          "subtopic": "true-false-rc",
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "(A) and (C) are true; (B) reverses the passage. Hence <strong>(b)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__en-36",
+          "passageId": "en-p3",
+          "type": "mcq",
+          "text": "FALSE statement(s)?<br>(A) Built during European museum competition.<br>(B) Visitors universally recognize artifacts are older than the building.<br>(C) Scholars view it as a vessel.",
+          "image": null,
+          "options": [
+            "Only (A)",
+            "Only (B)",
+            "Only (C)",
+            "Only (A) and (C)",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "primaryTopic": "detail-fact",
+          "topic": "detail-fact",
+          "subtopic": "true-false-rc",
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Many visitors <em>mistakenly</em> believe the building predates its artifacts. Hence <strong>(b) Only (B)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__en-37",
+          "passageId": "en-p3",
+          "type": "mcq",
+          "text": "Replace “<strong>spring up</strong>” in Paragraph 4:",
+          "image": null,
+          "options": [
+            "Spring from",
+            "Argue",
+            "Spring back",
+            "Rise up",
+            "No replacement required"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "primaryTopic": "idioms-phrases",
+          "topic": "idioms-phrases",
+          "subtopic": "phrasal-verbs",
+          "topics": [
+            "idioms-phrases"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "“Led some scholars to <strong>argue</strong> that…” replaces the misplaced phrasal verb. Hence <strong>(b)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__en-38",
+          "passageId": "en-p3",
+          "type": "mcq",
+          "text": "Meaning of “<strong>SPIN OFF</strong>” as used in the passage?",
+          "image": null,
+          "options": [
+            "Unrelated development",
+            "Secondary field or outcome branching out from an original area of work",
+            "Termination of research",
+            "Direct replica",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "primaryTopic": "idioms-phrases",
+          "topic": "idioms-phrases",
+          "subtopic": "idioms",
+          "topics": [
+            "idioms-phrases"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Paragraph 4 describes specialised research branching out from deeper inquiry. Hence <strong>(b)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__en-39",
+          "passageId": "en-p3",
+          "type": "mcq",
+          "text": "Synonym of “<strong>EVIDENCE</strong>”?",
+          "image": null,
+          "options": [
+            "Speculation",
+            "Testimony",
+            "Confusion",
+            "Ambiguity",
+            "Doubt"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "primaryTopic": "synonyms-antonyms",
+          "topic": "synonyms-antonyms",
+          "subtopic": "contextual-synonym",
+          "topics": [
+            "synonyms-antonyms"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<em>Evidence</em> = <strong>testimony</strong>/proof. Hence <strong>(b)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__en-40",
+          "passageId": "en-p3",
+          "type": "mcq",
+          "text": "Synonym of “<strong>ENGAGE</strong>”?",
+          "image": null,
+          "options": [
+            "Captivate",
+            "Dismiss",
+            "Distract",
+            "Overwhelm",
+            "Neglect"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "primaryTopic": "synonyms-antonyms",
+          "topic": "synonyms-antonyms",
+          "subtopic": "contextual-synonym",
+          "topics": [
+            "synonyms-antonyms"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "To <em>engage</em> new generations = draw in and <strong>captivate</strong>. Hence <strong>(a)</strong>."
+        }
+      ]
+    },
+    {
+      "id": "qa",
+      "name": "Quantitative Aptitude",
+      "durationMinutes": 20,
+      "passages": [
+        {
+          "id": "qa-p1",
+          "title": "Directions (56–61): Line Graph + Table — Employees in Companies A–E",
+          "text": "<p>The line graph shows total employees and the table shows the percentage of male employees.</p><div class=\"diagram-wrap\" style=\"overflow-x:auto;margin:10px 0;\"><svg viewBox=\"0 0 480 218\" style=\"width:100%;max-width:480px;height:auto;display:block;margin:auto;font-family:system-ui,sans-serif;\" role=\"img\" aria-label=\"Line graph of total employees in companies A to E\"><title>Total Employees (Companies A–E)</title><g stroke=\"currentColor\" stroke-opacity=\"0.16\" stroke-width=\"1\"><line x1=\"50\" y1=\"180.0\" x2=\"460\" y2=\"180.0\"/><text x=\"43\" y=\"184.0\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-size=\"10.5\">300</text><line x1=\"50\" y1=\"148.0\" x2=\"460\" y2=\"148.0\"/><text x=\"43\" y=\"152.0\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-size=\"10.5\">500</text><line x1=\"50\" y1=\"116.0\" x2=\"460\" y2=\"116.0\"/><text x=\"43\" y=\"120.0\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-size=\"10.5\">700</text><line x1=\"50\" y1=\"84.0\" x2=\"460\" y2=\"84.0\"/><text x=\"43\" y=\"88.0\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-size=\"10.5\">900</text><line x1=\"50\" y1=\"52.0\" x2=\"460\" y2=\"52.0\"/><text x=\"43\" y=\"56.0\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-size=\"10.5\">1100</text><line x1=\"50\" y1=\"20.0\" x2=\"460\" y2=\"20.0\"/><text x=\"43\" y=\"24.0\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-size=\"10.5\">1300</text></g><polyline points=\"90.0,84.0 174.0,36.0 258.0,125.6 342.0,112.8 426.0,170.4\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><circle cx=\"90.0\" cy=\"84.0\" r=\"4.5\" fill=\"#2563eb\"/><text x=\"90.0\" y=\"74.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"700\">900</text><text x=\"90.0\" y=\"198\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"12\" font-weight=\"700\">A</text><circle cx=\"174.0\" cy=\"36.0\" r=\"4.5\" fill=\"#2563eb\"/><text x=\"174.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"700\">1200</text><text x=\"174.0\" y=\"198\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"12\" font-weight=\"700\">B</text><circle cx=\"258.0\" cy=\"125.6\" r=\"4.5\" fill=\"#2563eb\"/><text x=\"258.0\" y=\"115.6\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"700\">640</text><text x=\"258.0\" y=\"198\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"12\" font-weight=\"700\">C</text><circle cx=\"342.0\" cy=\"112.8\" r=\"4.5\" fill=\"#2563eb\"/><text x=\"342.0\" y=\"102.8\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"700\">720</text><text x=\"342.0\" y=\"198\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"12\" font-weight=\"700\">D</text><circle cx=\"426.0\" cy=\"170.4\" r=\"4.5\" fill=\"#2563eb\"/><text x=\"426.0\" y=\"160.4\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\" font-weight=\"700\">360</text><text x=\"426.0\" y=\"198\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"12\" font-weight=\"700\">E</text></svg></div><div class=\"table-wrap\" style=\"overflow-x:auto;margin:10px 0;\"><table class=\"data-tbl\"><thead><tr><th>Company</th><th>Total Employees</th><th>% Males</th></tr></thead><tbody><tr><td><strong>A</strong></td><td>900</td><td>36%</td></tr><tr><td><strong>B</strong></td><td>1,200</td><td>48%</td></tr><tr><td><strong>C</strong></td><td>640</td><td>45%</td></tr><tr><td><strong>D</strong></td><td>720</td><td>40%</td></tr><tr><td><strong>E</strong></td><td>360</td><td>50%</td></tr></tbody></table></div>"
+        },
+        {
+          "id": "qa-p2",
+          "title": "Directions (62–67): Bar Graph — Items Manufactured & Sold (Shops A–E)",
+          "text": "<p>Total manufactured and total sold items across five shops.</p><div class=\"diagram-wrap\" style=\"overflow-x:auto;margin:10px 0;\"><svg viewBox=\"0 0 500 232\" style=\"width:100%;max-width:500px;height:auto;display:block;margin:auto;font-family:system-ui,sans-serif;\" role=\"img\" aria-label=\"Grouped bar chart of manufactured and sold items across shops A to E\"><title>Items Manufactured &amp; Sold (Shops A–E)</title><g stroke=\"currentColor\" stroke-opacity=\"0.16\" stroke-width=\"1\"><line x1=\"48\" y1=\"180.0\" x2=\"480\" y2=\"180.0\"/><text x=\"41\" y=\"184.0\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-size=\"10.5\">0</text><line x1=\"48\" y1=\"153.3\" x2=\"480\" y2=\"153.3\"/><text x=\"41\" y=\"157.3\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-size=\"10.5\">100</text><line x1=\"48\" y1=\"126.7\" x2=\"480\" y2=\"126.7\"/><text x=\"41\" y=\"130.7\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-size=\"10.5\">200</text><line x1=\"48\" y1=\"100.0\" x2=\"480\" y2=\"100.0\"/><text x=\"41\" y=\"104.0\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-size=\"10.5\">300</text><line x1=\"48\" y1=\"73.3\" x2=\"480\" y2=\"73.3\"/><text x=\"41\" y=\"77.3\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-size=\"10.5\">400</text><line x1=\"48\" y1=\"46.7\" x2=\"480\" y2=\"46.7\"/><text x=\"41\" y=\"50.7\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-size=\"10.5\">500</text><line x1=\"48\" y1=\"20.0\" x2=\"480\" y2=\"20.0\"/><text x=\"41\" y=\"24.0\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-size=\"10.5\">600</text></g><rect x=\"68\" y=\"62.7\" width=\"24\" height=\"117.3\" fill=\"#2563eb\" rx=\"2\"/><text x=\"80\" y=\"56.7\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"9.5\" font-weight=\"700\">440</text><rect x=\"96\" y=\"84.0\" width=\"24\" height=\"96.0\" fill=\"#f97316\" rx=\"2\"/><text x=\"108\" y=\"78.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"9.5\" font-weight=\"700\">360</text><text x=\"94\" y=\"198\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"12\" font-weight=\"700\">A</text><rect x=\"150\" y=\"84.0\" width=\"24\" height=\"96.0\" fill=\"#2563eb\" rx=\"2\"/><text x=\"162\" y=\"78.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"9.5\" font-weight=\"700\">360</text><rect x=\"178\" y=\"100.0\" width=\"24\" height=\"80.0\" fill=\"#f97316\" rx=\"2\"/><text x=\"190\" y=\"94.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"9.5\" font-weight=\"700\">300</text><text x=\"176\" y=\"198\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"12\" font-weight=\"700\">B</text><rect x=\"232\" y=\"105.3\" width=\"24\" height=\"74.7\" fill=\"#2563eb\" rx=\"2\"/><text x=\"244\" y=\"99.3\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"9.5\" font-weight=\"700\">280</text><rect x=\"260\" y=\"137.3\" width=\"24\" height=\"42.7\" fill=\"#f97316\" rx=\"2\"/><text x=\"272\" y=\"131.3\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"9.5\" font-weight=\"700\">160</text><text x=\"258\" y=\"198\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"12\" font-weight=\"700\">C</text><rect x=\"314\" y=\"41.3\" width=\"24\" height=\"138.7\" fill=\"#2563eb\" rx=\"2\"/><text x=\"326\" y=\"35.3\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"9.5\" font-weight=\"700\">520</text><rect x=\"342\" y=\"73.3\" width=\"24\" height=\"106.7\" fill=\"#f97316\" rx=\"2\"/><text x=\"354\" y=\"67.3\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"9.5\" font-weight=\"700\">400</text><text x=\"340\" y=\"198\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"12\" font-weight=\"700\">D</text><rect x=\"396\" y=\"100.0\" width=\"24\" height=\"80.0\" fill=\"#2563eb\" rx=\"2\"/><text x=\"408\" y=\"94.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"9.5\" font-weight=\"700\">300</text><rect x=\"424\" y=\"116.0\" width=\"24\" height=\"64.0\" fill=\"#f97316\" rx=\"2\"/><text x=\"436\" y=\"110.0\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"9.5\" font-weight=\"700\">240</text><text x=\"422\" y=\"198\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"12\" font-weight=\"700\">E</text><rect x=\"140\" y=\"212\" width=\"12\" height=\"12\" rx=\"2\" fill=\"#2563eb\"/><text x=\"157\" y=\"222\" fill=\"currentColor\" font-size=\"11.5\">Manufactured</text><rect x=\"275\" y=\"212\" width=\"12\" height=\"12\" rx=\"2\" fill=\"#f97316\"/><text x=\"292\" y=\"222\" fill=\"currentColor\" font-size=\"11.5\">Sold</text></svg></div>"
+        },
+        {
+          "id": "qa-p3",
+          "title": "Directions (68–70): Caselet — Marked Prices & Discounts (P, Q, R)",
+          "text": "<p>MRP of Article P = Rs. 2,000. MRP of Q = 20% more than P. MRP of R = 25% less than Q. Discounts: P = 15%, Q = 20%, R = 10%.</p>"
+        }
+      ],
+      "questions": [
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__qa-01",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Boat downstream = 18 km/h, upstream = 10 km/h. Still-water speed?",
+          "image": null,
+          "options": [
+            "12 km/h",
+            "13 km/h",
+            "14 km/h",
+            "15 km/h",
+            "16 km/h"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "primaryTopic": "tsd-boats-races",
+          "topic": "tsd-boats-races",
+          "subtopic": "boats-streams",
+          "topics": [
+            "tsd-boats-races"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "(18+10)/2 = <strong>14 km/h</strong>. Hence <strong>(c)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__qa-02",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Q invests Rs. 18,000 (12m), R joins after 6m with Rs. 12,000. P gets Rs. 600 out of Rs. 1,800 profit. P’s initial investment?",
+          "image": null,
+          "options": [
+            "Rs 8,000",
+            "Rs 9,000",
+            "Rs 10,000",
+            "Rs 11,000",
+            "Rs 12,000"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "primaryTopic": "ratio-proportion",
+          "topic": "ratio-proportion",
+          "subtopic": "partnership",
+          "topics": [
+            "ratio-proportion"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "P : (Q+R) = 1:2 ⇒ 12P = (216000+72000)/2 = 144,000 ⇒ P = <strong>Rs. 12,000</strong>. Hence <strong>(e)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__qa-03",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Spends 10% education, 20% of rem food, 25% of rem travel; saves Rs. 32,400. Monthly income?",
+          "image": null,
+          "options": [
+            "Rs 54,000",
+            "Rs 60,000",
+            "Rs 64,000",
+            "Rs 72,000",
+            "Rs 80,000"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "primaryTopic": "percentages",
+          "topic": "percentages",
+          "subtopic": "successive-change",
+          "topics": [
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "0.9 × 0.8 × 0.75 = 0.54 ⇒ 32,400/0.54 = <strong>Rs. 60,000</strong>. Hence <strong>(b)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__qa-04",
+          "passageId": null,
+          "type": "mcq",
+          "text": "2-yr SI at 20% is Rs. 5,700 more than 2-yr CI at 10%. Find principal.",
+          "image": null,
+          "options": [
+            "Rs 24,000",
+            "Rs 30,000",
+            "Rs 36,000",
+            "Rs 40,000",
+            "Rs 45,000"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "primaryTopic": "si-ci",
+          "topic": "si-ci",
+          "subtopic": "ci-si-difference",
+          "topics": [
+            "si-ci"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "(40% − 21%) = 19% of P = 5,700 ⇒ P = <strong>Rs. 30,000</strong>. Hence <strong>(b)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__qa-05",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Rectangle area = 192 cm², breadth = 8 cm. Length = radius of cylinder (h = 14 cm). Volume of cylinder?",
+          "image": null,
+          "options": [
+            "22,176 cm³",
+            "24,192 cm³",
+            "25,344 cm³",
+            "26,400 cm³",
+            "27,720 cm³"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "geometry",
+          "primaryTopic": "mensuration-2d-3d",
+          "topic": "mensuration-2d-3d",
+          "subtopic": "prism-cylinder",
+          "topics": [
+            "mensuration-2d-3d"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "r = 192/8 = 24. V = (22/7)×24²×14 = <strong>25,344 cm³</strong>. Hence <strong>(c)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__qa-06",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Marked 50% above CP, sold at 20% profit. Discount %?",
+          "image": null,
+          "options": [
+            "18%",
+            "20%",
+            "22%",
+            "24%",
+            "25%"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "primaryTopic": "profit-loss-discount",
+          "topic": "profit-loss-discount",
+          "subtopic": "cp-sp-mp",
+          "topics": [
+            "profit-loss-discount"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "1.5×(1−d) = 1.2 ⇒ d = <strong>20%</strong>. Hence <strong>(b)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__qa-07",
+          "passageId": null,
+          "type": "mcq",
+          "text": "140 L mixture (milk:water = 9:5). Liters replaced with pure water to get 18:17?",
+          "image": null,
+          "options": [
+            "14 liters",
+            "20 liters",
+            "28 liters",
+            "35 liters",
+            "42 liters"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "primaryTopic": "mixtures-alligation",
+          "topic": "mixtures-alligation",
+          "subtopic": "repeated-replacement",
+          "topics": [
+            "mixtures-alligation"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Milk left = 90×(140−x)/140 = 18/35×140 = 72 ⇒ x = <strong>28 L</strong>. Hence <strong>(c)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__qa-08",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Train crosses 480 m platform in 36 s and 700 m bridge in 48 s. Speed (km/h)?",
+          "image": null,
+          "options": [
+            "54 km/h",
+            "60 km/h",
+            "66 km/h",
+            "72 km/h",
+            "78 km/h"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "primaryTopic": "tsd-boats-races",
+          "topic": "tsd-boats-races",
+          "subtopic": "trains",
+          "topics": [
+            "tsd-boats-races"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "(700−480)/(48−36) = 220/12 m/s = <strong>66 km/h</strong>. Hence <strong>(c)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__qa-09",
+          "passageId": null,
+          "type": "mcq",
+          "text": "A (18 d) &amp; B (30 d) start together. A takes leave on every 5th day while B works daily. In first 15 days, how many days do both work together?",
+          "image": null,
+          "options": [
+            "12",
+            "11",
+            "18",
+            "13",
+            "14"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "primaryTopic": "time-work-pipes",
+          "topic": "time-work-pipes",
+          "subtopic": "alternate-days",
+          "topics": [
+            "time-work-pipes"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "3 cycles of (4 work + 1 leave) = 15 days ⇒ 3×4 = <strong>12 days</strong>. Hence <strong>(a)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__qa-10",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Present A:B = 3:2. Four years hence A:C = 5:4. Present C = 16. Present age of B?<br><span style='font-size:0.9em;opacity:0.85;'>(Literal calculation gives 14 yrs; PDF key lists 32/3 — likely swapped ratio 4:5.)</span>",
+          "image": null,
+          "options": [
+            "18/5 years",
+            "14 years",
+            "12/5 years",
+            "14/3 years",
+            "16/7 years"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "primaryTopic": "averages",
+          "topic": "averages",
+          "subtopic": "age-problems",
+          "topics": [
+            "averages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Literal: C+4 = 20 ⇒ A+4 = 25 ⇒ A = 21 ⇒ B = <strong>14 years</strong>. (Note: PDF printed <code>32/3</code> at (b), which matches A:C = 4:5 instead of 5:4.)"
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__qa-11",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Missing series: <strong>81, ?, 130, 147, 179, 194</strong>",
+          "image": null,
+          "options": [
+            "108",
+            "100",
+            "115",
+            "111",
+            "104"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "primaryTopic": "sequences-series",
+          "topic": "sequences-series",
+          "subtopic": "number-series-missing-wrong",
+          "topics": [
+            "sequences-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Diffs: +19, +30, +17, +32, +15 (alternating −2 / +2). 81+19 = <strong>100</strong>. Hence <strong>(b)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__qa-12",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Missing series: <strong>2, 6, 12, 20, 30, 42, ?</strong>",
+          "image": null,
+          "options": [
+            "56",
+            "60",
+            "52",
+            "44",
+            "63"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "primaryTopic": "sequences-series",
+          "topic": "sequences-series",
+          "subtopic": "number-series-missing-wrong",
+          "topics": [
+            "sequences-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "n(n+1): 7×8 = <strong>56</strong>. Hence <strong>(a)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__qa-13",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Missing series: <strong>4, 7.5, 14.5, 25, 39, ?, 77.5</strong>",
+          "image": null,
+          "options": [
+            "56",
+            "48.5",
+            "52",
+            "56.5",
+            "63"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "primaryTopic": "sequences-series",
+          "topic": "sequences-series",
+          "subtopic": "number-series-missing-wrong",
+          "topics": [
+            "sequences-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "+3.5, +7, +10.5, +14, +17.5, +21. 39+17.5 = <strong>56.5</strong>. Hence <strong>(d)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__qa-14",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Five consecutive even numbers, smallest is multiple of 10. Find 2nd largest.<br>A. Largest = 1.2 × smallest<br>B. (2nd smallest − 3rd largest) = −2",
+          "image": null,
+          "options": [
+            "Either A or B",
+            "Only A",
+            "Neither",
+            "Both A & B",
+            "Only B"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "data-sufficiency",
+          "primaryTopic": "qa-ds",
+          "topic": "qa-ds",
+          "subtopic": "two-statement-ds",
+          "topics": [
+            "qa-ds",
+            "averages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "A: x+8 = 1.2x ⇒ x=40 (sufficient). B is always true for consecutive even numbers (not sufficient). Hence <strong>(b) Only A</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__qa-15",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Z = 100 cm. Find average height of X, Y, Z.<br>I. Avg(X, Z) = 160 cm<br>II. Y is 200% more than Z",
+          "image": null,
+          "options": [
+            "Neither",
+            "Only II",
+            "Either",
+            "Both I and II",
+            "Only I"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "data-sufficiency",
+          "primaryTopic": "qa-ds",
+          "topic": "qa-ds",
+          "subtopic": "two-statement-ds",
+          "topics": [
+            "qa-ds",
+            "averages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "I gives X=220; II gives Y=300; both together give avg = <strong>620/3</strong>. Hence <strong>(d) Both I and II</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__qa-16",
+          "passageId": "qa-p1",
+          "type": "mcq",
+          "text": "Ratio of total employees in B to (C + E)?",
+          "image": null,
+          "options": [
+            "5:6",
+            "6:5",
+            "4:5",
+            "5:4",
+            "3:2"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "bar-line-pie",
+          "topic": "bar-line-pie",
+          "subtopic": "line-chart",
+          "topics": [
+            "bar-line-pie"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "A(900: 324M, 576F) | B(1200: 576M, 624F) | C(640: 288M, 352F) | D(720: 288M, 432F) | E(360: 180M, 180F).<br>1200 : (640+360) = <strong>6:5</strong>. Hence <strong>(b)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__qa-17",
+          "passageId": "qa-p1",
+          "type": "mcq",
+          "text": "Males in B is what % more than males in D?",
+          "image": null,
+          "options": [
+            "50%",
+            "75%",
+            "100%",
+            "120%",
+            "150%"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "bar-line-pie",
+          "topic": "bar-line-pie",
+          "subtopic": "line-chart",
+          "topics": [
+            "bar-line-pie"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "A(900: 324M, 576F) | B(1200: 576M, 624F) | C(640: 288M, 352F) | D(720: 288M, 432F) | E(360: 180M, 180F).<br>(576−288)/288 × 100 = <strong>100%</strong>. Hence <strong>(c)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__qa-18",
+          "passageId": "qa-p1",
+          "type": "mcq",
+          "text": "Females in A is approx. what % less than females in B?",
+          "image": null,
+          "options": [
+            "7.69%",
+            "10%",
+            "8.33%",
+            "12.5%",
+            "15%"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "bar-line-pie",
+          "topic": "bar-line-pie",
+          "subtopic": "line-chart",
+          "topics": [
+            "bar-line-pie"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "A(900: 324M, 576F) | B(1200: 576M, 624F) | C(640: 288M, 352F) | D(720: 288M, 432F) | E(360: 180M, 180F).<br>(624−576)/624 × 100 = <strong>7.69%</strong>. Hence <strong>(a)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__qa-19",
+          "passageId": "qa-p1",
+          "type": "mcq",
+          "text": "If males in E become 40% (total unchanged), new females in E?",
+          "image": null,
+          "options": [
+            "200",
+            "210",
+            "216",
+            "220",
+            "222"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "bar-line-pie",
+          "topic": "bar-line-pie",
+          "subtopic": "line-chart",
+          "topics": [
+            "bar-line-pie"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "A(900: 324M, 576F) | B(1200: 576M, 624F) | C(640: 288M, 352F) | D(720: 288M, 432F) | E(360: 180M, 180F).<br>0.60 × 360 = <strong>216</strong>. Hence <strong>(c)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__qa-20",
+          "passageId": "qa-p1",
+          "type": "mcq",
+          "text": "If total in D drops 25% and new M:F = 1:1, new males in D?",
+          "image": null,
+          "options": [
+            "260",
+            "270",
+            "280",
+            "300",
+            "190"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "bar-line-pie",
+          "topic": "bar-line-pie",
+          "subtopic": "line-chart",
+          "topics": [
+            "bar-line-pie"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "A(900: 324M, 576F) | B(1200: 576M, 624F) | C(640: 288M, 352F) | D(720: 288M, 432F) | E(360: 180M, 180F).<br>720×0.75 ÷ 2 = <strong>270</strong>. Hence <strong>(b)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__qa-21",
+          "passageId": "qa-p1",
+          "type": "mcq",
+          "text": "Average males in A, C, and D?",
+          "image": null,
+          "options": [
+            "290",
+            "295",
+            "300",
+            "305",
+            "250"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "bar-line-pie",
+          "topic": "bar-line-pie",
+          "subtopic": "line-chart",
+          "topics": [
+            "bar-line-pie"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "A(900: 324M, 576F) | B(1200: 576M, 624F) | C(640: 288M, 352F) | D(720: 288M, 432F) | E(360: 180M, 180F).<br>(324+288+288)/3 = <strong>300</strong>. Hence <strong>(c)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__qa-22",
+          "passageId": "qa-p2",
+          "type": "mcq",
+          "text": "Difference between manufactured(A+C) and sold(B+D)?",
+          "image": null,
+          "options": [
+            "10",
+            "20",
+            "17",
+            "18",
+            "12"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "bar-line-pie",
+          "topic": "bar-line-pie",
+          "subtopic": "bar-chart",
+          "topics": [
+            "bar-line-pie"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "A(440,360,u80) | B(360,300,u60) | C(280,160,u120) | D(520,400,u120) | E(300,240,u60).<br>(440+280) − (300+400) = <strong>20</strong>. Hence <strong>(b)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__qa-23",
+          "passageId": "qa-p2",
+          "type": "mcq",
+          "text": "% of manufactured items sold by Shop D?",
+          "image": null,
+          "options": [
+            "80.88%",
+            "75.10%",
+            "76.92%",
+            "78.46%",
+            "44.46%"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "bar-line-pie",
+          "topic": "bar-line-pie",
+          "subtopic": "bar-chart",
+          "topics": [
+            "bar-line-pie"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "A(440,360,u80) | B(360,300,u60) | C(280,160,u120) | D(520,400,u120) | E(300,240,u60).<br>400/520 × 100 = <strong>76.92%</strong>. Hence <strong>(c)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__qa-24",
+          "passageId": "qa-p2",
+          "type": "mcq",
+          "text": "Sum of unsold items of A and E?",
+          "image": null,
+          "options": [
+            "100",
+            "120",
+            "130",
+            "140",
+            "150"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "bar-line-pie",
+          "topic": "bar-line-pie",
+          "subtopic": "bar-chart",
+          "topics": [
+            "bar-line-pie"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "A(440,360,u80) | B(360,300,u60) | C(280,160,u120) | D(520,400,u120) | E(300,240,u60).<br>80 + 60 = <strong>140</strong>. Hence <strong>(d)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__qa-25",
+          "passageId": "qa-p2",
+          "type": "mcq",
+          "text": "Total sold across all 5 shops as % of total manufactured?",
+          "image": null,
+          "options": [
+            "80%",
+            "73%",
+            "75%",
+            "76.84%",
+            "20%"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "bar-line-pie",
+          "topic": "bar-line-pie",
+          "subtopic": "bar-chart",
+          "topics": [
+            "bar-line-pie"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "A(440,360,u80) | B(360,300,u60) | C(280,160,u120) | D(520,400,u120) | E(300,240,u60).<br>1460/1900 × 100 = <strong>76.84%</strong>. Hence <strong>(d)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__qa-26",
+          "passageId": "qa-p2",
+          "type": "mcq",
+          "text": "Average items sold by B, C, and E?",
+          "image": null,
+          "options": [
+            "230",
+            "233.33",
+            "240",
+            "235",
+            "222"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "bar-line-pie",
+          "topic": "bar-line-pie",
+          "subtopic": "bar-chart",
+          "topics": [
+            "bar-line-pie"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "A(440,360,u80) | B(360,300,u60) | C(280,160,u120) | D(520,400,u120) | E(300,240,u60).<br>(300+160+240)/3 = <strong>233.33</strong>. Hence <strong>(b)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__qa-27",
+          "passageId": "qa-p2",
+          "type": "mcq",
+          "text": "Next year C’s manufactured rises 25% and sold rises 50%. New ratio unsold:sold for C?",
+          "image": null,
+          "options": [
+            "24:11",
+            "7:16",
+            "11:24",
+            "16:7",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "bar-line-pie",
+          "topic": "bar-line-pie",
+          "subtopic": "bar-chart",
+          "topics": [
+            "bar-line-pie"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "A(440,360,u80) | B(360,300,u60) | C(280,160,u120) | D(520,400,u120) | E(300,240,u60).<br>M=350, S=240, U=110 ⇒ 110:240 = <strong>11:24</strong>. Hence <strong>(c)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__qa-28",
+          "passageId": "qa-p3",
+          "type": "mcq",
+          "text": "Ratio of discount on Q to discount on R?",
+          "image": null,
+          "options": [
+            "7 : 3",
+            "8 : 3",
+            "5 : 2",
+            "4 : 3",
+            "9 : 4"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "caselet-di",
+          "topic": "caselet-di",
+          "subtopic": "text-caselet",
+          "topics": [
+            "caselet-di"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "P(MRP 2000, d300, SP 1700) | Q(MRP 2400, d480, SP 1920) | R(MRP 1800, d180, SP 1620).<br>480 : 180 = <strong>8 : 3</strong>. Hence <strong>(b)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__qa-29",
+          "passageId": "qa-p3",
+          "type": "mcq",
+          "text": "Discount on P is what % of discount on Q?",
+          "image": null,
+          "options": [
+            "50%",
+            "60%",
+            "62.5%",
+            "66.67%",
+            "75%"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "caselet-di",
+          "topic": "caselet-di",
+          "subtopic": "text-caselet",
+          "topics": [
+            "caselet-di"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "P(MRP 2000, d300, SP 1700) | Q(MRP 2400, d480, SP 1920) | R(MRP 1800, d180, SP 1620).<br>300/480 × 100 = <strong>62.5%</strong>. Hence <strong>(c)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__qa-30",
+          "passageId": "qa-p3",
+          "type": "mcq",
+          "text": "If MRP of P rises 10% (same 15% discount), new SP(P) is what % more than SP(R)?",
+          "image": null,
+          "options": [
+            "12.50%",
+            "13.89%",
+            "15.43%",
+            "16.67%",
+            "18.25%"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "caselet-di",
+          "topic": "caselet-di",
+          "subtopic": "text-caselet",
+          "topics": [
+            "caselet-di"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "P(MRP 2000, d300, SP 1700) | Q(MRP 2400, d480, SP 1920) | R(MRP 1800, d180, SP 1620).<br>New SP(P) = 2200×0.85 = 1,870.<br>(1870−1620)/1620 × 100 = <strong>15.43%</strong>. Hence <strong>(c)</strong>."
+        }
+      ]
+    },
+    {
+      "id": "re",
+      "name": "Reasoning Ability",
+      "durationMinutes": 20,
+      "passages": [
+        {
+          "id": "re-p1",
+          "title": "Directions (71–75): 3 Floors × 2 Flats + Fruits",
+          "text": "<p>A–F live on floors 1–3, Flats P (west) &amp; Q (east), liking Strawberry, Papaya, Apple, Mango, Banana, Orange. F is 2 floors above E (different flats). Mango is immediately above E. B is east of Mango. Strawberry is north of E (B ≠ Strawberry). C likes Banana. A is north-east of C and immediately above Apple. F ≠ Orange.</p>"
+        },
+        {
+          "id": "re-p2",
+          "title": "Directions (76–80): 7-Box Stack & Colors",
+          "text": "<p>Seven boxes A–G hold colours from White, Yellow, Green, Pink, Blue, Grey, Red (Black unused). A is 3 above Blue. G is 2 below Blue. Above G = below F. F is 3 above Pink. B is 2 below Pink. C is 3 above Red (C ≠ Pink, Blue). Yellow immediately above D. White immediately above Green. B ≠ Grey.</p>"
+        },
+        {
+          "id": "re-p3",
+          "title": "Directions (81–83): Blood Relations (8 Persons, 3 Generations)",
+          "text": "<p>3 married couples, 4 males &amp; 4 females. A is mother of B &amp; C. D is grandfather of F. E is spouse of B and has one daughter. C is married with one child. F is son of C. H is father of F. Gender(B) = Gender(G).</p>"
+        },
+        {
+          "id": "re-p4",
+          "title": "Directions (84–88): Circular Seating (8 Persons, Mixed Facing)",
+          "text": "<p>A–H sit around a circle (at most 4 facing IN). F is 5th right of A. Opp(F) is immediate right of D. Two between D and G (G faces same as A). E is 2nd left of B (E doesn’t neighbour F). B is immediate right of C. D’s neighbours face opposite. H &amp; E face same. H’s neighbours face opposite.</p>"
+        },
+        {
+          "id": "re-p5",
+          "title": "Directions (89–93): 9 Months (Mar–Nov) Game Schedule",
+          "text": "<p>B–J play in Mar–Nov. F = Jul. Two between F and C. One between C and I. E plays before F in a 31-day month. After E = before J + 1. One between H and D (H not last). Less than 3 between B and G. G plays after I.</p>"
+        },
+        {
+          "id": "re-p6",
+          "title": "Directions (95–99): 11 Persons, 3 Departments",
+          "text": "<p>A–K in Production, Finance, Management (3 or 4 per dept). D ≠ H. I = H ≠ Finance. A, C, D ≠ Management. C ≠ K = D. C ≠ H. A = B ≠ H. |Dept(K)| = |Dept(C)| + 1. E ≠ J ≠ Management. G ≠ E, G ≠ Finance.</p>"
+        }
+      ],
+      "questions": [
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__re-01",
+          "passageId": "re-p1",
+          "type": "mcq",
+          "text": "Who lives in Flat P of Floor 3?",
+          "image": null,
+          "options": [
+            "Mango",
+            "B",
+            "C",
+            "Orange",
+            "Papaya"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "floor-flat",
+          "topic": "floor-flat",
+          "subtopic": "floor-and-flat",
+          "topics": [
+            "floor-flat"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Layout (P West | Q East):</strong> F3: F–Papaya | A–Strawberry &nbsp;·&nbsp; F2: D–Mango | B–Apple &nbsp;·&nbsp; F1: C–Banana | E–Orange<br>F (<strong>Papaya</strong>). Hence <strong>(e)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__re-02",
+          "passageId": "re-p1",
+          "type": "mcq",
+          "text": "Who likes Mango?",
+          "image": null,
+          "options": [
+            "A",
+            "F",
+            "D",
+            "C",
+            "G"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "floor-flat",
+          "topic": "floor-flat",
+          "subtopic": "floor-and-flat",
+          "topics": [
+            "floor-flat"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Layout (P West | Q East):</strong> F3: F–Papaya | A–Strawberry &nbsp;·&nbsp; F2: D–Mango | B–Apple &nbsp;·&nbsp; F1: C–Banana | E–Orange<br><strong>D</strong> likes Mango. Hence <strong>(c)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__re-03",
+          "passageId": "re-p1",
+          "type": "mcq",
+          "text": "Find the odd one out:",
+          "image": null,
+          "options": [
+            "Papaya",
+            "Banana",
+            "E",
+            "Strawberry",
+            "B"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "floor-flat",
+          "topic": "floor-flat",
+          "subtopic": "floor-and-flat",
+          "topics": [
+            "floor-flat"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Layout (P West | Q East):</strong> F3: F–Papaya | A–Strawberry &nbsp;·&nbsp; F2: D–Mango | B–Apple &nbsp;·&nbsp; F1: C–Banana | E–Orange<br>Papaya(F3), Banana(F1), E(F1), Strawberry(F3) are on odd floors; <strong>B(F2)</strong> is on even floor. Hence <strong>(e)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__re-04",
+          "passageId": "re-p1",
+          "type": "mcq",
+          "text": "Which statements are NOT correct?<br>I. B &amp; F same floor · II. Papaya below Strawberry · III. No one west of D",
+          "image": null,
+          "options": [
+            "Only I",
+            "Only II",
+            "Both I and III",
+            "Both I and II",
+            "All I, II and III"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "floor-flat",
+          "topic": "floor-flat",
+          "subtopic": "floor-and-flat",
+          "topics": [
+            "floor-flat"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Layout (P West | Q East):</strong> F3: F–Papaya | A–Strawberry &nbsp;·&nbsp; F2: D–Mango | B–Apple &nbsp;·&nbsp; F1: C–Banana | E–Orange<br>I: FALSE; II: same floor (F3) → FALSE; III: TRUE. Hence <strong>(d) Both I and II</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__re-05",
+          "passageId": "re-p1",
+          "type": "mcq",
+          "text": "Who lives on the same floor as Orange?",
+          "image": null,
+          "options": [
+            "Banana",
+            "Apple",
+            "D",
+            "Strawberry",
+            "Papaya"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "floor-flat",
+          "topic": "floor-flat",
+          "subtopic": "floor-and-flat",
+          "topics": [
+            "floor-flat"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Layout (P West | Q East):</strong> F3: F–Papaya | A–Strawberry &nbsp;·&nbsp; F2: D–Mango | B–Apple &nbsp;·&nbsp; F1: C–Banana | E–Orange<br>Orange = E (F1) with C (<strong>Banana</strong>). Hence <strong>(a)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__re-06",
+          "passageId": "re-p2",
+          "type": "mcq",
+          "text": "Which box is 3rd from top?",
+          "image": null,
+          "options": [
+            "Box D",
+            "Green box",
+            "Yellow box",
+            "Box E",
+            "Box F"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "scheduling-box",
+          "topic": "scheduling-box",
+          "subtopic": "box-stack",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Stack (Top→Bottom):</strong> 7:F–White · 6:A–Green · 5:C–Yellow · 4:D–Pink · 3:E–Blue · 2:B–Red · 1:G–Grey<br>5th = C (<strong>Yellow box</strong>). Hence <strong>(c)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__re-07",
+          "passageId": "re-p2",
+          "type": "mcq",
+          "text": "Which box is Pink?",
+          "image": null,
+          "options": [
+            "Box A",
+            "Box D",
+            "Box F",
+            "Box G",
+            "Box C"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "scheduling-box",
+          "topic": "scheduling-box",
+          "subtopic": "box-stack",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Stack (Top→Bottom):</strong> 7:F–White · 6:A–Green · 5:C–Yellow · 4:D–Pink · 3:E–Blue · 2:B–Red · 1:G–Grey<br><strong>Box D</strong>. Hence <strong>(b)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__re-08",
+          "passageId": "re-p2",
+          "type": "mcq",
+          "text": "How many boxes between A and Red?",
+          "image": null,
+          "options": [
+            "One",
+            "Three",
+            "Two",
+            "Four",
+            "None"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "scheduling-box",
+          "topic": "scheduling-box",
+          "subtopic": "box-stack",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Stack (Top→Bottom):</strong> 7:F–White · 6:A–Green · 5:C–Yellow · 4:D–Pink · 3:E–Blue · 2:B–Red · 1:G–Grey<br>Between A(6) and Red(B,2): C, D, E = <strong>Three</strong>. Hence <strong>(b)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__re-09",
+          "passageId": "re-p2",
+          "type": "mcq",
+          "text": "Which combination is correct?",
+          "image": null,
+          "options": [
+            "B – Yellow",
+            "D – Grey",
+            "A – Green",
+            "F – Pink",
+            "G – Blue"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "scheduling-box",
+          "topic": "scheduling-box",
+          "subtopic": "box-stack",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Stack (Top→Bottom):</strong> 7:F–White · 6:A–Green · 5:C–Yellow · 4:D–Pink · 3:E–Blue · 2:B–Red · 1:G–Grey<br><strong>A – Green</strong>. Hence <strong>(c)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__re-10",
+          "passageId": "re-p2",
+          "type": "mcq",
+          "text": "Boxes below Grey = boxes above _____?",
+          "image": null,
+          "options": [
+            "Blue",
+            "Green",
+            "Red",
+            "White",
+            "Yellow"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "scheduling-box",
+          "topic": "scheduling-box",
+          "subtopic": "box-stack",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Stack (Top→Bottom):</strong> 7:F–White · 6:A–Green · 5:C–Yellow · 4:D–Pink · 3:E–Blue · 2:B–Red · 1:G–Grey<br>0 below Grey(G,1) = 0 above <strong>White(F,7)</strong>. Hence <strong>(d)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__re-11",
+          "passageId": "re-p3",
+          "type": "mcq",
+          "text": "How is B related to F?",
+          "image": null,
+          "options": [
+            "Mother",
+            "Father",
+            "Aunt",
+            "Uncle",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "blood-relations",
+          "topic": "blood-relations",
+          "subtopic": "family-tree",
+          "topics": [
+            "blood-relations"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Family Tree:</strong> Gen 1: D(+) = A(−) · Gen 2: B(−) = E(+) &amp; C(−) = H(+) · Gen 3: G(−, daughter of B/E) &amp; F(+, son of C/H)<br>B is C’s sister (4M/4F forces B=−, G=−) ⇒ <strong>Aunt</strong> of F. Hence <strong>(c)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__re-12",
+          "passageId": "re-p3",
+          "type": "mcq",
+          "text": "Which pair are female members?",
+          "image": null,
+          "options": [
+            "B, H",
+            "F, A",
+            "A, C",
+            "E, G",
+            "C, F"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "blood-relations",
+          "topic": "blood-relations",
+          "subtopic": "family-tree",
+          "topics": [
+            "blood-relations"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Family Tree:</strong> Gen 1: D(+) = A(−) · Gen 2: B(−) = E(+) &amp; C(−) = H(+) · Gen 3: G(−, daughter of B/E) &amp; F(+, son of C/H)<br>Females = A, B, C, G → <strong>A, C</strong>. Hence <strong>(c)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__re-13",
+          "passageId": "re-p3",
+          "type": "mcq",
+          "text": "How is B related to H?",
+          "image": null,
+          "options": [
+            "Brother-in-law",
+            "Sister",
+            "Mother-in-law",
+            "Sister-in-law",
+            "None of these"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "blood-relations",
+          "topic": "blood-relations",
+          "subtopic": "family-tree",
+          "topics": [
+            "blood-relations"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Family Tree:</strong> Gen 1: D(+) = A(−) · Gen 2: B(−) = E(+) &amp; C(−) = H(+) · Gen 3: G(−, daughter of B/E) &amp; F(+, son of C/H)<br>Wife’s sister = <strong>Sister-in-law</strong>. Hence <strong>(d)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__re-14",
+          "passageId": "re-p4",
+          "type": "mcq",
+          "text": "How many sit between C and F counting from left of F?",
+          "image": null,
+          "options": [
+            "None",
+            "Five",
+            "Three",
+            "Four",
+            "More than five"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "circular-seating",
+          "topic": "circular-seating",
+          "subtopic": "in-out-mixed",
+          "topics": [
+            "circular-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Circle (CCW):</strong> A(IN) → E(OUT) → D(OUT) → B(IN) → C(OUT) → F(OUT) → H(OUT) → G(IN)<br>F(5, OUT) → left = +1 → H, G, A, E, D, B = <strong>6 (More than five)</strong>. Hence <strong>(e)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__re-15",
+          "passageId": "re-p4",
+          "type": "mcq",
+          "text": "Immediate neighbours of E?",
+          "image": null,
+          "options": [
+            "A and C",
+            "B and H",
+            "D and A",
+            "E and B",
+            "A and G"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "circular-seating",
+          "topic": "circular-seating",
+          "subtopic": "in-out-mixed",
+          "topics": [
+            "circular-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Circle (CCW):</strong> A(IN) → E(OUT) → D(OUT) → B(IN) → C(OUT) → F(OUT) → H(OUT) → G(IN)<br><strong>D and A</strong>. Hence <strong>(c)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__re-16",
+          "passageId": "re-p4",
+          "type": "mcq",
+          "text": "Opposite to the person 2nd right of B?",
+          "image": null,
+          "options": [
+            "A",
+            "F",
+            "D",
+            "E",
+            "H"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "circular-seating",
+          "topic": "circular-seating",
+          "subtopic": "in-out-mixed",
+          "topics": [
+            "circular-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Circle (CCW):</strong> A(IN) → E(OUT) → D(OUT) → B(IN) → C(OUT) → F(OUT) → H(OUT) → G(IN)<br>B(3,IN)→2nd right = F(5) → opp F = <strong>E(1)</strong>. Hence <strong>(d)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__re-17",
+          "passageId": "re-p4",
+          "type": "mcq",
+          "text": "Position of G with respect to H?",
+          "image": null,
+          "options": [
+            "Immediate right",
+            "Second to the left",
+            "Third to the right",
+            "Second to the right",
+            "Immediate left"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "circular-seating",
+          "topic": "circular-seating",
+          "subtopic": "in-out-mixed",
+          "topics": [
+            "circular-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Circle (CCW):</strong> A(IN) → E(OUT) → D(OUT) → B(IN) → C(OUT) → F(OUT) → H(OUT) → G(IN)<br>H(6,OUT) → left = +1 = <strong>G(7)</strong>. Hence <strong>(e)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__re-18",
+          "passageId": "re-p4",
+          "type": "mcq",
+          "text": "Which statement is correct?",
+          "image": null,
+          "options": [
+            "Only 2 face inside",
+            "D neighbours B and H",
+            "More than four face outside",
+            "E between G and D",
+            "None is correct"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "circular-seating",
+          "topic": "circular-seating",
+          "subtopic": "in-out-mixed",
+          "topics": [
+            "circular-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Circle (CCW):</strong> A(IN) → E(OUT) → D(OUT) → B(IN) → C(OUT) → F(OUT) → H(OUT) → G(IN)<br>3 IN (A, B, G), <strong>5 OUT</strong> (E, D, C, F, H). Hence <strong>(c)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__re-19",
+          "passageId": "re-p5",
+          "type": "mcq",
+          "text": "How many play after G?",
+          "image": null,
+          "options": [
+            "Four",
+            "Three",
+            "One",
+            "None",
+            "Five"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "scheduling-box",
+          "topic": "scheduling-box",
+          "subtopic": "month-date-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Months:</strong> Mar:E · Apr:C · May:B · Jun:I · Jul:F · Aug:G · Sep:H · Oct:J · Nov:D<br>After G(Aug): H, J, D = <strong>Three</strong>. Hence <strong>(b)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__re-20",
+          "passageId": "re-p5",
+          "type": "mcq",
+          "text": "Who plays in May?",
+          "image": null,
+          "options": [
+            "C",
+            "I",
+            "H",
+            "D",
+            "B"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "scheduling-box",
+          "topic": "scheduling-box",
+          "subtopic": "month-date-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Months:</strong> Mar:E · Apr:C · May:B · Jun:I · Jul:F · Aug:G · Sep:H · Oct:J · Nov:D<br><strong>B</strong>. Hence <strong>(e)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__re-21",
+          "passageId": "re-p5",
+          "type": "mcq",
+          "text": "Which statement is true?",
+          "image": null,
+          "options": [
+            "E plays in March",
+            "C imm before I",
+            "One between H & G",
+            "None is true",
+            "F imm after D"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "scheduling-box",
+          "topic": "scheduling-box",
+          "subtopic": "month-date-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Months:</strong> Mar:E · Apr:C · May:B · Jun:I · Jul:F · Aug:G · Sep:H · Oct:J · Nov:D<br><strong>E plays in March</strong>. Hence <strong>(a)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__re-22",
+          "passageId": "re-p5",
+          "type": "mcq",
+          "text": "Find the odd one out:",
+          "image": null,
+          "options": [
+            "D",
+            "I",
+            "C",
+            "H",
+            "J"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "scheduling-box",
+          "topic": "scheduling-box",
+          "subtopic": "month-date-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Months:</strong> Mar:E · Apr:C · May:B · Jun:I · Jul:F · Aug:G · Sep:H · Oct:J · Nov:D<br>D(Nov), I(Jun), C(Apr), H(Sep) = 30-day months; <strong>J(Oct)</strong> = 31 days. Hence <strong>(e)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__re-23",
+          "passageId": "re-p5",
+          "type": "mcq",
+          "text": "How many play between J and B?",
+          "image": null,
+          "options": [
+            "Three",
+            "One",
+            "Four",
+            "Two",
+            "None"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "scheduling-box",
+          "topic": "scheduling-box",
+          "subtopic": "month-date-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Months:</strong> Mar:E · Apr:C · May:B · Jun:I · Jul:F · Aug:G · Sep:H · Oct:J · Nov:D<br>Between B(May) and J(Oct): I, F, G, H = <strong>Four</strong>. Hence <strong>(c)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__re-24",
+          "passageId": null,
+          "type": "mcq",
+          "text": "How many letter pairs in <strong>PHOTOGRAPH</strong> match alphabetical gap (both directions)?<br><span style='font-size:0.9em;opacity:0.85;'>(Key override: PDF printed (d) Four; Python verifies exactly 2 pairs: O–H and R–P.)</span>",
+          "image": null,
+          "options": [
+            "One",
+            "Two",
+            "Three",
+            "Four",
+            "More than four"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "alpha-numeric-series",
+          "topic": "alpha-numeric-series",
+          "subtopic": "word-pair-formation",
+          "topics": [
+            "alpha-numeric-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Checking all pairs in <code>PHOTOGRAPH</code>: <strong>O–H</strong> (pos 3–10, diff 7) and <strong>R–P</strong> (pos 7–9, diff 2) = <strong>Two</strong>. Hence <strong>(b) Two</strong> (overriding PDF’s errant key “Four”)."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__re-25",
+          "passageId": "re-p6",
+          "type": "mcq",
+          "text": "Who works in Finance?",
+          "image": null,
+          "options": [
+            "J",
+            "C",
+            "E",
+            "D",
+            "H"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "analytical-lr",
+          "primaryTopic": "arrangements-grouping",
+          "topic": "arrangements-grouping",
+          "subtopic": "selection-teams",
+          "topics": [
+            "arrangements-grouping"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Depts (corroborated by Q95–Q99):</strong> Prod(3): C, G, J | Fin(4): A, B, D, K | Mgmt(4): E, F, H, I<br><strong>D</strong>. Hence <strong>(d)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__re-26",
+          "passageId": "re-p6",
+          "type": "mcq",
+          "text": "Which group works in the same department?",
+          "image": null,
+          "options": [
+            "C, E and J",
+            "D, F and H",
+            "A, B and I",
+            "B, G and K",
+            "I, E and F"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "analytical-lr",
+          "primaryTopic": "arrangements-grouping",
+          "topic": "arrangements-grouping",
+          "subtopic": "selection-teams",
+          "topics": [
+            "arrangements-grouping"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Depts (corroborated by Q95–Q99):</strong> Prod(3): C, G, J | Fin(4): A, B, D, K | Mgmt(4): E, F, H, I<br><strong>I, E and F</strong> (Management). Hence <strong>(e)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__re-27",
+          "passageId": "re-p6",
+          "type": "mcq",
+          "text": "Which combination is correct?",
+          "image": null,
+          "options": [
+            "A – Production",
+            "C – Finance",
+            "E – Production",
+            "G – Production",
+            "J – Finance"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "analytical-lr",
+          "primaryTopic": "arrangements-grouping",
+          "topic": "arrangements-grouping",
+          "subtopic": "selection-teams",
+          "topics": [
+            "arrangements-grouping"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Depts (corroborated by Q95–Q99):</strong> Prod(3): C, G, J | Fin(4): A, B, D, K | Mgmt(4): E, F, H, I<br><strong>G – Production</strong>. Hence <strong>(d)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__re-28",
+          "passageId": "re-p6",
+          "type": "mcq",
+          "text": "Which statements are true?<br>I. D &amp; F same dept · II. B in Mgmt · III. C &amp; J in Prod",
+          "image": null,
+          "options": [
+            "Only I",
+            "Only II",
+            "Both I and III",
+            "Both II and III",
+            "Only III"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "analytical-lr",
+          "primaryTopic": "arrangements-grouping",
+          "topic": "arrangements-grouping",
+          "subtopic": "selection-teams",
+          "topics": [
+            "arrangements-grouping"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Depts (corroborated by Q95–Q99):</strong> Prod(3): C, G, J | Fin(4): A, B, D, K | Mgmt(4): E, F, H, I<br>Only <strong>III</strong> is true. Hence <strong>(e)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__re-29",
+          "passageId": "re-p6",
+          "type": "mcq",
+          "text": "Find the odd one out:",
+          "image": null,
+          "options": [
+            "D",
+            "F",
+            "A",
+            "B",
+            "K"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "analytical-lr",
+          "primaryTopic": "arrangements-grouping",
+          "topic": "arrangements-grouping",
+          "subtopic": "selection-teams",
+          "topics": [
+            "arrangements-grouping"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Depts (corroborated by Q95–Q99):</strong> Prod(3): C, G, J | Fin(4): A, B, D, K | Mgmt(4): E, F, H, I<br>D, A, B, K = Finance; <strong>F</strong> = Management. Hence <strong>(b)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2026-0801-slot-2__re-30",
+          "passageId": null,
+          "type": "mcq",
+          "text": "In <strong>8719647369</strong>, subtract 2 from digits &gt; 5. How many digits are followed by an even digit?",
+          "image": null,
+          "options": [
+            "One",
+            "Two",
+            "Three",
+            "Four",
+            "Five"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "alpha-numeric-series",
+          "topic": "alpha-numeric-series",
+          "subtopic": "number-operations",
+          "topics": [
+            "alpha-numeric-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Transformed: <code>6 5 1 7 4 4 5 3 4 7</code>.<br>Digits followed by an even digit (4, 4, 4): 7(→4), 4(→4), 3(→4) = <strong>Three</strong>. Hence <strong>(c)</strong>."
+        }
+      ]
+    }
+  ]
+}
