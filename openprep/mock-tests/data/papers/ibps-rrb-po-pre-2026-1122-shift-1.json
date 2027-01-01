@@ -1,0 +1,2368 @@
+{
+  "id": "ibps-rrb-po-pre-2026-1122-shift-1",
+  "family": "ibps-rrb",
+  "post": "po",
+  "stage": "pre",
+  "kind": "pyq",
+  "exam": "ibps-rrb-po",
+  "examType": "IBPS RRB PO",
+  "year": 2026,
+  "date": "2026-11-22",
+  "slot": "shift-1",
+  "shift": "shift-1",
+  "title": "IBPS RRB PO Prelims 2026 — 22 Nov, Shift 1",
+  "instructions": [
+    "80 questions across Reasoning Ability (40 Qs) and Quantitative Aptitude (40 Qs).",
+    "Composite time: 45 minutes. Marking: +1 / −0.25."
+  ],
+  "sections": [
+    {
+      "id": "re",
+      "name": "Reasoning Ability",
+      "durationMinutes": 25,
+      "passages": [
+        {
+          "id": "p1",
+          "title": "Directions (Q1–Q5)",
+          "text": "Read the given information carefully and answer the questions based on it:<br>Eight persons work on eight diferent designations i.e., MD, CEO, COO, President, Sr. Director, Director, Manager<br>and Executive in a company. Order of seniority is- MD is considered as senior-most and Executive is considered as<br>junior-most designation.<br>G is either President or Director in the company. There are three designations between G and K. P is either just<br>senior or just junior to K. Equal number of persons are junior to P and senior to D respectively. A is senior to T but<br>junior to E. N is senior to A but junior to COO."
+        },
+        {
+          "id": "p2",
+          "title": "Directions (Q6–Q9)",
+          "text": "In the question below, some statements are given followed by some conclusions. You<br>have to take the given statements to be true even if they seem to be at variance with commonly known<br>facts. Read all the conclusions and then decide which of the given conclusions logically follows from the<br>given statements disregarding commonly known facts."
+        },
+        {
+          "id": "p3",
+          "title": "Directions (Q10–Q14)",
+          "text": "Read the given information carefully and answer the questions based on it:<br>Ten persons sit in a row facing north. D sits fourth from an end of the row. F sits second to the right of D. Four<br>persons sit between F and A. The number of persons to the left of A is same as the number of persons to the right<br>of G. B sits third to the left of J who sits to the right of F. More than fve persons sit to the left of I who sits to the<br>left of E. C sits just right of H."
+        },
+        {
+          "id": "p4",
+          "title": "Directions (Q15–Q17)",
+          "text": "Read the following information carefully and answer the questions given below:<br>Point F is 14m north of point M. Point J is 9m south of point C. Point R is 17m north of point V and 6m east of point<br>F. Point C is 10m east of point P. Point C is 5m south of point Y. Point M is 12m east of point J."
+        },
+        {
+          "id": "p5",
+          "title": "Directions (Q18–Q22)",
+          "text": "Read the given information carefully and answer the questions based on it:<br>Eight persons – A, B, C, D, E, F, G and H, sit around a circular table (equidistant from each other) but not<br>necessarily in the same order as given. Some persons face inside and some face outside.<br>H sits third to the left of B. G faces one of the immediate neighbors of H. Two persons sit between G and A. Both<br>the immediate neighbors of A face same direction but opposite to A. Three persons sit between B and E who does<br>not sit second to the left of G. The one who faces D, sits second to the left of C. C, D and E face same direction."
+        },
+        {
+          "id": "p6",
+          "title": "Directions (Q23–Q26)",
+          "text": "The question includes a group of statements showing how diferent elements are<br>connected. From these statements, two conclusions are drawn. You must determine which of the<br>conclusions logically follow."
+        },
+        {
+          "id": "p7",
+          "title": "Directions (Q27–Q31)",
+          "text": "Read the following information carefully and answer the questions given below:<br>Six persons, A, B, C, D, E and F, live on diferent foors of a six-storey building. The bottom-most foor is numbered<br>one and the top-most foor is numbered six. Each of them is going to a diferent country: France, Italy, Japan,<br>Brazil, Germany and Canada, but not necessarily in the same order. The one who is going to Canada lives two<br>foors above E. E lives on an odd-numbered foor. The one who is going to Germany lives on the foor adjacent to<br>the one who is going to Canada. Only two persons live between the one who is going to Germany and D. The one<br>who is going to Japan lives four foors above A’s foor. B lives two foors above A. C is going neither to Canada nor<br>lives immediately above the person going to Italy. The one who is going to Brazil lives immediately above F."
+        },
+        {
+          "id": "p8",
+          "title": "Directions (Q33–Q36)",
+          "text": "Read the following information carefully and answer the questions given below:<br>A certain number of persons sit in a row facing north. W sits fourth to the right of K. Two persons sit between B<br>and W. No one sits to the left of K. T sits second to the right of B. Two persons sit between T and G. H sits exactly<br>between W and G. Not more than four persons sitsto the right of H. A sits second to the left of H. A and B are not<br>immediate neighbours."
+        },
+        {
+          "id": "p9",
+          "title": "Directions (Q39–Q40)",
+          "text": "Study the following information carefully and answer the questions given below.<br>Six persons A, B, C, D, E and F are arranged in descending order according to their height (in cm) from left to right<br>but not necessarily in the same order. The height of A is 130cm and F’s height is more than the one whose height<br>is 130cm. D is taller than F. A is taller than B. The height of D is 150cm, but he is not the tallest. E is taller than F<br>and shorter than D."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__re-01",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Who among the following is COO of the Company?",
+          "image": null,
+          "options": [
+            "A",
+            "P",
+            "E",
+            "D",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "year-age-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) E</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__re-02",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "T works on which among the following designation in the company?",
+          "image": null,
+          "options": [
+            "Executive",
+            "Manager",
+            "Director",
+            "Sr. Director",
+            "President"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "year-age-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) Manager</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__re-03",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "How many persons are junior to D?",
+          "image": null,
+          "options": [
+            "None",
+            "Five",
+            "One",
+            "Six",
+            "Three"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "year-age-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) None</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__re-04",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "If P is related to E, A is related to T, in the same way, who among the following is related to G?",
+          "image": null,
+          "options": [
+            "T",
+            "E",
+            "D",
+            "N",
+            "K"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "year-age-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) N</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__re-05",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "How many persons work between P and A?",
+          "image": null,
+          "options": [
+            "None",
+            "Three",
+            "Five",
+            "Four",
+            "One"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "year-age-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) Three</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__re-06",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "Statements:<br>Only Bird are Wing.<br>No Nest are Bird.<br>All Stick are Nest<br>Conclusions:<br>I. No Stick is Bird<br>II. Some Stick is Bird",
+          "image": null,
+          "options": [
+            "If only conclusion I follows.",
+            "If only conclusion II follows.",
+            "If either conclusion I or II follows.",
+            "If neither conclusion I nor II follows.",
+            "If both conclusions I and II follow."
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "syllogism",
+          "subtopic": "basic-syllogism",
+          "topics": [
+            "syllogism"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) If only conclusion I follows.</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__re-07",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "Statements:<br>All Lamp are Fan<br>Only a few Fan are Cooler<br>No Cooler is Heater<br>Conclusions:<br>I. Some Fan are not Heater<br>II. All Lamp being Cooler is a possibility",
+          "image": null,
+          "options": [
+            "If only conclusion I follows.",
+            "If only conclusion II follows.",
+            "If either conclusion I or II follows.",
+            "If neither conclusion I nor II follows.",
+            "If both conclusions I and II follow."
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "syllogism",
+          "subtopic": "only-a-few",
+          "topics": [
+            "syllogism"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) If both conclusions I and II follow.</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__re-08",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "Statements:<br>Some Shirt are Coat<br>Only a few Coat are Button<br>No Cloth are Button<br>Conclusions:<br>I. Some Coat are not Cloth<br>II. Some Shirt are Cloth",
+          "image": null,
+          "options": [
+            "If only conclusion I follows.",
+            "If only conclusion II follows.",
+            "If either conclusion I or II follows.",
+            "If neither conclusion I nor II follows.",
+            "If both conclusions I and II follow."
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "syllogism",
+          "subtopic": "only-a-few",
+          "topics": [
+            "syllogism"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) If only conclusion I follows.</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__re-09",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "Statements:<br>Only a few Crowd are People.<br>No People is Social.<br>Only a few Crowd is Distance.<br>Conclusions:<br>I. Some Distance is not Social<br>II. All Social is Crowd.",
+          "image": null,
+          "options": [
+            "Only I follows",
+            "Both I and II follow",
+            "Only II follows",
+            "Neither I nor II follows",
+            "Either I or II follows"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "syllogism",
+          "subtopic": "only-a-few",
+          "topics": [
+            "syllogism"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) Neither I nor II follows</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__re-10",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "How many persons sit between H and J?",
+          "image": null,
+          "options": [
+            "Three",
+            "Four",
+            "Seven",
+            "Six",
+            "Five"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "linear-seating",
+          "subtopic": "single-row",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) Five</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__re-11",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "If all the persons are asked to sit in alphabetical order from left to right, then how many persons will remain<br>unchanged?",
+          "image": null,
+          "options": [
+            "Three",
+            "Four",
+            "Two",
+            "Five",
+            "One"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "linear-seating",
+          "subtopic": "single-row",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) Four</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__re-12",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "What is the position of B with respect to E?",
+          "image": null,
+          "options": [
+            "Fourth to the left",
+            "Second to the right",
+            "Third to the right",
+            "Second to the left",
+            "Third to the left"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "linear-seating",
+          "subtopic": "single-row",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) Fourth to the left</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__re-13",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "Who among the following sits just right of F?",
+          "image": null,
+          "options": [
+            "J",
+            "H",
+            "E",
+            "I",
+            "G"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "linear-seating",
+          "subtopic": "single-row",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) I</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__re-14",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "Four of the following fve are similar in a certain way and form a group, which among the following is not related<br>to the group?",
+          "image": null,
+          "options": [
+            "A-H",
+            "E-G",
+            "B-F",
+            "C-D",
+            "I-A"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "linear-seating",
+          "subtopic": "single-row",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) I-A</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__re-15",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "What is the total distance from point C to point V (via point F)?",
+          "image": null,
+          "options": [
+            "51m",
+            "53m",
+            "57m",
+            "55m",
+            "58m"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "direction-sense",
+          "subtopic": "distance-direction",
+          "topics": [
+            "direction-sense"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) 58m</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__re-16",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "In which direction is point R with respect to point P?",
+          "image": null,
+          "options": [
+            "South-east",
+            "South-west",
+            "North-east",
+            "North-west",
+            "North"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "direction-sense",
+          "subtopic": "distance-direction",
+          "topics": [
+            "direction-sense"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) North-east</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__re-17",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "Four of the following fve belong to a group based on their directions. Find the one that does not belong to that<br>group.",
+          "image": null,
+          "options": [
+            "Y – P",
+            "F – J",
+            "R – M",
+            "V – P",
+            "R – C"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "direction-sense",
+          "subtopic": "distance-direction",
+          "topics": [
+            "direction-sense"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) V – P</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__re-18",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "Four of the following fve are similar in a certain manner and related to a group, who among the following is<br>dissimilar to others?",
+          "image": null,
+          "options": [
+            "A",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "syllogism",
+          "subtopic": "basic-syllogism",
+          "topics": [
+            "syllogism"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) F</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__re-19",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "What is the position of D with respect to F?",
+          "image": null,
+          "options": [
+            "Third to the left",
+            "Third to the right",
+            "Second to the right",
+            "Second to the left",
+            "Fourth to the left"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "syllogism",
+          "subtopic": "basic-syllogism",
+          "topics": [
+            "syllogism"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) Third to the right</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__re-20",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "How many persons sit between C and A when counted from the left of C?",
+          "image": null,
+          "options": [
+            "One",
+            "Two",
+            "Three",
+            "Four",
+            "None"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "syllogism",
+          "subtopic": "basic-syllogism",
+          "topics": [
+            "syllogism"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) Three</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__re-21",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "Which of the following statement is true?<br>I. F faces inside<br>II. E sits second to the right of A<br>III. One person sits between D and H",
+          "image": null,
+          "options": [
+            "Only III is true",
+            "Only I and II are true",
+            "Only II is true",
+            "Only I is true",
+            "Only II and III are true"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "syllogism",
+          "subtopic": "basic-syllogism",
+          "topics": [
+            "syllogism"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) Only I is true</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__re-22",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "Who among the following sits just right of H?",
+          "image": null,
+          "options": [
+            "F",
+            "C",
+            "A",
+            "D",
+            "E"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "syllogism",
+          "subtopic": "basic-syllogism",
+          "topics": [
+            "syllogism"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) F</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__re-23",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "Statements: K > L ≥ M = N; P ≤ L &lt; Q<br>Conclusions: I. N &lt; Q<br>II. K > P",
+          "image": null,
+          "options": [
+            "If only conclusion II is true",
+            "If only conclusion I is true",
+            "If either conclusion I or II is true",
+            "If neither conclusion I nor II is true",
+            "If both conclusion I and II are true"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "inequalities-coded",
+          "subtopic": "direct-inequality",
+          "topics": [
+            "inequalities-coded"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) If both conclusion I and II are true</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__re-24",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "Statements: P &lt; R = U ≤ K &lt; T = S ≤ O > L<br>Conclusions:<br>I. R ≤ O<br>II. U &lt; L",
+          "image": null,
+          "options": [
+            "If only I is true",
+            "If only II is true",
+            "If either I or II is true",
+            "If neither I nor II is true",
+            "If both I and II are true"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "inequalities-coded",
+          "subtopic": "direct-inequality",
+          "topics": [
+            "inequalities-coded"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) If neither I nor II is true</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__re-25",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "Statements: N = D ≥ L > E ≤ B > P = K ≥ G<br>Conclusions:<br>I. N > P<br>II. D ≤ K",
+          "image": null,
+          "options": [
+            "Only conclusion I is true",
+            "Only conclusion II is true",
+            "Either conclusion I or II is true",
+            "Neither conclusion I nor II is true",
+            "Both conclusions I and II are true"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "inequalities-coded",
+          "subtopic": "direct-inequality",
+          "topics": [
+            "inequalities-coded"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) Either conclusion I or II is true</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__re-26",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "Statements: M &lt; I ≥ R > J > Q > O = F &lt; P<br>Conclusions:<br>I. O &lt; M<br>II. R > F",
+          "image": null,
+          "options": [
+            "If only conclusion I is true",
+            "If only conclusion II is true",
+            "If either conclusion I or II is true",
+            "If neither conclusion I nor II is true",
+            "If both conclusion I and II are true"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "inequalities-coded",
+          "subtopic": "direct-inequality",
+          "topics": [
+            "inequalities-coded"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) If only conclusion II is true</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__re-27",
+          "passageId": "p7",
+          "type": "mcq",
+          "text": "Who among the following is going to Brazil?",
+          "image": null,
+          "options": [
+            "The one who lives immediately below C.",
+            "The one who lives two foors above E.",
+            "The one who lives on the sixth foor.",
+            "The one who lives on the second foor.",
+            "B"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "blood-relations",
+          "subtopic": "family-tree",
+          "topics": [
+            "blood-relations"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) B</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__re-28",
+          "passageId": "p7",
+          "type": "mcq",
+          "text": "How many persons live above the one who is going to Canada?",
+          "image": null,
+          "options": [
+            "One",
+            "Two",
+            "Three",
+            "Four",
+            "None"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "blood-relations",
+          "subtopic": "family-tree",
+          "topics": [
+            "blood-relations"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) Three</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__re-29",
+          "passageId": "p7",
+          "type": "mcq",
+          "text": "Which of the following combinations is true?",
+          "image": null,
+          "options": [
+            "A – Japan",
+            "D – France",
+            "C – Italy",
+            "C – Brazil",
+            "E – Japan"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "blood-relations",
+          "subtopic": "family-tree",
+          "topics": [
+            "blood-relations"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) D – France</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__re-30",
+          "passageId": "p7",
+          "type": "mcq",
+          "text": "How many persons live between C and the one who is going to Italy?",
+          "image": null,
+          "options": [
+            "One",
+            "Two",
+            "Three",
+            "Four",
+            "None"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "blood-relations",
+          "subtopic": "family-tree",
+          "topics": [
+            "blood-relations"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) Four</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__re-31",
+          "passageId": "p7",
+          "type": "mcq",
+          "text": "Which of the following countries is A going to?",
+          "image": null,
+          "options": [
+            "France",
+            "Italy",
+            "Brazil",
+            "Germany",
+            "Canada"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "blood-relations",
+          "subtopic": "family-tree",
+          "topics": [
+            "blood-relations"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) Germany</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__re-32",
+          "passageId": null,
+          "type": "mcq",
+          "text": "If we form a meaningful word by the frst, third, fourth and seventh letters of the word \"PRESENTLY\", then which<br>of the following will be the frst letter of the word thus formed? If more than one word is formed, mark Y as your<br>answer. If no meaningful word is formed, mark X as your answer.",
+          "image": null,
+          "options": [
+            "S",
+            "X",
+            "E",
+            "T",
+            "Y"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "syllogism",
+          "subtopic": "basic-syllogism",
+          "topics": [
+            "syllogism"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) Y</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__re-33",
+          "passageId": "p8",
+          "type": "mcq",
+          "text": "Who among the following sits sixth to the left of T?",
+          "image": null,
+          "options": [
+            "K",
+            "Unknown person",
+            "H",
+            "A",
+            "W"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "syllogism",
+          "subtopic": "basic-syllogism",
+          "topics": [
+            "syllogism"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) A</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__re-34",
+          "passageId": "p8",
+          "type": "mcq",
+          "text": "How many persons sit in this row?",
+          "image": null,
+          "options": [
+            "9",
+            "10",
+            "11",
+            "8",
+            "12"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "syllogism",
+          "subtopic": "basic-syllogism",
+          "topics": [
+            "syllogism"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 10</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__re-35",
+          "passageId": "p8",
+          "type": "mcq",
+          "text": "The number of persons sit to the left of W is one more than the number of persons sit to the right of ___.",
+          "image": null,
+          "options": [
+            "H",
+            "G",
+            "A",
+            "W",
+            "Unknown person"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "syllogism",
+          "subtopic": "basic-syllogism",
+          "topics": [
+            "syllogism"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) G</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__re-36",
+          "passageId": "p8",
+          "type": "mcq",
+          "text": "What is the position of K with respect to B?",
+          "image": null,
+          "options": [
+            "Third to the left",
+            "Seventh to the right",
+            "Sixth to the left",
+            "Fifth to the right",
+            "Seventh to the left"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "syllogism",
+          "subtopic": "basic-syllogism",
+          "topics": [
+            "syllogism"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) Seventh to the left</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__re-37",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Find the odd one out.",
+          "image": null,
+          "options": [
+            "GIK",
+            "RTV",
+            "ACE",
+            "HJN",
+            "OQS"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "alpha-numeric-series",
+          "subtopic": "symbol-number-letter",
+          "topics": [
+            "alpha-numeric-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) HJN</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__re-38",
+          "passageId": null,
+          "type": "mcq",
+          "text": "How many such pairs of digits are there in the number '246481538', each of which has as many digits between<br>them as they have in the number series (both forward and backward direction)?",
+          "image": null,
+          "options": [
+            "One",
+            "Three",
+            "More than four",
+            "Two",
+            "Four"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "alpha-numeric-series",
+          "subtopic": "word-pair-formation",
+          "topics": [
+            "alpha-numeric-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) Two</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__re-39",
+          "passageId": "p9",
+          "type": "mcq",
+          "text": "What can be the possible height of E?",
+          "image": null,
+          "options": [
+            "135cm",
+            "161cm",
+            "129cm",
+            "120cm",
+            "164cm"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "blood-relations",
+          "subtopic": "family-tree",
+          "topics": [
+            "blood-relations"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) 135cm</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__re-40",
+          "passageId": "p9",
+          "type": "mcq",
+          "text": "Who among the following person is the tallest?",
+          "image": null,
+          "options": [
+            "D",
+            "C",
+            "E",
+            "F",
+            "A"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "blood-relations",
+          "subtopic": "family-tree",
+          "topics": [
+            "blood-relations"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) C</strong>"
+        }
+      ]
+    },
+    {
+      "id": "qa",
+      "name": "Quantitative Aptitude",
+      "durationMinutes": 20,
+      "passages": [
+        {
+          "id": "p1",
+          "title": "Directions (Q1–Q5)",
+          "text": "The pie chart below shows how the students of six schools (A to F) are spread, as a<br>percentage of all students. The total number of students is not given directly. Instead, (A% + B% − C%) of the total<br>number of students = 50. Study the chart and answer the questions.<div style=\"overflow-x:auto;margin:10px 0;\"><svg viewBox=\"0 0 420 250\" style=\"width:100%;max-width:420px;height:auto;display:block;margin:auto;font-family:system-ui,sans-serif;\"><text x=\"210.0\" y=\"20\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"currentColor\">Percentage Distribution of Students (Schools A–F)</text><text x=\"210.0\" y=\"34\" text-anchor=\"middle\" font-size=\"10\" fill=\"currentColor\" fill-opacity=\"0.72\">Given: (A% + B% − C%) of total students = 50</text><path d=\"M 128.0 130.0 L 128.0 42.0 A 88 88 0 0 1 188.2 65.9 Z\" fill=\"#0284c7\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.5\"/><text x=\"148.4\" y=\"82.0\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#fff\">12%</text><path d=\"M 128.0 130.0 L 188.2 65.9 A 88 88 0 0 1 214.4 146.5 Z\" fill=\"#f59e0b\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.5\"/><text x=\"180.7\" y=\"116.4\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#fff\">16%</text><path d=\"M 128.0 130.0 L 214.4 146.5 A 88 88 0 0 1 122.5 217.8 Z\" fill=\"#16a34a\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.5\"/><text x=\"162.0\" y=\"177.3\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#fff\">23%</text><path d=\"M 128.0 130.0 L 122.5 217.8 A 88 88 0 0 1 46.2 162.4 Z\" fill=\"#dc2626\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.5\"/><text x=\"95.4\" y=\"178.4\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#fff\">18%</text><path d=\"M 128.0 130.0 L 46.2 162.4 A 88 88 0 0 1 50.9 87.6 Z\" fill=\"#7c3aed\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.5\"/><text x=\"72.7\" y=\"130.0\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#fff\">14%</text><path d=\"M 128.0 130.0 L 50.9 87.6 A 88 88 0 0 1 128.0 42.0 Z\" fill=\"#0d9488\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.5\"/><text x=\"99.8\" y=\"85.8\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#fff\">17%</text><rect x=\"248\" y=\"57\" width=\"11\" height=\"11\" rx=\"2\" fill=\"#0284c7\"/><text x=\"264\" y=\"66\" font-size=\"10.5\" fill=\"currentColor\">School A (12%)</text><rect x=\"248\" y=\"81\" width=\"11\" height=\"11\" rx=\"2\" fill=\"#f59e0b\"/><text x=\"264\" y=\"90\" font-size=\"10.5\" fill=\"currentColor\">School B (16%)</text><rect x=\"248\" y=\"105\" width=\"11\" height=\"11\" rx=\"2\" fill=\"#16a34a\"/><text x=\"264\" y=\"114\" font-size=\"10.5\" fill=\"currentColor\">School C (23%)</text><rect x=\"248\" y=\"129\" width=\"11\" height=\"11\" rx=\"2\" fill=\"#dc2626\"/><text x=\"264\" y=\"138\" font-size=\"10.5\" fill=\"currentColor\">School D (18%)</text><rect x=\"248\" y=\"153\" width=\"11\" height=\"11\" rx=\"2\" fill=\"#7c3aed\"/><text x=\"264\" y=\"162\" font-size=\"10.5\" fill=\"currentColor\">School E (14%)</text><rect x=\"248\" y=\"177\" width=\"11\" height=\"11\" rx=\"2\" fill=\"#0d9488\"/><text x=\"264\" y=\"186\" font-size=\"10.5\" fill=\"currentColor\">School F (17%)</text></svg></div>"
+        },
+        {
+          "id": "p2",
+          "title": "Directions (Q6–Q10)",
+          "text": "The bar graph below shows how many packets of chips and popcorn fve shops (A to E) sold.<br>Study the graph and answer the questions.<div style=\"overflow-x:auto;margin:10px 0;\"><svg viewBox=\"0 0 540 270\" style=\"width:100%;max-width:540px;height:auto;display:block;margin:auto;font-family:system-ui,sans-serif;\"><text x=\"270.0\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">Packets of Chips &amp; Popcorn Sold (Shops A–E)</text><line x1=\"48\" y1=\"218.0\" x2=\"520\" y2=\"218.0\" stroke=\"currentColor\" stroke-opacity=\"0.16\" stroke-width=\"1\"/><text x=\"42\" y=\"221.5\" text-anchor=\"end\" font-size=\"10\" fill=\"currentColor\" fill-opacity=\"0.75\">0</text><line x1=\"48\" y1=\"173.0\" x2=\"520\" y2=\"173.0\" stroke=\"currentColor\" stroke-opacity=\"0.16\" stroke-width=\"1\"/><text x=\"42\" y=\"176.5\" text-anchor=\"end\" font-size=\"10\" fill=\"currentColor\" fill-opacity=\"0.75\">100</text><line x1=\"48\" y1=\"128.0\" x2=\"520\" y2=\"128.0\" stroke=\"currentColor\" stroke-opacity=\"0.16\" stroke-width=\"1\"/><text x=\"42\" y=\"131.5\" text-anchor=\"end\" font-size=\"10\" fill=\"currentColor\" fill-opacity=\"0.75\">200</text><line x1=\"48\" y1=\"83.0\" x2=\"520\" y2=\"83.0\" stroke=\"currentColor\" stroke-opacity=\"0.16\" stroke-width=\"1\"/><text x=\"42\" y=\"86.5\" text-anchor=\"end\" font-size=\"10\" fill=\"currentColor\" fill-opacity=\"0.75\">300</text><line x1=\"48\" y1=\"38.0\" x2=\"520\" y2=\"38.0\" stroke=\"currentColor\" stroke-opacity=\"0.16\" stroke-width=\"1\"/><text x=\"42\" y=\"41.5\" text-anchor=\"end\" font-size=\"10\" fill=\"currentColor\" fill-opacity=\"0.75\">400</text><line x1=\"48\" y1=\"218\" x2=\"520\" y2=\"218\" stroke=\"currentColor\" stroke-opacity=\"0.45\" stroke-width=\"1.2\"/><rect x=\"59.2\" y=\"110.0\" width=\"34.0\" height=\"108.0\" rx=\"2\" fill=\"#0284c7\"/><text x=\"76.2\" y=\"106.0\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"600\" fill=\"currentColor\">240</text><rect x=\"97.2\" y=\"128.0\" width=\"34.0\" height=\"90.0\" rx=\"2\" fill=\"#f59e0b\"/><text x=\"114.2\" y=\"124.0\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"600\" fill=\"currentColor\">200</text><text x=\"95.2\" y=\"234\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"600\" fill=\"currentColor\">Shop A</text><rect x=\"153.6\" y=\"83.0\" width=\"34.0\" height=\"135.0\" rx=\"2\" fill=\"#0284c7\"/><text x=\"170.6\" y=\"79.0\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"600\" fill=\"currentColor\">300</text><rect x=\"191.6\" y=\"150.5\" width=\"34.0\" height=\"67.5\" rx=\"2\" fill=\"#f59e0b\"/><text x=\"208.6\" y=\"146.5\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"600\" fill=\"currentColor\">150</text><text x=\"189.6\" y=\"234\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"600\" fill=\"currentColor\">Shop B</text><rect x=\"248.0\" y=\"137.0\" width=\"34.0\" height=\"81.0\" rx=\"2\" fill=\"#0284c7\"/><text x=\"265.0\" y=\"133.0\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"600\" fill=\"currentColor\">180</text><rect x=\"286.0\" y=\"110.0\" width=\"34.0\" height=\"108.0\" rx=\"2\" fill=\"#f59e0b\"/><text x=\"303.0\" y=\"106.0\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"600\" fill=\"currentColor\">240</text><text x=\"284.0\" y=\"234\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"600\" fill=\"currentColor\">Shop C</text><rect x=\"342.4\" y=\"56.0\" width=\"34.0\" height=\"162.0\" rx=\"2\" fill=\"#0284c7\"/><text x=\"359.4\" y=\"52.0\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"600\" fill=\"currentColor\">360</text><rect x=\"380.4\" y=\"92.0\" width=\"34.0\" height=\"126.0\" rx=\"2\" fill=\"#f59e0b\"/><text x=\"397.4\" y=\"88.0\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"600\" fill=\"currentColor\">280</text><text x=\"378.4\" y=\"234\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"600\" fill=\"currentColor\">Shop D</text><rect x=\"436.8\" y=\"96.5\" width=\"34.0\" height=\"121.5\" rx=\"2\" fill=\"#0284c7\"/><text x=\"453.8\" y=\"92.5\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"600\" fill=\"currentColor\">270</text><rect x=\"474.8\" y=\"123.5\" width=\"34.0\" height=\"94.5\" rx=\"2\" fill=\"#f59e0b\"/><text x=\"491.8\" y=\"119.5\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"600\" fill=\"currentColor\">210</text><text x=\"472.8\" y=\"234\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"600\" fill=\"currentColor\">Shop E</text><rect x=\"155.0\" y=\"248\" width=\"10\" height=\"10\" rx=\"2\" fill=\"#0284c7\"/><text x=\"169.0\" y=\"256\" font-size=\"10\" fill=\"currentColor\">Chips</text><rect x=\"270.0\" y=\"248\" width=\"10\" height=\"10\" rx=\"2\" fill=\"#f59e0b\"/><text x=\"284.0\" y=\"256\" font-size=\"10\" fill=\"currentColor\">Popcorn</text></svg></div>"
+        },
+        {
+          "id": "p3",
+          "title": "Directions (Q11–Q16)",
+          "text": "What approximate value will come in place of question mark (?) in the following<br>questions? (You are not expected to calculate the exact value)"
+        },
+        {
+          "id": "p4",
+          "title": "Directions (Q17–Q20)",
+          "text": "In each of the following questions two equations are given. Solve these equations and<br>give answer:"
+        },
+        {
+          "id": "p5",
+          "title": "Directions (Q21–Q25)",
+          "text": "What will come in the place of question (?) mark in given series:"
+        },
+        {
+          "id": "p6",
+          "title": "Directions (Q26–Q28)",
+          "text": "The data given below shows the number of vehicles of three types — Cars, Bikes and<br>Scooters — owned by three companies, P, Q and R. Read the information carefully and answer the<br>following questions.<br>Company P: The total number of vehicles is 120. There are 40 cars, and the ratio of bikes to scooters is 2:3.<br>Company Q: The total number of vehicles is 96. The ratio of cars, bikes and scooters is 6:5:1.<br>Company R: The number of bikes is half the number of cars. The number of cars in Company R is 20 more than<br>the number of cars in Company P. The number of scooters in Company R is 20% less than the number of cars in<br>the same company."
+        },
+        {
+          "id": "p7",
+          "title": "Directions (Q40)",
+          "text": "The following questions are accompanied by two statements A and B. You have to<br>determine which statements(s) is/are sufcient/necessary to answer the questions."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__qa-01",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "On the day of an exam, 20% of the students of School C were absent, and one-sixth of the students of School D<br>were absent. Of the students who were present, 75% passed in School C and 80% passed in School D. What is<br>the ratio of students who passed in School C to students who passed in School D?",
+          "image": null,
+          "options": [
+            "20 : 23",
+            "23 : 20",
+            "23 : 22",
+            "46 : 45",
+            "21 : 20"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "pie-chart",
+          "topics": [
+            "bar-line-pie",
+            "ratio-proportion"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 23 : 20</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__qa-02",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "In School B, 12.5% of the students were absent from the exam, and 3/7 of those present failed. In School E, 10%<br>of the students were absent, and 1/7 of those present failed. By what percent is the number of students who<br>passed in School E more than the number who passed in School B?",
+          "image": null,
+          "options": [
+            "25%",
+            "30%",
+            "35%",
+            "40%",
+            "45%"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "pie-chart",
+          "topics": [
+            "bar-line-pie",
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 35%</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__qa-03",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "On a certain day, 25% of the students of School A, one-sixth of the students of School D and 10% of the students<br>of School F were absent. Find the average number of students present in these three schools. By what percent<br>is it less than the average total number of students in Schools B and E?",
+          "image": null,
+          "options": [
+            "10.5%",
+            "11.25%",
+            "12.67%",
+            "13.33%",
+            "14.5%"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "pie-chart",
+          "topics": [
+            "bar-line-pie",
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 12.67%</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__qa-04",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "In School F, boys and girls are in the ratio 9 : 8. On exam day, 20% of the boys and 12.5% of the girls were<br>absent. Of those present, 75% of the boys and 80% of the girls passed. What is the ratio of boys who failed to<br>girls who failed?",
+          "image": null,
+          "options": [
+            "7 : 9",
+            "9 : 7",
+            "9 : 8",
+            "6 : 5",
+            "18 : 13"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "pie-chart",
+          "topics": [
+            "bar-line-pie",
+            "ratio-proportion"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 9 : 7</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__qa-05",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "A new School G is added. It has 25% more students than the average number of students in Schools D and E. A<br>new pie chart is drawn for all seven schools. In the exam, 10% of School G's students were absent and 2/9 of<br>those present failed. What is the central angle of School G in the new pie chart, and how many students of<br>School G passed?",
+          "image": null,
+          "options": [
+            "54°, 140",
+            "60°, 126",
+            "60°, 140",
+            "64°, 140",
+            "72°, 150"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "pie-chart",
+          "topics": [
+            "bar-line-pie",
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 60°, 140</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__qa-06",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "In Shop A, 25% of the chips were sold online. In Shop D, one-third of the chips were sold online. In Shop C,<br>37.5% of the popcorn was sold online, and in Shop E, one-seventh of the popcorn was sold online. Everything<br>else was sold ofine. What is the ratio of chips sold ofine by Shops A and D together to popcorn sold ofine by<br>Shops C and E together?",
+          "image": null,
+          "options": [
+            "11 : 14",
+            "14 : 11",
+            "7 : 5",
+            "13 : 11",
+            "4 : 3"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "bar-chart",
+          "topics": [
+            "bar-line-pie",
+            "ratio-proportion"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 14 : 11</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__qa-07",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "Next month, Shop C sells 50% more chips, and every other shop sells the same as this month. Next month, by<br>what percent will the average chips sold by Shops B, C and E be more than the average popcorn sold by Shops A<br>and D?",
+          "image": null,
+          "options": [
+            "12.5%",
+            "15%",
+            "16.67%",
+            "18.75%",
+            "20%"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "bar-chart",
+          "topics": [
+            "bar-line-pie",
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 16.67%</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__qa-08",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "Shops A and C both sell chips at an MRP of ₹30 with a 10% discount, and popcorn at an MRP of ₹40 with a 20%<br>discount. What is the diference between Shop A's and Shop C's total income from chips and popcorn?",
+          "image": null,
+          "options": [
+            "₹280",
+            "₹320",
+            "₹340",
+            "₹360",
+            "₹400"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "bar-chart",
+          "topics": [
+            "bar-line-pie",
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) ₹340</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__qa-09",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "A new Shop F opens. Its chip sales are 20% more than the average chip sales of all fve shops. Its popcorn sales<br>are 25% less than Shop D's popcorn sales. What is the average number of packets (chips + popcorn) sold per<br>shop across all six shops (A to F)?",
+          "image": null,
+          "options": [
+            "482",
+            "488",
+            "494",
+            "500",
+            "506"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "bar-chart",
+          "topics": [
+            "bar-line-pie",
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 494</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__qa-10",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "Next week, Shop A sells 20% more popcorn and Shop C sells 12.5% less popcorn. This week, Shop E's chip sales<br>are what percent of next week's popcorn sales of Shops A and C together?",
+          "image": null,
+          "options": [
+            "54%",
+            "56.25%",
+            "60%",
+            "62.5%",
+            "64%"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "bar-chart",
+          "topics": [
+            "bar-line-pie",
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 60%</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__qa-11",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "499.99 ÷ (9.19 + 11.09) + 59.99 × 2.99 = ?",
+          "image": null,
+          "options": [
+            "215",
+            "210",
+            "205",
+            "200",
+            "195"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "number-system",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 205</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__qa-12",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "124.9 ÷ 4.98 + 36.99 × 2.99 + √16.01 = ? × 6.99",
+          "image": null,
+          "options": [
+            "25",
+            "15",
+            "12",
+            "20",
+            "33"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "number-system",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) 20</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__qa-13",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "(18.9)² - (13.1)² + 3.95³ + 20.01% of √899 = ?",
+          "image": null,
+          "options": [
+            "279",
+            "262",
+            "243",
+            "219",
+            "290"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "number-system",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 262</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__qa-14",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "40.19% of 650 + 29.9% of 850<br>+ 6.9 = ? × 10.09<br>4.9",
+          "image": null,
+          "options": [
+            "4",
+            "7",
+            "14",
+            "11",
+            "18"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "number-system",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) 11</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__qa-15",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "728.87<br>(2.99)3.99 + ? = 624(.49.28 9×)24.88",
+          "image": null,
+          "options": [
+            "112",
+            "116",
+            "119",
+            "121",
+            "123"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "number-system",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 116</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__qa-16",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "19.99% of 200.01 + 12.9 × 20 = 100 + 4.99% of ?",
+          "image": null,
+          "options": [
+            "4200",
+            "4400",
+            "4000",
+            "4350",
+            "4550"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "number-system",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 4000</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__qa-17",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "I: x² – 20x + 91 = 0<br>II: y² – 28y + 195 = 0",
+          "image": null,
+          "options": [
+            "x > y",
+            "x ≤ y",
+            "x = y or no relation can be established",
+            "x &lt; y",
+            "x ≥ y"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "quadratics",
+          "subtopic": "roots-discriminant",
+          "topics": [
+            "quadratics"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) x ≤ y</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__qa-18",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "I. x² − 30x + 216 = 0<br>II. y² − 39y + 378 = 0",
+          "image": null,
+          "options": [
+            "x > y",
+            "x ≤ y",
+            "x = y or no relation can be established",
+            "x &lt; y",
+            "x ≥ y"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "quadratics",
+          "subtopic": "roots-discriminant",
+          "topics": [
+            "quadratics"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) x ≤ y</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__qa-19",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "I. 6x² − 7x + 2 = 0<br>II. 12y² − 7y + 1 = 0",
+          "image": null,
+          "options": [
+            "x > y",
+            "x ≤ y",
+            "x = y or no relation can be established",
+            "x &lt; y",
+            "x ≥ y"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "quadratics",
+          "subtopic": "roots-discriminant",
+          "topics": [
+            "quadratics"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) x &lt; y</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__qa-20",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "I: 2x² − 7x + 3 = 0<br>II: 3y² − 8y + 4 = 0",
+          "image": null,
+          "options": [
+            "x &lt; y",
+            "x > y",
+            "x ≤ y",
+            "x ≥ y",
+            "x = y or the relation cannot be determined"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "quadratics",
+          "subtopic": "roots-discriminant",
+          "topics": [
+            "quadratics"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) x = y or the relation cannot be determined</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__qa-21",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "143, 158, 176, 197, 221, ?",
+          "image": null,
+          "options": [
+            "240",
+            "238",
+            "248",
+            "228",
+            "242"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "sequences-series",
+          "subtopic": "number-series-missing-wrong",
+          "topics": [
+            "sequences-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 248</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__qa-22",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "60, 120, 40, 160, 32, ?",
+          "image": null,
+          "options": [
+            "186",
+            "182",
+            "194",
+            "192",
+            "196"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "sequences-series",
+          "subtopic": "number-series-missing-wrong",
+          "topics": [
+            "sequences-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) 192</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__qa-23",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "510, 727, 998, 1329, 1726, ?",
+          "image": null,
+          "options": [
+            "2195",
+            "1998",
+            "2727",
+            "2222",
+            "2313"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "sequences-series",
+          "subtopic": "number-series-missing-wrong",
+          "topics": [
+            "sequences-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) 2195</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__qa-24",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "3, 8, 28, 108, 428, ?",
+          "image": null,
+          "options": [
+            "1715",
+            "1708",
+            "1690",
+            "1763",
+            "1780"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "sequences-series",
+          "subtopic": "number-series-missing-wrong",
+          "topics": [
+            "sequences-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 1708</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__qa-25",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "64, 142, ?, 532, 844, 1234",
+          "image": null,
+          "options": [
+            "312",
+            "364",
+            "488",
+            "436",
+            "298"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "sequences-series",
+          "subtopic": "number-series-missing-wrong",
+          "topics": [
+            "sequences-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) 298</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__qa-26",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "What is the ratio of the total number of bikes owned by Companies P and R to the total number of scooters<br>owned by Companies P and Q?",
+          "image": null,
+          "options": [
+            "31:28",
+            "31:27",
+            "29:28",
+            "31:26",
+            "33:28"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "caselet-di",
+          "subtopic": "text-caselet",
+          "topics": [
+            "caselet-di"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) 31:28</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__qa-27",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "The number of cars owned by Company R is what percentage more than the number of bikes owned by<br>Company Q?",
+          "image": null,
+          "options": [
+            "40%",
+            "45%",
+            "50%",
+            "55%",
+            "60%"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "caselet-di",
+          "subtopic": "text-caselet",
+          "topics": [
+            "caselet-di"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 50%</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__qa-28",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "What is the average number of vehicles owned by Companies P, Q and R?",
+          "image": null,
+          "options": [
+            "116",
+            "118",
+            "120",
+            "124",
+            "126"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "caselet-di",
+          "subtopic": "text-caselet",
+          "topics": [
+            "caselet-di"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 118</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__qa-29",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Ravi spent 8% on rent and 12% on groceries and 25% of the remaining on transportation of his monthly income.<br>He spent 20% of the remaining on entertainment. If he saves Rs. 24000, fnd the monthly income of Ravi (in Rs).",
+          "image": null,
+          "options": [
+            "50000",
+            "45000",
+            "40000",
+            "30000",
+            "60000"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "percentages",
+          "subtopic": "basic-percent",
+          "topics": [
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) 50000</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__qa-30",
+          "passageId": null,
+          "type": "mcq",
+          "text": "The ratio of side of two squares X and Y is 5 : 9 respectively. If diference between diagonal of these two squares<br>is 16√2 cm, then fnd the diference between area of these two squares (in cm square)?",
+          "image": null,
+          "options": [
+            "896",
+            "256",
+            "796",
+            "596",
+            "696"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "geometry",
+          "topic": "mensuration-2d-3d",
+          "subtopic": "2d-area-perimeter",
+          "topics": [
+            "mensuration-2d-3d"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) 896</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__qa-31",
+          "passageId": null,
+          "type": "mcq",
+          "text": "The ratio of present age of P, Q and R is 3 : 2 : 5 respectively. Six years ago, the ratio of age of P and R was 1 : 2<br>respectively. What will be the average age of P, Q and R three years hence (in years)?",
+          "image": null,
+          "options": [
+            "20",
+            "21",
+            "23",
+            "27",
+            "39"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "averages",
+          "subtopic": "age-problems",
+          "topics": [
+            "averages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 23</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__qa-32",
+          "passageId": null,
+          "type": "mcq",
+          "text": "A vessel contains mixture of milk and water. The quantity of milk is 6 liters more than water in the vessel and<br>the ratio of milk to water in the vessel is 3 : 2. If 50% mixture is taken out from the vessel, then fnd the quantity<br>of milk remaining in the fnal mixture.",
+          "image": null,
+          "options": [
+            "9",
+            "12",
+            "6",
+            "7.5",
+            "3"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "mixtures-alligation",
+          "subtopic": "two-vessel-mixing",
+          "topics": [
+            "mixtures-alligation"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) 9</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__qa-33",
+          "passageId": null,
+          "type": "mcq",
+          "text": "A shopkeeper marked up of article A at 8/5th of its cost price and sold it at the discount of 1/4th of marked<br>price. The proft made by shopkeeper on article A is Rs.950. If the cost price of article B is 7/5th of cost price of<br>article A and proft on both articles is same, then fnd the selling price of article B?",
+          "image": null,
+          "options": [
+            "Rs.9600",
+            "Rs.7200",
+            "Rs.6000",
+            "Rs.7600",
+            "Rs.8400"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "profit-loss-discount",
+          "subtopic": "cp-sp-mp",
+          "topics": [
+            "profit-loss-discount"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) Rs.7600</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__qa-34",
+          "passageId": null,
+          "type": "mcq",
+          "text": "A can complete a work in 12 days with a working of 8 hours per day. B can complete the same work in 8 days<br>when working 10 hours a day. If A and B work together, working 8 hours a day, then in how many days can the<br>work be completed?",
+          "image": null,
+          "options": [
+            "93/11",
+            "71/11",
+            "62/11",
+            "60/11",
+            "65/11"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "time-work-pipes",
+          "subtopic": "efficiency",
+          "topics": [
+            "time-work-pipes"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) 60/11</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__qa-35",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Two boat A and B are at a distance of 48 km and ratio of speed of boat A to boat B in still water is 5 : 3. They<br>both start to travel towards each other and meet after 2 hours. Find the downstream speed of boat A, if boat A<br>can cover 24 km upstream in 2 hours?",
+          "image": null,
+          "options": [
+            "9 km/hr",
+            "12 km/hr",
+            "15 km/hr",
+            "18 km/hr",
+            "21 km/hr"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "tsd-boats-races",
+          "subtopic": "boats-streams",
+          "topics": [
+            "tsd-boats-races"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) 18 km/hr</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__qa-36",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Three partners A, B and C invested their amounts in ratio 7:5:3 respectively. At the end of six months, A<br>withdraws some amount such that his total investment will be equal to C’s initial investment. At the end of<br>years, C received Rs 3600 as proft share. Find A’s annual proft will be?",
+          "image": null,
+          "options": [
+            "Rs. 6000",
+            "Rs. 7000",
+            "Rs. 4500",
+            "Rs. 9000",
+            "Rs 8000"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "ratio-proportion",
+          "subtopic": "partnership",
+          "topics": [
+            "ratio-proportion"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) Rs. 6000</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__qa-37",
+          "passageId": null,
+          "type": "mcq",
+          "text": "A and B together can complete a work in 6 days. If B takes 16 days more than A to complete the work, then in<br>how many days can A can complete the whole work?",
+          "image": null,
+          "options": [
+            "24",
+            "8",
+            "9",
+            "12",
+            "15"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "percentages",
+          "subtopic": "basic-percent",
+          "topics": [
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 8</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__qa-38",
+          "passageId": null,
+          "type": "mcq",
+          "text": "The ratio of income of P to that of Q is 2:3 and the ratio of expenditure of P to that Q is 5:6. If the income of Q is<br>increased by 50% and expenditure is same, then the saving of Q becomes Rs.12000. If saving of P is Rs.3000,<br>then fnd the income of P.",
+          "image": null,
+          "options": [
+            "Rs.10500",
+            "Rs.9500",
+            "Rs.7000",
+            "Rs.5000",
+            "Rs.8000"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "ratio-proportion",
+          "subtopic": "ratios",
+          "topics": [
+            "ratio-proportion"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) Rs.8000</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__qa-39",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Two pipes A & B can fll an empty tank in four hours and ‘T’ hours respectively. An outlet pipe C can empty the<br>half of the same tank in four hours. If all three pipes open together in the tank, then they can fll the same tank<br>in 4 hours 48 minutes. Find the value of ‘T’?",
+          "image": null,
+          "options": [
+            "8",
+            "12",
+            "4",
+            "2",
+            "1"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "time-work-pipes",
+          "subtopic": "pipes-cisterns",
+          "topics": [
+            "time-work-pipes"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 12</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2026-1122-shift-1__qa-40",
+          "passageId": "p7",
+          "type": "mcq",
+          "text": "‘A’ and ‘B’ started a business together. ‘B’ is replaced by ‘C’ after 4 months. Find C’s proft after a year?<br>A. A’s investment is 25% more than B’s investment while ‘B’ invested 6,000 more than ‘C’<br>B. B’s proft out of total proft is Rs. 16,000.",
+          "image": null,
+          "options": [
+            "Statement A alone is sufcient to answer the question, but statement B alone is not sufcient to answer the questions.",
+            "Statement B alone is sufcient to answer the question, but statement A alone is not sufcient to answer the question.",
+            "Both the statements taken together are necessary to answer the questions, but neither of the statements alone is sufcient to answer the question.",
+            "Either statement A or statement B by itself is sufcient to answer the question.",
+            "Statements A and B taken together are not sufcient to answer the question."
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "ratio-proportion",
+          "subtopic": "partnership",
+          "topics": [
+            "ratio-proportion"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) Statements A and B taken together are not sufcient to answer the question.</strong>"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3032 @@
+{
+  "id": "sbi-po-pre-2023-1101-slot-1",
+  "exam": "sbi-po",
+  "family": "sbi",
+  "post": "po",
+  "stage": "pre",
+  "kind": "pyq",
+  "examType": "SBI PO",
+  "year": 2023,
+  "date": "2023-11-01",
+  "slot": "slot-1",
+  "title": "SBI PO Prelims 2023 (1 Nov, Shift 1)",
+  "shortTitle": "SBI PO Pre 2023 · 1 Nov S1",
+  "durationMinutes": 60,
+  "totalMarks": 100,
+  "markingScheme": "+1 / −0.25",
+  "hasOfficialKey": false,
+  "sections": [
+    {
+      "id": "en",
+      "name": "English Language",
+      "durationMinutes": 20,
+      "passages": [
+        {
+          "id": "en-p1",
+          "title": "Directions (17–21): Para Jumble — Social Media",
+          "text": "<p>Rearrange the following sentences (A–F) in the proper sequence to form a meaningful paragraph:</p><ol style='margin:6px 0;padding-left:20px;list-style-type:upper-alpha;'><li>Moreover, in today’s world, the influence of social media extends far beyond personal connections, shaping public opinion and driving societal change.</li><li>These platforms enable users to share their thoughts, photos, and experiences with a global audience.</li><li>However, the impact of social media on mental health and privacy concerns are growing issues.</li><li>Platforms like Facebook, Twitter, and Instagram have become integral parts of our daily lives.</li><li>It’s essential for users to be mindful of their online presence and digital footprint.</li><li>Social media has revolutionized the way we connect and communicate in the digital age.</li></ol>"
+        },
+        {
+          "id": "en-p2",
+          "title": "Directions (22–30): Reading Comprehension — Gender-Based Pricing (“Pink Tax”)",
+          "text": "<p>Gender-based pricing, also known as “pink tax,” is an upcharge on products traditionally intended for women which have only cosmetic differences from comparable products traditionally intended for men. In other words, it’s not actually a tax. It’s an “income-generating scenario for private companies who found a way to make their product look either more directed to or more appropriate for the population and saw that as a moneymaker,” explains Jennifer Weiss-Wolf, a lawyer, vice president for the Brennan School of Justice at NYU School of Law, and co-founder of Period Equity.</p><p>Yet pink tax is not a new phenomenon. The issue was <strong>delineated</strong> more finely in 2015 when the New York City Department of Consumer Affairs released a report about price <strong>disparities</strong> for 794 comparable products from 91 brands sold throughout the city. The report examined five different industries, such as personal care products or senior/home healthcare products. These <strong>encompassed</strong> 35 product categories, such as bodywash or shampoo. In every single of those five industries, consumer goods marketed to women and girls cost more. The same was the case in all but five of the 35 product categories. Researchers looked at 106 products in the toys and accessories category and found that, on average, those intended for girls were priced 7 percent higher.</p><p>NYC’s report found women faced an average price difference of 13 percent for personal care products among the 122 products compared in the study. And the authors aptly noted that these items, such as shaving gel and deodorant, are the ones purchased most frequently compared with other categories — meaning that the ____________ add up over time. While this is unfair for all those shopping for these products, that 13 percent price increase hits women and girls who come from lower income households even harder. Legislative attempts, however, could correct the pink tax. In 1995, then-Assemblywoman Jackie Speier successfully passed a bill that forbade gender pricing of services, such as haircuts.</p>"
+        }
+      ],
+      "questions": [
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__en-01",
+          "passageId": null,
+          "type": "mcq",
+          "text": "<p>Connect one phrase from Column-I with one from Column-II to form meaningful and correct sentences:</p><div style='overflow-x:auto;margin:8px 0;'><table class='data-tbl'><thead><tr><th>Column-I</th><th>Column-II</th></tr></thead><tbody><tr><td>(A) Carbon nanoflorets made by IIT Bombay researchers can</td><td>(D) convert incident sunlight to heat with 87% efficiency.</td></tr><tr><td>(B) Aga Khan Foundation has given women in the Bihar district a</td><td>(E) will require technologies to access the valuable minerals from the ocean-bed.</td></tr><tr><td>(C) The Deep Ocean Mission (DOM) is India’s ambitious quest to explore</td><td>(F) new source of income with state-of-the-art agricultural technology.</td></tr></tbody></table></div>",
+          "image": null,
+          "options": [
+            "A-D & B-F",
+            "C-E",
+            "A-E & C-D",
+            "B-D",
+            "None of the above"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "primaryTopic": "para-jumbles",
+          "topic": "para-jumbles",
+          "subtopic": "match-columns",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Check modal + base verb (can + convert) and article + noun (a + new source).",
+          "explanation": "<strong>A-D:</strong> ‘can convert incident sunlight to heat with 87% efficiency’ is complete and grammatical.<br><strong>B-F:</strong> ‘given women … a new source of income…’ fits seamlessly.<br><strong>C-E</strong> is ungrammatical (‘to explore will require’). Hence <strong>(a)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__en-02",
+          "passageId": null,
+          "type": "mcq",
+          "text": "<p>Connect one phrase from Column-I with one from Column-II to form meaningful and correct sentences:</p><div style='overflow-x:auto;margin:8px 0;'><table class='data-tbl'><thead><tr><th>Column-I</th><th>Column-II</th></tr></thead><tbody><tr><td>(A) Jawaharlal Nehru laid the foundation stone of the National Museum in</td><td>(D) through volcanic activity are potentially rich in cobalt.</td></tr><tr><td>(B) The feeling a person develops by practising devotion is unique</td><td>(E) Sobha Singh who built many of Lutyens’ buildings before independence.</td></tr><tr><td>(C) Scientists believe that underwater mountains formed</td><td>(F) a job we most cherish, and bhakti is an excellent activity.</td></tr></tbody></table></div>",
+          "image": null,
+          "options": [
+            "A-D & B-E",
+            "B-F",
+            "A-E",
+            "C-D",
+            "None of the above"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "primaryTopic": "para-jumbles",
+          "topic": "para-jumbles",
+          "subtopic": "match-columns",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Look for passive participle + prepositional phrase: ‘formed’ + ‘through’.",
+          "explanation": "<strong>C-D:</strong> ‘Scientists believe that underwater mountains formed through volcanic activity are potentially rich in cobalt’ is grammatical and meaningful. A-E and B-F break syntactically. Hence <strong>(d)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__en-03",
+          "passageId": null,
+          "type": "mcq",
+          "text": "In the sentence below, four words are highlighted as (A)–(D). Identify the correct interchange(s) needed:<br>The primitive <strong>mirror (A)</strong> society was built to <strong>virtual (B)</strong> the carefree state of <strong>lived (C)</strong> that people once <strong>nature (D)</strong> in.",
+          "image": null,
+          "options": [
+            "A-C & B-D",
+            "B-C",
+            "A-B & C-D",
+            "A-D",
+            "No interchange required"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "primaryTopic": "para-jumbles",
+          "topic": "para-jumbles",
+          "subtopic": "word-swap",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "‘to + base verb’ needs <em>mirror</em> at (B); ‘state of + noun’ needs <em>nature</em> at (C).",
+          "explanation": "Corrected sentence: ‘The primitive <strong>virtual</strong> society was built to <strong>mirror</strong> the carefree state of <strong>nature</strong> that people once <strong>lived</strong> in.’ Swap <strong>A-B &amp; C-D</strong>. Hence <strong>(c)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__en-04",
+          "passageId": null,
+          "type": "mcq",
+          "text": "In the sentence below, four words are highlighted as (A)–(D). Identify the correct interchange(s) needed:<br>There are some <strong>careers (A)</strong> where you can’t <strong>afford (B)</strong> to make even the most <strong>disastrous (C)</strong> mistake without <strong>infinitesimal (D)</strong> consequences.",
+          "image": null,
+          "options": [
+            "A-D",
+            "C-D",
+            "B-D",
+            "A-B",
+            "No interchange required"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "primaryTopic": "para-jumbles",
+          "topic": "para-jumbles",
+          "subtopic": "word-swap",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Even the smallest (<strong>infinitesimal</strong>) mistake leads to <strong>disastrous</strong> consequences. Swap <strong>C-D</strong>. Hence <strong>(b)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__en-05",
+          "passageId": null,
+          "type": "mcq",
+          "text": "In the sentence below, four words are highlighted as (A)–(D). Identify the correct interchange(s) needed:<br>The <strong>spinster (A)</strong> carefully loosened her <strong>thread (B)</strong> from the <strong>spin (C)</strong> and began to <strong>spool (D)</strong> it into a masterpiece.",
+          "image": null,
+          "options": [
+            "C-D",
+            "A-C",
+            "B-D",
+            "A-B",
+            "No interchange required"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "primaryTopic": "para-jumbles",
+          "topic": "para-jumbles",
+          "subtopic": "word-swap",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "‘from the <strong>spool</strong>’ (noun) and ‘began to <strong>spin</strong>’ (verb). Swap <strong>C-D</strong>. Hence <strong>(a)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__en-06",
+          "passageId": null,
+          "type": "mcq",
+          "text": "In the sentence below, four words are highlighted as (A)–(D). Identify the correct interchange(s) needed:<br>After <strong>having (A)</strong> the stress <strong>seemed (B)</strong> on a president, <strong>witnessing (C)</strong> access to a personal chef <strong>placed (D)</strong> to be the best perk of the job.",
+          "image": null,
+          "options": [
+            "B-C",
+            "A-B & C-D",
+            "A-D",
+            "A-C & B-D",
+            "No interchange required"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "primaryTopic": "para-jumbles",
+          "topic": "para-jumbles",
+          "subtopic": "word-swap",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Corrected: ‘After <strong>witnessing</strong> the stress <strong>placed</strong> on a president, <strong>having</strong> access to a personal chef <strong>seemed</strong> to be the best perk of the job.’ Swap <strong>A-C &amp; B-D</strong>. Hence <strong>(d)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__en-07",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Identify the statement(s) where the word <strong>State</strong> is used correctly:<br>(I) The witness was asked to state the events leading up to the murder-incident to provide a clear account of what happened.<br>(II) The teacher asked the student to state the answer to the math problem on the board.<br>(III) The musician attempted to state his guitar to create a melodious tune, but the instrument needed tuning badly.",
+          "image": null,
+          "options": [
+            "only (I)",
+            "both (I) & (II)",
+            "only (III)",
+            "both (II) & (III)",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "primaryTopic": "fill-in-blanks",
+          "topic": "fill-in-blanks",
+          "subtopic": "single-filler",
+          "topics": [
+            "fill-in-blanks",
+            "synonyms-antonyms"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "‘State’ means to express/declare clearly — correct in (I) and (II). In (III) the required verb is ‘tune’. Hence <strong>(b)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__en-08",
+          "passageId": null,
+          "type": "mcq",
+          "text": "The ______________ of the business deal made the investor suspicious, so he asked for a more specific outline of the plan.",
+          "image": null,
+          "options": [
+            "plainness",
+            "vagueness",
+            "obviousness",
+            "clarity",
+            "transparency"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "primaryTopic": "fill-in-blanks",
+          "topic": "fill-in-blanks",
+          "subtopic": "single-filler",
+          "topics": [
+            "fill-in-blanks"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Asking for a ‘more specific outline’ contrasts with <strong>vagueness</strong>. The other four words mean clarity. Hence <strong>(b)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__en-09",
+          "passageId": null,
+          "type": "mcq",
+          "text": "The English won several fortified battles, but in the end, the Americans were able to win the _____________.",
+          "image": null,
+          "options": [
+            "amity",
+            "truce",
+            "cease-fire",
+            "pacification",
+            "war"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "primaryTopic": "fill-in-blanks",
+          "topic": "fill-in-blanks",
+          "subtopic": "single-filler",
+          "topics": [
+            "fill-in-blanks"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "The contrast idiom ‘win battles … win the <strong>war</strong>’ matches the sentence exactly. Hence <strong>(e)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__en-10",
+          "passageId": null,
+          "type": "mcq",
+          "text": "_______________ to her superstitions, the mumpsimus irrationally avoided black cats.",
+          "image": null,
+          "options": [
+            "clinging",
+            "falling",
+            "loosening",
+            "dropping",
+            "flipping"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "primaryTopic": "fill-in-blanks",
+          "topic": "fill-in-blanks",
+          "subtopic": "single-filler",
+          "topics": [
+            "fill-in-blanks"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "A <em>mumpsimus</em> stubbornly holds onto irrational beliefs — <strong>clinging</strong> to her superstitions. Hence <strong>(a)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__en-11",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Because the critics called the play a ______________ failure, few people purchased tickets for the stage production.",
+          "image": null,
+          "options": [
+            "jocund",
+            "mirthful",
+            "dismal",
+            "blithe",
+            "buoyant"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "primaryTopic": "fill-in-blanks",
+          "topic": "fill-in-blanks",
+          "subtopic": "single-filler",
+          "topics": [
+            "fill-in-blanks"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "‘<strong>dismal</strong> failure’ fits the negative context; jocund, mirthful, blithe, and buoyant all mean cheerful. Hence <strong>(c)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__en-12",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Find the error in the sentence:<br>The company’s goals are (A)/ to expand its market share, (B)/ increase profitability, and (C)/ enhancing customer satisfaction. (D)",
+          "image": null,
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "No error"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "primaryTopic": "error-spotting",
+          "topic": "error-spotting",
+          "subtopic": "parallelism",
+          "topics": [
+            "error-spotting"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Infinitive list: ‘to expand, (to) increase, and (to) enhance’.",
+          "explanation": "Parallelism error in <strong>(D)</strong>: replace ‘enhancing’ with ‘enhance’ to match ‘expand’ and ‘increase’. Hence <strong>(d)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__en-13",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Find the error in the sentence:<br>Despite the team’s efforts (A)/ to find flaws, they couldn’t identify (B)/ no flaws in the project, (C)/ making it a remarkable success. (D)",
+          "image": null,
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "No error"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "primaryTopic": "error-spotting",
+          "topic": "error-spotting",
+          "subtopic": "modifiers",
+          "topics": [
+            "error-spotting"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Double negative in <strong>(C)</strong>: ‘couldn’t identify <em>no</em> flaws’ → ‘couldn’t identify <em>any</em> flaws’. Hence <strong>(c)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__en-14",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Find the error in the sentence:<br>Sarah is considered one of (A)/ the top researcher in the field (B)/ of neuroscience due to (C)/ her groundbreaking discoveries. (D)",
+          "image": null,
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "No error"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "primaryTopic": "error-spotting",
+          "topic": "error-spotting",
+          "subtopic": "subject-verb",
+          "topics": [
+            "error-spotting"
+          ],
+          "duplicateOf": null,
+          "shortcut": "‘one of the + plural noun’.",
+          "explanation": "Error in <strong>(B)</strong>: ‘one of the top <em>researcher</em>’ should be ‘one of the top <strong>researchers</strong>’. Hence <strong>(b)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__en-15",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Find the error in the sentence:<br>The speaker delivered her (A)/ presentation so confident that the (B)/ entire audience was captivated by her words, (C)/ nodding in agreement and appreciation. (D)",
+          "image": null,
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "No error"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "primaryTopic": "error-spotting",
+          "topic": "error-spotting",
+          "subtopic": "modifiers",
+          "topics": [
+            "error-spotting"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Error in <strong>(B)</strong>: adverb required to modify ‘delivered’ → replace ‘confident’ with ‘<strong>confidently</strong>’. Hence <strong>(b)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__en-16",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Find the error in the sentence:<br>The company is proud of their (A)/ employees, and it (B)/ appreciates the support (C)/ from its dedicated staff. (D)",
+          "image": null,
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "No error"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "primaryTopic": "error-spotting",
+          "topic": "error-spotting",
+          "subtopic": "pronouns",
+          "topics": [
+            "error-spotting"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Error in <strong>(A)</strong>: ‘The company’ is singular (consistent with ‘it’ and ‘its’ later in the sentence), so replace ‘their’ with ‘<strong>its</strong>’. Hence <strong>(a)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__en-17",
+          "passageId": "en-p1",
+          "type": "mcq",
+          "text": "Which of the following should be the <strong>THIRD</strong> sentence after rearrangement?",
+          "image": null,
+          "options": [
+            "D",
+            "A",
+            "B",
+            "E",
+            "C"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "primaryTopic": "para-jumbles",
+          "topic": "para-jumbles",
+          "subtopic": "sentence-rearrangement",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Mandatory sequence: F → D → B → A → C → E.",
+          "explanation": "<strong>F</strong> introduces social media → <strong>D</strong> names examples → <strong>B</strong> (‘These platforms’) elaborates → <strong>A</strong> (‘Moreover’) extends influence → <strong>C</strong> (‘However’) adds drawbacks → <strong>E</strong> concludes with advice. Third sentence = <strong>B</strong>. Hence <strong>(c)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__en-18",
+          "passageId": "en-p1",
+          "type": "mcq",
+          "text": "Which of the following should be the <strong>FIRST</strong> sentence after rearrangement?",
+          "image": null,
+          "options": [
+            "A",
+            "F",
+            "E",
+            "B",
+            "C"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "primaryTopic": "para-jumbles",
+          "topic": "para-jumbles",
+          "subtopic": "sentence-rearrangement",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Sequence: <strong>F-D-B-A-C-E</strong>. <strong>F</strong> is the broad topic-introductory sentence. Hence <strong>(b)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__en-19",
+          "passageId": "en-p1",
+          "type": "mcq",
+          "text": "Which of the following should be the <strong>FIFTH</strong> sentence after rearrangement?",
+          "image": null,
+          "options": [
+            "C",
+            "E",
+            "D",
+            "A",
+            "F"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "primaryTopic": "para-jumbles",
+          "topic": "para-jumbles",
+          "subtopic": "sentence-rearrangement",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Sequence: <strong>F-D-B-A-C-E</strong>. Fifth sentence = <strong>C</strong> (introduces mental health and privacy concerns). Hence <strong>(a)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__en-20",
+          "passageId": "en-p1",
+          "type": "mcq",
+          "text": "Which of the following should be the <strong>SECOND</strong> sentence after rearrangement?",
+          "image": null,
+          "options": [
+            "B",
+            "E",
+            "D",
+            "C",
+            "A"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "primaryTopic": "para-jumbles",
+          "topic": "para-jumbles",
+          "subtopic": "sentence-rearrangement",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Sequence: <strong>F-D-B-A-C-E</strong>. Second sentence = <strong>D</strong> (gives examples of platforms). Hence <strong>(c)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__en-21",
+          "passageId": "en-p1",
+          "type": "mcq",
+          "text": "Which of the following should be the <strong>LAST</strong> sentence after rearrangement?",
+          "image": null,
+          "options": [
+            "C",
+            "B",
+            "E",
+            "D",
+            "F"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "primaryTopic": "para-jumbles",
+          "topic": "para-jumbles",
+          "subtopic": "sentence-rearrangement",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Sequence: <strong>F-D-B-A-C-E</strong>. Concluding advisory sentence = <strong>E</strong>. Hence <strong>(c)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__en-22",
+          "passageId": "en-p2",
+          "type": "mcq",
+          "text": "What is the motive behind the imposition of the “pink tax”?",
+          "image": null,
+          "options": [
+            "To offer more products and services to meet the needs of the female demographic in society.",
+            "The “Pink Tax” is primarily collected to support the advancement of women.",
+            "To eliminate the tax disparity in comparable cosmetic products.",
+            "Jennifer Weiss-Wolf introduced the “pink tax” to promote gender-based tax equality within companies.",
+            "Companies believe that they can capitalize from perceived gender-based branding differences."
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "primaryTopic": "detail-fact",
+          "topic": "detail-fact",
+          "subtopic": "specific-detail",
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Paragraph 1 explicitly describes it as an ‘income-generating scenario for private companies’ that make products look more directed to women and see that as a moneymaker. Hence <strong>(e)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__en-23",
+          "passageId": "en-p2",
+          "type": "mcq",
+          "text": "What does the author mean by “In other words, it’s not actually a tax”?",
+          "image": null,
+          "options": [
+            "“Pink tax” is not the actual tax as it is only levied on woman.",
+            "An actual tax is levied on the society only after collecting the “pink tax.”",
+            "Gender based pricing or pink tax is merely an extension to the actual tax imposed by the government.",
+            "Gender-based pricing is only a pricing strategy by private companies.",
+            "Cannot be determined"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "primaryTopic": "inference",
+          "topic": "inference",
+          "subtopic": "implied-meaning",
+          "topics": [
+            "inference"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "It is an upcharge / moneymaking pricing strategy by private companies, not a government-levied tax. Hence <strong>(d)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__en-24",
+          "passageId": "en-p2",
+          "type": "mcq",
+          "text": "What is/are the findings of the New York City Department of Consumer Affairs report from 2015?<br>(I) In the toys and accessories category, products intended for girls were, on average, priced 7 percent higher.<br>(II) An average price variation of 13 percent was observed for personal care products targeted at women.<br>(III) The report discussed the legislative attempts to address the “pink tax,” such as the bill passed by Assemblywoman Jackie Speier in 1995.",
+          "image": null,
+          "options": [
+            "Only (I)",
+            "Both (I) and (II)",
+            "Only (III)",
+            "Both (I) and (III)",
+            "All (I), (II) and (III)"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "primaryTopic": "detail-fact",
+          "topic": "detail-fact",
+          "subtopic": "true-false-rc",
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "(I) and (II) are directly stated as findings of the 2015 NYC report. (III) is mentioned separately by the author as a legislative example, not as part of the report’s findings. Hence <strong>(b)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__en-25",
+          "passageId": "en-p2",
+          "type": "mcq",
+          "text": "What is the consequence of gender-based pricing on consumers, particularly women?",
+          "image": null,
+          "options": [
+            "Businesses can generate increased profits, leading to the advancement and progress of society.",
+            "Continuing an unjust pricing approach might foster a sense of superiority among men.",
+            "Price differences can worsen economic inequality, especially for women in lower-income households.",
+            "Due to the lower prices of men’s products, it may be assumed that the quality is also inferior.",
+            "A conflict might arise between the women of higher-income households and lower-income-households."
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "primaryTopic": "detail-fact",
+          "topic": "detail-fact",
+          "subtopic": "specific-detail",
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "The final paragraph states that the 13% price increase ‘hits women and girls who come from lower income households even harder’. Hence <strong>(c)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__en-26",
+          "passageId": "en-p2",
+          "type": "mcq",
+          "text": "According to the passage, which of the following statement is <strong>FALSE</strong>?",
+          "image": null,
+          "options": [
+            "The New York City report encompassed five different industries and analyzed 35 product categories.",
+            "Jackie Speier successfully passed a bill that prohibited gender-based pricing for services.",
+            "The impact of the “pink tax” is confined to a select range of product categories of the study.",
+            "The “pink tax” is a pricing strategy employed by private companies within a capitalist framework.",
+            "All are true"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "primaryTopic": "detail-fact",
+          "topic": "detail-fact",
+          "subtopic": "true-false-rc",
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "The passage states women paid more in <em>every single one</em> of the 5 industries and in <strong>all but five of the 35</strong> categories (i.e., 30 out of 35) — not confined to a select range. Hence <strong>(c)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__en-27",
+          "passageId": "en-p2",
+          "type": "mcq",
+          "text": "Which of the following word aptly fills the blank given in the passage?",
+          "image": null,
+          "options": [
+            "costs",
+            "profits",
+            "equity",
+            "categories",
+            "risks"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "primaryTopic": "detail-fact",
+          "topic": "detail-fact",
+          "subtopic": "vocab-in-context",
+          "topics": [
+            "detail-fact",
+            "fill-in-blanks"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Frequently purchased everyday items mean the extra <strong>costs</strong> add up over time for consumers. Hence <strong>(a)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__en-28",
+          "passageId": "en-p2",
+          "type": "mcq",
+          "text": "Choose the word that has similar meaning to the word “encompassed” as highlighted in the passage.",
+          "image": null,
+          "options": [
+            "adored",
+            "witnessed",
+            "removed",
+            "included",
+            "foresee"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "primaryTopic": "synonyms-antonyms",
+          "topic": "synonyms-antonyms",
+          "subtopic": "contextual-synonym",
+          "topics": [
+            "synonyms-antonyms"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Encompassed</strong> = surrounded, covered, or <strong>included</strong>. Hence <strong>(d)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__en-29",
+          "passageId": "en-p2",
+          "type": "mcq",
+          "text": "Choose the word that has similar meaning to the word “disparities” as highlighted in the passage.",
+          "image": null,
+          "options": [
+            "variance",
+            "authentic",
+            "delusion",
+            "dilemma",
+            "ambiguity"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "primaryTopic": "synonyms-antonyms",
+          "topic": "synonyms-antonyms",
+          "subtopic": "contextual-synonym",
+          "topics": [
+            "synonyms-antonyms"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Disparities</strong> = differences/gaps = <strong>variance</strong>. Hence <strong>(a)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__en-30",
+          "passageId": "en-p2",
+          "type": "mcq",
+          "text": "Choose the word that has the opposite meaning to the word “delineated” as highlighted in the passage.",
+          "image": null,
+          "options": [
+            "emphasized",
+            "rejected",
+            "concealed",
+            "discussed",
+            "diverted"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "primaryTopic": "synonyms-antonyms",
+          "topic": "synonyms-antonyms",
+          "subtopic": "contextual-antonym",
+          "topics": [
+            "synonyms-antonyms"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Delineated</strong> = described or outlined clearly. Its opposite is <strong>concealed</strong> (hidden). Hence <strong>(c)</strong>."
+        }
+      ]
+    },
+    {
+      "id": "qa",
+      "name": "Quantitative Aptitude",
+      "durationMinutes": 20,
+      "passages": [
+        {
+          "id": "qa-p1",
+          "title": "Directions (31–36): Line Graph & Table — Visitors to Four Parks (A, B, C, D)",
+          "text": "<p>The line graph below shows the total number of people (male + female) who visited four different parks (A, B, C and D) and the table shows the fraction of males out of total people who visited these four parks.</p><div style=\"overflow-x:auto;margin:10px 0;\"><svg viewBox=\"0 0 520 260\" style=\"width:100%;max-width:520px;height:auto;display:block;margin:auto;\" role=\"img\" aria-label=\"Line graph of visitors to parks A, B, C, and D\"><line x1=\"52\" y1=\"212.0\" x2=\"496\" y2=\"212.0\" stroke=\"currentColor\" stroke-opacity=\"0.28\" stroke-width=\"1\"/><text x=\"44\" y=\"216.0\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" opacity=\"0.8\">0</text><line x1=\"52\" y1=\"193.2\" x2=\"496\" y2=\"193.2\" stroke=\"currentColor\" stroke-opacity=\"0.12\" stroke-width=\"1\"/><line x1=\"52\" y1=\"174.4\" x2=\"496\" y2=\"174.4\" stroke=\"currentColor\" stroke-opacity=\"0.28\" stroke-width=\"1\"/><text x=\"44\" y=\"178.4\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" opacity=\"0.8\">32</text><line x1=\"52\" y1=\"155.6\" x2=\"496\" y2=\"155.6\" stroke=\"currentColor\" stroke-opacity=\"0.12\" stroke-width=\"1\"/><line x1=\"52\" y1=\"136.8\" x2=\"496\" y2=\"136.8\" stroke=\"currentColor\" stroke-opacity=\"0.28\" stroke-width=\"1\"/><text x=\"44\" y=\"140.8\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" opacity=\"0.8\">64</text><line x1=\"52\" y1=\"118.0\" x2=\"496\" y2=\"118.0\" stroke=\"currentColor\" stroke-opacity=\"0.12\" stroke-width=\"1\"/><line x1=\"52\" y1=\"99.2\" x2=\"496\" y2=\"99.2\" stroke=\"currentColor\" stroke-opacity=\"0.28\" stroke-width=\"1\"/><text x=\"44\" y=\"103.2\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" opacity=\"0.8\">96</text><line x1=\"52\" y1=\"80.4\" x2=\"496\" y2=\"80.4\" stroke=\"currentColor\" stroke-opacity=\"0.12\" stroke-width=\"1\"/><line x1=\"52\" y1=\"61.6\" x2=\"496\" y2=\"61.6\" stroke=\"currentColor\" stroke-opacity=\"0.28\" stroke-width=\"1\"/><text x=\"44\" y=\"65.6\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" opacity=\"0.8\">128</text><line x1=\"52\" y1=\"42.8\" x2=\"496\" y2=\"42.8\" stroke=\"currentColor\" stroke-opacity=\"0.12\" stroke-width=\"1\"/><line x1=\"52\" y1=\"24.0\" x2=\"496\" y2=\"24.0\" stroke=\"currentColor\" stroke-opacity=\"0.28\" stroke-width=\"1\"/><text x=\"44\" y=\"28.0\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" opacity=\"0.8\">160</text><polyline fill=\"none\" stroke=\"#0284c7\" stroke-width=\"2.6\" points=\"107.5,42.8 218.5,24.0 329.5,80.4 440.5,99.2\"/><circle cx=\"107.5\" cy=\"42.8\" r=\"4.5\" fill=\"#0284c7\" stroke=\"var(--bg-card, #fff)\" stroke-width=\"1.5\"/><text x=\"107.5\" y=\"32.8\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"currentColor\">144</text><text x=\"107.5\" y=\"230\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"currentColor\">A</text><circle cx=\"218.5\" cy=\"24.0\" r=\"4.5\" fill=\"#0284c7\" stroke=\"var(--bg-card, #fff)\" stroke-width=\"1.5\"/><text x=\"218.5\" y=\"16.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"currentColor\">160</text><text x=\"218.5\" y=\"230\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"currentColor\">B</text><circle cx=\"329.5\" cy=\"80.4\" r=\"4.5\" fill=\"#0284c7\" stroke=\"var(--bg-card, #fff)\" stroke-width=\"1.5\"/><text x=\"329.5\" y=\"70.4\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"currentColor\">112</text><text x=\"329.5\" y=\"230\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"currentColor\">C</text><circle cx=\"440.5\" cy=\"99.2\" r=\"4.5\" fill=\"#0284c7\" stroke=\"var(--bg-card, #fff)\" stroke-width=\"1.5\"/><text x=\"440.5\" y=\"89.2\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"currentColor\">96</text><text x=\"440.5\" y=\"230\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"currentColor\">D</text><text x=\"260\" y=\"250\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" opacity=\"0.75\">Total number of people (male + female) visited</text></svg></div><div style=\"overflow-x:auto;margin:10px 0;\"><table class=\"data-tbl\"><thead><tr><th>Parks</th><th>Fraction of male out of total people</th></tr></thead><tbody><tr><td><strong>A</strong></td><td><span class=\"frac\"><span>2</span><span>3</span></span></td></tr><tr><td><strong>B</strong></td><td><span class=\"frac\"><span>5</span><span>8</span></span></td></tr><tr><td><strong>C</strong></td><td><span class=\"frac\"><span>4</span><span>7</span></span></td></tr><tr><td><strong>D</strong></td><td><span class=\"frac\"><span>3</span><span>4</span></span></td></tr></tbody></table></div>"
+        },
+        {
+          "id": "qa-p2",
+          "title": "Directions (37–41): Table — Articles (A, B, C) Sold by Pesto Company",
+          "text": "<p>The table below shows the average number of articles (A, B and C) sold by Pesto company in three different months, the percentage of article A sold out of total articles sold, and the total number of article C sold.</p><div style='overflow-x:auto;margin:10px 0;'><table class='data-tbl'><thead><tr><th>Months</th><th>Average number of articles sold</th><th>Percentage of article A sold</th><th>Total number of articles C sold</th></tr></thead><tbody><tr><td><strong>April</strong></td><td>100</td><td>40%</td><td>100</td></tr><tr><td><strong>May</strong></td><td>120</td><td>30%</td><td>70</td></tr><tr><td><strong>June</strong></td><td>72</td><td>25%</td><td>80</td></tr></tbody></table></div>"
+        },
+        {
+          "id": "qa-p3",
+          "title": "Directions (61–64): Caselet — Projects Handled by Companies A & B",
+          "text": "<p>The information below is about the number of projects handled by two companies (A and B) in three different years (2015, 2016 and 2017):</p><ul style='margin:6px 0;padding-left:20px;'><li>In 2015, total projects handled by A are 1.5 times that of B.</li><li>In 2016, total projects handled by B is 9 more than that in 2015, and A handled 20 projects.</li><li>In 2017, total projects handled by A is 25% more than that handled by B in 2015, and B handled 30 projects.</li><li>Total projects handled by A in all three years is 42.</li></ul>"
+        }
+      ],
+      "questions": [
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__qa-31",
+          "passageId": "qa-p1",
+          "type": "mcq",
+          "text": "If total number of females who visited park E are 75% of total number of males who visited parks A &amp; C together and total number of males who visited park E are 25% more than total females who visited park C, then find total people who visited park E.",
+          "image": null,
+          "options": [
+            "200",
+            "140",
+            "160",
+            "120",
+            "180"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "bar-line-pie",
+          "topic": "bar-line-pie",
+          "subtopic": "combo-chart",
+          "topics": [
+            "bar-line-pie",
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Park data: A = 144 (M = 96, F = 48); B = 160 (M = 100, F = 60); C = 112 (M = 64, F = 48); D = 96 (M = 72, F = 24).<br>Females(E) = 75% of (96 + 64) = 0.75 × 160 = 120.<br>Males(E) = 125% of 48 = 60.<br>Total(E) = 120 + 60 = <strong>180</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__qa-32",
+          "passageId": "qa-p1",
+          "type": "mcq",
+          "text": "The ratio of local and outside people who visited park B is 7 : 1 respectively, while the ratio of total local and outside females who visited park B is 5 : 1 respectively. Find the ratio of outside to local males who visited park B.",
+          "image": null,
+          "options": [
+            "1 : 5",
+            "3 : 7",
+            "1 : 7",
+            "1 : 9",
+            "1 : 8"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "bar-line-pie",
+          "topic": "bar-line-pie",
+          "subtopic": "combo-chart",
+          "topics": [
+            "bar-line-pie",
+            "ratio-proportion"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Park B = 160 (M = 100, F = 60).<br>Local total = 140, Outside total = 20.<br>Local F = 50, Outside F = 10.<br>Local M = 140 − 50 = 90; Outside M = 20 − 10 = 10.<br>Ratio Outside : Local males = 10 : 90 = <strong>1 : 9</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__qa-33",
+          "passageId": "qa-p1",
+          "type": "mcq",
+          "text": "Find the difference between the average number of females who visited parks A, C &amp; D and total number of males who visited park B.",
+          "image": null,
+          "options": [
+            "30",
+            "40",
+            "60",
+            "70",
+            "80"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "bar-line-pie",
+          "topic": "bar-line-pie",
+          "subtopic": "combo-chart",
+          "topics": [
+            "bar-line-pie",
+            "averages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Avg F(A, C, D) = (48 + 48 + 24)/3 = 120/3 = 40.<br>Males(B) = 100.<br>Difference = 100 − 40 = <strong>60</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__qa-34",
+          "passageId": "qa-p1",
+          "type": "mcq",
+          "text": "If there is a discount of 20% on each ticket for females as compared to males and total revenue received by park D from all the people is Rs 2280, then find the price of each ticket for a female.",
+          "image": null,
+          "options": [
+            "20 Rs",
+            "25 Rs",
+            "24 Rs",
+            "12 Rs",
+            "30 Rs"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "bar-line-pie",
+          "topic": "bar-line-pie",
+          "subtopic": "combo-chart",
+          "topics": [
+            "bar-line-pie",
+            "profit-loss-discount"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Park D: M = 72, F = 24. Let male ticket = m, female ticket = 0.8m.<br>72m + 24(0.8m) = 2280 ⇒ 91.2m = 2280 ⇒ m = 25.<br>Female ticket = 0.8 × 25 = <strong>Rs 20</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__qa-35",
+          "passageId": "qa-p1",
+          "type": "mcq",
+          "text": "If the average number of females who visited parks A, B &amp; F is 60, then find total number of females who visited park F are what percent of total number of males who visited park A.",
+          "image": null,
+          "options": [
+            "55%",
+            "100%",
+            "80%",
+            "60%",
+            "75%"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "bar-line-pie",
+          "topic": "bar-line-pie",
+          "subtopic": "combo-chart",
+          "topics": [
+            "bar-line-pie",
+            "averages",
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Total F(A, B, F) = 180 ⇒ F(F) = 180 − 48 − 60 = 72.<br>Required % = (72 / 96) × 100 = <strong>75%</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__qa-36",
+          "passageId": "qa-p1",
+          "type": "mcq",
+          "text": "Total number of females who visited parks A and D together is what percent more than total number of females who visited park B?",
+          "image": null,
+          "options": [
+            "15%",
+            "10%",
+            "20%",
+            "5%",
+            "25%"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "bar-line-pie",
+          "topic": "bar-line-pie",
+          "subtopic": "combo-chart",
+          "topics": [
+            "bar-line-pie",
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "F(A + D) = 48 + 24 = 72; F(B) = 60.<br>% more = (72 − 60)/60 × 100 = <strong>20%</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__qa-37",
+          "passageId": "qa-p2",
+          "type": "mcq",
+          "text": "In the month of July, total number of articles A sold by Pesto are 25% more than the average number of articles B sold in the months of May and June. If the sum of articles B and C sold by Pesto in July is 30% more than articles B sold by Pesto in April, then find the difference in the number of articles B sold in July to that in April.",
+          "image": null,
+          "options": [
+            "48",
+            "54",
+            "62",
+            "66",
+            "Can’t be determined"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "tables",
+          "topic": "tables",
+          "subtopic": "percentage-tables",
+          "topics": [
+            "tables"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Pesto data: Apr (Tot 300: A=120, B=80, C=100); May (Tot 360: A=108, B=182, C=70); Jun (Tot 216: A=54, B=82, C=80).<br>A<sub>July</sub> = 1.25 × (182 + 82)/2 = 165. B<sub>July</sub> + C<sub>July</sub> = 1.3 × 80 = 104.<br>Since C<sub>July</sub> is not given separately, B<sub>July</sub> cannot be determined. Hence <strong>(e) Can’t be determined</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__qa-38",
+          "passageId": "qa-p2",
+          "type": "mcq",
+          "text": "Number of articles C sold in April and June together are what percentage (approx.) of the number of articles A sold in May?",
+          "image": null,
+          "options": [
+            "167%",
+            "178%",
+            "155%",
+            "145%",
+            "120%"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "tables",
+          "topic": "tables",
+          "subtopic": "percentage-tables",
+          "topics": [
+            "tables",
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "C(Apr + Jun) = 100 + 80 = 180; A(May) = 108.<br>180 / 108 × 100 = 166.67% ≈ <strong>167%</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__qa-39",
+          "passageId": "qa-p2",
+          "type": "mcq",
+          "text": "Find the ratio of the sum of the number of articles A and B together sold in May to the difference between the articles B and C sold in April.",
+          "image": null,
+          "options": [
+            "27:2",
+            "25:1",
+            "29:2",
+            "23:4",
+            "22:5"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "tables",
+          "topic": "tables",
+          "subtopic": "percentage-tables",
+          "topics": [
+            "tables",
+            "ratio-proportion"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "A + B (May) = 108 + 182 = 290. |B − C| (Apr) = |80 − 100| = 20.<br>Ratio = 290 : 20 = <strong>29 : 2</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__qa-40",
+          "passageId": "qa-p2",
+          "type": "mcq",
+          "text": "If the price of each article at which articles A, B and C are sold in the month of April is Rs. 10, Rs. y and Rs. (y + 20) respectively, and the total revenue generated by selling these articles in April is Rs. 4100, find the value of 3y.",
+          "image": null,
+          "options": [
+            "5",
+            "15",
+            "18",
+            "21",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "tables",
+          "topic": "tables",
+          "subtopic": "percentage-tables",
+          "topics": [
+            "tables",
+            "linear-equations"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "120(10) + 80y + 100(y + 20) = 4100 ⇒ 1200 + 180y + 2000 = 4100 ⇒ 180y = 900 ⇒ y = 5.<br>3y = <strong>15</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__qa-41",
+          "passageId": "qa-p2",
+          "type": "mcq",
+          "text": "Ratio of males to females who purchased total articles (A, B and C) in June is 3 : 1 and the ratio of males to females who purchased articles A in June is 1 : 2. If only 10 females purchased articles C in June, then find the number of males who purchased articles B. (Note: All articles are purchased from Pesto)",
+          "image": null,
+          "options": [
+            "50",
+            "54",
+            "62",
+            "74",
+            "72"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "tables",
+          "topic": "tables",
+          "subtopic": "percentage-tables",
+          "topics": [
+            "tables",
+            "ratio-proportion"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "June total = 216 (M:F = 3:1 ⇒ M = 162, F = 54).<br>A = 54 (M:F = 1:2 ⇒ M<sub>A</sub> = 18).<br>C = 80 (F<sub>C</sub> = 10 ⇒ M<sub>C</sub> = 70).<br>M<sub>B</sub> = 162 − 18 − 70 = <strong>74</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__qa-42",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Solve both equations (I) and (II) and determine the relation between x and y:<br>I. x<sup>2</sup> − 32x + 112 = 0<br>II. y<sup>2</sup> − 7y + 12 = 0",
+          "image": null,
+          "options": [
+            "x ≥ y",
+            "x ≤ y",
+            "x > y",
+            "x < y",
+            "x = y or no relation"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "primaryTopic": "quadratics",
+          "topic": "quadratics",
+          "subtopic": "roots-discriminant",
+          "topics": [
+            "quadratics",
+            "inequalities"
+          ],
+          "duplicateOf": null,
+          "shortcut": "112 = 28 × 4; 12 = 4 × 3.",
+          "explanation": "I. (x − 28)(x − 4) = 0 ⇒ x = 4, 28.<br>II. (y − 4)(y − 3) = 0 ⇒ y = 3, 4.<br>Comparing all pairs: <strong>x ≥ y</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__qa-43",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Solve both equations (I) and (II) and determine the relation between x and y:<br>I. x<sup>2</sup> + 12x + 35 = 0<br>II. y<sup>2</sup> + 7y + 10 = 0",
+          "image": null,
+          "options": [
+            "x ≥ y",
+            "x ≤ y",
+            "x > y",
+            "x < y",
+            "x = y or no relation"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "primaryTopic": "quadratics",
+          "topic": "quadratics",
+          "subtopic": "roots-discriminant",
+          "topics": [
+            "quadratics",
+            "inequalities"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "I. (x + 7)(x + 5) = 0 ⇒ x = −7, −5.<br>II. (y + 5)(y + 2) = 0 ⇒ y = −5, −2.<br>Comparing all pairs: <strong>x ≤ y</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__qa-44",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Solve both equations (I) and (II) and determine the relation between x and y:<br>I. x<sup>2</sup> − 7x − 60 = 0<br>II. y<sup>2</sup> + 13y + 40 = 0",
+          "image": null,
+          "options": [
+            "x ≥ y",
+            "x ≤ y",
+            "x > y",
+            "x < y",
+            "x = y or no relation"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "primaryTopic": "quadratics",
+          "topic": "quadratics",
+          "subtopic": "roots-discriminant",
+          "topics": [
+            "quadratics",
+            "inequalities"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "I. (x − 12)(x + 5) = 0 ⇒ x = −5, 12.<br>II. (y + 8)(y + 5) = 0 ⇒ y = −8, −5.<br>Comparing all pairs: <strong>x ≥ y</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__qa-45",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Solve both equations (I) and (II) and determine the relation between x and y:<br>I. x<sup>2</sup> + x − 12 = 0<br>II. y<sup>2</sup> + 2y − 15 = 0",
+          "image": null,
+          "options": [
+            "x ≥ y",
+            "x ≤ y",
+            "x > y",
+            "x < y",
+            "x = y or no relation"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "primaryTopic": "quadratics",
+          "topic": "quadratics",
+          "subtopic": "roots-discriminant",
+          "topics": [
+            "quadratics",
+            "inequalities"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Both equations have negative constant terms ⇒ opposite-sign roots ⇒ no relation.",
+          "explanation": "I. x = −4, 3. II. y = −5, 3.<br>Since 3 &gt; −5 and −4 &lt; 3, <strong>no relation</strong> can be established."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__qa-46",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Solve both equations (I) and (II) and determine the relation between x and y:<br>I. x<sup>2</sup> + 31x + 84 = 0<br>II. 4y<sup>2</sup> − 19y + 21 = 0",
+          "image": null,
+          "options": [
+            "x > y",
+            "x ≤ y",
+            "x < y",
+            "x ≥ y",
+            "x = y or no relation"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "primaryTopic": "quadratics",
+          "topic": "quadratics",
+          "subtopic": "roots-discriminant",
+          "topics": [
+            "quadratics",
+            "inequalities"
+          ],
+          "duplicateOf": null,
+          "shortcut": "I has two negative roots; II has two positive roots ⇒ x &lt; y immediately.",
+          "explanation": "I. (x + 28)(x + 3) = 0 ⇒ x = −28, −3.<br>II. (4y − 7)(y − 3) = 0 ⇒ y = <span class='frac'><span>7</span><span>4</span></span>, 3.<br>Every x &lt; every y ⇒ <strong>x &lt; y</strong> (note option order: <strong>c</strong>)."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__qa-47",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Find the missing term in the series:<br>25, ?, 256, 476, 745, 1050",
+          "image": null,
+          "options": [
+            "100",
+            "120",
+            "105",
+            "110",
+            "130"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "primaryTopic": "sequences-series",
+          "topic": "sequences-series",
+          "subtopic": "number-series-missing-wrong",
+          "topics": [
+            "sequences-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "First differences with ? = 100: 75, 156, 220, 269, 305.<br>Second differences: <strong>81, 64, 49, 36</strong> (i.e., 9<sup>2</sup>, 8<sup>2</sup>, 7<sup>2</sup>, 6<sup>2</sup>).<br>Missing term = 25 + 75 = <strong>100</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__qa-48",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Find the missing term in the series:<br>300, ?, 148, 221, 441, 1101.5",
+          "image": null,
+          "options": [
+            "145",
+            "130",
+            "120",
+            "149",
+            "125"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "primaryTopic": "sequences-series",
+          "topic": "sequences-series",
+          "subtopic": "number-series-missing-wrong",
+          "topics": [
+            "sequences-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Pattern: ×0.5 − 1, ×1 − 1, ×1.5 − 1, ×2 − 1, ×2.5 − 1.<br>300 × 0.5 − 1 = <strong>149</strong>; check: 149 × 1 − 1 = 148, 148 × 1.5 − 1 = 221, 221 × 2 − 1 = 441, 441 × 2.5 − 1 = 1101.5."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__qa-49",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Find the missing term in the series:<br>15, 34, 57, 86, ?, 154",
+          "image": null,
+          "options": [
+            "123",
+            "121",
+            "117",
+            "115",
+            "113"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "primaryTopic": "sequences-series",
+          "topic": "sequences-series",
+          "subtopic": "number-series-missing-wrong",
+          "topics": [
+            "sequences-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Differences are consecutive prime numbers: +19, +23, +29, +31, +37.<br>? = 86 + 31 = <strong>117</strong> (check: 117 + 37 = 154)."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__qa-50",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Find the missing term in the series:<br>68, ?, 407, 470, 496, 503",
+          "image": null,
+          "options": [
+            "283",
+            "289",
+            "276",
+            "267",
+            "298"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "primaryTopic": "sequences-series",
+          "topic": "sequences-series",
+          "subtopic": "number-series-missing-wrong",
+          "topics": [
+            "sequences-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Differences from right: 7 (2<sup>3</sup>−1), 26 (3<sup>3</sup>−1), 63 (4<sup>3</sup>−1), 124 (5<sup>3</sup>−1), 215 (6<sup>3</sup>−1).<br>? = 68 + 215 = <strong>283</strong> (check: 283 + 124 = 407)."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__qa-51",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Find the missing term in the series:<br>54, 67, 50, 63, 46, ?",
+          "image": null,
+          "options": [
+            "63",
+            "29",
+            "33",
+            "51",
+            "59"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "primaryTopic": "sequences-series",
+          "topic": "sequences-series",
+          "subtopic": "number-series-missing-wrong",
+          "topics": [
+            "sequences-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Alternating +13, −17: 54 + 13 = 67, 67 − 17 = 50, 50 + 13 = 63, 63 − 17 = 46, 46 + 13 = <strong>59</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__qa-52",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Find the missing term in the series:<br>60, ?, 63.6, 70.8, 99.6, 243.6",
+          "image": null,
+          "options": [
+            "67.4",
+            "61.2",
+            "59.6",
+            "57.8",
+            "63.2"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "primaryTopic": "sequences-series",
+          "topic": "sequences-series",
+          "subtopic": "number-series-missing-wrong",
+          "topics": [
+            "sequences-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Differences multiply by 2, 3, 4, 5: +1.2, +2.4, +7.2, +28.8, +144.0.<br>? = 60 + 1.2 = <strong>61.2</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__qa-53",
+          "passageId": null,
+          "type": "mcq",
+          "text": "A, B and C together can complete a work in 16<span class='frac'><span>4</span><span>11</span></span> days, while A and B together can complete the same work in 20 days. Find in how many days C alone can do 60% of the same work.",
+          "image": null,
+          "options": [
+            "63 days",
+            "108 days",
+            "45 days",
+            "48 days",
+            "54 days"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "primaryTopic": "time-work-pipes",
+          "topic": "time-work-pipes",
+          "subtopic": "efficiency",
+          "topics": [
+            "time-work-pipes"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "16<span class='frac'><span>4</span><span>11</span></span> = <span class='frac'><span>180</span><span>11</span></span> days. Let total work = 180 units.<br>A+B+C = 11 units/day; A+B = 9 units/day ⇒ C = 2 units/day.<br>60% of work = 108 units ⇒ 108/2 = <strong>54 days</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__qa-54",
+          "passageId": null,
+          "type": "mcq",
+          "text": "The ratio of length and breadth of a rectangle is 3 : 2 respectively. When length of the rectangle is increased by 25% and breadth remains the same, the area increases by 24 m<sup>2</sup>. Find the original length (in meters) of the rectangle.",
+          "image": null,
+          "options": [
+            "15",
+            "6",
+            "24",
+            "8",
+            "12"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "geometry",
+          "primaryTopic": "mensuration-2d-3d",
+          "topic": "mensuration-2d-3d",
+          "subtopic": "2d-area-perimeter",
+          "topics": [
+            "mensuration-2d-3d",
+            "ratio-proportion",
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "25% increase in length ⇒ 25% increase in area = 24 m<sup>2</sup> ⇒ original area = 96 m<sup>2</sup>.<br>(3k)(2k) = 6k<sup>2</sup> = 96 ⇒ k = 4.<br>Original length = 3 × 4 = <strong>12 m</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__qa-55",
+          "passageId": null,
+          "type": "mcq",
+          "text": "The average cost price of two articles P and Q is Rs 1350. Article P is sold at 10% profit and article Q at 20% profit. The total selling price of P and Q is Rs 3120. If article Q is sold at 40% profit, find its selling price.",
+          "image": null,
+          "options": [
+            "2000 Rs",
+            "2400 Rs",
+            "1900 Rs",
+            "2100 Rs",
+            "1680 Rs"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "primaryTopic": "profit-loss-discount",
+          "topic": "profit-loss-discount",
+          "subtopic": "cp-sp-mp",
+          "topics": [
+            "profit-loss-discount",
+            "averages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Total profit = 3120 − 2700 = 420. Alligation on 10% vs 20% gives P:Q = 4:5.",
+          "explanation": "CP<sub>P</sub> + CP<sub>Q</sub> = 2700. Total profit = 3120 − 2700 = 420.<br>0.1P + 0.2Q = 420 ⇒ 0.1(P + Q) + 0.1Q = 420 ⇒ 270 + 0.1Q = 420 ⇒ Q = 1500.<br>SP at 40% profit = 1.4 × 1500 = <strong>Rs 2100</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__qa-56",
+          "passageId": null,
+          "type": "mcq",
+          "text": "P and Q started a business by investing Rs 15000 and Rs (15000 + x) respectively. After four months, Q withdrew 40% of his initial investment. After a year, the total profit was Rs 47000 and the profit share of Q was Rs 22000. Find the value of ‘2x’.",
+          "image": null,
+          "options": [
+            "1500",
+            "2400",
+            "3000",
+            "4500",
+            "6000"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "primaryTopic": "ratio-proportion",
+          "topic": "ratio-proportion",
+          "subtopic": "partnership",
+          "topics": [
+            "ratio-proportion"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "P’s investment-months = 15000 × 12 = 180000.<br>Q’s = (15000 + x)(4 + 0.6 × 8) = 8.8(15000 + x).<br>Ratio Q : P = 22000 : 25000 = 22 : 25 ⇒ 8.8(15000 + x)/180000 = 22/25 ⇒ 15000 + x = 18000 ⇒ x = 3000.<br>2x = <strong>6000</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__qa-57",
+          "passageId": null,
+          "type": "mcq",
+          "text": "A man invested Rs X and Rs (X + 400) in two different schemes A &amp; B respectively. The rate of interest offered by schemes A &amp; B is 10% p.a. and 12% p.a. respectively. If the sum of simple interest received from scheme A after four years and from scheme B after two years is Rs 640, find X.",
+          "image": null,
+          "options": [
+            "850",
+            "1250",
+            "750",
+            "1150",
+            "1050"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "primaryTopic": "si-ci",
+          "topic": "si-ci",
+          "subtopic": "simple-interest",
+          "topics": [
+            "si-ci"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "0.4X + 0.24(X + 400) = 640 ⇒ 0.64X + 96 = 640 ⇒ 0.64X = 544 ⇒ X = <strong>850</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__qa-58",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Vessel A contains 150 liters of a mixture of milk and water in which water is 40%. ‘x’ liters of mixture is taken out (quantity of water in ‘x’ liters is 12 liters) and poured into vessel B which already contains ‘x’ liters of water. Find the difference between the quantity (in liters) of milk and water in the resultant mixture of vessel B.",
+          "image": null,
+          "options": [
+            "12",
+            "30",
+            "16",
+            "24",
+            "18"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "primaryTopic": "mixtures-alligation",
+          "topic": "mixtures-alligation",
+          "subtopic": "two-vessel-mixing",
+          "topics": [
+            "mixtures-alligation"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Since 40% of x = 12 ⇒ x = 30 L (Milk = 18 L, Water = 12 L).<br>In vessel B: Milk = 18 L, Water = 30 + 12 = 42 L.<br>Difference = 42 − 18 = <strong>24 L</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__qa-59",
+          "passageId": null,
+          "type": "mcq",
+          "text": "The total time taken by a boat to cover 400 km downstream and 320 km upstream is 40 hours. If downstream speed of the boat is 4 km/hr more than upstream speed, find the time taken (in hours) by the boat to cover 720 km downstream.",
+          "image": null,
+          "options": [
+            "36",
+            "48",
+            "24",
+            "44",
+            "32"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "primaryTopic": "tsd-boats-races",
+          "topic": "tsd-boats-races",
+          "subtopic": "boats-streams",
+          "topics": [
+            "tsd-boats-races"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Let upstream = u, downstream = u + 4.<br>400/(u + 4) + 320/u = 40 ⇒ 10/(u + 4) + 8/u = 1.<br>Testing u = 16: 10/20 + 8/16 = 0.5 + 0.5 = 1 ✓. Downstream = 20 km/hr.<br>Time for 720 km downstream = 720 / 20 = <strong>36 hours</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__qa-60",
+          "passageId": null,
+          "type": "mcq",
+          "text": "The average of 11 numbers is 71 and the average of the first five numbers is 67. If the average of the last four numbers is 91.5 and the ratio of the sixth and seventh number is 9 : 7, find the sixth number.",
+          "image": null,
+          "options": [
+            "54",
+            "36",
+            "27",
+            "45",
+            "35"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "primaryTopic": "averages",
+          "topic": "averages",
+          "subtopic": "weighted-average",
+          "topics": [
+            "averages",
+            "ratio-proportion"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Total = 11 × 71 = 781. First 5 = 5 × 67 = 335. Last 4 = 4 × 91.5 = 366.<br>6th + 7th = 781 − 335 − 366 = 80, split in 9 : 7 ⇒ 6th = 80 × 9/16 = <strong>45</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__qa-61",
+          "passageId": "qa-p3",
+          "type": "mcq",
+          "text": "Find how much more or less the projects handled by B in 2017 are than the projects handled by A in 2016.",
+          "image": null,
+          "options": [
+            "5",
+            "10",
+            "20",
+            "15",
+            "25"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "caselet-di",
+          "topic": "caselet-di",
+          "subtopic": "text-caselet",
+          "topics": [
+            "caselet-di"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Let B<sub>2015</sub> = b ⇒ A<sub>2015</sub> = 1.5b, A<sub>2016</sub> = 20, A<sub>2017</sub> = 1.25b. Sum A = 2.75b + 20 = 42 ⇒ b = 8. So A: (12, 20, 10); B: (8, 17, 30).<br>B<sub>2017</sub> − A<sub>2016</sub> = 30 − 20 = <strong>10</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__qa-62",
+          "passageId": "qa-p3",
+          "type": "mcq",
+          "text": "The projects handled by C in 2015 are 50% more than the projects handled by A in 2017. Find the ratio between projects handled by B in 2015 to projects handled by C in 2015.",
+          "image": null,
+          "options": [
+            "9:11",
+            "8:15",
+            "5:9",
+            "4:13",
+            "7:17"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "caselet-di",
+          "topic": "caselet-di",
+          "subtopic": "text-caselet",
+          "topics": [
+            "caselet-di",
+            "ratio-proportion"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "C<sub>2015</sub> = 1.5 × 10 = 15; B<sub>2015</sub> = 8.<br>Ratio = <strong>8 : 15</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__qa-63",
+          "passageId": "qa-p3",
+          "type": "mcq",
+          "text": "Projects handled by A in 2016 are how much percentage more or less than the projects handled by B in 2015?",
+          "image": null,
+          "options": [
+            "75%",
+            "50%",
+            "200%",
+            "150%",
+            "25%"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "caselet-di",
+          "topic": "caselet-di",
+          "subtopic": "text-caselet",
+          "topics": [
+            "caselet-di",
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "A<sub>2016</sub> = 20, B<sub>2015</sub> = 8.<br>% more = (20 − 8)/8 × 100 = <strong>150%</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__qa-64",
+          "passageId": "qa-p3",
+          "type": "mcq",
+          "text": "Find the total projects handled by B in all three years.",
+          "image": null,
+          "options": [
+            "5",
+            "15",
+            "25",
+            "55",
+            "35"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "caselet-di",
+          "topic": "caselet-di",
+          "subtopic": "text-caselet",
+          "topics": [
+            "caselet-di"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "B total = 8 + 17 + 30 = <strong>55</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__qa-65",
+          "passageId": null,
+          "type": "mcq",
+          "text": "The ratio of present ages of A to B is 3 : 4. X years ago the ratio was 5 : 7 and the sum of ages of A and B after X years is 48. Find the present age of B.",
+          "image": null,
+          "options": [
+            "16 years",
+            "24 years",
+            "32 years",
+            "None of these",
+            "Can’t be determined"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "primaryTopic": "averages",
+          "topic": "averages",
+          "subtopic": "age-problems",
+          "topics": [
+            "averages",
+            "ratio-proportion"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Let A = 3k, B = 4k. (3k − X)/(4k − X) = 5/7 ⇒ 21k − 7X = 20k − 5X ⇒ k = 2X.<br>(3k + X) + (4k + X) = 48 ⇒ 7k + 2X = 48 ⇒ 8k = 48 ⇒ k = 6.<br>Present age of B = 4 × 6 = <strong>24 years</strong>."
+        }
+      ]
+    },
+    {
+      "id": "re",
+      "name": "Reasoning Ability",
+      "durationMinutes": 20,
+      "passages": [
+        {
+          "id": "re-p1",
+          "title": "Directions (66–70): Month-Date Scheduling Puzzle",
+          "text": "<p>Six persons visit a place on two dates 11 and 22 in three different months i.e., September, October and November. They all like different colors viz. white, blue, pink, green, red and yellow (not necessarily in the same order).</p><p>The one who likes yellow visits three persons after L. L and S visit on the same date and in the month of even numbered days (i.e., 30-day months). Two persons visit between S and R, who likes green. Number of persons visiting before R is same as the number of persons visiting after V. The one who likes white visits just before H. No one visits between K and the one who likes blue. The one who likes red visits before the one who likes pink.</p>"
+        },
+        {
+          "id": "re-p2",
+          "title": "Directions (71–73): Blood Relations",
+          "text": "<p>In a family of eight members, P is the mother of V who is the spouse of N. M is the sister of N’s father-in-law. L is the mother of M. F is the only son of L and R. C is the sister-in-law of N and vice versa.</p>"
+        },
+        {
+          "id": "re-p3",
+          "title": "Directions (74–78): Linear Seating (North–South Facing)",
+          "text": "<p>Eight persons sit in a row. Four persons face north and the rest face south. Three persons sit between A and B, and one of them sits at an end of the row. C sits second to the right of B, who faces north. D and B face the same direction, but they do not sit adjacent to each other. E sits third to the left of D and faces the opposite direction to D. G sits third to the right of C. Both immediate neighbors of G face the same direction. H sits to the right of F.</p>"
+        },
+        {
+          "id": "re-p4",
+          "title": "Directions (83–87): Circular Seating (Facing Centre)",
+          "text": "<p>Six persons A, B, C, D, E and F sit around a circular table facing the centre (not necessarily in the same order). They like different flowers viz. Rose, Daisy, Lily, Jasmine, Marigold and Dahlia.</p><p>F sits 2nd to the left of the one who likes Rose. B and the one who likes Rose are immediate neighbours. A faces the one who likes Jasmine and sits near F. C sits 2nd to the left of the one who likes Lily. The one who likes Dahlia sits just right of the one who likes Daisy. C and D are not immediate neighbours.</p>"
+        },
+        {
+          "id": "re-p5",
+          "title": "Directions (89–91): Order & Weight Ranking",
+          "text": "<p>Six persons are arranged in descending order according to their weight from left to right. Only T is lighter than Q, whose weight is 17 kg. S is twice as heavy as Q and 14 kg lighter than N. Two persons sit between M and S. R is not the second heaviest among all.</p>"
+        },
+        {
+          "id": "re-p6",
+          "title": "Directions (92–96): 10-Floor Building Puzzle",
+          "text": "<p>Ten persons P to Y live in a 10-storey building (bottommost floor = 1, topmost = 10). V lives on a prime-numbered floor below the 4th floor. S lives below V but not on the ground floor. As many persons live above S as below P. More than three persons live between P and Y, who lives above X. One person lives between T and Y. W lives just below R. U does not live below Q.</p>"
+        },
+        {
+          "id": "re-p7",
+          "title": "Directions (97–100): Substitution Coding",
+          "text": "<p>In a certain code language:</p><ul style='margin:6px 0;padding-left:20px;'><li>‘Several single port around’ is coded as ‘po xl yu vb’</li><li>‘Single event cost edition’ is coded as ‘rf zx vb wa’</li><li>‘Cost around public order’ is coded as ‘km po rf tf’</li><li>‘Public host winter edition’ is coded as ‘vc ur km zx’</li></ul>"
+        }
+      ],
+      "questions": [
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__re-66",
+          "passageId": "re-p1",
+          "type": "mcq",
+          "text": "How many persons visit between K and H?",
+          "image": null,
+          "options": [
+            "None",
+            "One",
+            "Two",
+            "Three",
+            "Four"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "scheduling-box",
+          "topic": "scheduling-box",
+          "subtopic": "month-date-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Order: 11 Sep: K (Red) | 22 Sep: L (Blue) | 11 Oct: R (Green) | 22 Oct: V (White) | 11 Nov: H (Yellow) | 22 Nov: S (Pink).<br>Between K (11 Sep) and H (11 Nov) are L, R, V = <strong>Three</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__re-67",
+          "passageId": "re-p1",
+          "type": "mcq",
+          "text": "Which of the following colors does S like?",
+          "image": null,
+          "options": [
+            "Red",
+            "Blue",
+            "Pink",
+            "White",
+            "Yellow"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "scheduling-box",
+          "topic": "scheduling-box",
+          "subtopic": "month-date-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Order: 11 Sep: K (Red) | 22 Sep: L (Blue) | 11 Oct: R (Green) | 22 Oct: V (White) | 11 Nov: H (Yellow) | 22 Nov: S (Pink).<br>S likes <strong>Pink</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__re-68",
+          "passageId": "re-p1",
+          "type": "mcq",
+          "text": "Who among the following visits on 22 October?",
+          "image": null,
+          "options": [
+            "V",
+            "H",
+            "K",
+            "S",
+            "L"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "scheduling-box",
+          "topic": "scheduling-box",
+          "subtopic": "month-date-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Order: 11 Sep: K (Red) | 22 Sep: L (Blue) | 11 Oct: R (Green) | 22 Oct: V (White) | 11 Nov: H (Yellow) | 22 Nov: S (Pink).<br><strong>V</strong> visits on 22 October."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__re-69",
+          "passageId": "re-p1",
+          "type": "mcq",
+          "text": "The one who likes blue visits on which of the following dates?",
+          "image": null,
+          "options": [
+            "22 October",
+            "11 November",
+            "11 October",
+            "22 November",
+            "22 September"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "scheduling-box",
+          "topic": "scheduling-box",
+          "subtopic": "month-date-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Order: 11 Sep: K (Red) | 22 Sep: L (Blue) | 11 Oct: R (Green) | 22 Oct: V (White) | 11 Nov: H (Yellow) | 22 Nov: S (Pink).<br>L likes Blue and visits on <strong>22 September</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__re-70",
+          "passageId": "re-p1",
+          "type": "mcq",
+          "text": "Which of the following statement(s) is/are true?<br>I. The one who likes green is the last one to visit<br>II. H likes pink<br>III. More than two persons visit before V",
+          "image": null,
+          "options": [
+            "Only II",
+            "Only I and III",
+            "Only I and II",
+            "Only III",
+            "All I, II, III are true"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "scheduling-box",
+          "topic": "scheduling-box",
+          "subtopic": "month-date-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Order: 11 Sep: K (Red) | 22 Sep: L (Blue) | 11 Oct: R (Green) | 22 Oct: V (White) | 11 Nov: H (Yellow) | 22 Nov: S (Pink).<br>I is false (S is last), II is false (H likes Yellow), III is true (K, L, R = 3 visit before V). Hence <strong>Only III</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__re-71",
+          "passageId": "re-p2",
+          "type": "mcq",
+          "text": "What is the relation of V with respect to L?",
+          "image": null,
+          "options": [
+            "Grandson",
+            "Granddaughter",
+            "Son-in-law",
+            "Niece",
+            "None of the above"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "blood-relations",
+          "topic": "blood-relations",
+          "subtopic": "family-tree",
+          "topics": [
+            "blood-relations"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Family tree: L(−) = R(+) → parents of F(+) & M(−). F(+) = P(−) → parents of V(+) & C(−). V(+) = N(−).<br>V is the son of F (son of L) ⇒ <strong>Grandson</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__re-72",
+          "passageId": "re-p2",
+          "type": "mcq",
+          "text": "Four of the following five are similar in a certain pattern and form a group. Who among the following is dissimilar to the others?",
+          "image": null,
+          "options": [
+            "L",
+            "V",
+            "M",
+            "C",
+            "N"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "blood-relations",
+          "topic": "blood-relations",
+          "subtopic": "family-tree",
+          "topics": [
+            "blood-relations"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Family tree: L(−) = R(+) → parents of F(+) & M(−). F(+) = P(−) → parents of V(+) & C(−). V(+) = N(−).<br>L, M, C, and N are all female; <strong>V</strong> is the only male."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__re-73",
+          "passageId": "re-p2",
+          "type": "mcq",
+          "text": "Who among the following is a child of F?",
+          "image": null,
+          "options": [
+            "M",
+            "N",
+            "None of these",
+            "P",
+            "C"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "blood-relations",
+          "topic": "blood-relations",
+          "subtopic": "family-tree",
+          "topics": [
+            "blood-relations"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Family tree: L(−) = R(+) → parents of F(+) & M(−). F(+) = P(−) → parents of V(+) & C(−). V(+) = N(−).<br>F’s children are V and <strong>C</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__re-74",
+          "passageId": "re-p3",
+          "type": "mcq",
+          "text": "What is the position of F with respect to E?",
+          "image": null,
+          "options": [
+            "Second to the right",
+            "Second to the left",
+            "Fourth to the left",
+            "Third to the right",
+            "Immediate left"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "linear-seating",
+          "topic": "linear-seating",
+          "subtopic": "single-row",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Row (L→R): B(N), H(S), C(N), E(S), A(N), G(S), D(N), F(S).<br>E (pos 4) faces South, so moving rightwards in the row is E’s left. F (pos 8) is <strong>fourth to the left</strong> of E."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__re-75",
+          "passageId": "re-p3",
+          "type": "mcq",
+          "text": "Who among the following sits just right of B?",
+          "image": null,
+          "options": [
+            "H",
+            "E",
+            "D",
+            "F",
+            "G"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "linear-seating",
+          "topic": "linear-seating",
+          "subtopic": "single-row",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Row (L→R): B(N), H(S), C(N), E(S), A(N), G(S), D(N), F(S).<br>B faces North → immediate right of B is <strong>H</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__re-76",
+          "passageId": "re-p3",
+          "type": "mcq",
+          "text": "How many persons sit to the left of G?",
+          "image": null,
+          "options": [
+            "One",
+            "None",
+            "Three",
+            "Five",
+            "Two"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "linear-seating",
+          "topic": "linear-seating",
+          "subtopic": "single-row",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Row (L→R): B(N), H(S), C(N), E(S), A(N), G(S), D(N), F(S).<br>G (pos 6) faces South → G’s left consists of D and F = <strong>Two</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__re-77",
+          "passageId": "re-p3",
+          "type": "mcq",
+          "text": "Which of the following pair is dissimilar to the other four pairs?",
+          "image": null,
+          "options": [
+            "C-E",
+            "A-G",
+            "D-F",
+            "B-H",
+            "G-C"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "linear-seating",
+          "topic": "linear-seating",
+          "subtopic": "single-row",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Row (L→R): B(N), H(S), C(N), E(S), A(N), G(S), D(N), F(S).<br>C-E, A-G, D-F, and B-H are adjacent pairs in (North, South) order. <strong>G-C</strong> are neither adjacent nor in (North, South) order."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__re-78",
+          "passageId": "re-p3",
+          "type": "mcq",
+          "text": "If all persons sit in alphabetical order from the left end of the row (directions remain the same), how many persons will remain at their original positions?",
+          "image": null,
+          "options": [
+            "None",
+            "One",
+            "Two",
+            "Three",
+            "More than three"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "linear-seating",
+          "topic": "linear-seating",
+          "subtopic": "single-row",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Row (L→R): B(N), H(S), C(N), E(S), A(N), G(S), D(N), F(S).<br>Alphabetical: A, B, <strong>C</strong>, D, E, F, G, H → only <strong>C</strong> (pos 3) stays unchanged = <strong>One</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__re-79",
+          "passageId": null,
+          "type": "mcq",
+          "text": "If we form a four-letter meaningful word using the 2nd, 5th, 7th and 8th letters (each used once) of ‘SHOWERING’, what is the second letter of that word? If no such word is formed, mark X; if more than one, mark Y.",
+          "image": null,
+          "options": [
+            "Y",
+            "X",
+            "N",
+            "H",
+            "E"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "alpha-numeric-series",
+          "topic": "alpha-numeric-series",
+          "subtopic": "word-pair-formation",
+          "topics": [
+            "alpha-numeric-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "2nd = H, 5th = E, 7th = I, 8th = N. No standard English 4-letter word can be formed using {H, E, I, N}. Hence <strong>X</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__re-80",
+          "passageId": null,
+          "type": "mcq",
+          "text": "<strong>Statements:</strong> All Rose are Pink. Only a few Black is Pink. No White is Rose.<br><strong>Conclusions:</strong><br>I. Some Rose is Black.<br>II. Some Pink can never be White.",
+          "image": null,
+          "options": [
+            "If only conclusion I follows",
+            "If only conclusion II follows",
+            "If either conclusion I or II follows",
+            "If neither conclusion I nor II follows",
+            "If both conclusions I and II follow"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "syllogism",
+          "topic": "syllogism",
+          "subtopic": "only-a-few",
+          "topics": [
+            "syllogism"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "I does not definitely follow (no direct link between Rose and Black). II follows because all Rose are Pink and no Rose is White, so the Rose part of Pink can never be White. Hence <strong>Only II</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__re-81",
+          "passageId": null,
+          "type": "mcq",
+          "text": "<strong>Statements:</strong> Only a few Tube is Well. All Well is Pipe. Some Well is not Tank.<br><strong>Conclusions:</strong><br>I. All Tube being Tank is a possibility.<br>II. All Pipe being Tank is a possibility.",
+          "image": null,
+          "options": [
+            "If only conclusion I follows",
+            "If only conclusion II follows",
+            "If either conclusion I or II follows",
+            "If neither conclusion I nor II follows",
+            "If both conclusions I and II follow"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "syllogism",
+          "topic": "syllogism",
+          "subtopic": "only-a-few",
+          "topics": [
+            "syllogism"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "I is possible because the Tube∩Well overlap does not have to lie inside the non-Tank part of Well. II is impossible because Well ⊂ Pipe and some Well is not Tank, so some Pipe is definitely not Tank. Hence <strong>Only I</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__re-82",
+          "passageId": null,
+          "type": "mcq",
+          "text": "<strong>Statements:</strong> Only Hat is House. Only a few Top is Hat. Some Wall is Top.<br><strong>Conclusions:</strong><br>I. All Top can never be Hat.<br>II. Some House are not Wall.",
+          "image": null,
+          "options": [
+            "If only conclusion I follows",
+            "If only conclusion II follows",
+            "If either conclusion I or II follows",
+            "If neither conclusion I nor II follows",
+            "If both conclusions I and II follow"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "syllogism",
+          "topic": "syllogism",
+          "subtopic": "only-a-few",
+          "topics": [
+            "syllogism"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "‘Only a few Top is Hat’ ensures some Top is not Hat → I follows. ‘Only Hat is House’ means House cannot relate to anything outside Hat, so No House is Wall → Some House are not Wall → II follows. Hence <strong>Both I and II</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__re-83",
+          "passageId": "re-p4",
+          "type": "mcq",
+          "text": "Who sits immediate right of the person who likes Marigold?",
+          "image": null,
+          "options": [
+            "F",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "circular-seating",
+          "topic": "circular-seating",
+          "subtopic": "facing-center",
+          "topics": [
+            "circular-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Circular order (counter-clockwise = right): F (Dahlia) → A (Lily) → D (Rose) → B (Marigold) → E (Jasmine) → C (Daisy).<br>B likes Marigold; immediate right of B is <strong>E</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__re-84",
+          "passageId": "re-p4",
+          "type": "mcq",
+          "text": "Which flower does F like?",
+          "image": null,
+          "options": [
+            "Jasmine",
+            "Dahlia",
+            "Lily",
+            "Marigold",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "circular-seating",
+          "topic": "circular-seating",
+          "subtopic": "facing-center",
+          "topics": [
+            "circular-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Circular order (counter-clockwise = right): F (Dahlia) → A (Lily) → D (Rose) → B (Marigold) → E (Jasmine) → C (Daisy).<br>F likes <strong>Dahlia</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__re-85",
+          "passageId": "re-p4",
+          "type": "mcq",
+          "text": "Which of the following is true?<br>I. D and F are not immediate neighbours<br>II. A likes Lily<br>III. D does not like Rose",
+          "image": null,
+          "options": [
+            "Both I and III",
+            "Only II",
+            "Both I and II",
+            "Only III",
+            "Only I"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "circular-seating",
+          "topic": "circular-seating",
+          "subtopic": "facing-center",
+          "topics": [
+            "circular-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Circular order (counter-clockwise = right): F (Dahlia) → A (Lily) → D (Rose) → B (Marigold) → E (Jasmine) → C (Daisy).<br>I is true (A sits between F and D), II is true, III is false (D likes Rose). Hence <strong>Both I and II</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__re-86",
+          "passageId": "re-p4",
+          "type": "mcq",
+          "text": "Four of the following five are alike in a certain way and form a group. Which does not belong to that group?",
+          "image": null,
+          "options": [
+            "D - Rose",
+            "F - Daisy",
+            "A - Lily",
+            "E - Jasmine",
+            "B - Marigold"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "circular-seating",
+          "topic": "circular-seating",
+          "subtopic": "facing-center",
+          "topics": [
+            "circular-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Circular order (counter-clockwise = right): F (Dahlia) → A (Lily) → D (Rose) → B (Marigold) → E (Jasmine) → C (Daisy).<br>All pairs match correctly except <strong>F - Daisy</strong> (F likes Dahlia; C likes Daisy)."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__re-87",
+          "passageId": "re-p4",
+          "type": "mcq",
+          "text": "Who is sitting just right of the person who likes Dahlia?",
+          "image": null,
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "F"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "circular-seating",
+          "topic": "circular-seating",
+          "subtopic": "facing-center",
+          "topics": [
+            "circular-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Circular order (counter-clockwise = right): F (Dahlia) → A (Lily) → D (Rose) → B (Marigold) → E (Jasmine) → C (Daisy).<br>F likes Dahlia; just right of F is <strong>A</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__re-88",
+          "passageId": null,
+          "type": "mcq",
+          "text": "In the word ‘BONAFIDE’, how many pairs of letters have the same number of letters between them (both forward and backward directions) as in the English alphabetical series?",
+          "image": null,
+          "options": [
+            "Four",
+            "Two",
+            "One",
+            "Three",
+            "More than Four"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "alpha-numeric-series",
+          "topic": "alpha-numeric-series",
+          "subtopic": "word-pair-formation",
+          "topics": [
+            "alpha-numeric-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Pairs (positions): B–F (1,5), O–N (2,3 backward), A–D (4,7), A–E (4,8), F–D (5,7 backward), D–E (7,8) = <strong>6 pairs</strong> → <strong>More than Four</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__re-89",
+          "passageId": "re-p5",
+          "type": "mcq",
+          "text": "Who is the heaviest among all?",
+          "image": null,
+          "options": [
+            "N",
+            "Either N or R",
+            "R",
+            "M",
+            "Either M or N"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "order-ranking",
+          "topic": "order-ranking",
+          "subtopic": "height-weight-comparison",
+          "topics": [
+            "order-ranking"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Order (desc.): M &gt; N (48 kg) &gt; R &gt; S (34 kg) &gt; Q (17 kg) &gt; T.<br><strong>M</strong> is the heaviest."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__re-90",
+          "passageId": "re-p5",
+          "type": "mcq",
+          "text": "What may be the possible weight of R?",
+          "image": null,
+          "options": [
+            "18 kg",
+            "39 kg",
+            "30 kg",
+            "22 kg",
+            "53 kg"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "order-ranking",
+          "topic": "order-ranking",
+          "subtopic": "height-weight-comparison",
+          "topics": [
+            "order-ranking"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Order (desc.): M &gt; N (48 kg) &gt; R &gt; S (34 kg) &gt; Q (17 kg) &gt; T.<br>34 kg &lt; R &lt; 48 kg → only <strong>39 kg</strong> fits."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__re-91",
+          "passageId": "re-p5",
+          "type": "mcq",
+          "text": "How many persons are lighter than S?",
+          "image": null,
+          "options": [
+            "Two",
+            "One",
+            "Four",
+            "Three",
+            "None"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "order-ranking",
+          "topic": "order-ranking",
+          "subtopic": "height-weight-comparison",
+          "topics": [
+            "order-ranking"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Order (desc.): M &gt; N (48 kg) &gt; R &gt; S (34 kg) &gt; Q (17 kg) &gt; T.<br>Only Q and T are lighter than S = <strong>Two</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__re-92",
+          "passageId": "re-p6",
+          "type": "mcq",
+          "text": "On which floor does T live?",
+          "image": null,
+          "options": [
+            "2nd floor",
+            "3rd floor",
+            "4th floor",
+            "5th floor",
+            "6th floor"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "floor-flat",
+          "topic": "floor-flat",
+          "subtopic": "floor-only",
+          "topics": [
+            "floor-flat"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Floors (10→1): 10:U, 9:P, 8:R, 7:W, 6:T, 5:Q, 4:Y, 3:V, 2:S, 1:X.<br>T lives on the <strong>6th floor</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__re-93",
+          "passageId": "re-p6",
+          "type": "mcq",
+          "text": "Who lives on the topmost floor?",
+          "image": null,
+          "options": [
+            "V",
+            "T",
+            "U",
+            "W",
+            "Y"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "floor-flat",
+          "topic": "floor-flat",
+          "subtopic": "floor-only",
+          "topics": [
+            "floor-flat"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Floors (10→1): 10:U, 9:P, 8:R, 7:W, 6:T, 5:Q, 4:Y, 3:V, 2:S, 1:X.<br><strong>U</strong> lives on floor 10."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__re-94",
+          "passageId": "re-p6",
+          "type": "mcq",
+          "text": "How many persons live between W and S?",
+          "image": null,
+          "options": [
+            "Four",
+            "Two",
+            "Three",
+            "Six",
+            "Five"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "floor-flat",
+          "topic": "floor-flat",
+          "subtopic": "floor-only",
+          "topics": [
+            "floor-flat"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Floors (10→1): 10:U, 9:P, 8:R, 7:W, 6:T, 5:Q, 4:Y, 3:V, 2:S, 1:X.<br>Between W (7) and S (2) are T, Q, Y, V = <strong>Four</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__re-95",
+          "passageId": "re-p6",
+          "type": "mcq",
+          "text": "The number of persons who live between R and Y is half the number of persons who live below _____________.",
+          "image": null,
+          "options": [
+            "Q",
+            "U",
+            "W",
+            "X",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "floor-flat",
+          "topic": "floor-flat",
+          "subtopic": "floor-only",
+          "topics": [
+            "floor-flat"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Floors (10→1): 10:U, 9:P, 8:R, 7:W, 6:T, 5:Q, 4:Y, 3:V, 2:S, 1:X.<br>Between R (8) and Y (4) = 3 persons. 2 × 3 = 6 persons live below floor 7 = <strong>W</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__re-96",
+          "passageId": "re-p6",
+          "type": "mcq",
+          "text": "Four of the following five are alike in a certain way and form a group. Which does not belong to that group?",
+          "image": null,
+          "options": [
+            "V",
+            "T",
+            "S",
+            "W",
+            "Q"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "floor-flat",
+          "topic": "floor-flat",
+          "subtopic": "floor-only",
+          "topics": [
+            "floor-flat"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Floors (10→1): 10:U, 9:P, 8:R, 7:W, 6:T, 5:Q, 4:Y, 3:V, 2:S, 1:X.<br>V(3), S(2), W(7), Q(5) live on prime-numbered floors; <strong>T(6)</strong> lives on a composite floor."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__re-97",
+          "passageId": "re-p7",
+          "type": "mcq",
+          "text": "What will be the code for ‘Single winter order’?",
+          "image": null,
+          "options": [
+            "vb ur tf",
+            "xl vc tf",
+            "vb vc km",
+            "po tf km",
+            "yu vc ur"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "coding-decoding",
+          "topic": "coding-decoding",
+          "subtopic": "chinese-substitution",
+          "topics": [
+            "coding-decoding"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Codes: single=vb, around=po, cost=rf, edition=zx, event=wa, public=km, order=tf, port/several=xl/yu, host/winter=vc/ur.<br>Single = vb, order = tf, winter = ur/vc → only <strong>vb ur tf</strong> matches."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__re-98",
+          "passageId": "re-p7",
+          "type": "mcq",
+          "text": "What will be the code for ‘Event around’?",
+          "image": null,
+          "options": [
+            "wa rf",
+            "vb po",
+            "wa po",
+            "po zx",
+            "Can’t be determined"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "coding-decoding",
+          "topic": "coding-decoding",
+          "subtopic": "chinese-substitution",
+          "topics": [
+            "coding-decoding"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Codes: single=vb, around=po, cost=rf, edition=zx, event=wa, public=km, order=tf, port/several=xl/yu, host/winter=vc/ur.<br>Event = wa, around = po → <strong>wa po</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__re-99",
+          "passageId": "re-p7",
+          "type": "mcq",
+          "text": "If ‘several books’ is coded as ‘xl sa’, then what will be the code for ‘port maintenance cost’?",
+          "image": null,
+          "options": [
+            "yu wa rf",
+            "xl rf vb",
+            "yu nh rf",
+            "nh yu vb",
+            "nh kt yu"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "coding-decoding",
+          "topic": "coding-decoding",
+          "subtopic": "chinese-substitution",
+          "topics": [
+            "coding-decoding"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Codes: single=vb, around=po, cost=rf, edition=zx, event=wa, public=km, order=tf, port/several=xl/yu, host/winter=vc/ur.<br>several = xl ⇒ port = yu. cost = rf. With a new code ‘nh’ for maintenance → <strong>yu nh rf</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2023-1101-slot-1__re-100",
+          "passageId": "re-p7",
+          "type": "mcq",
+          "text": "‘zx’ is the code for ___.",
+          "image": null,
+          "options": [
+            "Single",
+            "Edition",
+            "Host",
+            "Winter",
+            "None of the above"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "coding-decoding",
+          "topic": "coding-decoding",
+          "subtopic": "chinese-substitution",
+          "topics": [
+            "coding-decoding"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Codes: single=vb, around=po, cost=rf, edition=zx, event=wa, public=km, order=tf, port/several=xl/yu, host/winter=vc/ur.<br>‘zx’ appears only in lines 2 and 4 → <strong>Edition</strong>."
+        }
+      ]
+    }
+  ]
+}
