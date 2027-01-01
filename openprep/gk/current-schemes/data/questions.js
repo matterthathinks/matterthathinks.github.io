@@ -994,7 +994,7 @@ window.CURRENT_SCHEMES_QUESTIONS = [
       "2025"
     ],
     "answer": 3,
-    "explanation": "Per the source memory-based key, the mission was announced/launched in <strong>2024</strong> (Cabinet approved ₹16,300 Cr National Critical Mineral Mission outlay for 7 years).",
+    "explanation": "<strong>2024</strong> (proposed/announced in Union Budget 2024–25 in July 2024; formally approved and launched by the Union Cabinet on <strong>29 January 2025</strong> for FY 2024–25 to FY 2030–31).",
     "type": "mcq",
     "topics": [
       "govt-schemes"
@@ -1015,7 +1015,7 @@ window.CURRENT_SCHEMES_QUESTIONS = [
       "Forest conservation act"
     ],
     "answer": 1,
-    "explanation": "<strong>AADIVANI</strong> is a tribal-focused outreach/broadcast/language initiative (source key marks radio/news initiative; also note Ministry of Tribal Affairs' Adi Vaani AI translator).",
+    "explanation": "Memory-based PDF key marks <strong>(b) Tribal-focused radio/news initiative</strong>. <em>Fact-check note:</em> the official <strong>Adi Vaani</strong> launched by the Ministry of Tribal Affairs on 1 September 2025 is India&rsquo;s first AI-powered tribal language translation and preservation platform (developed with IIT Delhi, BITS Pilani, IIIT Hyderabad, and IIIT Naya Raipur).",
     "type": "mcq",
     "topics": [
       "current-affairs-national"
@@ -1090,7 +1090,7 @@ window.CURRENT_SCHEMES_QUESTIONS = [
     "id": "cs-rrb-030",
     "topic": "Current Affairs — National",
     "examTag": "IBPS RRB PO Mains 2025",
-    "prompt": "The Maritime India Summit &amp; Maritime Week 2025, aimed at boosting port infrastructure and maritime trade, was keyed under which Indian state? <em>[Verify: official India Maritime Week 2025 hosted in Mumbai, Maharashtra]</em>",
+    "prompt": "The India Maritime Week / Maritime India Summit 2025, aimed at boosting port infrastructure and maritime trade, was held in which Indian state?",
     "options": [
       "Gujarat",
       "Kerala",
@@ -1098,13 +1098,13 @@ window.CURRENT_SCHEMES_QUESTIONS = [
       "Tamil Nadu",
       "Odisha"
     ],
-    "answer": 1,
-    "explanation": "Memory-based PDF key marks <strong>(b) Kerala</strong>. <em>Fact-check note:</em> verify official venue vs India Maritime Week 2025 in Mumbai, Maharashtra.",
+    "answer": 2,
+    "explanation": "<strong>(c) Maharashtra</strong> — officially hosted in <strong>Mumbai, Maharashtra</strong> (verified via PIB). <em>(Overrides source memory-based PDF key which incorrectly printed Kerala.)</em>",
     "type": "mcq",
     "topics": [
       "current-affairs-national"
     ],
-    "hook": "Flagged memory-based key discrepancy.",
+    "hook": "India Maritime Week 2025 = Mumbai, Maharashtra.",
     "subtopic": "appointments"
   },
   {

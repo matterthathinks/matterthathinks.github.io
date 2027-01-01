@@ -47,7 +47,7 @@
         <p>RBI/MPC, statutory limits, committees, Basel III, NPAs &amp; NPCI rails</p>
       </div>
       <div class="hub-meta">
-        <div id="stBe">0 / 136 Qs</div>
+        <div id="stBe">0 / 153 Qs</div>
         <div class="hub-bar"><i id="barBe" style="width:0%"></i></div>
       </div>
     </a>
@@ -58,7 +58,7 @@
         <p>National/defence acronyms, global HQs, PM-* schemes &amp; S&amp;T</p>
       </div>
       <div class="hub-meta">
-        <div id="stCs">0 / 56 Qs</div>
+        <div id="stCs">0 / 79 Qs</div>
         <div class="hub-bar"><i id="barCs" style="width:0%"></i></div>
       </div>
     </a>
@@ -69,7 +69,7 @@
         <p>Parks/Ramsar, dams, polity articles, capitals, awards &amp; books</p>
       </div>
       <div class="hub-meta">
-        <div id="stSx">0 / 64 Qs</div>
+        <div id="stSx">0 / 74 Qs</div>
         <div class="hub-bar"><i id="barSx" style="width:0%"></i></div>
       </div>
     </a>
@@ -99,9 +99,9 @@
       <summary>Custom mix</summary>
       <div class="chapter-body">
         <div style="display:flex; flex-wrap:wrap; gap:12px; margin-bottom:12px;">
-          <label class="chk"><input type="checkbox" id="cxBe" checked /> Banking &amp; Economy (136)</label>
-          <label class="chk"><input type="checkbox" id="cxCs" checked /> Current &amp; Schemes (56)</label>
-          <label class="chk"><input type="checkbox" id="cxSx" checked /> Static &amp; XAT (64)</label>
+          <label class="chk"><input type="checkbox" id="cxBe" checked /> Banking &amp; Economy (153)</label>
+          <label class="chk"><input type="checkbox" id="cxCs" checked /> Current &amp; Schemes (79)</label>
+          <label class="chk"><input type="checkbox" id="cxSx" checked /> Static &amp; XAT (74)</label>
           <label class="chk"><input type="checkbox" id="cxCa" checked /> Computer (40)</label>
         </div>
         <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom:12px;">
@@ -182,10 +182,10 @@
 
   <div class="toast-wrap" id="toasts"></div>
 
-  <script src="banking-economy/data/questions.js"></script>
-  <script src="current-schemes/data/questions.js"></script>
-  <script src="static-xat/data/questions.js"></script>
-  <script src="computer-aptitude/data/questions.js"></script>
+  <script src="banking-economy/data/questions.js" defer></script>
+  <script src="current-schemes/data/questions.js" defer></script>
+  <script src="static-xat/data/questions.js" defer></script>
+  <script src="computer-aptitude/data/questions.js" defer></script>
   <script>
     const THEME_KEY = "gk.theme";
     const SCALE_KEY = "gk.scale";
@@ -329,7 +329,7 @@
       rd.readAsText(f); e.target.value = "";
     };
 
-    refresh();
+    document.addEventListener("DOMContentLoaded", refresh);
   </script>
   <script src="../../mtt-sync.js" defer></script>
 </body>

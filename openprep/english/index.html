@@ -193,9 +193,9 @@
 
   <div class="toast-wrap" id="toasts"></div>
 
-  <script src="grammar/data/questions.js"></script>
-  <script src="idioms/data/questions.js"></script>
-  <script src="reading/data/questions.js"></script>
+  <script src="grammar/data/questions.js" defer></script>
+  <script src="idioms/data/questions.js" defer></script>
+  <script src="reading/data/questions.js" defer></script>
   <script>
     const THEME_KEY = "english.theme";
     const SCALE_KEY = "english.scale";
@@ -408,7 +408,7 @@
       rd.readAsText(f); e.target.value = "";
     };
 
-    refresh();
+    document.addEventListener("DOMContentLoaded", refresh);
   </script>
 <script src="../../mtt-sync.js" defer></script>
 </body>

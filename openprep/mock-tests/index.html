@@ -757,6 +757,7 @@
   .filter-bar { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 9px; align-items: end; }
   .filter-group label { display: block; font-size: 0.68rem; font-weight: 600; text-transform: uppercase; letter-spacing: .05em; color: var(--text-muted); margin-bottom: 4px; }
   .filter-group select { width: 100%; }
+  #rev-cards-list > .card { content-visibility: auto; contain-intrinsic-size: auto 320px; }
   .sol-pal-mob-btn { display: none; }
   .sol-pal-backdrop { display: none; }
 
@@ -833,6 +834,7 @@
     body, body.locked-viewport { background: #fff !important; color: #000 !important; height: auto !important; overflow: visible !important; display: block !important; }
     header.app-header, .no-print, #calc-panel, .modal-overlay, .exam-sidebar, .rev-subnav, .sol-pal-wrap, #rev-sol-focus, .sol-pal-backdrop, .tag-row, .note-input, #ui-toast { display: none !important; }
     #results.sol-locked { display: block !important; overflow: visible !important; }
+    #rev-cards-list > .card { content-visibility: visible !important; contain-intrinsic-size: none !important; }
     .card { border: 1px solid #888 !important; background: #fff !important; color: #000 !important; break-inside: avoid; box-shadow: none !important; }
     .box-hint, .box-exp { background: #f4f4f4 !important; color: #000 !important; border-left: 3px solid #333 !important; display: block !important; }
     .opt-item.correct { background: #e6f6ec !important; border-color: #15803d !important; font-weight: 700; }
@@ -1335,22 +1337,22 @@
         </div>
         <div id="rev-list-drawer" class="filter-drawer hidden">
           <div class="filter-bar">
-            <div class="filter-group"><label for="f-section">Section</label><select id="f-section" class="ctrl" onchange="renderRevCards()"></select></div>
+            <div class="filter-group"><label for="f-section">Section</label><select id="f-section" class="ctrl" onchange="renderRevCards(true)"></select></div>
             <div class="filter-group"><label for="f-status">Status</label>
-              <select id="f-status" class="ctrl" onchange="renderRevCards()">
+              <select id="f-status" class="ctrl" onchange="renderRevCards(true)">
                 <option value="all">All</option><option value="wrong">Incorrect</option><option value="skip">Skipped</option>
                 <option value="corr">Correct</option><option value="mistake_book">Mistake Book</option><option value="bm">Starred</option><option value="tagged">Tagged / Noted</option>
               </select>
             </div>
-            <div class="filter-group"><label for="f-diff">Difficulty</label><select id="f-diff" class="ctrl" onchange="renderRevCards()"><option value="all">All</option><option value="easy">Easy</option><option value="medium">Medium</option><option value="hard">Hard</option></select></div>
+            <div class="filter-group"><label for="f-diff">Difficulty</label><select id="f-diff" class="ctrl" onchange="renderRevCards(true)"><option value="all">All</option><option value="easy">Easy</option><option value="medium">Medium</option><option value="hard">Hard</option></select></div>
             <div class="filter-group"><label for="f-tag">Tag</label>
-              <select id="f-tag" class="ctrl" onchange="renderRevCards()">
+              <select id="f-tag" class="ctrl" onchange="renderRevCards(true)">
                 <option value="all">All Tags</option><option value="Silly Mistake">Silly Mistake</option><option value="Concept Gap">Concept Gap</option>
                 <option value="Time Pressure">Time Pressure</option><option value="Misread">Misread</option><option value="Guess">Guess</option>
               </select>
             </div>
             <div class="filter-group"><label for="f-sort">Sort</label>
-              <select id="f-sort" class="ctrl" onchange="renderRevCards()">
+              <select id="f-sort" class="ctrl" onchange="renderRevCards(true)">
                 <option value="order">Order</option><option value="slow_desc">Slowest</option><option value="fast_asc">Fastest</option><option value="wrong_slow">Wrong Slowest</option>
               </select>
             </div>
@@ -1458,7 +1460,8 @@ let rev = {
   solReveal: { ans: true, hint: false, exp: false },
   listReveal: { ans: true, hint: false, exp: false },
   whatIf: { skipSlowWrong: false, fixSilly: false, fixConcept: false },
-  lastFiltered: []
+  lastFiltered: [],
+  listLimit: 20
 };
 
 const $ = (id) => document.getElementById(id);
@@ -1953,17 +1956,20 @@ async function loadTests() {
   renderTestList();
 }
 
-async function ensurePaperLoaded(metaOrId) {
+const paperInflight = {};
+async function ensurePaperLoaded(metaOrId, silent) {
   const id = typeof metaOrId === "string" ? metaOrId : metaOrId.id;
   if (testsById[id]) return testsById[id];
+  if (paperInflight[id]) return paperInflight[id];
   const meta = typeof metaOrId === "object" ? metaOrId : catalogPapers.find(p => p.id === id);
   if (!meta || !meta.file) throw new Error("Paper not found in catalog.");
-  showToast("Loading paper…");
-  const res = await fetch(meta.file);
-  if (!res.ok) throw new Error("HTTP " + res.status);
-  const data = await res.json();
-  testsById[data.id] = data;
-  return data;
+  if (!silent) showToast("Loading paper…");
+  const p = fetch(meta.file)
+    .then(res => { if (!res.ok) throw new Error("HTTP " + res.status); return res.json(); })
+    .then(data => { testsById[data.id] = data; return data; })
+    .finally(() => { delete paperInflight[id]; });
+  paperInflight[id] = p;
+  return p;
 }
 function checkAutosaveBanner() {
   const s = safeGet(AUTOSAVE_KEY, null);
@@ -2076,6 +2082,9 @@ function buildPaperCard(t, hist) {
       </div>
     </div>
     ${historyHtml}`;
+  const prefetchPaper = () => { ensurePaperLoaded(t, true).catch(() => {}); };
+  card.addEventListener("pointerenter", prefetchPaper, { once: true });
+  card.addEventListener("focusin", prefetchPaper, { once: true });
   card.onclick = async (e) => {
     if (e.target.closest("[data-hist], .history-box, .card-print-btn")) return;
     try {
@@ -2719,7 +2728,7 @@ function renderQuestion() {
   const passage = getPassageFor(sec, q.passageId);
   if (passage) {
     pPane.classList.remove("hidden"); div.classList.remove("hidden");
-    $("passageContent").innerHTML = (passage.image ? `<img class="passage-image" src="${passage.image}" alt="passage figure">` : "") + renderText(passage.text);
+    $("passageContent").innerHTML = (passage.image ? `<img class="passage-image" loading="lazy" decoding="async" src="${passage.image}" alt="passage figure">` : "") + renderText(passage.text);
     $("scratchpad").value = state.scratch[passage.id] || "";
   } else {
     pPane.classList.add("hidden"); div.classList.add("hidden");
@@ -2731,7 +2740,7 @@ function renderQuestion() {
   if (q.topic) { tb.textContent = q.subtopic ? `${q.topic} • ${q.subtopic}` : q.topic; tb.classList.remove("hidden"); }
   else tb.classList.add("hidden");
 
-  $("qImageWrap").innerHTML = q.image ? `<img class="q-image" src="${q.image}" alt="question figure">` : "";
+  $("qImageWrap").innerHTML = q.image ? `<img class="q-image" loading="lazy" decoding="async" src="${q.image}" alt="question figure">` : "";
   $("qText").innerHTML = renderText(q.text);
   $("qStemScroll").scrollTop = 0;
 
@@ -3064,7 +3073,8 @@ function openAttemptReview(testId, attemptIdx, initialTab) {
     solReveal: { ans: true, hint: false, exp: false },
     listReveal: { ans: true, hint: false, exp: false },
     whatIf: { skipSlowWrong: false, fixSilly: false, fixConcept: false },
-    lastFiltered: []
+    lastFiltered: [],
+    listLimit: 20
   };
   $("hdr-badge").textContent = `Analysis #${attemptIdx + 1}`;
   $("f-section").innerHTML = `<option value="ALL">All Sections</option>` + rev.sectionResults.map(sr => `<option value="${escapeHtml(sr.id)}">${escapeHtml(sr.name)}</option>`).join("");
@@ -3103,13 +3113,28 @@ function switchRevTab(tab, skipUrlSync) {
   }
 }
 function printResults() {
+  const prevLimit = rev.listLimit;
   if (rev.tab === "solutions" && rev.viewMode === "focus") {
     const restore = () => {
       window.removeEventListener("afterprint", restore);
+      rev.listLimit = prevLimit;
       setSolViewMode("focus");
     };
     window.addEventListener("afterprint", restore);
+    rev.listLimit = Infinity;
     setSolViewMode("list");
+    setTimeout(() => window.print(), 60);
+    return;
+  }
+  if (rev.tab === "solutions" && rev.viewMode === "list" && rev.listLimit < (rev.lastFiltered || []).length) {
+    const restore = () => {
+      window.removeEventListener("afterprint", restore);
+      rev.listLimit = prevLimit;
+      renderRevCards();
+    };
+    window.addEventListener("afterprint", restore);
+    rev.listLimit = Infinity;
+    renderRevCards();
     setTimeout(() => window.print(), 60);
     return;
   }
@@ -3533,7 +3558,7 @@ function renderSolFocus() {
   const pPane = $("sol-passage-pane");
   if (cur.passageText || cur.passageImage) {
     pPane.classList.remove("hidden");
-    pPane.innerHTML = (cur.passageImage ? `<img class="passage-image" src="${cur.passageImage}" alt="passage figure">` : "") + renderText(cur.passageText || "");
+    pPane.innerHTML = (cur.passageImage ? `<img class="passage-image" loading="lazy" decoding="async" src="${cur.passageImage}" alt="passage figure">` : "") + renderText(cur.passageText || "");
   } else pPane.classList.add("hidden");
 
   $("btn-sol-blind").classList.toggle("warn", rev.blind);
@@ -3547,7 +3572,7 @@ function renderSolFocus() {
     : cur.isWrong ? `<span class="badge" style="color:var(--red);border-color:var(--red);">Incorrect (−${cur.negativeMarks})</span>`
     : `<span class="badge">Unattempted (0)</span>`;
   $("sol-q-meta").innerHTML = `<strong>Q${cur.gNum}</strong> <span class="badge">${escapeHtml(cur.secName)}</span> ${cur.isTita?'<span class="badge accent">TITA</span>':''} ${cur.topic?`<span class="badge">${escapeHtml(cur.topic)}</span>`:""} ${stBadge} ${!rev.blind?`<span class="badge">Pick: ${formatGivenLabel(cur, cur.given)}</span>`:""} <span class="badge" style="font-family:var(--mono);">${cur.timeSec}s <small style="opacity:.75;">/${cur.secAvgSec}s</small></span> ${cur.isOverTime?'<span class="badge" style="color:var(--amber);border-color:var(--amber);">Slow</span>':''}`;
-  $("sol-q-img").innerHTML = cur.image ? `<img class="q-image" src="${cur.image}" alt="question figure">` : "";
+  $("sol-q-img").innerHTML = cur.image ? `<img class="q-image" loading="lazy" decoding="async" src="${cur.image}" alt="question figure">` : "";
   $("sol-q-stem").innerHTML = renderText(cur.text);
 
   const hideTruth = rev.blind && rev.blindPick === null;
@@ -3613,7 +3638,8 @@ function renderSolFocus() {
   $("sol-q-scroll").scrollTop = 0;
 }
 
-function renderRevCards() {
+function renderRevCards(resetLimit) {
+  if (resetLimit) rev.listLimit = 20;
   const { flat } = getEnrichedFlatQuestions();
   const fs = $("f-section").value, fst = $("f-status").value, fd = $("f-diff").value, ft = $("f-tag").value, fso = $("f-sort").value;
   let arr = flat.filter(x => {
@@ -3634,8 +3660,11 @@ function renderRevCards() {
   else arr.sort((a, b) => a.gNum - b.gNum);
 
   rev.lastFiltered = arr;
+  const limit = rev.listLimit || 20;
+  const visible = arr.slice(0, limit);
+  const rem = arr.length - visible.length;
   $("rev-count-badge").textContent = `Showing ${arr.length} of ${flat.length}`;
-  $("rev-cards-list").innerHTML = arr.length ? arr.map(x => `
+  $("rev-cards-list").innerHTML = visible.length ? visible.map(x => `
     <div class="card">
       <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:8px;">
         <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;">
@@ -3650,8 +3679,8 @@ function renderRevCards() {
           <button class="btn btn-sm" onclick="jumpSolToQ('${escapeHtml(x.id)}')">Split View</button>
         </div>
       </div>
-      ${(x.passageText||x.passageImage)?`<details style="margin-bottom:9px;padding:8px 11px;background:var(--bg-elevated);border-radius:7px;border:1px solid var(--border);"><summary style="cursor:pointer;font-weight:600;">Passage / Data (click to expand)</summary><div style="margin-top:7px;">${x.passageImage?`<img class="passage-image" src="${x.passageImage}" alt="passage">`:""}${renderText(x.passageText||"")}</div></details>`:""}
-      ${x.image?`<img class="q-image" src="${x.image}" alt="question figure">`:""}
+      ${(x.passageText||x.passageImage)?`<details style="margin-bottom:9px;padding:8px 11px;background:var(--bg-elevated);border-radius:7px;border:1px solid var(--border);"><summary style="cursor:pointer;font-weight:600;">Passage / Data (click to expand)</summary><div style="margin-top:7px;">${x.passageImage?`<img class="passage-image" loading="lazy" decoding="async" src="${x.passageImage}" alt="passage">`:""}${renderText(x.passageText||"")}</div></details>`:""}
+      ${x.image?`<img class="q-image" loading="lazy" decoding="async" src="${x.image}" alt="question figure">`:""}
       <div>${renderText(x.text)}</div>
       <div class="opt-list" style="margin-top:9px;">
         ${x.isTita
@@ -3664,9 +3693,10 @@ function renderRevCards() {
         <div class="tag-row">${MISTAKE_TAGS.map(tg=>`<span class="tag-pill ${x.tags.includes(tg)?'active':''}" onclick="toggleMistakeTag('${escapeHtml(x.id)}','${tg}')">${tg}</span>`).join("")}</div>
         <input type="text" class="note-input" placeholder="1-line note for Q${x.gNum}…" value="${escapeHtml(x.note)}" onchange="saveQuestionNote('${escapeHtml(x.id)}', this.value)" />
       </details>
-    </div>`).join("") : `<div class="card">No questions match these filters.</div>`;
+    </div>`).join("") + (rem > 0 ? `<div class="no-print" style="text-align:center;margin:14px 0;"><button class="btn btn-sm" onclick="showMoreRevCards()">Show ${Math.min(20, rem)} more (${rem} left)</button></div>` : "") : `<div class="card">No questions match these filters.</div>`;
 }
-function resetRevFilters() { $("f-section").value="ALL"; $("f-status").value="all"; $("f-diff").value="all"; $("f-tag").value="all"; $("f-sort").value="order"; renderRevCards(); }
+function showMoreRevCards() { rev.listLimit = (rev.listLimit || 20) + 20; renderRevCards(); }
+function resetRevFilters() { $("f-section").value="ALL"; $("f-status").value="all"; $("f-diff").value="all"; $("f-tag").value="all"; $("f-sort").value="order"; renderRevCards(true); }
 function toggleRevAll(k) { rev.listReveal[k] = !rev.listReveal[k]; renderRevCards(); }
 
 function setSavedFilter(k) { rev.savedFilter = k; renderRevBookmarks(); }

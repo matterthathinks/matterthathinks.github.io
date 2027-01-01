@@ -1303,7 +1303,7 @@ window.STATIC_XAT_QUESTIONS = [
     "id": "sx-rrb-035",
     "topic": "Static GK",
     "examTag": "IBPS RRB PO Mains 2025",
-    "prompt": "Under the RTI Act, 2005, what is the standard application fee and keyed authority? <em>[Verify: legally fixed by Appropriate Government rules, not CIC]</em>",
+    "prompt": "Under the Right to Information (RTI) Act, 2005, what is the standard application fee in India, and which authority is keyed in the source memory-based paper?",
     "options": [
       "₹10; fixed by the Parliament",
       "₹10; fixed by the Central Information Commission (CIC)",
@@ -1312,7 +1312,7 @@ window.STATIC_XAT_QUESTIONS = [
       "None of the above"
     ],
     "answer": 1,
-    "explanation": "Memory-based PDF key marks <strong>(b)</strong>. <em>Legal accuracy note:</em> standard Central RTI fee is <strong>₹10</strong>, prescribed by the <strong>Appropriate Government</strong> under Sections 27/28 of the RTI Act, 2005 (not CIC).",
+    "explanation": "Memory-based PDF key marks <strong>(b) ₹10; CIC</strong>. <em>Statutory override note:</em> under <strong>Sections 27(2)(b) and 28(2)(ii)</strong> of the RTI Act, 2005, the standard ₹10 application fee is prescribed by the <strong>Appropriate Government</strong> (Central/State Government) or the <strong>Competent Authority</strong> — <strong>not</strong> by the Central Information Commission (CIC), which is an appellate/adjudicatory body.",
     "type": "mcq",
     "topics": [
       "static-gk"
