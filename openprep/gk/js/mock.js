@@ -58,14 +58,14 @@
       <section id="setupView">
         <div class="book-intro">
           <h1>Concept Sprint</h1>
-          <p>Timed checks across ${totalPool} built-in GA, Static GK &amp; Computer Aptitude drill &amp; PYQ questions — or launch the full 588-Q exam PYQ pool below.</p>
+          <p>Timed checks across ${totalPool} built-in GA, Static GK &amp; Computer Aptitude drill &amp; PYQ questions — or launch the full 1,554-Q exam PYQ pool below.</p>
         </div>
 
         <div class="preset-grid">
           <button class="preset" data-n="10" data-s="30"><strong>10 questions</strong><span>5 min · rapid recall</span></button>
           <button class="preset" data-n="20" data-s="30"><strong>20 questions</strong><span>10 min · mixed sprint</span></button>
           <button class="preset" data-n="${totalPool}" data-s="35"><strong>All ${totalPool} questions</strong><span>Full concept deck</span></button>
-          <a class="preset" href="../mock-tests/topic-drill.html?pillar=ga" style="border-color:var(--accent);background:var(--accent-soft);"><strong>588 Exam PYQs →</strong><span>CAT, XAT, SNAP, SBI &amp; RBI live pool</span></a>
+          <a class="preset" href="../mock-tests/topic-drill.html?pillar=ga" style="border-color:var(--accent);background:var(--accent-soft);"><strong>1,554 Exam PYQs →</strong><span>XAT, SNAP, SBI, IBPS, RRB, RBI &amp; SEBI live pool</span></a>
         </div>
 
         <details class="chapter">
@@ -200,7 +200,7 @@
       <div class="wt-row" style="margin-top:14px;">
         <button class="btn btn-primary" id="rAgain">New sprint</button>
         <button class="btn" id="rShare">Share score</button>
-        <a class="btn" href="../mock-tests/topic-drill.html?pillar=ga">Drill 543 PYQs →</a>
+        <a class="btn" href="../mock-tests/topic-drill.html?pillar=ga">Drill 1,554 PYQs →</a>
       </div>
     </div>
     <div class="mtt-sub-card">

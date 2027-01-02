@@ -1,0 +1,2349 @@
+{
+  "id": "ibps-rrb-po-pre-2020",
+  "family": "ibps-rrb",
+  "post": "po",
+  "stage": "pre",
+  "kind": "pyq",
+  "exam": "ibps-rrb-po",
+  "examType": "IBPS RRB PO",
+  "year": 2020,
+  "date": null,
+  "slot": null,
+  "title": "IBPS RRB PO Prelims 2020",
+  "instructions": [
+    "80 questions across Reasoning Ability (40 Qs) and Quantitative Aptitude (40 Qs).",
+    "Composite time: 45 minutes. Marking: +1 / −0.25."
+  ],
+  "sections": [
+    {
+      "id": "re",
+      "name": "Reasoning Ability",
+      "durationMinutes": 25,
+      "passages": [
+        {
+          "id": "p1",
+          "title": "Directions (Q2–Q6)",
+          "text": "Study the following information carefully and answer the question given below-<br>Eight persons live in a building of four floors such that ground floor is numbered 1 and floor above it is 2<br>and so on up to 4th floor. Each of the floor consist of 2 flats as flat-P, which is in west of flat Q. Flat-P of floor-<br>2 is immediately above flat-P of floor-1 and immediately below flat-P of floor-3 and in the same way flat-Q<br>of each floor follow same pattern.<br>A lives on an even numbered floor. A lives just above the flat of E. B lives to the west of E. One floor gap<br>between D and C. H lives in the east of D. G lives on the 3rd floor. Both F and C live in the different flats."
+        },
+        {
+          "id": "p2",
+          "title": "Directions (Q7–Q11)",
+          "text": "Study the following information carefully and answer the questions given below:<br>In a certain code language<br>‘plan to go exam’ is coded as ‘oj kr mn pc’<br>‘exam today easy’ is coded as ‘si oj ly’<br>‘plan your exam today’ is coded as ‘zm oj si mn ’<br>‘make your plan today’ is coded as ‘zm si mn rk’"
+        },
+        {
+          "id": "p3",
+          "title": "Directions (Q13–Q15)",
+          "text": "Study the information carefully and answer the questions given below.<br>Point P is 26m west of point S. Point G is 52m north of point P. Point M is 39m east of point G and point K<br>is 13m south of point G. Point H is 39m north of point S."
+        },
+        {
+          "id": "p4",
+          "title": "Directions (Q16–Q20)",
+          "text": "Study the following information carefully and answer the question given below-<br>Seven persons D, G, P, L, J, U and Q are sitting in a row facing to the north. They all have of different ages. D<br>sits 3rd from one of the extreme ends of the row. Q sits 2nd to the right of D. The number of persons sit to<br>the left of Q is same as the number of persons sit to the right of G, who is 20 years old. P sits 4th to the left<br>of the one who is 35 years old. Q is not 35 years old. Total age of immediate neighbours of D is 75 years. J<br>is 30 years old. P is 20 year older than one of his immediate neighbours. U sits to the right of L, who sits<br>immediate to the left of the one who is 25 years old. Q is 5 year younger than P."
+        },
+        {
+          "id": "p5",
+          "title": "Directions (Q22–Q26)",
+          "text": "Study the following information carefully and answer the question given below-<br>Ten boxes are placed one above the other. Four boxes are placed between J and M. Two boxes are placed<br>between J and k, which placed above of the J. L is placed just below K. The number of boxes between L and<br>M is same the number of boxes between M and Q. T is placed just above Q. Y is placed just above O. X is<br>adjacent to M. P is placed below X."
+        },
+        {
+          "id": "p6",
+          "title": "Directions (Q27–Q31)",
+          "text": "Study the following information carefully and answer the question given below-<br>A certain number of persons sit in a row facing to the north direction. L sits 3rd to the left of M. Five persons<br>sit between M and N. J sits immediate to the right of M. Three persons sit between Q and J. Q does not sit<br>next to N. N is 7th from one of the ends. The number of persons sit to the right of Q is four more than the<br>persons who sit to the left of N. K sits 2nd from one of the ends and sit to the right of M."
+        },
+        {
+          "id": "p7",
+          "title": "Directions (Q32–Q35)",
+          "text": "In these questions, relationships between different elements are shown in the<br>statements. These statements are followed by two conclusions. Give answer<br>(a) If only conclusion I follows.<br>(b) If only conclusion II follows.<br>(c) If either conclusion I or II follows<br>(d) If neither conclusion I nor II follows.<br>(e) If both conclusions I and II follow."
+        },
+        {
+          "id": "p8",
+          "title": "Directions (Q36–Q40)",
+          "text": "Study the following information carefully and answer the question given below-<br>Nine persons sit around a circular table. Some of them are facing to the centre while some are facing outside<br>the centre. C sits 2nd to the right of A, who faces inside. Two persons sit between C and G. J sits 3rd to the<br>left of G. L sits 2nd to the left of J, who does not sit next to C. B sits 3rd to the right of L and is an immediate<br>neighbour of P. K sits 4th to the right of H, who does not sit near J. Both B and P face same direction as A. C<br>and G face opposite direction to each other. K does not face outside."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ibps-rrb-po-pre-2020__re-01",
+          "passageId": null,
+          "type": "mcq",
+          "text": "If 2 is subtracted from each even digit and 1 is added to each odd digit in the given number<br>‘2145673’, then how many digits will appear more than one in the new number thus formed?",
+          "image": null,
+          "options": [
+            "None",
+            "One",
+            "Two",
+            "Three",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "year-age-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) Two</strong><br>2 1 4 5 6 7 3<br>0 2 2 6 4 8 4<br>Solutions (2-6):<br>Floors<br>Flat-P<br>Flat-Q<br>D<br>H<br>G<br>F<br>C<br>A<br>B<br>E"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__re-02",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Who among the following lives just below the flat in which G lives?",
+          "image": null,
+          "options": [
+            "B",
+            "C",
+            "A",
+            "Both (b) and (c)",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "floor-flat",
+          "subtopic": "floor-and-flat",
+          "topics": [
+            "floor-flat"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) C</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__re-03",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "How many floors gap between B and H?",
+          "image": null,
+          "options": [
+            "None",
+            "Two",
+            "One",
+            "Either (a) or (c)",
+            "Either (b) or (c)"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "floor-flat",
+          "subtopic": "floor-and-flat",
+          "topics": [
+            "floor-flat"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) Two</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__re-04",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "What is the direction of G with respect to E?",
+          "image": null,
+          "options": [
+            "South",
+            "North-east",
+            "North",
+            "East",
+            "North-west"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "floor-flat",
+          "subtopic": "floor-and-flat",
+          "topics": [
+            "floor-flat"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) North-west</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__re-05",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Which of the following floor does C lives?",
+          "image": null,
+          "options": [
+            "Floor-1",
+            "Floor-4",
+            "Floor-3",
+            "Floor-2",
+            "None of these 2"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "floor-flat",
+          "subtopic": "floor-and-flat",
+          "topics": [
+            "floor-flat"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) Floor-2</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__re-06",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Which of the following is true regarding H?",
+          "image": null,
+          "options": [
+            "Floor 4 – Flat P",
+            "Floor3 – Flat Q",
+            "Floor 2- Flat P",
+            "Floor4- Flat Q",
+            "Floor1- Flat Q"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "floor-flat",
+          "subtopic": "floor-and-flat",
+          "topics": [
+            "floor-flat"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) Floor4- Flat Q</strong><br>utions (7-11):<br>Words<br>Codes<br>Plan<br>mn<br>To<br>kr/pc<br>Go<br>pc/kr<br>Exam<br>oj<br>Easy<br>ly<br>Today<br>si<br>Your<br>zm<br>Make<br>rk"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__re-07",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "What is the code of ‘make’ as per the given code language?",
+          "image": null,
+          "options": [
+            "zm",
+            "mn",
+            "rk",
+            "pc",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "coding-decoding",
+          "subtopic": "chinese-substitution",
+          "topics": [
+            "coding-decoding"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) rk</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__re-08",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "What is the code of ‘exam’ as per the given code language?",
+          "image": null,
+          "options": [
+            "rk",
+            "pc",
+            "kr",
+            "oj",
+            "None of these"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "coding-decoding",
+          "subtopic": "chinese-substitution",
+          "topics": [
+            "coding-decoding"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) oj</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__re-09",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "What is the code of ‘go’ as per the given code language?",
+          "image": null,
+          "options": [
+            "pc",
+            "si",
+            "kr",
+            "either ‘pc’ or ‘kr’",
+            "None of these"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "coding-decoding",
+          "subtopic": "chinese-substitution",
+          "topics": [
+            "coding-decoding"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) either ‘pc’ or ‘kr’</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__re-10",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "What is the code of ‘exam today’ as per the given code language?",
+          "image": null,
+          "options": [
+            "si oj",
+            "mn kr",
+            "lv si",
+            "zm oj",
+            "None of these 3"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "coding-decoding",
+          "subtopic": "chinese-substitution",
+          "topics": [
+            "coding-decoding"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) si oj</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__re-11",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "If ‘easy to plan’ is coded as ‘mn ly pc’ then what is the code of ‘go’ as per the given code<br>language?",
+          "image": null,
+          "options": [
+            "pc",
+            "zm",
+            "kr",
+            "mn",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "coding-decoding",
+          "subtopic": "chinese-substitution",
+          "topics": [
+            "coding-decoding"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) kr</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__re-12",
+          "passageId": null,
+          "type": "mcq",
+          "text": "How many pairs of letters are there in the word “GRANDUAL” each of which have as many<br>letters between them in the word as they have between them in the English alphabetical series??",
+          "image": null,
+          "options": [
+            "Three",
+            "Four",
+            "Two",
+            "One",
+            "Five"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "alpha-numeric-series",
+          "subtopic": "word-pair-formation",
+          "topics": [
+            "alpha-numeric-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) Two</strong><br>Solutions (13-15):"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__re-13",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "In which direction point P with respect to point M?",
+          "image": null,
+          "options": [
+            "South",
+            "South-east",
+            "North-east",
+            "East",
+            "None of these"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "direction-sense",
+          "subtopic": "distance-direction",
+          "topics": [
+            "direction-sense"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) None of these</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__re-14",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "What is the shortest distance between point K and point H?",
+          "image": null,
+          "options": [
+            "13m",
+            "26m",
+            "39m",
+            "25m",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "direction-sense",
+          "subtopic": "distance-direction",
+          "topics": [
+            "direction-sense"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 26m</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__re-15",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "If Point Z is 13m north of point H, then what is the distance between point M and point Z?",
+          "image": null,
+          "options": [
+            "13m",
+            "26m",
+            "39m",
+            "25m",
+            "None of these 4"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "direction-sense",
+          "subtopic": "distance-direction",
+          "topics": [
+            "direction-sense"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) 13m</strong><br>utions (16-20):"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__re-16",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "The number of persons sit between L and Q is same as the number of persons sit between P<br>and ____?",
+          "image": null,
+          "options": [
+            "D",
+            "G",
+            "U",
+            "Q",
+            "None of these"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "linear-seating",
+          "subtopic": "single-row",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) D</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__re-17",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "What is the position of J with respect to Q?",
+          "image": null,
+          "options": [
+            "2nd to the left",
+            "Immediate left",
+            "Immediate right",
+            "4th to the left",
+            "3rd to the right"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "linear-seating",
+          "subtopic": "single-row",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) 4th to the left</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__re-18",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "Four of the following five are alike in a certain way and so form a group. Find the one who does<br>not belong to that group?",
+          "image": null,
+          "options": [
+            "P",
+            "G",
+            "J",
+            "L",
+            "U"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "linear-seating",
+          "subtopic": "single-row",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) U</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__re-19",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "Who among the following is 40 years old?",
+          "image": null,
+          "options": [
+            "L",
+            "P",
+            "D",
+            "U",
+            "None of these"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "linear-seating",
+          "subtopic": "single-row",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) L</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__re-20",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "Which of the following statement is true?",
+          "image": null,
+          "options": [
+            "J sits to the right of L",
+            "D sits 3rd to the right of G",
+            "P sits at one of the extreme ends",
+            "None is true",
+            "Q sits immediate right of the one who is 35 years old 5"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "linear-seating",
+          "subtopic": "single-row",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) Q sits immediate right of the one who is 35 years old 5</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__re-21",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Study the following information carefully and answer the given questions.<br>Six persons i.e. P, Q, R, S, T and U was born on different days of the same week starting from Monday to<br>Saturday, but not necessarily in the same order. P was born on Friday. Two persons were born between U<br>and P. One person was born between R and S. If T was born immediate before S, then who among the<br>following person was born on Wednesday?",
+          "image": null,
+          "options": [
+            "U",
+            "R",
+            "S",
+            "T",
+            "None of these"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "day-week-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) T</strong><br>Days<br>Persons<br>Monday<br>Q<br>Tuesday<br>U<br>Wednesday<br>T<br>Thursday<br>S<br>Friday<br>P<br>Saturday<br>R<br>Solutions (22-26):<br>Boxes<br>T<br>Q<br>Y<br>O<br>M<br>X<br>K<br>L<br>P<br>J"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__re-22",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "How many boxes are placed between O and L?",
+          "image": null,
+          "options": [
+            "One",
+            "More than Five",
+            "Four",
+            "Three",
+            "Two"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "box-stack",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) Three</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__re-23",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "Four of the following five are alike in a certain way and so form a group. Find the one who does<br>not belong to that group?",
+          "image": null,
+          "options": [
+            "T-Y",
+            "X-L",
+            "K-P",
+            "Q-O",
+            "M-Q"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "box-stack",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) M-Q</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__re-24",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "Which of the following statement is true?",
+          "image": null,
+          "options": [
+            "L is 3rd from the topmost position",
+            "Two boxes placed between K and M",
+            "Q is above P",
+            "T is placed at bottommost position",
+            "Three boxes placed between Y and M 6"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "box-stack",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) Q is above P</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__re-25",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "What is the position of Y from the bottommost?",
+          "image": null,
+          "options": [
+            "Seven",
+            "Eight",
+            "Six",
+            "Five",
+            "Three"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "box-stack",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) Eight</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__re-26",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "If T and O interchange their positions then which among the following box is placed just below<br>O?",
+          "image": null,
+          "options": [
+            "Y",
+            "X",
+            "K",
+            "Q",
+            "None of these"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "box-stack",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) Q</strong><br>utions (27-31):"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__re-27",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "How many persons sit in the above arrangement?",
+          "image": null,
+          "options": [
+            "25",
+            "26",
+            "28",
+            "24",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "linear-seating",
+          "subtopic": "uncertain-number",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 28</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__re-28",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "If two persons sit between X and N, then what is the position of X with respect to L?",
+          "image": null,
+          "options": [
+            "4th to the left",
+            "6th to the left",
+            "5th to the right",
+            "3rd to the left",
+            "7th to the left"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "linear-seating",
+          "subtopic": "uncertain-number",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 6th to the left</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__re-29",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "How many persons sit between L and J?",
+          "image": null,
+          "options": [
+            "Five",
+            "None of these",
+            "Seven",
+            "Four",
+            "Three 7"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "linear-seating",
+          "subtopic": "uncertain-number",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) Three 7</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__re-30",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "What is the position of L with respect to Q?",
+          "image": null,
+          "options": [
+            "8th to the right",
+            "8th to the left",
+            "6th to the right",
+            "5th to the left",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "linear-seating",
+          "subtopic": "uncertain-number",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 8th to the left</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__re-31",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "How many persons sit to the right of the one, who sits immediate left of J?",
+          "image": null,
+          "options": [
+            "Ten",
+            "Seven",
+            "None of these",
+            "Eight",
+            "Eleven"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "linear-seating",
+          "subtopic": "uncertain-number",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) None of these</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__re-32",
+          "passageId": "p7",
+          "type": "mcq",
+          "text": "Statements: Z > O = G &lt; I  S > P<br>Conclusions: I. S > O<br>II. P > G",
+          "image": null,
+          "options": [
+            "If only conclusion I follows.",
+            "If only conclusion II follows.",
+            "If either conclusion I or II follows",
+            "If neither conclusion I nor II follows.",
+            "If both conclusions I and II follow."
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "inequalities-coded",
+          "subtopic": "direct-inequality",
+          "topics": [
+            "inequalities-coded"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) If only conclusion I follows.</strong><br>I. S > O (True)<br>II. P > G(False)"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__re-33",
+          "passageId": "p7",
+          "type": "mcq",
+          "text": "Statements: K  M > W  T  Y&lt; Q<br>Conclusions: I. T &lt; Q<br>II. T &lt; K",
+          "image": null,
+          "options": [
+            "If only conclusion I follows.",
+            "If only conclusion II follows.",
+            "If either conclusion I or II follows",
+            "If neither conclusion I nor II follows.",
+            "If both conclusions I and II follow."
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "inequalities-coded",
+          "subtopic": "direct-inequality",
+          "topics": [
+            "inequalities-coded"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) If both conclusions I and II follow.</strong><br>I. T &lt; Q (True)<br>II. T &lt; K (True)"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__re-34",
+          "passageId": "p7",
+          "type": "mcq",
+          "text": "Statement: J  V &lt; R > M, L> M = I  H<br>Conclusions: I. V  H<br>II. H  M",
+          "image": null,
+          "options": [
+            "If only conclusion I follows.",
+            "If only conclusion II follows.",
+            "If either conclusion I or II follows",
+            "If neither conclusion I nor II follows.",
+            "If both conclusions I and II follow."
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "inequalities-coded",
+          "subtopic": "direct-inequality",
+          "topics": [
+            "inequalities-coded"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) If only conclusion II follows.</strong><br>I. V  H(False)<br>II. H  M (True)"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__re-35",
+          "passageId": "p7",
+          "type": "mcq",
+          "text": "Statement: I = H  B  N &lt; D > L<br>Conclusions: I. B &lt; N<br>II. L > H",
+          "image": null,
+          "options": [
+            "If only conclusion I follows.",
+            "If only conclusion II follows.",
+            "If either conclusion I or II follows",
+            "If neither conclusion I nor II follows.",
+            "If both conclusions I and II follow."
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "inequalities-coded",
+          "subtopic": "direct-inequality",
+          "topics": [
+            "inequalities-coded"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) If neither conclusion I nor II follows.</strong><br>I. B &lt; N (False)<br>II. L > H (False)<br>Solutions (36-40):"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__re-36",
+          "passageId": "p8",
+          "type": "mcq",
+          "text": "What is the position of P with respect to K?",
+          "image": null,
+          "options": [
+            "3rd to the right",
+            "2nd to the left",
+            "Immediate left",
+            "3rd to the left",
+            "5th to the right"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "circular-seating",
+          "subtopic": "in-out-mixed",
+          "topics": [
+            "circular-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) 3rd to the left</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__re-37",
+          "passageId": "p8",
+          "type": "mcq",
+          "text": "How many persons sit between J and H, when counted from<br>the left of H?",
+          "image": null,
+          "options": [
+            "Five",
+            "Six",
+            "Four",
+            "One",
+            "Three"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "circular-seating",
+          "subtopic": "in-out-mixed",
+          "topics": [
+            "circular-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) Three</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__re-38",
+          "passageId": "p8",
+          "type": "mcq",
+          "text": "Four of the following five are alike in a certain way and so form a group. Find the one who does<br>not belong to that group?",
+          "image": null,
+          "options": [
+            "C-H",
+            "L-K",
+            "B-J",
+            "H-L",
+            "B-P"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "circular-seating",
+          "subtopic": "in-out-mixed",
+          "topics": [
+            "circular-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) H-L</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__re-39",
+          "passageId": "p8",
+          "type": "mcq",
+          "text": "How many persons sit between G and H, when counted from the left of G?",
+          "image": null,
+          "options": [
+            "Three",
+            "Five",
+            "Two",
+            "Four",
+            "None of these"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "circular-seating",
+          "subtopic": "in-out-mixed",
+          "topics": [
+            "circular-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) None of these</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__re-40",
+          "passageId": "p8",
+          "type": "mcq",
+          "text": "How many persons face outside from the centre?",
+          "image": null,
+          "options": [
+            "Three",
+            "Four",
+            "None of these",
+            "Six",
+            "Five 9"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "circular-seating",
+          "subtopic": "in-out-mixed",
+          "topics": [
+            "circular-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) Four</strong>"
+        }
+      ]
+    },
+    {
+      "id": "qa",
+      "name": "Quantitative Aptitude",
+      "durationMinutes": 20,
+      "passages": [
+        {
+          "id": "p1",
+          "title": "Directions (Q1–Q6)",
+          "text": "Pie chart shows the percentage distribution of total students appeared in six<br>different shifts of an exam. Study the pie chart given below and answer the following questions.<div style=\"overflow-x:auto;margin:10px 0;\"><svg viewBox=\"0 0 420 250\" style=\"width:100%;max-width:420px;height:auto;display:block;margin:auto;font-family:system-ui,sans-serif;\"><text x=\"210.0\" y=\"20\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"currentColor\">Students Appeared in Six Shifts</text><text x=\"210.0\" y=\"34\" text-anchor=\"middle\" font-size=\"10\" fill=\"currentColor\" fill-opacity=\"0.72\">Total = 5,500</text><path d=\"M 128.0 132.0 L 128.0 46.0 A 86 86 0 0 1 209.8 105.4 Z\" fill=\"#0284c7\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.5\"/><text x=\"159.8\" y=\"91.7\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#fff\">20%</text><path d=\"M 128.0 132.0 L 209.8 105.4 A 86 86 0 0 1 194.3 186.8 Z\" fill=\"#f59e0b\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.5\"/><text x=\"181.2\" y=\"145.7\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#fff\">16%</text><path d=\"M 128.0 132.0 L 194.3 186.8 A 86 86 0 0 1 77.5 201.6 Z\" fill=\"#16a34a\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.5\"/><text x=\"134.8\" y=\"189.3\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#fff\">24%</text><path d=\"M 128.0 132.0 L 77.5 201.6 A 86 86 0 0 1 43.5 148.1 Z\" fill=\"#dc2626\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.5\"/><text x=\"82.3\" y=\"164.5\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#fff\">12%</text><path d=\"M 128.0 132.0 L 43.5 148.1 A 86 86 0 0 1 50.2 95.4 Z\" fill=\"#7c3aed\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.5\"/><text x=\"74.2\" y=\"128.7\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#fff\">10%</text><path d=\"M 128.0 132.0 L 50.2 95.4 A 86 86 0 0 1 128.0 46.0 Z\" fill=\"#0d9488\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.5\"/><text x=\"99.0\" y=\"89.8\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#fff\">18%</text><rect x=\"246\" y=\"53\" width=\"11\" height=\"11\" rx=\"2\" fill=\"#0284c7\"/><text x=\"262\" y=\"62\" font-size=\"10.2\" fill=\"currentColor\">I (20%)</text><rect x=\"246\" y=\"76\" width=\"11\" height=\"11\" rx=\"2\" fill=\"#f59e0b\"/><text x=\"262\" y=\"85\" font-size=\"10.2\" fill=\"currentColor\">II (16%)</text><rect x=\"246\" y=\"99\" width=\"11\" height=\"11\" rx=\"2\" fill=\"#16a34a\"/><text x=\"262\" y=\"108\" font-size=\"10.2\" fill=\"currentColor\">III (24%)</text><rect x=\"246\" y=\"122\" width=\"11\" height=\"11\" rx=\"2\" fill=\"#dc2626\"/><text x=\"262\" y=\"131\" font-size=\"10.2\" fill=\"currentColor\">IV (12%)</text><rect x=\"246\" y=\"145\" width=\"11\" height=\"11\" rx=\"2\" fill=\"#7c3aed\"/><text x=\"262\" y=\"154\" font-size=\"10.2\" fill=\"currentColor\">V (10%)</text><rect x=\"246\" y=\"168\" width=\"11\" height=\"11\" rx=\"2\" fill=\"#0d9488\"/><text x=\"262\" y=\"177\" font-size=\"10.2\" fill=\"currentColor\">VI (18%)</text></svg></div>"
+        },
+        {
+          "id": "p2",
+          "title": "Directions (Q12–Q16)",
+          "text": "In the given questions, two equations (I) & (II) are given. You have to solve both<br>the equations and mark the answer accordingly."
+        },
+        {
+          "id": "p3",
+          "title": "Directions (Q17–Q22)",
+          "text": "Study the table given below and answer the following questions.<br>Table gives information about total number of students in 3 different schools in 1999 & 2000 and also gives<br>information about total number of girls in these 3 schools in 1999 & 2000.<br>School<br>Year<br>1999<br>2000<br>Total students Total Girls Total students Total girls<br>A<br>B<br>C<br>Note: Total students in any school in any year = Total (Boys + Girls) in that school in that year.<div style=\"overflow-x:auto;margin:10px 0;\"><div style=\"font-size:0.92em;font-weight:600;margin-bottom:4px;\">Total Students = Boys + Girls</div><table class=\"data-tbl\"><thead><tr><th>School</th><th>1999 Total</th><th>1999 Girls</th><th>2000 Total</th><th>2000 Girls</th></tr></thead><tbody><tr><td><strong>A</strong></td><td>720</td><td>360</td><td>900</td><td>450</td></tr><tr><td><strong>B</strong></td><td>360</td><td>180</td><td>600</td><td>180</td></tr><tr><td><strong>C</strong></td><td>450</td><td>270</td><td>400</td><td>120</td></tr></tbody></table></div>"
+        },
+        {
+          "id": "p4",
+          "title": "Directions (Q23–Q27)",
+          "text": "In the following questions, calculate quantity<br>I and quantity II, compare them and answer according to the<br>following options.<br>(a) If Quantity I > Quantity II<br>(b) If Quantity I &lt; Quantity II<br>(c) If Quantity I ≥ Quantity II<br>(d) if Quantity I ≤ Quantity II<br>(e) if Quantity I = Quantity II or no relation can be established"
+        },
+        {
+          "id": "p5",
+          "title": "Directions (Q35–Q40)",
+          "text": "Find the value of (?) in the following number series."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ibps-rrb-po-pre-2020__qa-01",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Find average number of students appeared in shift I, II & IV of the exam.",
+          "image": null,
+          "options": [
+            "1040",
+            "900",
+            "720",
+            "1140",
+            "880"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "pie-chart",
+          "topics": [
+            "bar-line-pie",
+            "averages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) 880</strong><br>Required average =<br>3 × (5,500 ×<br>20+16+12<br>) = 880"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__qa-02",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Find the central angle for students appeared in shift II of the examination.",
+          "image": null,
+          "options": [
+            "64.2 ̊",
+            "48 ̊",
+            "57.6 ̊",
+            "43.6 ̊",
+            "52.8 ̊"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "pie-chart",
+          "topics": [
+            "bar-line-pie"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 57.6 ̊</strong><br>Required angle =<br>100 × 360 ̊ = 57.6 ̊"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__qa-03",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Find total number of students appeared in shift V & VI together of the examination.",
+          "image": null,
+          "options": [
+            "1740",
+            "1600",
+            "1820",
+            "1960",
+            "1540 I 20% II 16% III 24% IV 12% V 10% VI 18% Total students appeared in exam - 5500 10"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "pie-chart",
+          "topics": [
+            "bar-line-pie"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) 1540 I 20% II 16% III 24% IV 12% V 10% VI 18% Total students appeared in exam - 5500 10</strong><br>Required number of students = 5,500 ×<br>10+18<br>100 = 1,540"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__qa-04",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Students appeared in shift III & IV together of the examination are what percent more or less<br>than students appeared in shift I of the examination?",
+          "image": null,
+          "options": [
+            "90%",
+            "80%",
+            "70%",
+            "50%",
+            "60%"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "pie-chart",
+          "topics": [
+            "bar-line-pie",
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 80%</strong><br>Students appeared in shift III & IV together of the examination = 5,500 ×<br>(24+12)<br>100 = 1,980<br>Students appeared in shift I of the examination = 5,500 ×<br>100 = 1,100<br>Required percentage =<br>1980−1100<br>1100<br>× 100 = 80%<br>Or, required percentage =<br>(24+12)−20<br>× 100 = 80%"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__qa-05",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Find ratio of students appeared in shift IV & VI together of the examination to students<br>appeared in shift II & III together of the examination.",
+          "image": null,
+          "options": [
+            "3:4",
+            "5:7",
+            "4:3",
+            "7:5",
+            "None of the above."
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "pie-chart",
+          "topics": [
+            "bar-line-pie",
+            "ratio-proportion"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) 3:4</strong><br>Students appeared in shift IV & VI together of the examination = 5,500 ×<br>12+18<br>100 = 1,650<br>Students appeared in shift II & III together of the examination = 5,500 ×<br>16+24<br>100 = 2,200<br>Required ratio =<br>1650<br>2200 = 3:4<br>Or required ratio =<br>(12+18)<br>(16+24) = 3 : 4"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__qa-06",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Students appeared in shift I & VI together of the examination are how much more or less than<br>students appeared in shift III & V together of the examination?",
+          "image": null,
+          "options": [
+            "330",
+            "150",
+            "360",
+            "280",
+            "220"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "pie-chart",
+          "topics": [
+            "bar-line-pie"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) 220</strong><br>Students appeared in shift I & VI together of the examination = 5,500 ×<br>20+18<br>100 = 2,090<br>Students appeared in shift III & V together of the examination = 5,500 ×<br>10+24<br>= 1,870<br>Required difference = 2090 −1870 = 220"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__qa-07",
+          "passageId": null,
+          "type": "mcq",
+          "text": "A vessel contains mixture of milk and water in the ratio of 7:1 respectively. 24 liters mixture<br>is removed from the vessel and if the quantity of remaining milk in the vessel is 56 liters, then find<br>quantity of water in the vessel initially.",
+          "image": null,
+          "options": [
+            "11 liters",
+            "15 liters",
+            "12 liters",
+            "9 liters",
+            "8 liters"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "mixtures-alligation",
+          "subtopic": "two-vessel-mixing",
+          "topics": [
+            "mixtures-alligation"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) 11 liters</strong><br>ATQ,<br>Let quantity of milk and water in the vessel initially be 7x liters & x liters respectively.<br>ATQ,<br>(7x−24 ×<br>7x<br>8x) = 56<br>x= 11"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__qa-08",
+          "passageId": null,
+          "type": "mcq",
+          "text": "A & B together can complete a piece of work in 9 days. Time taken by A alone to complete the<br>same work is 7.5 days less than time taken by B alone to complete the same work. In how many<br>days B alone will complete<br>9 of the work?",
+          "image": null,
+          "options": [
+            "8 days",
+            "6 days",
+            "7 days",
+            "5 days",
+            "4 days 11"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "time-work-pipes",
+          "subtopic": "efficiency",
+          "topics": [
+            "time-work-pipes"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) 5 days</strong><br>Let time taken by B alone to complete the work be x days.<br>So, time taken by A alone to complete the same work = (x−7.5) days<br>ATQ,<br>x−7.5 +<br>x=<br>x= 3,<br>x cannot be 3 as time taken by A alone cannot be negative.<br>Required time =<br>1×2<br>= 5 days"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__qa-09",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Ratio of ages of A and B, 4 years later is 8:9 respectively. If average of present ages of A & B is<br>47 years, then find difference in present ages of A & B.",
+          "image": null,
+          "options": [
+            "5 years",
+            "6 years",
+            "3 years",
+            "2 years",
+            "4 years"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "averages",
+          "subtopic": "age-problems",
+          "topics": [
+            "averages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 6 years</strong><br>Let ages of A & B, 4 years later be 8x years & 9x years respectively.<br>ATQ,<br>(8x−4) + (9x−4) = 47 × 2<br>17x= 102<br>x= 6 years<br>Required difference = 9x−8x = 6 years"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__qa-10",
+          "passageId": null,
+          "type": "mcq",
+          "text": "There are 75% boys out of total students (boys + girls) in a school and 39% of the total<br>students of the school went on a picnic. If 32% of the total boys went on a picnic, then find what<br>percent of total girls went on a picnic?",
+          "image": null,
+          "options": [
+            "60%",
+            "90%",
+            "75%",
+            "80%",
+            "50%"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "percentages",
+          "subtopic": "basic-percent",
+          "topics": [
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) 60%</strong><br>Let total students in the school be 100x.<br>So, number of students went on the picnic = 39x<br>And, number of boys went on the picnic = 75x×<br>100 = 24x<br>So, number of girls went on the picnic = 39x−24x = 15x<br>Required percentage =<br>15x<br>25x× 100 = 60%"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__qa-11",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Number of passed students in an exam in section A & B are 240 & 210 respectively. If in section<br>A 40% of the total students got failed and in section B 30% of the total students got failed, then find<br>difference between total number of students in section A & B.",
+          "image": null,
+          "options": [
+            "40",
+            "80",
+            "150",
+            "120",
+            "100"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "percentages",
+          "subtopic": "basic-percent",
+          "topics": [
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) 100</strong><br>Total number of students in section A = (240 ×<br>60 ) = 400<br>Total number of students in section B = (210 ×<br>70 ) = 300<br>Required difference = 400 −300 = 100"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__qa-12",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "I. x2 + 9x + 20 = 0<br>II. 8y2 −15y + 7 = 0",
+          "image": null,
+          "options": [
+            "x &lt; y",
+            "x > y",
+            "x ≤y",
+            "x ≥y",
+            "x = y or no relation."
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "quadratics",
+          "subtopic": "roots-discriminant",
+          "topics": [
+            "quadratics"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) x &lt; y</strong><br>I. x2 + 9x+ 20 = 0<br>x2 + 5x+ 4x+ 20 = 0<br>x(x+ 5) + 4(x+ 5) = 0<br>(x+ 5)(x+ 4) = 0<br>x= −4, −5<br>II. 8y2 −15y+ 7 = 0<br>8y2 −8y−7y+ 7 = 0<br>8y(y−1) −7(y−1) = 0<br>(y−1)(8y−7) = 0<br>y= 1,<br>So, x&lt; y."
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__qa-13",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "I. x2 −11x + 30 = 0<br>II. y2 + 12y + 36 = 0",
+          "image": null,
+          "options": [
+            "x &lt; y",
+            "x > y",
+            "x ≤y",
+            "x ≥y",
+            "x = y or no relation. 12"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "quadratics",
+          "subtopic": "roots-discriminant",
+          "topics": [
+            "quadratics"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) x > y</strong><br>I. x2 −11x+ 30 = 0<br>x2 −6x−5x+ 30 = 0<br>x(x−6) −5(x−6) = 0<br>(x−6)(x−5) = 0<br>x= 5, 6<br>II. y2 + 12y+ 36 = 0<br>y2 + 6y+ 6y+ 36 = 0<br>y(y+ 6) + 6(y+ 6) = 0<br>(y+ 6)(y+ 6) = 0<br>y= −6<br>So, x> y."
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__qa-14",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "I. x2 + 13x + 40 = 0<br>II. y2 + 7y + 10 = 0",
+          "image": null,
+          "options": [
+            "x &lt; y",
+            "x > y",
+            "x ≤y",
+            "x ≥y",
+            "x = y or no relation."
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "quadratics",
+          "subtopic": "roots-discriminant",
+          "topics": [
+            "quadratics"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) x ≤y</strong><br>I. x2 + 13x+ 40 = 0<br>x2 + 8x+ 5x+ 40 = 0<br>x(x+ 8) + 5(x+ 8) = 0<br>(x+ 8)(x+ 5) = 0<br>x= −8, −5<br>II. y2 + 7y+ 10 = 0<br>y2 + 5y+ 2y+ 10 = 0<br>y(y+ 5) + 2(y+ 5) = 0<br>(y+ 5)(y+ 2) = 0<br>y= −2, −5<br>So, x≤y."
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__qa-15",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "I. x2 −20x + 91 = 0<br>II. y2 + 16y + 63 = 0",
+          "image": null,
+          "options": [
+            "x &lt; y",
+            "x > y",
+            "x ≤y",
+            "x ≥y",
+            "x = y or no relation."
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "quadratics",
+          "subtopic": "roots-discriminant",
+          "topics": [
+            "quadratics"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) x > y</strong><br>I. x2 −20x+ 91 = 0<br>x2 −13x−7x+ 91 = 0<br>x(x−13) −7(x−13) = 0<br>(x−13)(x−7) = 0<br>x= 7, 13<br>II. y2 + 16y+ 63 = 0<br>y2 + 9y+ 7y+ 63 = 0<br>y(y+ 9) + 7(y+ 9) = 0<br>(y+ 9)(y+ 7) = 0<br>y= −7, −9<br>So, x> y."
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__qa-16",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "I. x2 −x −12 = 0<br>II. y2 + 5y + 6 = 0",
+          "image": null,
+          "options": [
+            "x &lt; y",
+            "x > y",
+            "x ≤y",
+            "x ≥y",
+            "x = y or no relation."
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "quadratics",
+          "subtopic": "roots-discriminant",
+          "topics": [
+            "quadratics"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) x = y or no relation.</strong><br>I. x2 −x−12 = 0<br>x2 −4x+ 3x−12 = 0<br>x(x−4) + 3(x−4) = 0<br>(x−4)(x+ 3) = 0<br>x= 4, −3<br>II. y2 + 5y+ 6 = 0<br>y2 + 3y+ 2y+ 6 = 0<br>y(y+ 3) + 2(y+ 3) = 0<br>(y+ 3)(y+ 2) = 0<br>y= −2, −3<br>So, no relation."
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__qa-17",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "If average number of students in school A in 1999, 2000 & 2001 are 700, then find total number<br>of students in school A in 2001.",
+          "image": null,
+          "options": [
+            "540",
+            "480",
+            "420",
+            "600",
+            "360 13"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "tables",
+          "subtopic": "percentage-tables",
+          "topics": [
+            "tables",
+            "averages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 480</strong><br>Required number of students = (700 × 3) −(720 + 900) = 480"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__qa-18",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "Number of girls in school – A & B together in 2000 are what percent more or less than total<br>number of students in school – B & C together in 2000?",
+          "image": null,
+          "options": [
+            "27%",
+            "42%",
+            "37%",
+            "30%",
+            "45%"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "tables",
+          "subtopic": "percentage-tables",
+          "topics": [
+            "tables",
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 37%</strong><br>Number of girls in school – A & B together in 2000 = 450 + 180 = 630<br>Total number of students in school – B & C together in 2000 = 600 + 400 = 1000<br>Required percentage =<br>1000−630<br>1000<br>× 100 = 37%"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__qa-19",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "Find total number of boys in school – A, B & C together in 1999.",
+          "image": null,
+          "options": [
+            "720",
+            "640",
+            "680",
+            "760",
+            "800"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "tables",
+          "subtopic": "percentage-tables",
+          "topics": [
+            "tables"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) 720</strong><br>Required number of boys = (720 −360) + (360 −180) + (450 −270)<br>= 360 + 180 + 180<br>= 720"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__qa-20",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "Average number of students in school – A, B & C in 1999 are what percent of total students in<br>school – B in 2000?",
+          "image": null,
+          "options": [
+            "95%",
+            "85%",
+            "75%",
+            "55%",
+            "65%"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "tables",
+          "subtopic": "percentage-tables",
+          "topics": [
+            "tables",
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 85%</strong><br>Average number of students in school – A, B & C in 1999 =<br>3 × (720 + 360 + 450) = 510<br>Required percentage =<br>600 × 100 = 85%"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__qa-21",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "Find ratio of number of boys in school – B in 2000 to number of boys in school – C in 2000.",
+          "image": null,
+          "options": [
+            "5:4",
+            "4:5",
+            "2:3",
+            "3:2",
+            "None of the above."
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "tables",
+          "subtopic": "percentage-tables",
+          "topics": [
+            "tables",
+            "ratio-proportion"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) 3:2</strong><br>Required ratio =<br>600−180<br>400−120<br>=<br>280 = 3:2"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__qa-22",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "Total number of girls in school – A, B & C together in 1999 are how much more or less than<br>total number of girls in school – A, B & C together in 2000?",
+          "image": null,
+          "options": [
+            "140",
+            "60",
+            "180",
+            "90",
+            "100"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "tables",
+          "subtopic": "percentage-tables",
+          "topics": [
+            "tables"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 60</strong><br>Total number of girls in school – A, B & C together in 1999 = (360 + 180 + 270) = 810<br>Total number of girls in school – A, B & C together in 2000 = (450 + 180 + 120) = 750<br>Required difference = 810 −750= 60"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__qa-23",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "Quantity I: Profit earned on selling an article at Rs. 450 at 20% profit<br>Quantity II: Cost price of the article which is sold at Rs.84 on 20% profit",
+          "image": null,
+          "options": [
+            "If Quantity I > Quantity II",
+            "If Quantity I &lt; Quantity II",
+            "If Quantity I ≥ Quantity II",
+            "if Quantity I ≤ Quantity II",
+            "if Quantity I = Quantity II or no relation can be established 14"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "inequalities",
+          "subtopic": "linear-inequality",
+          "topics": [
+            "inequalities"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) If Quantity I > Quantity II</strong><br>Quantity I:<br>Required profit = 450 ×<br>120 = Rs.75<br>Quantity II:<br>Required cost price = 84 ×<br>120 = Rs.70<br>So, Quantity I > Quantity II."
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__qa-24",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "In a village there are 60% males and rest are females. 30% of total male are illiterate and 25%<br>of total female are illiterate. Number of illiterate males is 1152.<br>Quantity I: Literate females in the village.<br>Quantity II: 1940",
+          "image": null,
+          "options": [
+            "If Quantity I > Quantity II",
+            "If Quantity I &lt; Quantity II",
+            "If Quantity I ≥ Quantity II",
+            "if Quantity I ≤ Quantity II",
+            "if Quantity I = Quantity II or no relation can be established 14"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "inequalities",
+          "subtopic": "linear-inequality",
+          "topics": [
+            "inequalities"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) If Quantity I &lt; Quantity II</strong><br>Quantity I:<br>Required female = 1152 ×<br>30 ×<br>60 ×<br>100−25<br>100 = 1920<br>Quantity II:<br>1940<br>So, Quantity I &lt; Quantity II."
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__qa-25",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "A man invested Rs. P at 12% p.a. on simple interest for two years.<br>Quantity I: If at the end of second year he gets Rs.1200 as interest, then find Rs.P.<br>Quantity II: Rs.6000",
+          "image": null,
+          "options": [
+            "If Quantity I > Quantity II",
+            "If Quantity I &lt; Quantity II",
+            "If Quantity I ≥ Quantity II",
+            "if Quantity I ≤ Quantity II",
+            "if Quantity I = Quantity II or no relation can be established 14"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "inequalities",
+          "subtopic": "linear-inequality",
+          "topics": [
+            "inequalities"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) If Quantity I &lt; Quantity II</strong><br>Quantity I:<br>ATQ,<br>P×12×2<br>= 1200<br>P= 5,000 Rs.<br>Quantity II:<br>Rs.6,000<br>So, Quantity I &lt; Quantity II."
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__qa-26",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "Ploughing cost of a rectangular field is Rs.288 at the rate of Rs.3 per square meter. Length of<br>the field is 4 meters more than the width of field.<br>Quantity I: Length of rectangular field.<br>Quantity II: 12 meters.",
+          "image": null,
+          "options": [
+            "If Quantity I > Quantity II",
+            "If Quantity I &lt; Quantity II",
+            "If Quantity I ≥ Quantity II",
+            "if Quantity I ≤ Quantity II",
+            "if Quantity I = Quantity II or no relation can be established 14"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "inequalities",
+          "subtopic": "linear-inequality",
+          "topics": [
+            "inequalities"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) if Quantity I = Quantity II or no relation can be established 14</strong><br>Let breadth of the field be x m.<br>So, length of the field = (x+ 4) m<br>Area of a rectangular field =<br>3 = 96 m2<br>ATQ, x(x+ 4) = 96<br>x2 + 4x−96 = 0<br>x2 + 12x−8x−96 = 0<br>x(x+ 12) −8(x+ 12) = 0<br>(x+ 12)(x−8) = 0<br>x= 8, −12<br>Quantity I:<br>Length of rectangular field = 12m<br>Quantity II: 12 m<br>So, Quantity I = Quantity II."
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__qa-27",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "Quantity I: Sum of present ages of Shivam and Prashant is 32 years and Shivam is 8 years older than<br>Prashant. Find present age of Prashant.<br>Quantity II: 15 years.",
+          "image": null,
+          "options": [
+            "If Quantity I > Quantity II",
+            "If Quantity I &lt; Quantity II",
+            "If Quantity I ≥ Quantity II",
+            "if Quantity I ≤ Quantity II",
+            "if Quantity I = Quantity II or no relation can be established 14"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "inequalities",
+          "subtopic": "linear-inequality",
+          "topics": [
+            "inequalities"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) If Quantity I &lt; Quantity II</strong><br>Quantity I:<br>Let present age of Prashant be x years.<br>So, present age of Shivam = (x+ 8) years<br>x+ 8 + x= 32<br>x= 12 years<br>Quantity II:<br>15 years<br>So, Quantity I &lt; Quantity II."
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__qa-28",
+          "passageId": null,
+          "type": "mcq",
+          "text": "‘A’ invested Rs.4000 and ‘B’ invested Rs.1000 more than A. After eight months ‘C’ invested<br>Rs.3000. If at the end of the year ‘C’ gets profit of Rs.700, then find the total profit.",
+          "image": null,
+          "options": [
+            "Rs.7000",
+            "Rs.8400",
+            "Rs.5600",
+            "Rs.8800",
+            "Rs.6400"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "profit-loss-discount",
+          "subtopic": "cp-sp-mp",
+          "topics": [
+            "profit-loss-discount"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) Rs.7000</strong><br>Profit sharing ratio of A, B & C = (4000 × 12) : (4000 +1000) × 12 : (3000 × 4)<br>= 48000 : 60000 : 12000<br>= 4 : 5 : 1<br>Let total profit be Rs. P<br>ATQ,<br>(4 + 5 + 1) × P= 700<br>P = Rs. 7000"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__qa-29",
+          "passageId": null,
+          "type": "mcq",
+          "text": "440 meters long train passes a platform in 80 seconds. If speed of train is increased by 3 m/sec,<br>then it crosses a pole in 22 seconds. Find the length of platform.",
+          "image": null,
+          "options": [
+            "720m",
+            "840m",
+            "700m",
+            "920m",
+            "900m"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "tsd-boats-races",
+          "subtopic": "trains",
+          "topics": [
+            "tsd-boats-races"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) 920m</strong><br>Let speed of train be ‘V’ m/sec’<br>And let length of platform be ‘l meters.<br>ATQ,<br>l+ 440<br>80 = V … (i)<br>And,<br>22 = V + 3<br>⇒ V = 17 … (ii)<br>Put value of (ii) in (i),<br>l + 440<br>80 = 17<br>l = 1360 – 440<br>l = 920 m"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__qa-30",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Selling price of an article becomes Rs.2160 after giving two successive discounts of x% and<br>25% and marked price of article is Rs.3600. Find the cost price of article if there is a profit of x% on<br>selling the article after giving two successive discounts.",
+          "image": null,
+          "options": [
+            "Rs. 1720",
+            "Rs.1500",
+            "Rs.1600",
+            "Rs.1800",
+            "Rs.1900 15"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "profit-loss-discount",
+          "subtopic": "cp-sp-mp",
+          "topics": [
+            "profit-loss-discount"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) Rs.1800</strong><br>ATQ,<br>2160 = 3600 ×<br>100 ×<br>(100 − x)<br>2160 = 2700 – 27x<br>27x = 540<br>x = 20<br>So, required amount = 2160 ×<br>120 = Rs. 1800"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__qa-31",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Three are 5 green balls, 7 blue balls and 3 red balls in a bag. If 2 balls are chosen randomly<br>from the bag, then find the probability that at least one ball is green ball.",
+          "image": null,
+          "options": [
+            "1 9",
+            "2 7",
+            "3 8",
+            "3 5",
+            "4 7"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "modern-maths",
+          "topic": "probability",
+          "subtopic": "classical-probability",
+          "topics": [
+            "probability"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) 4 7</strong><br>Possible cases = 1 green ball or 2 green balls<br>Required probability =<br>5C1<br>× 10C1<br>15C2<br>+<br>5C2<br>15C2<br>=<br>5 ×10<br>15C2<br>+<br>15C2<br>=<br>105 +<br>=<br>105 ="
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__qa-32",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Speed of boat in still water is six times of speed of stream. If boat covers 210 km in upstream<br>in 7 hours, then find the downstream speed of boat?",
+          "image": null,
+          "options": [
+            "42 km/hr.",
+            "36 km/hr.",
+            "30 km/hr.",
+            "32 km/hr.",
+            "24 km/hr."
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "tsd-boats-races",
+          "subtopic": "boats-streams",
+          "topics": [
+            "tsd-boats-races"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) 42 km/hr.</strong><br>Let speed of stream be x km/hr.<br>So, speed of boat in still water = 6x km/hr.<br>ATQ,<br>7 = (6x - x)<br>⇒ 5x = 30<br>x = 6 km/hr<br>So, required downstream speed of boat = (6x + x) = 7x = 42 km/hr"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__qa-33",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Length of rectangle ‘A’ is 125% of its breadth and area of rectangle ‘A’ is 1280 cm². If width of<br>rectangle ‘A’ is half of the side of a square, then find perimeter of square.",
+          "image": null,
+          "options": [
+            "72m",
+            "64m",
+            "84m",
+            "96m",
+            "60m"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "geometry",
+          "topic": "mensuration-2d-3d",
+          "subtopic": "2d-area-perimeter",
+          "topics": [
+            "mensuration-2d-3d"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 64m</strong><br>Let width of rectangle A be ‘4x meters’<br>So, length of rectangle A = 4x ×<br>100 = 5x meters<br>ATQ,<br>4x × 5x = 1280<br>20x² = 1280<br>x² = 64<br>x = 8<br>Hence, side of square = 2 × 8 = 16 cm<br>Required perimeter = 4 × 16 = 64 cm"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__qa-34",
+          "passageId": null,
+          "type": "mcq",
+          "text": "The average weight of a class of 45 girls is 53 kg. It was later found that weight of two girls was<br>read as 49 kg and 57 kg instead of 45 kg and 52 kg. Find the actual average weight of the class.",
+          "image": null,
+          "options": [
+            "54 kg",
+            "53.40 kg",
+            "50.6 kg",
+            "52.80 kg",
+            "51.5 kg"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "averages",
+          "subtopic": "age-problems",
+          "topics": [
+            "averages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) 52.80 kg</strong><br>Required average = 53 –<br>[(49+57)–(45+52)]<br>= 53 –<br>= 52.80 kg"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__qa-35",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "1.5, 3, 12, 72, 576, ?",
+          "image": null,
+          "options": [
+            "5480",
+            "5620",
+            "5580",
+            "5340",
+            "5760 16"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "sequences-series",
+          "subtopic": "number-series-missing-wrong",
+          "topics": [
+            "sequences-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) 5760 16</strong><br>Missing number = 5760<br>Pattern of series –<br>1.5 × 2 = 3<br>3 × 4 = 12<br>12 × 6 = 72<br>72 × 8 = 576<br>576 × 10 = 5760"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__qa-36",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "80, 66, 85, 61, 90, ?",
+          "image": null,
+          "options": [
+            "50",
+            "56",
+            "64",
+            "60",
+            "63"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "sequences-series",
+          "subtopic": "number-series-missing-wrong",
+          "topics": [
+            "sequences-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 56</strong><br>Missing number = 56<br>Pattern of series –<br>80 −14 = 66<br>66 + 19 = 85<br>85 −24 = 61<br>61 + 29 = 90<br>90 −34 = 56"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__qa-37",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "163, ?, 43, 23, 13, 8",
+          "image": null,
+          "options": [
+            "92",
+            "83",
+            "78",
+            "54",
+            "69"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "sequences-series",
+          "subtopic": "number-series-missing-wrong",
+          "topics": [
+            "sequences-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 83</strong><br>Missing number = 83<br>Pattern of series –<br>163 −80 = 83<br>83 −40 = 43<br>43 −20 = 23<br>23 −10 = 13<br>13 −5 = 8"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__qa-38",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "150, 152, 157, 167, 184, ?",
+          "image": null,
+          "options": [
+            "229",
+            "245",
+            "232",
+            "210",
+            "206"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "sequences-series",
+          "subtopic": "number-series-missing-wrong",
+          "topics": [
+            "sequences-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) 210</strong><br>Missing number = 210<br>Pattern of series –"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__qa-39",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "3.5, 2.5, 3, 6, 20, ?",
+          "image": null,
+          "options": [
+            "95",
+            "80",
+            "65",
+            "75",
+            "90"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "sequences-series",
+          "subtopic": "number-series-missing-wrong",
+          "topics": [
+            "sequences-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) 95</strong><br>Missing number = 95<br>Pattern of series –<br>3.5 × 1 −1 = 2.5<br>2.5 × 2 −2 = 3<br>3 × 3 −3 = 6<br>6 × 4 −4 = 20<br>20 × 5 −5 = 95"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2020__qa-40",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "6300, ?, 525, 105, 17.5, 2.5",
+          "image": null,
+          "options": [
+            "2400",
+            "2100",
+            "4200",
+            "5200",
+            "3600 17"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "sequences-series",
+          "subtopic": "number-series-missing-wrong",
+          "topics": [
+            "sequences-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 2100</strong><br>Missing number = 2100<br>Pattern of series –<br>?= 6300 ÷ 3 = 2100<br>2100 ÷ 4 = 525<br>525 ÷ 5 = 105<br>105 ÷ 6 = 17.5<br>17.5 ÷ 7 = 2.5"
+        }
+      ]
+    }
+  ]
+}

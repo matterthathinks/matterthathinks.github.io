@@ -4,11 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>OpenPrep — Free MBA &amp; Banking Exam Prep | No Signup, No Paywall</title>
-  <meta name="description" content="Free, open-access preparation hub for CAT, XAT, SNAP, SBI, IBPS, IBPS RRB &amp; RBI exams. 89 papers (8,312 unique PYQs / 8,382 total), cross-paper topic drills, 4 subject hubs (incl. 346 built-in GK MCQs), and clean printable A4 PDFs — no signup required." />
+  <meta name="description" content="Free, open-access preparation hub for CAT, XAT, SNAP, PGDBA, SBI, IBPS, IBPS RRB, RBI &amp; SEBI exams. 225 papers (22,858 unique PYQs / 23,022 total), cross-paper topic drills, 4 subject hubs (incl. 346 built-in GK MCQs), and clean printable A4 PDFs — no signup required." />
   <link rel="canonical" href="https://matterthathinks.github.io/openprep/" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="OpenPrep — Free MBA &amp; Banking Exam Prep" />
-  <meta property="og:description" content="89 timed mocks &amp; PYQs, 8,312 unique Qs, topic-wise drills, 4 structured concept hubs, and clutter-free printable question papers." />
+  <meta property="og:description" content="225 timed mocks &amp; PYQs, 22,858 unique Qs, topic-wise drills, 4 structured concept hubs, and clutter-free printable question papers." />
   <meta property="og:url" content="https://matterthathinks.github.io/openprep/" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -77,7 +77,7 @@
       display: flex; align-items: center; gap: 10px;
     }
     .sec-label::after { content: ""; flex: 1; height: 1px; background: var(--line); }
-    .exam-strip { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 9px; }
+    .exam-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(102px, 1fr)); gap: 9px; }
     @media (max-width: 960px) { .exam-strip { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
     @media (max-width: 520px) { .exam-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
     .exam-pill {
@@ -147,9 +147,9 @@
     <p class="lead">Clean, timed exam simulators, topic-wise PYQ drills, structured concept hubs, and printable A4 question papers — built to stay free and distraction-free.</p>
 
     <div class="stats-row">
-      <span><strong>83</strong> Papers &amp; mocks</span>
-      <span><strong>8,312</strong> Unique PYQs <small style="color:var(--muted);">(8,382 total)</small></span>
-      <span><strong>86</strong> Indexed topics</span>
+      <span><strong>225</strong> Papers &amp; mocks</span>
+      <span><strong>22,858</strong> Unique PYQs <small style="color:var(--muted);">(23,022 total)</small></span>
+      <span><strong>118</strong> Indexed topics</span>
       <span><strong>346</strong> Built-in GK MCQs</span>
     </div>
 
@@ -162,25 +162,31 @@
     <div class="sec-label">Jump straight into an exam</div>
     <div class="exam-strip">
       <a class="exam-pill" href="mock-tests/#family=cat" target="_blank" rel="noopener">
-        <small>MBA</small><strong>CAT</strong><span>24 official slots</span>
+        <small>MBA</small><strong>CAT</strong><span>24 slots (2017–25)</span>
       </a>
       <a class="exam-pill" href="mock-tests/#family=xat" target="_blank" rel="noopener">
-        <small>MBA</small><strong>XAT</strong><span>10 full (2017–2026)</span>
+        <small>MBA</small><strong>XAT</strong><span>11 full (2016–26)</span>
       </a>
       <a class="exam-pill" href="mock-tests/#family=snap" target="_blank" rel="noopener">
         <small>MBA</small><strong>SNAP</strong><span>12 full + 1 drill</span>
       </a>
+      <a class="exam-pill" href="mock-tests/#family=pgdba" target="_blank" rel="noopener">
+        <small>Analytics</small><strong>PGDBA</strong><span>1 full (2026)</span>
+      </a>
       <a class="exam-pill" href="mock-tests/#family=sbi" target="_blank" rel="noopener">
-        <small>Banking</small><strong>SBI</strong><span>Clerk &amp; PO · 30 sets</span>
+        <small>Banking</small><strong>SBI</strong><span>Clerk &amp; PO · 52</span>
       </a>
       <a class="exam-pill" href="mock-tests/#family=ibps" target="_blank" rel="noopener">
-        <small>Banking</small><strong>IBPS (PSB)</strong><span>Clerk · 2 mains</span>
+        <small>Banking</small><strong>IBPS</strong><span>Clerk &amp; PO · 52</span>
       </a>
       <a class="exam-pill" href="mock-tests/#family=ibps-rrb" target="_blank" rel="noopener">
-        <small>Banking</small><strong>IBPS RRB</strong><span>Clerk &amp; PO · 8 pre</span>
+        <small>Banking</small><strong>IBPS RRB</strong><span>Clerk &amp; PO · 39</span>
       </a>
       <a class="exam-pill" href="mock-tests/#family=rbi" target="_blank" rel="noopener">
-        <small>Regulatory</small><strong>RBI</strong><span>Grade A, B &amp; Asst</span>
+        <small>Regulatory</small><strong>RBI</strong><span>Asst, Gr B &amp; A · 20</span>
+      </a>
+      <a class="exam-pill" href="mock-tests/#family=sebi" target="_blank" rel="noopener">
+        <small>Regulatory</small><strong>SEBI</strong><span>Grade A · 8</span>
       </a>
     </div>
 
@@ -188,7 +194,7 @@
     <div class="pillar-grid">
       <a class="pillar-card accent" href="mock-tests/" target="_blank" rel="noopener">
         <div>
-          <div class="pillar-cat">Simulator · 8,382 Total (8,312 Unique)</div>
+          <div class="pillar-cat">Simulator · 23,022 Total (22,858 Unique)</div>
           <h2>Mock Test Portal</h2>
           <p>TCS iON-style split-pane mocks with sectional timers, Blind Retry, What-If score simulator, mistake notes, and per-exam Topic Practice.</p>
         </div>
@@ -206,7 +212,7 @@
 
       <a class="pillar-card" href="quants/" target="_blank" rel="noopener">
         <div>
-          <div class="pillar-cat">2,370 Unique PYQs</div>
+          <div class="pillar-cat">7,533 Unique PYQs</div>
           <h2>Quants Hub</h2>
           <p>Arithmetic, Algebra, Geometry, Number System, Modern Maths &amp; DI — active-recall formulas, SVG charts, and Speed Maths trainer.</p>
         </div>
@@ -215,7 +221,7 @@
 
       <a class="pillar-card" href="reasoning/" target="_blank" rel="noopener">
         <div>
-          <div class="pillar-cat">2,073 Unique PYQs</div>
+          <div class="pillar-cat">7,495 Unique PYQs</div>
           <h2>Reasoning Hub</h2>
           <p>Puzzles, Seating, Verbal &amp; Banking Logic, Analytical LR, Critical Reasoning, Data Sufficiency, and XAT Decision Making.</p>
         </div>
@@ -224,7 +230,7 @@
 
       <a class="pillar-card" href="english/" target="_blank" rel="noopener">
         <div>
-          <div class="pillar-cat">2,002 Unique PYQs</div>
+          <div class="pillar-cat">6,026 Unique PYQs</div>
           <h2>English Hub</h2>
           <p>Root-based vocabulary (685 words), grammar rules, idioms &amp; collocations, reading &amp; logic, plus the Descriptive Writing Lab.</p>
         </div>
@@ -233,7 +239,7 @@
 
       <a class="pillar-card" href="gk/" target="_blank" rel="noopener">
         <div>
-          <div class="pillar-cat">346 Built-in MCQs · 373 PYQs</div>
+          <div class="pillar-cat">346 Built-in MCQs · 1,554 PYQs</div>
           <h2>GA, GK &amp; Computer Hub</h2>
           <p>Banking/RBI/SEBI frameworks, government schemes, static &amp; XAT GK tables, Computer Aptitude, and absorbed Mains GA PYQs.</p>
         </div>

@@ -1,0 +1,2349 @@
+{
+  "id": "ibps-rrb-clerk-pre-2023",
+  "family": "ibps-rrb",
+  "post": "clerk",
+  "stage": "pre",
+  "kind": "pyq",
+  "exam": "ibps-rrb-clerk",
+  "examType": "IBPS RRB Clerk",
+  "year": 2023,
+  "date": null,
+  "slot": null,
+  "title": "IBPS RRB Clerk Prelims 2023",
+  "instructions": [
+    "80 questions across Reasoning Ability (40 Qs) and Numerical Ability (40 Qs).",
+    "Composite time: 45 minutes. Marking: +1 / −0.25."
+  ],
+  "sections": [
+    {
+      "id": "re",
+      "name": "Reasoning Ability",
+      "durationMinutes": 25,
+      "passages": [
+        {
+          "id": "p1",
+          "title": "Directions (Q1–Q5)",
+          "text": "Study the following information carefully and answer the questions given below:<br>Certain numbers of persons sit in a row face north direction. E sits 2nd to the right of F. Two persons sit between G and E. D sits<br>immediate right of G. The numbers of persons sit to the left of D is same as to right of C. Four persons sit between D and H who<br>does not sit near F. C sits 2nd to the left of H. B sits 2nd from the extreme end but not sit near E. No one sits left of F. A sits 2nd to<br>the left of G."
+        },
+        {
+          "id": "p2",
+          "title": "Directions (Q6–Q10)",
+          "text": "Study the following questions and answering the questions referring to the word sequence given<br>below:<br>ROW FIX FOG LAN COW"
+        },
+        {
+          "id": "p3",
+          "title": "Directions (Q11–Q14)",
+          "text": "In these questions, relationship between different elements is shown in the statements. These<br>statements are followed by two conclusions. Give answer"
+        },
+        {
+          "id": "p4",
+          "title": "Directions (Q15–Q19)",
+          "text": "Study the following information carefully and answer the questions given below:<br>Six boxes i.e., B, Q, R, S, T and W are arranged one above the other but not necessarily in the same order. Three boxes are placed<br>between box R and box S. Box Q is placed just above the box B. More than two boxes are placed below the box R. Box T is placed<br>two places above the box Q."
+        },
+        {
+          "id": "p5",
+          "title": "Directions (Q20–Q21)",
+          "text": "Study the following information carefully to answer the given questions:<br>C is daughter-in-law of D who has only two children. A is grandmother of F who is niece of B. B is sister of E and child of D. G is<br>grandchild of D who is married. No single parent lives in the family."
+        },
+        {
+          "id": "p6",
+          "title": "Directions (Q23–Q27)",
+          "text": "Study the following information carefully to answer the given questions:<br>Seven persons are designated at seven different designations- Senior executive, Executive, SO, HR, Product head, ST and Admin<br>in a company. The designations are given in decreasing order such as the Senior executive is the senior most designation and<br>Admin is the junior most designation.<br>More than two persons are senior to R. Only two persons are designated between R and V. V is designated as senior to SO. Q is<br>designated two persons senior to S but junior to R. As many persons designated between Q and S as between Q and U. P is<br>senior to T.<br>5 adda247.com/defence | www.sscadda.com | www.bankersadda.com | www.adda247.com"
+        },
+        {
+          "id": "p7",
+          "title": "Directions (Q29–Q30)",
+          "text": "In the question below some statements are given followed by the conclusions. You have to take the<br>given statements to be true even if they seem to be at variance with commonly known facts. Read all the conclusions<br>and then decide which of the given conclusions logically follow from the given statements disregarding commonly<br>known facts."
+        },
+        {
+          "id": "p8",
+          "title": "Directions (Q32–Q36)",
+          "text": "Study the following information carefully to answer the given questions:<br>Eight persons sit around a square table such that four of them sit at the corners of the table and face towards the centre where<br>the remaining four sit at the middle of the side and face away from the centre of the table.<br>D sits second to the right of H. One person sits between H and A. F sits adjacent to A and sits at the corner of the table. E sits<br>second to the left of F but doesn’t sit adjacent to A. G sits adjacent to both B and C who doesn’t face F."
+        },
+        {
+          "id": "p9",
+          "title": "Directions (Q37–Q40)",
+          "text": "Study the following alpha numeric symbol series carefully and answer the questions given below:<br>9 M W @ Q 2 7 % J L & 2 T * U 9 6 # T Ω 1 Z 7 β L 6 3 µ Y 9"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ibps-rrb-clerk-pre-2023__re-01",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Who sits 3rd to the right of D?",
+          "image": null,
+          "options": [
+            "G",
+            "E",
+            "A",
+            "C",
+            "H"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "linear-seating",
+          "subtopic": "uncertain-number",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) C</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__re-02",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "How many persons sit in the row?",
+          "image": null,
+          "options": [
+            "21",
+            "17",
+            "19",
+            "18",
+            "16"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "linear-seating",
+          "subtopic": "uncertain-number",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) 16</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__re-03",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "How many persons sit between C and A?",
+          "image": null,
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "More than 4"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "linear-seating",
+          "subtopic": "uncertain-number",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) More than 4</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__re-04",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Four of the following five are alike in a certain way and hence form a<br>group. Which of the following does not belong to that group?",
+          "image": null,
+          "options": [
+            "E",
+            "G",
+            "A",
+            "F",
+            "D 1 adda247.com/defence | www.sscadda.com | www.bankersadda.com | www.adda247.com"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "linear-seating",
+          "subtopic": "uncertain-number",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) F</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__re-05",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "What is the position of E with respect to D?",
+          "image": null,
+          "options": [
+            "3rd to the right",
+            "4th to the left",
+            "Immediate right",
+            "2nd to the left",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "linear-seating",
+          "subtopic": "uncertain-number",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 4th to the left</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__re-06",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "If first and second letter of each word is interchanged, then how many meaningful words will be formed?",
+          "image": null,
+          "options": [
+            "Three",
+            "Two",
+            "One",
+            "Five",
+            "None of these"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "alpha-numeric-series",
+          "subtopic": "word-pair-formation",
+          "topics": [
+            "alpha-numeric-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) None of these</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__re-07",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "If each consonant is changed to its previous letter in the alphabetical series and each vowel is changed to its next<br>letter in the alphabetical series, then how many words contain at least one vowel?",
+          "image": null,
+          "options": [
+            "None",
+            "One",
+            "Two",
+            "Three",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "blood-relations",
+          "subtopic": "family-tree",
+          "topics": [
+            "blood-relations"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) Two</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__re-08",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "If words are arranged according to the dictionary order from left to right, which word is second from the right<br>end?",
+          "image": null,
+          "options": [
+            "FIX",
+            "LAN",
+            "FOG",
+            "COW",
+            "ROW"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "year-age-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) LAN</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__re-09",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "If all the letters in each word are arranged according to the alphabetical order from left to right, and then first and<br>second letter are interchanged in each word then how many meaningful words will be formed?",
+          "image": null,
+          "options": [
+            "Two",
+            "One",
+            "None",
+            "More than three",
+            "None of these 2 adda247.com/defence | www.sscadda.com | www.bankersadda.com | www.adda247.com"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "alpha-numeric-series",
+          "subtopic": "word-pair-formation",
+          "topics": [
+            "alpha-numeric-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) One</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__re-10",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "If last letter of each given word is changed to its next letter according to alphabetical series, then how many<br>words contain more than one vowel?",
+          "image": null,
+          "options": [
+            "One",
+            "Two",
+            "None",
+            "More than three",
+            "None of these"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "year-age-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) One</strong><br>17 adda247.com/defence | www.sscadda.com | www.bankersadda.com | www.adda247.com"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__re-11",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "Statements: Q ≥ S = D ≥ C &gt; F ≤ G = T<br>Conclusions:<br>I. D = F<br>II. S &gt; F",
+          "image": null,
+          "options": [
+            "If only conclusion I is true",
+            "If only conclusion II is true",
+            "If either conclusion I or II is true",
+            "If neither conclusion I nor II is true",
+            "If both conclusion I and II are true"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "inequalities-coded",
+          "subtopic": "direct-inequality",
+          "topics": [
+            "inequalities-coded"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) If only conclusion II is true</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__re-12",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "Statements: W ≤ Y &gt; Z = X &gt; P &gt; J<br>Conclusions:<br>I. J &lt; Z<br>II. X &lt; W",
+          "image": null,
+          "options": [
+            "If only conclusion I is true",
+            "If only conclusion II is true",
+            "If either conclusion I or II is true",
+            "If neither conclusion I nor II is true",
+            "If both conclusion I and II are true"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "inequalities-coded",
+          "subtopic": "direct-inequality",
+          "topics": [
+            "inequalities-coded"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) If only conclusion I is true</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__re-13",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "Statements: S &gt; G ≥ J ≤ N &lt; B &gt; V = O<br>Conclusions:<br>I. V ≤ G<br>II. G &lt; O",
+          "image": null,
+          "options": [
+            "If only conclusion I is true",
+            "If only conclusion II is true",
+            "If either conclusion I or II is true",
+            "If neither conclusion I nor II is true",
+            "If both conclusion I and II are true 3 adda247.com/defence | www.sscadda.com | www.bankersadda.com | www.adda247.com"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "inequalities-coded",
+          "subtopic": "direct-inequality",
+          "topics": [
+            "inequalities-coded"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) If either conclusion I or II is true</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__re-14",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "Statements: W ≤ F &lt; V = X ≥ B ≥ N<br>Conclusions:<br>I. F &gt; B<br>II. X ≥ W",
+          "image": null,
+          "options": [
+            "If only conclusion I is true",
+            "If only conclusion II is true",
+            "If either conclusion I or II is true",
+            "If neither conclusion I nor II is true",
+            "If both conclusion I and II are true"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "inequalities-coded",
+          "subtopic": "direct-inequality",
+          "topics": [
+            "inequalities-coded"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) If neither conclusion I nor II is true</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__re-15",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "Which box is placed just above box S?",
+          "image": null,
+          "options": [
+            "Box R",
+            "Box T",
+            "Box W",
+            "None of these",
+            "Box B"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "box-stack",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) Box W</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__re-16",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "How many boxes are placed between box W and box T?",
+          "image": null,
+          "options": [
+            "One",
+            "Two",
+            "Three",
+            "Four",
+            "None"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "box-stack",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) Three</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__re-17",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "Which box is placed at the bottommost position?",
+          "image": null,
+          "options": [
+            "Box S",
+            "Box R",
+            "Box T",
+            "Box W",
+            "Box B"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "box-stack",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) Box S</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__re-18",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "How many boxes are placed below box Q?",
+          "image": null,
+          "options": [
+            "Two",
+            "Three",
+            "One",
+            "Four",
+            "More than four 4 adda247.com/defence | www.sscadda.com | www.bankersadda.com | www.adda247.com"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "box-stack",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) Three</strong><br>18 adda247.com/defence | www.sscadda.com | www.bankersadda.com | www.adda247.com"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__re-19",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "If all the boxes are arranged in alphabetical order from top to bottom then how many boxes remain unchanged?",
+          "image": null,
+          "options": [
+            "One",
+            "Two",
+            "Three",
+            "Four",
+            "None"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "box-stack",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) None</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__re-20",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "How G is related to C?",
+          "image": null,
+          "options": [
+            "Son",
+            "Daughter",
+            "Nephew",
+            "Niece",
+            "Either son or daughter"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "blood-relations",
+          "subtopic": "family-tree",
+          "topics": [
+            "blood-relations"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) Either son or daughter</strong><br>G is either son or daughter of C."
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__re-21",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "Four of the following five are alike in a certain way and thus form a group. Who among the following doesn’t<br>belong to the group?",
+          "image": null,
+          "options": [
+            "A",
+            "B",
+            "D",
+            "F",
+            "C"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "blood-relations",
+          "subtopic": "family-tree",
+          "topics": [
+            "blood-relations"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) D</strong><br>Except D, all are female members."
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__re-22",
+          "passageId": null,
+          "type": "mcq",
+          "text": "If we form a four-letter meaningful word by using the second, third, fourth and eleventh letter from the left end<br>of the word ‘REPRODUCTION’, then which of the following will be the fourth letter of the meaningful word thus<br>formed. If more than one meaningful word is formed mark Z as your answer. If no meaningful word is formed, mark X<br>as your answer?",
+          "image": null,
+          "options": [
+            "R",
+            "E",
+            "O",
+            "X",
+            "Z"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "alpha-numeric-series",
+          "subtopic": "word-pair-formation",
+          "topics": [
+            "alpha-numeric-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) Z</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__re-23",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "How many persons are designated between V and Q?",
+          "image": null,
+          "options": [
+            "Three",
+            "Four",
+            "Five",
+            "One",
+            "Two"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "year-age-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) Three</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__re-24",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "Who among the following is designated as Executive?",
+          "image": null,
+          "options": [
+            "R",
+            "P",
+            "V",
+            "Q",
+            "T"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "year-age-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) P</strong><br>19 adda247.com/defence | www.sscadda.com | www.bankersadda.com | www.adda247.com"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__re-25",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "As many persons are senior to U as junior to _____.",
+          "image": null,
+          "options": [
+            "R",
+            "S",
+            "Q",
+            "T",
+            "P"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "year-age-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) Q</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__re-26",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "If V is related to U, in the similar way P is related to R then who among the following is related to S?",
+          "image": null,
+          "options": [
+            "P",
+            "T",
+            "U",
+            "Q",
+            "V"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "year-age-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) Q</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__re-27",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "Which among the following statements is/are true?<br>I. V is the senior most person among all<br>II. More than three persons are junior to R<br>III. Odd number of persons designated between P and T",
+          "image": null,
+          "options": [
+            "Only III",
+            "Only II",
+            "Both I and II",
+            "All I, II and III",
+            "Both I and III 6 adda247.com/defence | www.sscadda.com | www.bankersadda.com | www.adda247.com"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "year-age-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) Both I and III 6 adda247.com/defence | www.sscadda.com | www.bankersadda.com | www.adda247.com</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__re-28",
+          "passageId": null,
+          "type": "mcq",
+          "text": "In the word ‘REPLACED’, how many pairs of the letters have the same number of letters between them (both forward<br>and backward direction) in the word as in the alphabetical series?",
+          "image": null,
+          "options": [
+            "Four",
+            "Two",
+            "One",
+            "Three",
+            "More than four"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "year-age-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) Three</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__re-29",
+          "passageId": "p7",
+          "type": "mcq",
+          "text": "Statements",
+          "image": null,
+          "options": [
+            "Either conclusion I or II follows",
+            "Only conclusion II follows",
+            "Only conclusion I follows",
+            "Both conclusions I and II follow",
+            "Neither conclusion I nor II follows"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "syllogism",
+          "subtopic": "basic-syllogism",
+          "topics": [
+            "syllogism"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) Neither conclusion I nor II follows</strong><br>20 adda247.com/defence | www.sscadda.com | www.bankersadda.com | www.adda247.com"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__re-30",
+          "passageId": "p7",
+          "type": "mcq",
+          "text": "Statements",
+          "image": null,
+          "options": [
+            "Neither conclusion I nor II follows",
+            "Either conclusion I or II follows",
+            "Only conclusion I follows",
+            "Both conclusions I and II follow",
+            "Only conclusion II follows"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "syllogism",
+          "subtopic": "basic-syllogism",
+          "topics": [
+            "syllogism"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) Both conclusions I and II follow</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__re-31",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Find the odd one out?",
+          "image": null,
+          "options": [
+            "BDI",
+            "QSX",
+            "OLQ",
+            "RTY",
+            "GIN 7 adda247.com/defence | www.sscadda.com | www.bankersadda.com | www.adda247.com"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "alpha-numeric-series",
+          "subtopic": "symbol-number-letter",
+          "topics": [
+            "alpha-numeric-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) OLQ</strong><br>Logic- Second letter is 2nd succeeding of first letter and third letter is fifth succeeding of 2nd letter."
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__re-32",
+          "passageId": "p8",
+          "type": "mcq",
+          "text": "How many persons sit between G and E when counted from the right of G?",
+          "image": null,
+          "options": [
+            "Five",
+            "Three",
+            "Six",
+            "Four",
+            "One"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "circular-seating",
+          "subtopic": "square-rectangular-table",
+          "topics": [
+            "circular-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) Four</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__re-33",
+          "passageId": "p8",
+          "type": "mcq",
+          "text": "Four of the following five are alike in a certain way and thus form a group. Who among the following doesn’t<br>belong to the group?",
+          "image": null,
+          "options": [
+            "B",
+            "F",
+            "A",
+            "C",
+            "E"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "circular-seating",
+          "subtopic": "square-rectangular-table",
+          "topics": [
+            "circular-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) A</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__re-34",
+          "passageId": "p8",
+          "type": "mcq",
+          "text": "Which among the following statement is true?",
+          "image": null,
+          "options": [
+            "B doesn’t face F",
+            "E sits two persons away from A",
+            "Three persons sit between C and F",
+            "G and D face the same direction",
+            "None is true"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "circular-seating",
+          "subtopic": "square-rectangular-table",
+          "topics": [
+            "circular-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) G and D face the same direction</strong><br>21 adda247.com/defence | www.sscadda.com | www.bankersadda.com | www.adda247.com"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__re-35",
+          "passageId": "p8",
+          "type": "mcq",
+          "text": "If all the persons sit in alphabetical order starts from A in clockwise direction, then the position of how many<br>persons remains unchanged (excluding A)?",
+          "image": null,
+          "options": [
+            "Two",
+            "One",
+            "None",
+            "Three",
+            "More than three"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "circular-seating",
+          "subtopic": "square-rectangular-table",
+          "topics": [
+            "circular-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) One</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__re-36",
+          "passageId": "p8",
+          "type": "mcq",
+          "text": "What is the position of A with respect to B?",
+          "image": null,
+          "options": [
+            "Third to the left",
+            "Third to the right",
+            "Fifth to the left",
+            "Fourth to the right",
+            "Immediate left 8 adda247.com/defence | www.sscadda.com | www.bankersadda.com | www.adda247.com"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "circular-seating",
+          "subtopic": "square-rectangular-table",
+          "topics": [
+            "circular-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) Third to the left</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__re-37",
+          "passageId": "p9",
+          "type": "mcq",
+          "text": "How many symbols are there in the above series which are immediately followed by a consonant and<br>immediately preceded by a number?",
+          "image": null,
+          "options": [
+            "None",
+            "One",
+            "Two",
+            "Three",
+            "Four"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "blood-relations",
+          "subtopic": "family-tree",
+          "topics": [
+            "blood-relations"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) Four</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__re-38",
+          "passageId": "p9",
+          "type": "mcq",
+          "text": "Which among the following element is 8th to the right of the number which is 4th from the left end in the above<br>series?",
+          "image": null,
+          "options": [
+            "T",
+            "6",
+            "U",
+            "Ω",
+            "9"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "alpha-numeric-series",
+          "subtopic": "symbol-number-letter",
+          "topics": [
+            "alpha-numeric-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) Ω</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__re-39",
+          "passageId": "p9",
+          "type": "mcq",
+          "text": "If all the numbers are dropped from the above series, then which among the following will be the 18th element<br>from the right end?",
+          "image": null,
+          "options": [
+            "&",
+            "@",
+            "W",
+            "J",
+            "%"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "alpha-numeric-series",
+          "subtopic": "symbol-number-letter",
+          "topics": [
+            "alpha-numeric-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) W</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__re-40",
+          "passageId": "p9",
+          "type": "mcq",
+          "text": "What is the sum of the numbers which are immediately followed by a symbol?",
+          "image": null,
+          "options": [
+            "23",
+            "25",
+            "22",
+            "24",
+            "32"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "alpha-numeric-series",
+          "subtopic": "symbol-number-letter",
+          "topics": [
+            "alpha-numeric-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) 23</strong>"
+        }
+      ]
+    },
+    {
+      "id": "qa",
+      "name": "Numerical Ability",
+      "durationMinutes": 20,
+      "passages": [
+        {
+          "id": "p1",
+          "title": "Directions (Q1–Q5)",
+          "text": "What value should come in place of question (?) mark in following number series."
+        },
+        {
+          "id": "p2",
+          "title": "Directions (Q6–Q10)",
+          "text": "The table give below shows total number of three different items (Laptops, Mobiles and Cameras)<br>sold by shopkeeper ‘P’ in three different months (January, February and March). Read the table carefully and answer<br>the question.<div style=\"overflow-x:auto;margin:10px 0;\"><div style=\"font-size:0.92em;font-weight:600;margin-bottom:4px;\">Items Sold by Shopkeeper P</div><table class=\"data-tbl\"><thead><tr><th>Month</th><th>Laptops</th><th>Mobiles</th><th>Cameras</th></tr></thead><tbody><tr><td><strong>January</strong></td><td>160</td><td>156</td><td>128</td></tr><tr><td><strong>February</strong></td><td>100</td><td>120</td><td>124</td></tr><tr><td><strong>March</strong></td><td>132</td><td>144</td><td>180</td></tr></tbody></table></div>"
+        },
+        {
+          "id": "p3",
+          "title": "Directions (Q15–Q19)",
+          "text": "The line graph given below shows total number of cities and villages in four different states. Read<br>the data carefully and answer the questions.<div style=\"overflow-x:auto;margin:10px 0;\"><svg viewBox=\"0 0 540 265\" style=\"width:100%;max-width:540px;height:auto;display:block;margin:auto;font-family:system-ui,sans-serif;\"><text x=\"270.0\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">Cities &amp; Villages in Four States</text><line x1=\"48\" y1=\"213.0\" x2=\"512\" y2=\"213.0\" stroke=\"currentColor\" stroke-opacity=\"0.16\" stroke-width=\"1\"/><text x=\"42\" y=\"216.5\" text-anchor=\"end\" font-size=\"10\" fill=\"currentColor\" fill-opacity=\"0.75\">0</text><line x1=\"48\" y1=\"169.2\" x2=\"512\" y2=\"169.2\" stroke=\"currentColor\" stroke-opacity=\"0.16\" stroke-width=\"1\"/><text x=\"42\" y=\"172.8\" text-anchor=\"end\" font-size=\"10\" fill=\"currentColor\" fill-opacity=\"0.75\">100</text><line x1=\"48\" y1=\"125.5\" x2=\"512\" y2=\"125.5\" stroke=\"currentColor\" stroke-opacity=\"0.16\" stroke-width=\"1\"/><text x=\"42\" y=\"129.0\" text-anchor=\"end\" font-size=\"10\" fill=\"currentColor\" fill-opacity=\"0.75\">200</text><line x1=\"48\" y1=\"81.8\" x2=\"512\" y2=\"81.8\" stroke=\"currentColor\" stroke-opacity=\"0.16\" stroke-width=\"1\"/><text x=\"42\" y=\"85.2\" text-anchor=\"end\" font-size=\"10\" fill=\"currentColor\" fill-opacity=\"0.75\">300</text><line x1=\"48\" y1=\"38.0\" x2=\"512\" y2=\"38.0\" stroke=\"currentColor\" stroke-opacity=\"0.16\" stroke-width=\"1\"/><text x=\"42\" y=\"41.5\" text-anchor=\"end\" font-size=\"10\" fill=\"currentColor\" fill-opacity=\"0.75\">400</text><line x1=\"48\" y1=\"213\" x2=\"512\" y2=\"213\" stroke=\"currentColor\" stroke-opacity=\"0.45\" stroke-width=\"1.2\"/><text x=\"48.0\" y=\"229\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"600\" fill=\"currentColor\">P</text><text x=\"202.7\" y=\"229\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"600\" fill=\"currentColor\">Q</text><text x=\"357.3\" y=\"229\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"600\" fill=\"currentColor\">R</text><text x=\"512.0\" y=\"229\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"600\" fill=\"currentColor\">S</text><polyline fill=\"none\" stroke=\"#0284c7\" stroke-width=\"2.4\" points=\"48.0,125.5 202.7,114.6 357.3,147.4 512.0,103.6\"/><circle cx=\"48.0\" cy=\"125.5\" r=\"3.8\" fill=\"#0284c7\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.2\"/><text x=\"48.0\" y=\"140.5\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#0284c7\">200</text><circle cx=\"202.7\" cy=\"114.6\" r=\"3.8\" fill=\"#0284c7\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.2\"/><text x=\"202.7\" y=\"105.6\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#0284c7\">225</text><circle cx=\"357.3\" cy=\"147.4\" r=\"3.8\" fill=\"#0284c7\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.2\"/><text x=\"357.3\" y=\"138.4\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#0284c7\">150</text><circle cx=\"512.0\" cy=\"103.6\" r=\"3.8\" fill=\"#0284c7\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.2\"/><text x=\"512.0\" y=\"94.6\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#0284c7\">250</text><polyline fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"2.4\" points=\"48.0,70.8 202.7,136.4 357.3,158.3 512.0,180.2\"/><circle cx=\"48.0\" cy=\"70.8\" r=\"3.8\" fill=\"#f59e0b\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.2\"/><text x=\"48.0\" y=\"61.8\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#f59e0b\">325</text><circle cx=\"202.7\" cy=\"136.4\" r=\"3.8\" fill=\"#f59e0b\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.2\"/><text x=\"202.7\" y=\"151.4\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#f59e0b\">175</text><circle cx=\"357.3\" cy=\"158.3\" r=\"3.8\" fill=\"#f59e0b\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.2\"/><text x=\"357.3\" y=\"173.3\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#f59e0b\">125</text><circle cx=\"512.0\" cy=\"180.2\" r=\"3.8\" fill=\"#f59e0b\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.2\"/><text x=\"512.0\" y=\"195.2\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#f59e0b\">75</text><line x1=\"150.0\" y1=\"248\" x2=\"164.0\" y2=\"248\" stroke=\"#0284c7\" stroke-width=\"2.6\"/><text x=\"168.0\" y=\"251\" font-size=\"10\" fill=\"currentColor\">Cities</text><line x1=\"270.0\" y1=\"248\" x2=\"284.0\" y2=\"248\" stroke=\"#f59e0b\" stroke-width=\"2.6\"/><text x=\"288.0\" y=\"251\" font-size=\"10\" fill=\"currentColor\">Villages</text></svg></div>"
+        },
+        {
+          "id": "p4",
+          "title": "Directions (Q28–Q40)",
+          "text": "What will come in the place of questions (?) mark in following questions."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ibps-rrb-clerk-pre-2023__qa-01",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "24, ?, 33.25, 42.25, 42.5, 51.5",
+          "image": null,
+          "options": [
+            "34",
+            "31",
+            "32",
+            "33",
+            "24.25 9 adda247.com/defence | www.sscadda.com | www.bankersadda.com | www.adda247.com"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "sequences-series",
+          "subtopic": "number-series-missing-wrong",
+          "topics": [
+            "sequences-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) 33</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__qa-02",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "4, 16, 34, 58, 88, ?",
+          "image": null,
+          "options": [
+            "128",
+            "126",
+            "122",
+            "124",
+            "130"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "sequences-series",
+          "subtopic": "number-series-missing-wrong",
+          "topics": [
+            "sequences-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) 124</strong><br>22 adda247.com/defence | www.sscadda.com | www.bankersadda.com | www.adda247.com"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__qa-03",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "163, 150, 134, 112, 81, ?",
+          "image": null,
+          "options": [
+            "42",
+            "36",
+            "38",
+            "34",
+            "32"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "sequences-series",
+          "subtopic": "number-series-missing-wrong",
+          "topics": [
+            "sequences-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 38</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__qa-04",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "6, 5, 8, 21, ?, 395",
+          "image": null,
+          "options": [
+            "88",
+            "84",
+            "81",
+            "80",
+            "78"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "sequences-series",
+          "subtopic": "number-series-missing-wrong",
+          "topics": [
+            "sequences-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) 80</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__qa-05",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "11, 28, 47, 70, ?, 130",
+          "image": null,
+          "options": [
+            "97",
+            "99",
+            "101",
+            "93",
+            "95"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "sequences-series",
+          "subtopic": "number-series-missing-wrong",
+          "topics": [
+            "sequences-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 99</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__qa-06",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "Total camera sold in January and laptops sold in March together is approximately what percent of total mobile<br>sold in January and March together.",
+          "image": null,
+          "options": [
+            "93%",
+            "92%",
+            "82%",
+            "87%",
+            "81% 10 adda247.com/defence | www.sscadda.com | www.bankersadda.com | www.adda247.com"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "tables",
+          "subtopic": "percentage-tables",
+          "topics": [
+            "tables",
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) 87%</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__qa-07",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "If total laptops sold by R in February is 40% more than that of P and total mobiles sold by R in same month is<br>25% more than that of by P, then find total number of laptops and mobiles sold by R in February.",
+          "image": null,
+          "options": [
+            "210",
+            "290",
+            "240",
+            "320",
+            "330"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "tables",
+          "subtopic": "percentage-tables",
+          "topics": [
+            "tables",
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 290</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__qa-08",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "Find the difference between all three items sold in March and total camera sold in January & February together.",
+          "image": null,
+          "options": [
+            "184",
+            "224",
+            "194",
+            "214",
+            "204"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "tables",
+          "subtopic": "percentage-tables",
+          "topics": [
+            "tables"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) 204</strong><br>Required difference = (132+144+180) – (128+124) = 204"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__qa-09",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "Find the ratio of total mobile sold in March to total mobile sold in February and total laptops sold in January<br>together.",
+          "image": null,
+          "options": [
+            "18 : 35",
+            "16 : 35",
+            "18 : 25",
+            "12 : 35",
+            "19 : 35"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "tables",
+          "subtopic": "percentage-tables",
+          "topics": [
+            "tables",
+            "ratio-proportion"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) 18 : 35</strong><br>Required ratio = 144 : (120+160) = 18 : 35"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__qa-10",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "Find the sum of total number of laptop and camera sold in month of February.",
+          "image": null,
+          "options": [
+            "254",
+            "234",
+            "224",
+            "214",
+            "244 8"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "tables",
+          "subtopic": "percentage-tables",
+          "topics": [
+            "tables"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 224</strong><br>Required sum = 100 + 124 = 224<br>23 adda247.com/defence | www.sscadda.com | www.bankersadda.com | www.adda247.com"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__qa-11",
+          "passageId": null,
+          "type": "mcq",
+          "text": "A and B together can do<br>15 of a work in 5 days and B alone can do the remaining work in 7 days. Find in how many<br>days A alone can do the work?",
+          "image": null,
+          "options": [
+            "15",
+            "25",
+            "12.5",
+            "20",
+            "50"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "percentages",
+          "subtopic": "basic-percent",
+          "topics": [
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 25</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__qa-12",
+          "passageId": null,
+          "type": "mcq",
+          "text": "A, B and C entered into a partnership business with investment of Rs. 4800, Rs. 2000 and Rs. 2800 respectively. At<br>the end of a year, the profit of B is Rs. 3500, then find the difference between profit share of A and C.",
+          "image": null,
+          "options": [
+            "1400 Rs.",
+            "4900 Rs.",
+            "3500 Rs.",
+            "700 Rs.",
+            "1500 Rs. 11 adda247.com/defence | www.sscadda.com | www.bankersadda.com | www.adda247.com"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "profit-loss-discount",
+          "subtopic": "cp-sp-mp",
+          "topics": [
+            "profit-loss-discount"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 3500 Rs.</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__qa-13",
+          "passageId": null,
+          "type": "mcq",
+          "text": "A man invested Rs. 4000 on simple interest at certain rate of interest for some years. If rate of interest is two<br>times of the time for man invested and he received Rs. 2880 as interest, then find the rate of interest.",
+          "image": null,
+          "options": [
+            "20%",
+            "15%",
+            "9%",
+            "6%",
+            "12%"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "si-ci",
+          "subtopic": "simple-interest",
+          "topics": [
+            "si-ci"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) 12%</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__qa-14",
+          "passageId": null,
+          "type": "mcq",
+          "text": "90 liters mixture contains juice and water in the ratio of 5 : 4 respectively. If 36 liters mixture taken out and same<br>quantity of water added in the remaining mixture, then find ratio of initial quantity of water to quantity of water in<br>resulting mixture.",
+          "image": null,
+          "options": [
+            "2 : 5",
+            "1 : 1",
+            "2 : 3",
+            "3 : 5",
+            "1 : 2"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "mixtures-alligation",
+          "subtopic": "alligation-rule",
+          "topics": [
+            "mixtures-alligation"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 2 : 3</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__qa-15",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "If total villages in X are 20% more than total cities in P and total cities in X are 60% more than total cities in R,<br>then find total cities and villages in X.",
+          "image": null,
+          "options": [
+            "400",
+            "420",
+            "480",
+            "560",
+            "600 12 adda247.com/defence | www.sscadda.com | www.bankersadda.com | www.adda247.com"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "line-chart",
+          "topics": [
+            "bar-line-pie",
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 480</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__qa-16",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "Total cities in S are what percent less than total villages in P and S together.",
+          "image": null,
+          "options": [
+            "75%",
+            "35%",
+            "37.5%",
+            "30%",
+            "45%"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "line-chart",
+          "topics": [
+            "bar-line-pie",
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 37.5%</strong><br>24 adda247.com/defence | www.sscadda.com | www.bankersadda.com | www.adda247.com"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__qa-17",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "Find the average number of cities and villages in Q.",
+          "image": null,
+          "options": [
+            "150",
+            "120",
+            "180",
+            "200",
+            "240"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "line-chart",
+          "topics": [
+            "bar-line-pie",
+            "averages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) 200</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__qa-18",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "Find the ratio of total villages in R to total cities in R and S together.",
+          "image": null,
+          "options": [
+            "8 : 15",
+            "5 : 12",
+            "7 : 16",
+            "5 : 13",
+            "5 : 16"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "line-chart",
+          "topics": [
+            "bar-line-pie",
+            "ratio-proportion"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) 5 : 16</strong><br>Required ratio = 125 : (150+250) = 5 : 16"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__qa-19",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "Find the total number of villages in P and Q together.",
+          "image": null,
+          "options": [
+            "500",
+            "550",
+            "450",
+            "400",
+            "600"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "line-chart",
+          "topics": [
+            "bar-line-pie"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) 500</strong><br>Required sum = 325 + 175 = 500"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__qa-20",
+          "passageId": null,
+          "type": "mcq",
+          "text": "The total cost price of 8 pens and 12 bottles together is Rs. 440. Find at what price 10 pens and 15 bottles should<br>be sell to receive a profit of 20%.",
+          "image": null,
+          "options": [
+            "720 Rs.",
+            "520 Rs.",
+            "600 Rs.",
+            "660 Rs.",
+            "550 Rs."
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "profit-loss-discount",
+          "subtopic": "cp-sp-mp",
+          "topics": [
+            "profit-loss-discount"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) 660 Rs.</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__qa-21",
+          "passageId": null,
+          "type": "mcq",
+          "text": "The radius of a circle is 7 cm and the perimeter of a square having side of (x+5) cm is of the circumference<br>of the circle. Find the area of another square whose side is x cm.",
+          "image": null,
+          "options": [
+            "64 cm²",
+            "16 cm²",
+            "25 cm²",
+            "36 cm²",
+            "9 cm² 13 adda247.com/defence | www.sscadda.com | www.bankersadda.com | www.adda247.com"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "geometry",
+          "topic": "mensuration-2d-3d",
+          "subtopic": "2d-area-perimeter",
+          "topics": [
+            "mensuration-2d-3d"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 16 cm²</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__qa-22",
+          "passageId": null,
+          "type": "mcq",
+          "text": "A bike running at speed of 42 km/hr for 8 hours and with a speed of 32 km/hr for two hours. Find average speed<br>of the bike.",
+          "image": null,
+          "options": [
+            "30 km / hr",
+            "36 km / hr",
+            "40 km / hr",
+            "48 km / hr",
+            "50 km / hr"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "tsd-boats-races",
+          "subtopic": "relative-speed",
+          "topics": [
+            "tsd-boats-races"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 40 km / hr</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__qa-23",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Average of present age of A, B and C is 15 years. If sum of present age of A and C is 27 years, then find the present<br>age of B.",
+          "image": null,
+          "options": [
+            "16 years",
+            "24 years",
+            "20 years",
+            "18 years",
+            "12 years"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "averages",
+          "subtopic": "age-problems",
+          "topics": [
+            "averages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) 18 years</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__qa-24",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Out of 68 people some are athlete, singer and cricketer. The ratio of athlete to cricketer is 2 : 9. If number of<br>singer are eight more than the number of cricketer, then find the number of cricketer.",
+          "image": null,
+          "options": [
+            "26",
+            "6",
+            "27",
+            "24",
+            "20"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "ratio-proportion",
+          "subtopic": "ratios",
+          "topics": [
+            "ratio-proportion"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 27</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__qa-25",
+          "passageId": null,
+          "type": "mcq",
+          "text": "A train is running at speed of 45 km/hr crosses a bridge in 36 seconds. If the ratio of length of train to the bridge<br>is 1:3, then find the length (in meters) of the bridge.",
+          "image": null,
+          "options": [
+            "112.5",
+            "312.5",
+            "125.5",
+            "337.5",
+            "450"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "tsd-boats-races",
+          "subtopic": "trains",
+          "topics": [
+            "tsd-boats-races"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) 337.5</strong><br>25 adda247.com/defence | www.sscadda.com | www.bankersadda.com | www.adda247.com"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__qa-26",
+          "passageId": null,
+          "type": "mcq",
+          "text": "For post A, total people applied are 50% more than total people applied for post B. Number of girls applied for<br>both posts are same. If for post A, 70% boys applied, then find the percentage of girls applied for post B.",
+          "image": null,
+          "options": [
+            "20%",
+            "30%",
+            "50%",
+            "45%",
+            "35% 14 adda247.com/defence | www.sscadda.com | www.bankersadda.com | www.adda247.com"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "averages",
+          "subtopic": "age-problems",
+          "topics": [
+            "averages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) 45%</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__qa-27",
+          "passageId": null,
+          "type": "mcq",
+          "text": "The ratio of speed of stream to speed of boat in still water is 2 : 5.The boat covers 70 km in 5 hours in<br>downstream. If boat take ‘T’ hours to cover 30 km in upstream, then find ‘T’?",
+          "image": null,
+          "options": [
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "tsd-boats-races",
+          "subtopic": "boats-streams",
+          "topics": [
+            "tsd-boats-races"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) 5</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__qa-28",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "√324 ÷ <span class=\"frac\"><span>6</span><span>19</span></span> ÷ 57 = ?",
+          "image": null,
+          "options": [
+            "2",
+            "1",
+            "9",
+            "4",
+            "6"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "number-system",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 1</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__qa-29",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "685 − 15 + 60 ÷ 2 = ?",
+          "image": null,
+          "options": [
+            "750",
+            "270",
+            "700",
+            "100",
+            "737"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "number-system",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 700</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__qa-30",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "25% of 280 − 24% of 50 = ?",
+          "image": null,
+          "options": [
+            "58",
+            "51",
+            "68",
+            "78",
+            "50"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "number-system",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) 58</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__qa-31",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "376 − 60 × <span class=\"frac\"><span>1</span><span>4</span></span> = ?<sup>2</sup>",
+          "image": null,
+          "options": [
+            "17",
+            "15",
+            "16",
+            "19",
+            "11"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "number-system",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) 19</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__qa-32",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "(2<sup>?</sup> + 8<sup>2</sup>) = 50% of 192",
+          "image": null,
+          "options": [
+            "4",
+            "2",
+            "1",
+            "3",
+            "5 15 adda247.com/defence | www.sscadda.com | www.bankersadda.com | www.adda247.com"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "number-system",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) 5 15 adda247.com/defence | www.sscadda.com | www.bankersadda.com | www.adda247.com</strong><br>26 adda247.com/defence | www.sscadda.com | www.bankersadda.com | www.adda247.com"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__qa-33",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "150 × 39 ÷ 3 − 950 = ?",
+          "image": null,
+          "options": [
+            "500",
+            "100",
+            "1000",
+            "800",
+            "600"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "number-system",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 1000</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__qa-34",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "(36 × 8) − (440 ÷ 8) = ?",
+          "image": null,
+          "options": [
+            "221",
+            "252",
+            "233",
+            "278",
+            "215"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "number-system",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 233</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__qa-35",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "(17 + 103)% of 45 − (8)<sup>2</sup> = 4 × ? − 70",
+          "image": null,
+          "options": [
+            "35",
+            "15",
+            "30",
+            "27",
+            "20"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "number-system",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 15</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__qa-36",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "(4000 ÷ 250) × 3 + 1 = ?<sup>2</sup>",
+          "image": null,
+          "options": [
+            "7",
+            "8",
+            "9",
+            "2",
+            "3"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "number-system",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) 7</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__qa-37",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "20% of 350 + ?% of 200 = 110",
+          "image": null,
+          "options": [
+            "20",
+            "25",
+            "18",
+            "15",
+            "24"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "number-system",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) 20</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__qa-38",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "(2)<sup>3</sup> ÷ 200 × ? = (6)<sup>3</sup> ÷ 100",
+          "image": null,
+          "options": [
+            "54",
+            "52",
+            "56",
+            "64",
+            "72"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "number-system",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) 54</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__qa-39",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "31.5 ÷ 3.5 × 12 − 8 = ?",
+          "image": null,
+          "options": [
+            "60",
+            "90",
+            "50",
+            "100",
+            "80 16 adda247.com/defence | www.sscadda.com | www.bankersadda.com | www.adda247.com"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "number-system",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) 100</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2023__qa-40",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "<span class=\"frac\"><span>49</span><span>12</span></span> × 48 = ?<sup>2</sup>",
+          "image": null,
+          "options": [
+            "18",
+            "8",
+            "16",
+            "12",
+            "14"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "number-system",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) 14</strong><br>27 adda247.com/defence | www.sscadda.com | www.bankersadda.com | www.adda247.com"
+        }
+      ]
+    }
+  ]
+}

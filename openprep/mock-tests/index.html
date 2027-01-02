@@ -1724,8 +1724,16 @@ function legacyExamToFamilyPost(rawExam) {
   if (s === "sbi") return { family: "sbi", post: "all" };
   if (s === "ibps rrb clerk" || s === "ibps-rrb-clerk") return { family: "ibps-rrb", post: "clerk" };
   if (s === "ibps rrb po" || s === "ibps-rrb-po") return { family: "ibps-rrb", post: "po" };
-  if (s === "ibps rrb" || s === "ibps-rrb" || s === "ibps") return { family: "ibps-rrb", post: "all" };
-  if (s === "rbi grade a" || s === "rbi-grade-a" || s === "rbi") return { family: "rbi", post: "grade-a" };
+  if (s === "ibps rrb" || s === "ibps-rrb") return { family: "ibps-rrb", post: "all" };
+  if (s === "ibps clerk" || s === "ibps-clerk") return { family: "ibps", post: "clerk" };
+  if (s === "ibps po" || s === "ibps-po") return { family: "ibps", post: "po" };
+  if (s === "ibps") return { family: "ibps", post: "all" };
+  if (s === "rbi grade a" || s === "rbi-grade-a") return { family: "rbi", post: "grade-a" };
+  if (s === "rbi grade b" || s === "rbi-grade-b") return { family: "rbi", post: "grade-b" };
+  if (s === "rbi assistant" || s === "rbi-assistant") return { family: "rbi", post: "assistant" };
+  if (s === "rbi") return { family: "rbi", post: "all" };
+  if (s === "sebi grade a" || s === "sebi-grade-a" || s === "sebi") return { family: "sebi", post: "grade-a" };
+  if (s === "pgdba") return { family: "pgdba", post: "all" };
   return { family: s || null, post: "all" };
 }
 function parseHashState() {
@@ -1868,6 +1876,7 @@ let catalogPapers = [];
 let activeFamily = null;
 let activePost = "all";
 let activeStageFilter = "all";
+let activeKindFilter = "all"; // "all" | "pyq" | "practice"
 let activeHubTab = "papers"; // "papers" | "topics"
 let topicIndexCache = null;
 let topicIndexLoading = false;
@@ -1882,23 +1891,27 @@ const FAMILY_NAMES = {
 };
 const FAMILY_DESC = {
   cat: "Official IIM papers · 2017–2025",
-  xat: "Official XLRI papers · VALR, DM, QA & GK",
+  xat: "Official XLRI papers · 2016–2026",
   snap: "Speed mocks, PYQs & P&C/Prob drill",
+  pgdba: "Analytics & higher maths · 2026",
   sbi: "Clerk & PO · Prelims, Mains & PET",
   "ibps-rrb": "Regional Rural Banks · Clerk & PO",
   rbi: "Grade A, Grade B & Assistant",
+  sebi: "Grade A (General) · Phase-I & II",
   ibps: "Public Sector Banks · PO & Clerk"
 };
 const POST_NAMES = { clerk: "Clerk", po: "PO", "grade-a": "Grade A", "grade-b": "Grade B", assistant: "Assistant", combined: "Combined" };
 const KIND_LABELS = { pyq: "PYQ", mock: "Mock", pet: "PET Mock", drill: "Drill", "ga-pack": "GA Pack" };
-const HUB_PILLAR_LABELS = { quants: "Quants & DI", reasoning: "Reasoning & LR", english: "English & VALR", ga: "GA, GK & Computer" };
+const HUB_PILLAR_LABELS = { quants: "Quants & DI", reasoning: "Reasoning & LR", english: "English & VALR", ga: "GA, GK & Computer", "sebi-paper2": "SEBI Paper 2 (General)" };
 const HUB_CHAPTER_LABELS = {
   "arithmetic": "Arithmetic", "algebra": "Algebra", "geometry": "Geometry & Mensuration", "number-system": "Number System",
-  "modern-maths": "Modern Maths", "data-interpretation": "Data Interpretation (DI)", "puzzles-seating": "Puzzles & Seating",
+  "modern-maths": "Modern Maths", "data-interpretation": "Data Interpretation (DI)", "pgdba-math": "PGDBA Higher Maths", "puzzles-seating": "Puzzles & Seating",
   "verbal-logic": "Verbal & Banking Reasoning", "analytical-lr": "Analytical LR", "critical-reasoning": "Critical Reasoning",
   "data-sufficiency": "Data Sufficiency", "decision-making": "Decision Making (XAT)", "reading-comprehension": "Reading Comprehension",
   "grammar": "Grammar & Usage", "para-logic": "Para Logic", "vocabulary": "Vocabulary",
-  "awareness": "GA, Banking & Static GK", "computer-aptitude": "Computer Aptitude"
+  "awareness": "GA, Banking & Static GK", "computer-aptitude": "Computer Aptitude",
+  "commerce-accountancy": "Commerce & Accountancy", "management": "Management", "finance": "Finance",
+  "costing": "Costing", "companies-act": "Companies Act, 2013", "economics": "Economics"
 };
 const HUB_TOPIC_LABELS = {
   "percentages": "Percentages", "profit-loss-discount": "Profit, Loss & Discount", "si-ci": "SI & CI",
@@ -1933,7 +1946,22 @@ const HUB_TOPIC_LABELS = {
   "static-gk": "Static GK", "awards-sports": "Awards & Sports", "books-authors": "Books & Authors",
   "govt-schemes": "Govt Schemes", "science-tech": "Science & Tech", "hardware-os": "Hardware & OS",
   "networking-internet": "Networking & Internet", "dbms-sql": "DBMS & SQL", "ms-office-shortcuts": "MS Office & Shortcuts",
-  "cyber-security-protocols": "Cyber Security & Protocols", "binary-logic": "Binary & Logic Gates"
+  "cyber-security-protocols": "Cyber Security & Protocols", "binary-logic": "Binary & Logic Gates",
+  "accounting-standards": "Accounting Standards & Ind AS", "financial-statements": "Financial Statements",
+  "share-capital-corporate-accounting": "Share Capital & Corporate Acctg", "ratio-analysis": "Ratio Analysis",
+  "management-functions": "Management Functions & Theories", "motivation-leadership": "Motivation & Leadership",
+  "org-behaviour-hr": "Org Behaviour & HR", "communication-ethics": "Communication & Ethics",
+  "financial-system-markets": "Financial System & Markets", "financial-instruments-derivatives": "Bonds, Derivatives & AIF",
+  "corporate-finance-valuation": "Corporate Finance & Valuation", "fiscal-monetary-finance": "Fiscal Policy & External Sector",
+  "cost-classification-sheet": "Cost Classification & Sheet", "costing-methods": "Costing Methods",
+  "standard-costing-variance": "Standard Costing & Variance", "lean-quality-costing": "Lean, JIT, TPM & Quality",
+  "incorporation-share-capital": "Public Offer & Share Capital", "directors-board-meetings": "Directors & Board Meetings",
+  "dividends-accounts-audit": "Dividends, Accounts & Audit", "nclt-winding-up": "NCLT, Appeals & Winding Up",
+  "microeconomics": "Microeconomics", "macroeconomics": "Macroeconomics",
+  "international-trade-bop": "International Trade & BoP", "indian-economy-growth": "Indian Economy & Growth",
+  "matrices-determinants": "Matrices & Determinants", "calculus": "Calculus",
+  "inverse-trigonometry": "Inverse Trigonometry", "conic-sections": "Conic Sections",
+  "vectors-3d": "Vectors & 3D Geometry", "binomial-theorem": "Binomial Theorem"
 };
 const fmtTitle = s => String(s || "").split("-").map(w => w ? w[0].toUpperCase() + w.slice(1) : "").join(" ");
 const fmtFam = f => FAMILY_NAMES[f] || fmtTitle(f);
@@ -2073,21 +2101,33 @@ function discardLiveAttempt() {
 
 function folderSub(items) {
   const posts = [...new Set(items.map(p => p.post).filter(p => p && p !== "combined"))];
-  const pre = items.filter(p => p.stage === "pre").length;
-  const mains = items.filter(p => p.stage === "mains").length;
-  const full = items.filter(p => p.stage === "full").length;
+  const pyqCount = items.filter(p => p.kind === "pyq").length;
+  const mockPetCount = items.filter(p => p.kind === "mock" || p.kind === "pet" || p.kind === "drill").length;
+  const pre = items.filter(p => p.stage === "pre" && p.kind === "pyq").length;
+  const mains = items.filter(p => p.stage === "mains" && p.kind === "pyq").length;
+  const full = items.filter(p => p.stage === "full" && p.kind === "pyq").length;
   const parts = [];
   if (posts.length > 1) parts.push(posts.map(fmtPost).join(" · "));
   if (pre) parts.push(`${pre} Pre`);
   if (mains) parts.push(`${mains} Mains`);
   if (full) parts.push(`${full} Full`);
-  return parts.join(" · ") || `${items.length} paper${items.length > 1 ? "s" : ""}`;
+  if (mockPetCount) {
+    const mocks = items.filter(p => p.kind === "mock").length;
+    const pets = items.filter(p => p.kind === "pet").length;
+    const drills = items.filter(p => p.kind === "drill").length;
+    const extras = [];
+    if (mocks) extras.push(`${mocks} Mock${mocks > 1 ? "s" : ""}`);
+    if (pets) extras.push(`${pets} PET`);
+    if (drills) extras.push(`${drills} Drill${drills > 1 ? "s" : ""}`);
+    parts.push(extras.join(" · "));
+  }
+  return parts.join(" · ") || `${pyqCount || items.length} paper${items.length > 1 ? "s" : ""}`;
 }
 function shortPaperTitle(title, fam) {
   if (!activeFamily) return title;
   let s = String(title || "");
-  s = s.replace(/^(SBI Clerk|SBI PO|IBPS RRB Clerk|IBPS RRB PO|IBPS RRB|RBI Grade A)\s+(Prelims|Mains)\s*/i, "");
-  s = s.replace(/^SBI PO PET\s+/i, "PET ");
+  s = s.replace(/^(SBI Clerk|SBI PO|IBPS RRB Clerk|IBPS RRB PO|IBPS RRB|RBI Grade A|RBI Grade B|RBI Assistant)\s+(Prelims|Mains)\s*/i, "");
+  s = s.replace(/^SBI (PO|Clerk) PET\s+/i, "PET ");
   s = s.replace(/^(SNAP|XAT|CAT)\s+(Official Question Paper\s*)?/i, "");
   return s.replace(/^[—–-]\s*/, "").trim() || title;
 }
@@ -2279,9 +2319,12 @@ function renderTestList() {
   const shelfPapers = catalogPapers.filter(t => !isGaPack(t));
   const gaPackCount = catalogPapers.filter(isGaPack).length;
   const totalQs = shelfPapers.reduce((s, p) => s + (p.questions || 0), 0);
+  const pyqPapers = shelfPapers.filter(p => p.kind === "pyq").length;
+  const nonPyqPapers = shelfPapers.length - pyqPapers;
   const donePapers = shelfPapers.filter(p => (hist[p.id] || []).length > 0).length;
   if (statsEl) {
-    statsEl.textContent = `${shelfPapers.length} papers · ${totalQs.toLocaleString()} Qs${donePapers ? ` · ${donePapers} attempted` : ""}`;
+    const kindSummary = nonPyqPapers ? `${pyqPapers} PYQs · ${nonPyqPapers} mocks/PET` : `${shelfPapers.length} PYQs`;
+    statsEl.textContent = `${kindSummary} · ${totalQs.toLocaleString()} Qs${donePapers ? ` · ${donePapers} attempted` : ""}`;
   }
 
   const q = ($("landing-search").value || "").toLowerCase().trim();
@@ -2309,7 +2352,13 @@ function renderTestList() {
       const scopedByPost = activePost === "all" ? famAll : famAll.filter(t => t.post === activePost);
       const stages = [...new Set(scopedByPost.map(t => t.stage))].sort((a, b) => ["pre","mains","full","sectional"].indexOf(a) - ["pre","mains","full","sectional"].indexOf(b));
       if (activeStageFilter !== "all" && !stages.includes(activeStageFilter)) activeStageFilter = "all";
-      const scoped = activeStageFilter === "all" ? scopedByPost : scopedByPost.filter(t => t.stage === activeStageFilter);
+      const scopedByStage = activeStageFilter === "all" ? scopedByPost : scopedByPost.filter(t => t.stage === activeStageFilter);
+      const hasRealPyq = scopedByStage.some(x => x.kind === "pyq");
+      const hasPracticeKinds = scopedByStage.some(x => x.kind !== "pyq");
+      if (!hasRealPyq || !hasPracticeKinds) activeKindFilter = "all";
+      const scoped = activeKindFilter === "pyq"
+        ? scopedByStage.filter(x => x.kind === "pyq")
+        : (activeKindFilter === "practice" ? scopedByStage.filter(x => x.kind !== "pyq") : scopedByStage);
 
       // Breadcrumb
       const bc = document.createElement("div");
@@ -2317,11 +2366,11 @@ function renderTestList() {
       bc.innerHTML = `<button type="button" data-bc="root">All Exams</button><span>›</span><button type="button" data-bc="fam">${escapeHtml(fmtFam(activeFamily))}</button>` +
         (activePost !== "all" ? `<span>›</span><strong>${escapeHtml(fmtPost(activePost))}</strong>` : "");
       bc.querySelector('[data-bc="root"]').onclick = () => {
-        activeFamily = null; activePost = "all"; activeStageFilter = "all"; activeHubTab = "papers";
+        activeFamily = null; activePost = "all"; activeStageFilter = "all"; activeKindFilter = "all"; activeHubTab = "papers";
         renderTestList(); pushNavState({ mttView: "landing", family: null, post: "all", stage: "all", hubTab: "papers" });
       };
       bc.querySelector('[data-bc="fam"]').onclick = () => {
-        activePost = "all"; activeStageFilter = "all";
+        activePost = "all"; activeStageFilter = "all"; activeKindFilter = "all";
         renderTestList(); pushNavState({ mttView: "landing", family: activeFamily, post: "all", stage: "all", hubTab: activeHubTab }, true);
       };
       listEl.appendChild(bc);
@@ -2340,7 +2389,7 @@ function renderTestList() {
           </div>
         </div>`;
       head.querySelector("#btn-folder-back").onclick = () => {
-        activeFamily = null; activePost = "all"; activeStageFilter = "all"; activeHubTab = "papers";
+        activeFamily = null; activePost = "all"; activeStageFilter = "all"; activeKindFilter = "all"; activeHubTab = "papers";
         renderTestList(); pushNavState({ mttView: "landing", family: null, post: "all", stage: "all", hubTab: "papers" });
       };
       listEl.appendChild(head);
@@ -2360,8 +2409,8 @@ function renderTestList() {
       });
       listEl.appendChild(viewTabs);
 
-      // Nested Post + Stage pill bar
-      if (posts.length > 1 || stages.length > 1) {
+      // Nested Post + Stage + Kind (PYQ-first) pill bar
+      if (posts.length > 1 || stages.length > 1 || (hasRealPyq && hasPracticeKinds)) {
         const fbar = document.createElement("div");
         fbar.className = "hub-filter-bar";
         let html = "";
@@ -2376,10 +2425,19 @@ function renderTestList() {
           html += `<div class="tabs"><button type="button" class="tab ${activeStageFilter === "all" ? "active" : ""}" data-st="all">All Stages</button>` +
             stages.map(s => `<button type="button" class="tab ${activeStageFilter === s ? "active" : ""}" data-st="${escapeHtml(s)}">${escapeHtml(stageLabel(s))}</button>`).join("") + `</div>`;
         }
+        if (activeHubTab === "papers" && hasRealPyq && hasPracticeKinds) {
+          const pyqN = scopedByStage.filter(x => x.kind === "pyq").length;
+          const prN = scopedByStage.filter(x => x.kind !== "pyq").length;
+          html += `<div class="tabs">` +
+            `<button type="button" class="tab ${activeKindFilter === "all" ? "active" : ""}" data-kind="all">All (${scopedByStage.length})</button>` +
+            `<button type="button" class="tab ${activeKindFilter === "pyq" ? "active" : ""}" data-kind="pyq">PYQs (${pyqN})</button>` +
+            `<button type="button" class="tab ${activeKindFilter === "practice" ? "active" : ""}" data-kind="practice">Mocks &amp; PET (${prN})</button>` +
+            `</div>`;
+        }
         fbar.innerHTML = html;
         fbar.querySelectorAll("[data-post]").forEach(b => {
           b.onclick = () => {
-            activePost = b.dataset.post; activeStageFilter = "all";
+            activePost = b.dataset.post; activeStageFilter = "all"; activeKindFilter = "all";
             renderTestList();
             pushNavState({ mttView: "landing", family: activeFamily, post: activePost, stage: "all", hubTab: activeHubTab }, true);
           };
@@ -2389,6 +2447,12 @@ function renderTestList() {
             activeStageFilter = b.dataset.st;
             renderTestList();
             pushNavState({ mttView: "landing", family: activeFamily, post: activePost, stage: activeStageFilter, hubTab: activeHubTab }, true);
+          };
+        });
+        fbar.querySelectorAll("[data-kind]").forEach(b => {
+          b.onclick = () => {
+            activeKindFilter = b.dataset.kind;
+            renderTestList();
           };
         });
         listEl.appendChild(fbar);
@@ -2401,7 +2465,7 @@ function renderTestList() {
         return;
       }
 
-      // Papers tab grouped cleanly by stage & kind
+      // Papers tab: PYQs first (grouped by stage), Practice Mocks / PET / Drills separated below
       const renderSection = (label, arr) => {
         if (!arr.length) return;
         const sh = document.createElement("div");
@@ -2414,12 +2478,23 @@ function renderTestList() {
         listEl.appendChild(grid);
       };
 
-      const mainPyqs = scoped.filter(x => x.kind === "pyq" || x.kind === "mock");
+      const realPyqs = scoped.filter(x => x.kind === "pyq");
+      const fullMocks = scoped.filter(x => x.kind === "mock");
       const petMocks = scoped.filter(x => x.kind === "pet");
       const drills = scoped.filter(x => x.kind === "drill");
-      renderSection("Prelims", mainPyqs.filter(x => x.stage === "pre"));
-      renderSection("Mains", mainPyqs.filter(x => x.stage === "mains"));
-      renderSection("Full Papers & Mocks", mainPyqs.filter(x => x.stage === "full"));
+      const hasPracticeSection = fullMocks.length || petMocks.length || drills.length;
+
+      renderSection("Prelims PYQs", realPyqs.filter(x => x.stage === "pre"));
+      renderSection("Mains PYQs", realPyqs.filter(x => x.stage === "mains"));
+      renderSection("Full PYQ Papers", realPyqs.filter(x => x.stage === "full"));
+
+      if (realPyqs.length && hasPracticeSection) {
+        const divP = document.createElement("div");
+        divP.className = "hub-divider";
+        divP.textContent = "Practice Mocks, PET & Drills";
+        listEl.appendChild(divP);
+      }
+      renderSection("Practice Mocks", fullMocks);
       renderSection("PET Practice Mocks", petMocks);
       renderSection("Sectional Drills", drills);
 
@@ -2479,7 +2554,7 @@ function renderTestList() {
           <div class="hub-bar"><i style="width:${pct}%"></i></div>
         </div>`;
       card.onclick = () => {
-        activeFamily = f; activePost = "all"; activeStageFilter = "all"; activeHubTab = "papers";
+        activeFamily = f; activePost = "all"; activeStageFilter = "all"; activeKindFilter = "all"; activeHubTab = "papers";
         renderTestList();
         pushNavState({ mttView: "landing", family: f, post: "all", stage: "all", hubTab: "papers" });
       };

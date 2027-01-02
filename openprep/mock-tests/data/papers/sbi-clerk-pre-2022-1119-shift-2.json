@@ -1,0 +1,2929 @@
+{
+  "id": "sbi-clerk-pre-2022-1119-shift-2",
+  "family": "sbi",
+  "post": "clerk",
+  "stage": "pre",
+  "kind": "pyq",
+  "exam": "sbi-clerk",
+  "examType": "SBI Clerk",
+  "year": 2022,
+  "date": "2022-11-19",
+  "slot": "shift-2",
+  "title": "SBI Clerk Prelims 2022 — 19 Nov, Shift 2",
+  "instructions": [
+    "This test has 3 sections: English Language (30 Qs), Numerical Ability (35 Qs), and Reasoning Ability (35 Qs).",
+    "Each section has its own 20-minute timer (total 60 minutes). When a section's time is up, it auto-submits and you move to the next section.",
+    "You cannot go back to a previous section once it is submitted.",
+    "Each correct answer gets +1 mark. Each wrong answer gets −0.25 mark. Unattempted questions get 0.",
+    "Some questions are based on a shared passage, table, or diagram shown on the left. It stays fixed while you move between its questions.",
+    "All Quant calculations and Reasoning puzzles have been cross-verified via SymPy and constraint solvers against the embedded keys."
+  ],
+  "sections": [
+    {
+      "id": "en",
+      "name": "English Language",
+      "durationMinutes": 20,
+      "passages": [
+        {
+          "id": "p1",
+          "title": "Reading Comprehension — Role of Technology in Education (Q1–Q9)",
+          "text": "<p>The era of 21st century is often regarded as an era of technology. Technology, today, plays a very important role in our life. It is seen as a basis of growth of an economy. An economy which is poor in technology can never grow in today’s ______________. This is because technology makes our work much easier and less time consuming. The impact of technology can be felt in every possible field; one such field is Education. According to the latest insights as to how exactly modern students of today prefer to use technology and how their learning gets an impact if they use technology, it was revealed that with the use of modern equipment, technology, and tools, the learning and interactivity of students increase. They also find it much more interactive, as well as full of interesting areas, when aided by technology. The transfer of knowledge becomes very easy and convenient, as well as effective. What this means is that our minds now tend to work faster when assisted with the use of modern technology, be it any part of life; here we talk about education. The reliance and dependence on such an <strong>innovation</strong>, that simply makes life an easy, smooth journey, is completely unavoidable these days even in schools, universities, and colleges.</p><p>Students today can make use of technology in the following ways: Internet connection and round-the-clock connectivity. The internet has grown in importance manyfold over the process of a decade. Its importance in the education world can now never be undermined. Despite the chances of fraud and drawbacks, the use of the internet is like a blessing for students. Today, the internet is something that is present in almost everything we use. From television to gaming consoles, and our phones, the internet is <strong>literally everywhere</strong>. The use of the internet allows students to find amazing convenience; they can find various kinds of help, tutorials, and other kinds of assisting material which could be used to academically improve and enhance their learning. Visual images always have a strong appeal compared to words.</p><p>Using projectors and visuals to aid in learning is another form of great technological use. Top institutions around the world now rely on the use of amazing PowerPoint presentations and projections in order to keep the learning interactive and interesting. Technological use such as projectors within schools and colleges can take the interaction and interest levels right up and also improve motivation. Students like to see appealing visuals and something that entices them to think rather than just reading words. This way, the learning part also becomes pretty efficient when it comes to technology.</p>"
+        },
+        {
+          "id": "p2",
+          "title": "Cloze Test — Word Replacement (Q15–Q20)",
+          "text": "<p><em>In the following passage, some highlighted words have been numbered (1)–(6). For each question, choose the most appropriate word to replace the highlighted word, or choose “No replacement required” if it is already correct.</em></p><p>City life is very modern life. There are many luxuries and comfortable <strong>intensities (1)</strong> in the city’s life. The city is the most charming place that <strong>beat (2)</strong> people from rural areas. In the city, many people live comfortably because of cultural, economic, and commercial facilities. Lifestyle in the town attracts people to <strong>mitigate (3)</strong> from rural to urban life.</p><p>This is because when you live in the city, you have easy <strong>excess (4)</strong> to social amenities, entertainment facilities, and excellent infrastructure. The charm of city life is the major reason for the top level of migration from rural areas. However, <strong>expelling (5)</strong> to what people believe, living in the city has its pros and cons. Undoubtedly, life in a large city is lovely to see, but the negative side behind it is much more terrifying. The noise and bustle, smoke and dust, the air of haste and anxiety <strong>aids (6)</strong> the city life. A man living in the city finds life the most unpleasant. Accustomed to all his days, to quickly take his own life, he feels a stranger. He loses his hearing in constant noise and senses high voltage.</p>"
+        }
+      ],
+      "questions": [
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__en-01",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "How does technology play an important role in an economy?",
+          "image": null,
+          "options": [
+            "Technology makes all economic transactions cost-efficient by including fewer resources",
+            "Work can be done in a simple way and within less time using technology",
+            "Technology helps to keep all necessary economic data and information for long term thus making operation hassle free",
+            "Technology opens up new horizons in all fields of knowledge in economics",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "topic": "detail-fact",
+          "subtopic": "specific-detail",
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Scan para 1 for ‘economy’ — next sentence gives the direct reason.",
+          "explanation": "Paragraph 1 directly states: <em>“This is because technology makes our work much easier and less time consuming.”</em> Option (b) paraphrases this accurately."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__en-02",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "What is/are the impression(s) of technology in the education field?",
+          "image": null,
+          "options": [
+            "Providing education becomes facile as well as effective using technology",
+            "Technology impels our minds to work faster",
+            "Technology makes students inclined to many interesting areas",
+            "Students’ learning and interactivity increase when they use technology",
+            "All of these"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "topic": "detail-fact",
+          "subtopic": "specific-detail",
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "When 2+ options match the passage verbatim, immediately check ‘All of these’.",
+          "explanation": "All four points appear in paragraph 1: learning & interactivity increase (d), aided learning is full of interesting areas (c), transfer of knowledge becomes easy, convenient, and effective (a), and our minds tend to work faster (b)."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__en-03",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "In what way(s) does the internet help students in their activities?",
+          "image": null,
+          "options": [
+            "Visualization of images helps students in better learning and understanding",
+            "Internet is a means for students to get study notes which increase their learning",
+            "Through online study materials, the internet brings convenience in students’ life",
+            "Only (a) and (c)",
+            "All of these"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "topic": "detail-fact",
+          "subtopic": "specific-detail",
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Check para 2: ‘tutorials and assisting material’ = study notes; ‘visual images’ = (a).",
+          "explanation": "Paragraph 2 states that students find amazing convenience, various kinds of help, tutorials, and assisting material to enhance learning, and notes that visual images have a strong appeal compared to words. Thus all three statements (a), (b), and (c) hold."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__en-04",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Why are many institutions preferring PPT for learning?",
+          "image": null,
+          "options": [
+            "PowerPoint presentation is economical because it can be used many times unlike books",
+            "Elite institutions are making learning engrossing and interactive for students",
+            "They are trying to make learning accessible in rural and outskirts areas through PPT",
+            "Because PowerPoint presentation is a great way to save trees throughout the world",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "topic": "detail-fact",
+          "subtopic": "specific-detail",
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "‘Top institutions’ → ‘Elite institutions’; ‘interesting’ → ‘engrossing’.",
+          "explanation": "Paragraph 3 explicitly says: <em>“Top institutions around the world now rely on the use of amazing PowerPoint presentations and projections in order to keep the learning interactive and interesting.”</em> (b) captures this."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__en-05",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Why does the author mention that technology is making the learning part also efficient?",
+          "image": null,
+          "options": [
+            "For the reason that students can approach many teachers and institutions simultaneously using technology",
+            "Since lockdown restricted students to their homes, technology emerged as a new medium of learning",
+            "Because students can use search engines using technology for further information on the subject-matter",
+            "Because students are looking forward to a way which persuades them to ponder instead of just reading",
+            "None of these"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "topic": "detail-fact",
+          "subtopic": "specific-detail",
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Match ‘entices them to think rather than just reading’ → ‘persuades them to ponder’.",
+          "explanation": "Paragraph 3 concludes: <em>“Students like to see appealing visuals and something that entices them to think rather than just reading words. This way, the learning part also becomes pretty efficient.”</em> ‘Entices them to think’ = ‘persuades them to ponder’."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__en-06",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Which of the following statements is/are <strong>NOT TRUE</strong> as per the passage?<br>(i) With the assistance of modern technology, human brains work faster<br>(ii) The emergence of the era of technology was witnessed in the 19th century<br>(iii) Students can avail of internet connection 24×7 whenever they want",
+          "image": null,
+          "options": [
+            "Both (i) &amp; (iii)",
+            "Only (ii)",
+            "Both (ii) &amp; (iii)",
+            "Only (iii)",
+            "Only (i)"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "topic": "detail-fact",
+          "subtopic": "true-false-rc",
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Trap check: the question asks NOT TRUE — verify century numbers immediately.",
+          "explanation": "Statement (i) is true (para 1: minds work faster). Statement (iii) is true (para 2: round-the-clock connectivity). Statement (ii) is <strong>false</strong> — the passage opens with <em>“The era of 21st century is often regarded as an era of technology,”</em> not the 19th century."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__en-07",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Which of the following words is the most suitable word for the given blank in the passage?",
+          "image": null,
+          "options": [
+            "vindication",
+            "scenario",
+            "copious",
+            "repulsive",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "topic": "fill-in-blanks",
+          "subtopic": "single-filler",
+          "topics": [
+            "fill-in-blanks",
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Grammatical cue: ‘today’s ____’ requires a singular noun.",
+          "explanation": "The sentence reads: <em>“An economy which is poor in technology can never grow in today’s <strong>scenario</strong>.”</em><br>• <strong>scenario</strong>: present situation/context (fits grammatically &amp; contextually).<br>• <em>vindication</em>: clearing someone of blame.<br>• <em>copious</em>: abundant in quantity (adjective; blank needs a noun).<br>• <em>repulsive</em>: disgusting (adjective)."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__en-08",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Which of the following words is an <strong>antonym</strong> of ‘innovation’ given in the passage?",
+          "image": null,
+          "options": [
+            "forge",
+            "tradition",
+            "rebuke",
+            "sullen",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "topic": "synonyms-antonyms",
+          "subtopic": "contextual-antonym",
+          "topics": [
+            "synonyms-antonyms",
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Newness (innovation) vs established custom (tradition).",
+          "explanation": "<strong>Innovation</strong> means a new method, idea, or product. Its opposite is <strong>tradition</strong> (a long-established custom passed down through generations).<br>• <em>forge</em>: shape metal / fabricate.<br>• <em>rebuke</em>: scold sharply.<br>• <em>sullen</em>: sulky, bad-tempered."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__en-09",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "A phrase is given in bold in the passage (<em>“literally everywhere”</em>). Find out which of the following words can be used as a one-word substitution for the given phrase.",
+          "image": null,
+          "options": [
+            "pansophist",
+            "omnipresent",
+            "omnipotent",
+            "omniscient",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "topic": "synonyms-antonyms",
+          "subtopic": "contextual-synonym",
+          "topics": [
+            "synonyms-antonyms",
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Root words: omni + present = everywhere; potent = power; scient = knowledge.",
+          "explanation": "<strong>Literally everywhere</strong> means present everywhere at the same time → <strong>omnipresent</strong> (<em>omni</em> = all, <em>present</em> = here).<br>• <em>pansophist</em>: one claiming universal knowledge.<br>• <em>omnipotent</em>: all-powerful.<br>• <em>omniscient</em>: all-knowing."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__en-10",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Find the grammatical or idiomatic error in one part of the sentence (ignore punctuation):<br>If a theft has been commit (A)/ in a nationalised bank, (B)/ the local police station (C)/ will first investigate the crime (D)/ No Error (E)",
+          "image": null,
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "No Error"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "topic": "error-spotting",
+          "subtopic": "tenses",
+          "topics": [
+            "error-spotting",
+            "active-passive-narration"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Always check V<sub>3</sub> immediately after ‘has/have been’.",
+          "explanation": "Error in part <strong>(A)</strong>: passive voice in present perfect takes <em>has/have + been + V<sub>3</sub></em>. Replace <em>commit</em> with <strong>committed</strong>."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__en-11",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Find the grammatical or idiomatic error in one part of the sentence (ignore punctuation):<br>State is already able (A)/ to provide mostly health services (B)/ in the public sector (C)/ with good effect (D)/ No Error (E)",
+          "image": null,
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "No Error"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "topic": "error-spotting",
+          "subtopic": "modifiers",
+          "topics": [
+            "error-spotting"
+          ],
+          "duplicateOf": null,
+          "shortcut": "‘Mostly’ modifies verbs/adjectives; ‘most’ modifies nouns.",
+          "explanation": "Error in part <strong>(B)</strong>: <em>mostly</em> is an adverb, but the noun phrase <em>health services</em> needs the determiner/adjective <strong>most</strong> (“most health services”)."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__en-12",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Find the grammatical or idiomatic error in one part of the sentence (ignore punctuation):<br>The merger of services provide (A)/ an opportunity to redesign the training (B)/ for newly recruited (C)/ officers to make them future ready (D)/ No Error (E)",
+          "image": null,
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "No Error"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "topic": "error-spotting",
+          "subtopic": "subject-verb",
+          "topics": [
+            "error-spotting"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Ignore the prepositional phrase ‘of services’ when matching subject and verb.",
+          "explanation": "Error in part <strong>(A)</strong>: the true subject is singular <em>The merger</em> (not plural <em>services</em>). Replace <em>provide</em> with singular verb <strong>provides</strong>."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__en-13",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Find the grammatical or idiomatic error in one part of the sentence (ignore punctuation):<br>The pandemic has impacted (A)/ many young children across India (B)/ due to the sporadic closure (C)/ of Anganwadi centers and private schools (D)/ No Error (E)",
+          "image": null,
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "No Error"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "topic": "error-spotting",
+          "subtopic": "subject-verb",
+          "topics": [
+            "error-spotting"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Verify subject-verb, determiner-noun, and preposition pairs cleanly.",
+          "explanation": "The sentence is grammatically and idiomatically correct: singular subject <em>pandemic</em> takes <em>has impacted</em>; plural count noun <em>children</em> takes <em>many</em>; prepositions <em>across</em>, <em>due to</em>, and <em>of</em> are properly used."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__en-14",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Find the grammatical or idiomatic error in one part of the sentence (ignore punctuation):<br>There are different (A)/ kind of software (B)/ licenses that allow (C)/ free use of software (D)/ No Error (E)",
+          "image": null,
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "No Error"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "topic": "error-spotting",
+          "subtopic": "subject-verb",
+          "topics": [
+            "error-spotting"
+          ],
+          "duplicateOf": null,
+          "shortcut": "‘different’ + plural verb ‘are’ → must take plural noun ‘kinds’.",
+          "explanation": "Error in part <strong>(B)</strong>: <em>There are different</em> requires the plural noun <strong>kinds</strong> (“different kinds of software licenses”)."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__en-15",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "Select the best replacement for highlighted word <strong>(1) intensities</strong>:",
+          "image": null,
+          "options": [
+            "revival",
+            "seizure",
+            "amenities",
+            "ruinous",
+            "No replacement required"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "topic": "cloze-test",
+          "subtopic": "multi-blank-cloze",
+          "topics": [
+            "cloze-test",
+            "synonyms-antonyms"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Clue right after in para 2: ‘social amenities’ confirms the word!",
+          "explanation": "The sentence discusses luxuries and comfortable facilities in city life. <strong>Amenities</strong> (desirable/useful features or facilities of a place) fits perfectly.<br>• <em>intensities</em>: measurable amounts of force/brightness.<br>• <em>revival</em>: restoration to life/strength.<br>• <em>seizure</em>: capturing by force.<br>• <em>ruinous</em>: disastrous."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__en-16",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "Select the best replacement for highlighted word <strong>(2) beat</strong>:",
+          "image": null,
+          "options": [
+            "attracts",
+            "appalls",
+            "invasions",
+            "dissipates",
+            "No replacement required"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "topic": "cloze-test",
+          "subtopic": "multi-blank-cloze",
+          "topics": [
+            "cloze-test",
+            "synonyms-antonyms"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Positive modifier ‘charming’ + singular verb ‘-s’ → attracts.",
+          "explanation": "A “charming place” draws people in → <strong>attracts</strong> (also matches singular subject <em>place</em>).<br>• <em>beat</em>: strike repeatedly (also plural verb mismatch).<br>• <em>appalls</em>: horrifies.<br>• <em>invasions</em>: noun.<br>• <em>dissipates</em>: disappears/disperses."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__en-17",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "Select the best replacement for highlighted word <strong>(3) mitigate</strong>:",
+          "image": null,
+          "options": [
+            "assent",
+            "migrate",
+            "imperils",
+            "conveys",
+            "No replacement required"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "topic": "cloze-test",
+          "subtopic": "multi-blank-cloze",
+          "topics": [
+            "cloze-test",
+            "synonyms-antonyms"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Preposition cue ‘from rural to urban’ → migrate.",
+          "explanation": "Moving “from rural to urban life” is <strong>migrate</strong> (confusable with <em>mitigate</em>, which means to make less severe).<br>• <em>assent</em>: approval.<br>• <em>imperils</em>: endangers.<br>• <em>conveys</em>: communicates."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__en-18",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "Select the best replacement for highlighted word <strong>(4) excess</strong>:",
+          "image": null,
+          "options": [
+            "resolute",
+            "perturb",
+            "access",
+            "outrage",
+            "No replacement required"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "topic": "cloze-test",
+          "subtopic": "multi-blank-cloze",
+          "topics": [
+            "cloze-test",
+            "synonyms-antonyms"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Collocation: ‘easy access to’ (never ‘excess to’).",
+          "explanation": "“Easy <strong>access</strong> to social amenities” means the opportunity to use or reach them. <em>Excess</em> (too much) is a classic homonym trap.<br>• <em>resolute</em>: determined.<br>• <em>perturb</em>: unsettle.<br>• <em>outrage</em>: intense anger."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__en-19",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "Select the best replacement for highlighted word <strong>(5) expelling</strong>:",
+          "image": null,
+          "options": [
+            "kudos",
+            "contrary",
+            "forbearance",
+            "apathy",
+            "No replacement required"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "topic": "cloze-test",
+          "subtopic": "multi-blank-cloze",
+          "topics": [
+            "cloze-test",
+            "synonyms-antonyms"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Fixed idiom: ‘However, contrary to what people believe’.",
+          "explanation": "“However, <strong>contrary</strong> to what people believe...” signals opposition to popular belief.<br>• <em>expelling</em>: forcing out.<br>• <em>kudos</em>: praise.<br>• <em>forbearance</em>: patient restraint.<br>• <em>apathy</em>: lack of interest."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__en-20",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "Select the best replacement for highlighted word <strong>(6) aids</strong>:",
+          "image": null,
+          "options": [
+            "stung",
+            "esteem",
+            "convalesce",
+            "jolt",
+            "No replacement required"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "topic": "cloze-test",
+          "subtopic": "multi-blank-cloze",
+          "topics": [
+            "cloze-test",
+            "synonyms-antonyms"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Tone flip: negative nouns (‘noise, smoke, anxiety’) contradict positive ‘aids’.",
+          "explanation": "Noise, bustle, smoke, dust, haste, and anxiety upset/hurt city life rather than helping it — so <em>aids</em> is wrong. Among the options, the source key selects <strong>stung</strong> (hurt/upset someone).<br>• <em>esteem</em>: respect.<br>• <em>convalesce</em>: recover from illness.<br>• <em>jolt</em>: push abruptly (note: ‘stung’ is slightly awkward in tense here, but it is the keyed answer conveying hurt/distress)."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__en-21",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Which phrase should replace the bold part to make the sentence grammatically correct?<br>The nutrition labelling system for food packets <strong>will enables consumers to make</strong> healthy choices.",
+          "image": null,
+          "options": [
+            "will enable consumers to make",
+            "will enable consumers to made",
+            "will enable consumers to making",
+            "will enabling consumers to make",
+            "No replacement required"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "topic": "sentence-improvement",
+          "subtopic": "phrase-replacement",
+          "topics": [
+            "sentence-improvement"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Double base-verb rule: modal + V<sub>1</sub> and ‘to’ + V<sub>1</sub>.",
+          "explanation": "Modal verb <em>will</em> always takes the base verb <strong>enable</strong> (ruling out <em>enables</em> and <em>enabling</em>), and infinitive <em>to</em> takes V<sub>1</sub> <strong>make</strong> (ruling out <em>made</em> and <em>making</em>). Correct: <strong>will enable consumers to make</strong>."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__en-22",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Which phrase should replace the bold part to make the sentence grammatically correct?<br>The growing concern over climate change <strong>has led to globally efforts to electrify</strong> the transportation sector.",
+          "image": null,
+          "options": [
+            "have led to global efforts to electrify",
+            "has lead to global efforts to electrify",
+            "has led to global efforts to electrify",
+            "having led to global efforts to electrify",
+            "No replacement required"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "topic": "sentence-improvement",
+          "subtopic": "phrase-replacement",
+          "topics": [
+            "sentence-improvement"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Eliminate ‘have’ (plural), ‘lead’ (present), ‘globally’ (adverb) → (c).",
+          "explanation": "The noun <em>efforts</em> needs the adjective <strong>global</strong> (not adverb <em>globally</em>). Singular subject <em>concern</em> takes <strong>has led</strong> (past participle of <em>lead</em> — not <em>have led</em>, <em>has lead</em>, or participle <em>having led</em>)."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__en-23",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Which phrase should replace the bold part to make the sentence grammatically correct?<br>The novel coronavirus is still lurking and <strong>it could triggers a</strong> fresh wave of infections.",
+          "image": null,
+          "options": [
+            "it could triggered a",
+            "they could trigger a",
+            "it could trigger a",
+            "it could trigger many",
+            "No replacement required"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "topic": "sentence-improvement",
+          "subtopic": "phrase-replacement",
+          "topics": [
+            "sentence-improvement"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Singular subject (‘it’) + modal (‘could’) + V<sub>1</sub> (‘trigger’) + ‘a’.",
+          "explanation": "Modal <em>could</em> takes bare infinitive <strong>trigger</strong> (eliminating <em>triggers</em> and <em>triggered</em>). Singular <em>coronavirus</em> requires <strong>it</strong> (not <em>they</em>), and singular <em>fresh wave</em> requires <strong>a</strong> (not <em>many</em>)."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__en-24",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Which phrase should replace the bold part to make the sentence grammatically correct?<br>RBI had decided to increase the policy interest rates <strong>in a bid to curb accelerating</strong> inflation.",
+          "image": null,
+          "options": [
+            "in a bid to curb accelerate",
+            "in a bids to curb accelerating",
+            "in a bid to curbing accelerating",
+            "in a bid to curbs accelerating",
+            "No replacement required"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "topic": "sentence-improvement",
+          "subtopic": "phrase-replacement",
+          "topics": [
+            "sentence-improvement"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Check ‘in a bid to + V<sub>1</sub> + adj + noun’ — spotless!",
+          "explanation": "The bold phrase is already grammatically and idiomatically correct: idiom <em>in a bid to</em> + V<sub>1</sub> <em>curb</em> + present participle adjective <em>accelerating</em> modifying <em>inflation</em>."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__en-25",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Which phrase should replace the bold part to make the sentence grammatically correct?<br>April services growth is at a five-month <strong>high despite of inflation</strong>.",
+          "image": null,
+          "options": [
+            "high in spite inflation",
+            "high despite inflation",
+            "high since inflation",
+            "high in spite by inflation",
+            "No replacement required"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "topic": "sentence-improvement",
+          "subtopic": "phrase-replacement",
+          "topics": [
+            "sentence-improvement"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Golden banking rule: ‘despite’ = ‘in spite of’ (never ‘despite of’).",
+          "explanation": "<strong>Despite</strong> is never followed by <em>of</em> (<em>despite</em> = <em>in spite of</em>). Options (a) and (d) misuse <em>in spite</em>; (c) changes the contrast to cause/time."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__en-26",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Choose the sequence of the four bold words that makes the sentence contextually meaningful:<br>Mr. Naidu <strong>overhaul (A)</strong> the National Education Policy as a far-sighted blueprint that will <strong>praised (B)</strong> the country's educational <strong>imparting (C)</strong> by stressing the importance of <strong>landscape (D)</strong> education in one's mother tongue.",
+          "image": null,
+          "options": [
+            "ACBD",
+            "BADC",
+            "CBAD",
+            "DACB",
+            "No rearrangement required"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "topic": "para-jumbles",
+          "subtopic": "word-swap",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "‘will + V<sub>1</sub>’ demands ‘overhaul’ at B; ‘of + V-ing’ demands ‘imparting’ at D.",
+          "explanation": "Swap A↔B and C↔D → <strong>BADC</strong>: <em>“Mr. Naidu <strong>praised</strong> the NEP as a far-sighted blueprint that will <strong>overhaul</strong> the country's educational <strong>landscape</strong> by stressing the importance of <strong>imparting</strong> education in one's mother tongue.”</em>"
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__en-27",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Choose the sequence of the four bold words that makes the sentence contextually meaningful:<br>The year-long <strong>participation (A)</strong> festivities of Delhi University began with a <strong>rise (B)</strong> of its founders' day, which highlighted the university's <strong>celebration (C)</strong> from three colleges in 1922 to 90 institutions today, as well as its <strong>centennial (D)</strong> in the war for independence.",
+          "image": null,
+          "options": [
+            "CBAD",
+            "ABDC",
+            "BCAD",
+            "DCBA",
+            "No rearrangement required"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "topic": "para-jumbles",
+          "subtopic": "word-swap",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "‘1922 to today’ (100 years) clues ‘centennial’ at A.",
+          "explanation": "Reverse order → <strong>DCBA</strong>: <em>“The year-long <strong>centennial</strong> festivities... began with a <strong>celebration</strong> of its founders' day, which highlighted the university's <strong>rise</strong> from three colleges... as well as its <strong>participation</strong> in the war for independence.”</em>"
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__en-28",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Choose the sequence of the four bold words that makes the sentence contextually meaningful:<br>In line with the <strong>transit (A)</strong> for rehabilitating the <strong>dwellers (B)</strong>, the authorities directed residents to move to a <strong>policy (C)</strong> camp at Anand Parbat till the <strong>completion (D)</strong> of redevelopment work.",
+          "image": null,
+          "options": [
+            "CBAD",
+            "ACDB",
+            "ADCB",
+            "DCBA",
+            "No rearrangement required"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "topic": "para-jumbles",
+          "subtopic": "word-swap",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Collocation lock: ‘transit camp’ and ‘policy for rehabilitating’.",
+          "explanation": "Swap A↔C → <strong>CBAD</strong>: <em>“In line with the <strong>policy</strong> for rehabilitating the <strong>dwellers</strong>, the authorities directed residents to move to a <strong>transit</strong> camp... till the <strong>completion</strong> of redevelopment work.”</em>"
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__en-29",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Choose the sequence of the four bold words that makes the sentence contextually meaningful:<br>In India, the National Ayush Mission (NAM) was <strong>launched (A)</strong> in 2014 by the Department of Ayush, Ministry of Health and Family Welfare, to <strong>promote (B)</strong> Ayush systems and <strong>address (C)</strong> the needs of the sector in a <strong>comprehensive (D)</strong> way.",
+          "image": null,
+          "options": [
+            "ACBD",
+            "CADB",
+            "DCAB",
+            "BACD",
+            "No rearrangement required"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "topic": "para-jumbles",
+          "subtopic": "word-swap",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Read quickly — if every verb/collocation clicks, mark No rearrangement.",
+          "explanation": "Every bold word is already in its exact contextual slot: <em>was launched in 2014... to promote Ayush systems and address the needs... in a comprehensive way</em>."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__en-30",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Choose the sequence of the four bold words that makes the sentence contextually meaningful:<br>In <strong>experimented (A)</strong> search of his second <strong>victory (B)</strong> of the year, David Cone has <strong>adjustment (C)</strong> with every kind of <strong>desperate (D)</strong>, from tempo to grip to stance.",
+          "image": null,
+          "options": [
+            "ACBD",
+            "BADC",
+            "BDAC",
+            "DBAC",
+            "No rearrangement required"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "topic": "para-jumbles",
+          "subtopic": "word-swap",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "‘has + V<sub>3</sub>’ locks ‘experimented’ at C; ‘every kind of + noun’ locks ‘adjustment’ at D.",
+          "explanation": "Swap A↔D and C stays last → <strong>DBAC</strong>: <em>“In <strong>desperate</strong> search of his second <strong>victory</strong> of the year, David Cone has <strong>experimented</strong> with every kind of <strong>adjustment</strong>, from tempo to grip to stance.”</em>"
+        }
+      ]
+    },
+    {
+      "id": "qa",
+      "name": "Numerical Ability",
+      "durationMinutes": 20,
+      "passages": [
+        {
+          "id": "p1",
+          "title": "Tabular Data Interpretation — Vehicles in Three Cities (Q16–Q20)",
+          "text": "<p>The table given below shows the number of cars, number of two-wheelers (as a percentage of cars), and the ratio of cars to buses in three cities A, B, and C. Study the table and answer the questions.<br><em>Note: Each city has vehicles of only these three types.</em></p><div style=\"overflow-x:auto;margin:10px 0;\"><table class=\"data-tbl\"><thead><tr><th>City</th><th>No. of cars</th><th>No. of two-wheelers<br>(compared to no. of cars)</th><th>Ratio of no. of cars<br>to no. of buses</th></tr></thead><tbody><tr><td><strong>A</strong></td><td>6000</td><td>120%</td><td>4 : 1</td></tr><tr><td><strong>B</strong></td><td>9000</td><td>110%</td><td>3 : 2</td></tr><tr><td><strong>C</strong></td><td>8000</td><td>150%</td><td>5 : 3</td></tr></tbody></table></div>"
+        },
+        {
+          "id": "p2",
+          "title": "Quadratic Equations — Quantity Comparison (Q21–Q25)",
+          "text": "<p>In each of the following questions, two equations (I) and (II) are given. Solve both equations and mark the correct relationship between <strong>x</strong> and <strong>y</strong>.</p>"
+        }
+      ],
+      "questions": [
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__qa-01",
+          "passageId": null,
+          "type": "mcq",
+          "text": "What will come in place of (?)?<br>30% of ? = 38 + <span class=\"frac\"><span>147</span><span>3</span></span>",
+          "image": null,
+          "options": [
+            "281",
+            "300",
+            "290",
+            "315",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "number-system",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit",
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "147 ÷ 3 = 49; 38 + 49 = 87; 87 ÷ 3 = 29 → ×10 = 290.",
+          "explanation": "<span class=\"frac\"><span>30</span><span>100</span></span> × ? = 38 + 49 = 87 ⇒ ? = 87 × <span class=\"frac\"><span>100</span><span>30</span></span> = 29 × 10 = <strong>290</strong>."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__qa-02",
+          "passageId": null,
+          "type": "mcq",
+          "text": "What will come in place of (?)?<br><span class=\"frac\"><span>272</span><span>4</span></span> − 18 × 6 + ∛(1331) = ?",
+          "image": null,
+          "options": [
+            "−36",
+            "36",
+            "−29",
+            "29",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "number-system",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Know cubes: 11³ = 1331; 68 + 11 − 108 = −29.",
+          "explanation": "68 − 108 + 11 = −40 + 11 = <strong>−29</strong>."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__qa-03",
+          "passageId": null,
+          "type": "mcq",
+          "text": "What will come in place of (?)?<br>1512 ÷ 36 + 44 × 32 = ?",
+          "image": null,
+          "options": [
+            "1450",
+            "1350",
+            "1150",
+            "1460",
+            "None of these"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "number-system",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit"
+          ],
+          "duplicateOf": null,
+          "shortcut": "1512/36 = 252/6 = 42; 44×32 = 1408; 42+1408 = 1450.",
+          "explanation": "1512 ÷ 36 = 42. Also 44 × 32 = 44 × (30 + 2) = 1320 + 88 = 1408. Sum = 42 + 1408 = <strong>1450</strong>."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__qa-04",
+          "passageId": null,
+          "type": "mcq",
+          "text": "What will come in place of (?)?<br>32<sup>2</sup> − 9<sup>3</sup> + 29 = ?<sup>2</sup>",
+          "image": null,
+          "options": [
+            "16",
+            "18",
+            "20",
+            "22",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "number-system",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Notice −729 + 29 = −700! Then 1024 − 700 = 324 = 18².",
+          "explanation": "1024 − 729 + 29 = 1024 − 700 = 324 = ?<sup>2</sup> ⇒ ? = √324 = <strong>18</strong>."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__qa-05",
+          "passageId": null,
+          "type": "mcq",
+          "text": "What will come in place of (?)?<br>13 × ? × 6 = 47<sup>2</sup> − √625",
+          "image": null,
+          "options": [
+            "38",
+            "48",
+            "28",
+            "58",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "number-system",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Base-50 trick: 47² = (25−3)|09 = 2209; 2184/78 → unit digit 8 ⇒ 28.",
+          "explanation": "47<sup>2</sup> = 2209, √625 = 25. So 78 × ? = 2209 − 25 = 2184 ⇒ ? = 2184 ÷ 78 = <strong>28</strong>."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__qa-06",
+          "passageId": null,
+          "type": "mcq",
+          "text": "What will come in place of (?)?<br>5 × √? = 735 ÷ 3",
+          "image": null,
+          "options": [
+            "9",
+            "45",
+            "2401",
+            "81",
+            "7"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "number-system",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Don’t stop at 49 — square it! 49² = (50−1)² = 2401.",
+          "explanation": "735 ÷ 3 = 245 ⇒ √? = 245 ÷ 5 = 49 ⇒ ? = 49<sup>2</sup> = <strong>2401</strong>."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__qa-07",
+          "passageId": null,
+          "type": "mcq",
+          "text": "What will come in place of (?)?<br>(2<sup>3</sup> + 7<sup>2</sup>) ÷ 2 × 3 = ?",
+          "image": null,
+          "options": [
+            "81.5",
+            "85.5",
+            "96.5",
+            "86.5",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "number-system",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit"
+          ],
+          "duplicateOf": null,
+          "shortcut": "BODMAS left-to-right for ÷ and ×: (57/2) × 3 = 171/2 = 85.5.",
+          "explanation": "(8 + 49) ÷ 2 × 3 = 57 ÷ 2 × 3 = 28.5 × 3 = <strong>85.5</strong>."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__qa-08",
+          "passageId": null,
+          "type": "mcq",
+          "text": "What will come in place of (?)?<br>√256 + √784 = ? × √121",
+          "image": null,
+          "options": [
+            "4",
+            "5",
+            "3",
+            "6",
+            "2"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "number-system",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit"
+          ],
+          "duplicateOf": null,
+          "shortcut": "16 + 28 = 44 = 11 × 4.",
+          "explanation": "16 + 28 = ? × 11 ⇒ 44 = 11 × ? ⇒ ? = <strong>4</strong>."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__qa-09",
+          "passageId": null,
+          "type": "mcq",
+          "text": "What will come in place of (?)?<br>19% of 250 + ? = 2<sup>7</sup>",
+          "image": null,
+          "options": [
+            "80.5",
+            "82.5",
+            "83.5",
+            "81.5",
+            "84.5"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "number-system",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit",
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Swap %: 19% of 250 = 250% of 19 = 47.5.",
+          "explanation": "19% of 250 = 250% of 19 = 2.5 × 19 = 47.5. And 2<sup>7</sup> = 128. So ? = 128 − 47.5 = <strong>80.5</strong>."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__qa-10",
+          "passageId": null,
+          "type": "mcq",
+          "text": "What will come in place of (?)?<br><span class=\"frac\"><span>5</span><span>8</span></span> of <span class=\"frac\"><span>4</span><span>9</span></span> of <span class=\"frac\"><span>3</span><span>5</span></span> of 654 = ?",
+          "image": null,
+          "options": [
+            "125",
+            "127",
+            "135",
+            "109",
+            "115"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "number-system",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit"
+          ],
+          "duplicateOf": null,
+          "shortcut": "5 cancels 5, 4/8 = 1/2, 3/9 = 1/3 ⇒ simply divide 654 by 6.",
+          "explanation": "Cancel cross-factors: <span class=\"frac\"><span>5</span><span>8</span></span> × <span class=\"frac\"><span>4</span><span>9</span></span> × <span class=\"frac\"><span>3</span><span>5</span></span> = <span class=\"frac\"><span>1</span><span>6</span></span>. So <span class=\"frac\"><span>654</span><span>6</span></span> = <strong>109</strong>."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__qa-11",
+          "passageId": null,
+          "type": "mcq",
+          "text": "What will come in place of (?)?<br>652 − 141 + 829 − 20% of 450 = ?",
+          "image": null,
+          "options": [
+            "1100",
+            "1250",
+            "1800",
+            "1080",
+            "940"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "number-system",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Group 652 + 829 = 1481; 1481 − 141 − 90 = 1250.",
+          "explanation": "652 − 141 + 829 = 511 + 829 = 1340. Subtract 20% of 450 = 90 ⇒ 1340 − 90 = <strong>1250</strong>."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__qa-12",
+          "passageId": null,
+          "type": "mcq",
+          "text": "What will come in place of (?)?<br>? × (42.5 + 87.5) = 2600",
+          "image": null,
+          "options": [
+            "20",
+            "6",
+            "28",
+            "65",
+            "3"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "number-system",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit"
+          ],
+          "duplicateOf": null,
+          "shortcut": "0.5 + 0.5 = 1 → 43 + 87 = 130; 260/13 = 20.",
+          "explanation": "42.5 + 87.5 = 130. Thus ? = 2600 ÷ 130 = <strong>20</strong>."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__qa-13",
+          "passageId": null,
+          "type": "mcq",
+          "text": "What will come in place of (?)?<br>(472 − 32) × (144 + 256) ÷ (18 × 15 ÷ 27) = ?",
+          "image": null,
+          "options": [
+            "3200",
+            "9800",
+            "10800",
+            "12300",
+            "17600"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "number-system",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit"
+          ],
+          "duplicateOf": null,
+          "shortcut": "18×15/27 = 2×5 = 10; 44×4 = 176 with two zeros → 17600.",
+          "explanation": "440 × 400 ÷ (270 ÷ 27) = 440 × 400 ÷ 10 = 440 × 40 = <strong>17600</strong>."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__qa-14",
+          "passageId": null,
+          "type": "mcq",
+          "text": "What will come in place of (?)?<br>125% of 80 − √3025 − ? = √1024",
+          "image": null,
+          "options": [
+            "39",
+            "7",
+            "13",
+            "54",
+            "67"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "number-system",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Square-ending-in-5 rule: 55² = 5×6|25 = 3025; 32² = 1024.",
+          "explanation": "100 − 55 − ? = 32 ⇒ 45 − ? = 32 ⇒ ? = <strong>13</strong>."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__qa-15",
+          "passageId": null,
+          "type": "mcq",
+          "text": "What will come in place of (?)?<br>3<sup>2</sup> × 27<sup>3</sup> ÷ 9 × 81<sup>2</sup> = 3<sup>?+4</sup>",
+          "image": null,
+          "options": [
+            "1",
+            "4",
+            "7",
+            "13",
+            "3"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "number-system",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Add exponents directly: 2 + 9 − 2 + 8 − 4 = 13.",
+          "explanation": "Convert all terms to base 3: 3<sup>2</sup> × (3<sup>3</sup>)<sup>3</sup> ÷ 3<sup>2</sup> × (3<sup>4</sup>)<sup>2</sup> = 3<sup>2 + 9 − 2 + 8</sup> = 3<sup>17</sup>.<br>So ? + 4 = 17 ⇒ ? = <strong>13</strong>."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__qa-16",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "What is the difference between the average number of buses in cities A &amp; B together and B &amp; C together?",
+          "image": null,
+          "options": [
+            "1650",
+            "2650",
+            "1750",
+            "2250",
+            "2500"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "tables",
+          "subtopic": "ratio-comparison-tables",
+          "topics": [
+            "tables",
+            "averages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "B cancels out! Just compute (C − A) / 2 = (4800 − 1500)/2 = 1650.",
+          "explanation": "Buses in A = 6000 × 1/4 = 1500; Buses in B = 9000 × 2/3 = 6000; Buses in C = 8000 × 3/5 = 4800.<br>Diff = (B + C)/2 − (A + B)/2 = (C − A)/2 = (4800 − 1500)/2 = 3300/2 = <strong>1650</strong>."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__qa-17",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "What is the ratio of the number of four-wheelers (buses + cars) in city A to the number of two-wheelers in city C?",
+          "image": null,
+          "options": [
+            "3:8",
+            "5:8",
+            "4:7",
+            "3:5",
+            "5:7"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "tables",
+          "subtopic": "ratio-comparison-tables",
+          "topics": [
+            "tables",
+            "ratio-proportion"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Divide both by 1500: 7500/1500 = 5, 12000/1500 = 8.",
+          "explanation": "Four-wheelers in A = Cars + Buses = 6000 + 1500 = 7500.<br>Two-wheelers in C = 150% of 8000 = 12000.<br>Ratio = 7500 : 12000 = 75 : 120 = <strong>5 : 8</strong>."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__qa-18",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "The number of cars in city B is what percent of the total number of vehicles in the same city? (approximate value)",
+          "image": null,
+          "options": [
+            "25%",
+            "30%",
+            "36%",
+            "40%",
+            "48%"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "tables",
+          "subtopic": "percentage-tables",
+          "topics": [
+            "tables",
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Factor out 9000: 1 / (1 + 2/3 + 1.1) = 1 / 2.767 ≈ 36.1%.",
+          "explanation": "City B: Cars = 9000, Buses = 6000, Two-wheelers = 110% of 9000 = 9900.<br>Total = 9000 + 6000 + 9900 = 24900.<br>Percentage = (9000 / 24900) × 100 = 9000 / 249 ≈ <strong>36.14% ≈ 36%</strong>."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__qa-19",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "If 200 new buses are added in city C, then find the new percentage of buses in city C.",
+          "image": null,
+          "options": [
+            "10%",
+            "23%",
+            "25%",
+            "20%",
+            "15%"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "tables",
+          "subtopic": "percentage-tables",
+          "topics": [
+            "tables",
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "5000 out of 25000 is simply 1/5 = 20%.",
+          "explanation": "City C: Cars = 8000, old Buses = 4800, Two-wheelers = 12000.<br>After adding 200 buses: Buses = 5000, Total = 8000 + 5000 + 12000 = 25000.<br>New % = (5000 / 25000) × 100 = <strong>20%</strong>."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__qa-20",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "The number of two-wheelers in cities A &amp; C together is how much less/more than the number of four-wheelers (cars + buses) in cities B &amp; C together?",
+          "image": null,
+          "options": [
+            "7600",
+            "5600",
+            "8600",
+            "8500",
+            "8000"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "tables",
+          "subtopic": "ratio-comparison-tables",
+          "topics": [
+            "tables"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Four-wheelers B = 15000, C = 12800 (27800); 2W A+C = 19200; diff = 8600.",
+          "explanation": "Two-wheelers in A + C = (120% of 6000) + (150% of 8000) = 7200 + 12000 = 19200.<br>Four-wheelers in B + C = (9000 + 6000) + (8000 + 4800) = 15000 + 12800 = 27800.<br>Difference = 27800 − 19200 = <strong>8600</strong>."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__qa-21",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "I. 12x<sup>2</sup> − 25x + 12 = 0<br>II. y<sup>2</sup> = <span class=\"frac\"><span>1</span><span>4</span></span>",
+          "image": null,
+          "options": [
+            "if x &gt; y",
+            "if x ≥ y",
+            "if x &lt; y",
+            "if x ≤ y",
+            "if x = y or no relation can be established between x and y"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "quadratics",
+          "subtopic": "roots-discriminant",
+          "topics": [
+            "quadratics",
+            "inequalities"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Smallest x (0.75) &gt; largest y (0.5) ⇒ x &gt; y.",
+          "explanation": "I. 12x<sup>2</sup> − 16x − 9x + 12 = 0 ⇒ (4x − 3)(3x − 4) = 0 ⇒ x = <span class=\"frac\"><span>3</span><span>4</span></span>, <span class=\"frac\"><span>4</span><span>3</span></span> (0.75, 1.33).<br>II. y = ±<span class=\"frac\"><span>1</span><span>2</span></span> (−0.5, +0.5).<br>Every root of x exceeds every root of y ⇒ <strong>x &gt; y</strong>."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__qa-22",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "I. x<sup>2</sup> + 14x + 48 = 0<br>II. y<sup>2</sup> + 17y + 72 = 0",
+          "image": null,
+          "options": [
+            "if x &gt; y",
+            "if x ≥ y",
+            "if x &lt; y",
+            "if x ≤ y",
+            "if x = y or no relation can be established between x and y"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "quadratics",
+          "subtopic": "roots-discriminant",
+          "topics": [
+            "quadratics",
+            "inequalities"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Sign rule: (+, +) gives both (−, −) roots; −8 ties −8, −6 wins.",
+          "explanation": "I. (x + 8)(x + 6) = 0 ⇒ x = −8, −6.<br>II. (y + 9)(y + 8) = 0 ⇒ y = −9, −8.<br>Comparing: −6 &gt; −8, −6 &gt; −9, −8 = −8, −8 &gt; −9 ⇒ <strong>x ≥ y</strong>."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__qa-23",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "I. 4x<sup>2</sup> − 13x + 3 = 0<br>II. 4y<sup>2</sup> − 15y + 14 = 0",
+          "image": null,
+          "options": [
+            "if x &gt; y",
+            "if x ≥ y",
+            "if x &lt; y",
+            "if x ≤ y",
+            "if x = y or no relation can be established between x and y"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "quadratics",
+          "subtopic": "roots-discriminant",
+          "topics": [
+            "quadratics",
+            "inequalities"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Interleaved roots (0.25 &lt; 1.75 &lt; 2 &lt; 3) → immediately (e).",
+          "explanation": "I. (4x − 1)(x − 3) = 0 ⇒ x = <span class=\"frac\"><span>1</span><span>4</span></span>, 3 (0.25, 3).<br>II. (4y − 7)(y − 2) = 0 ⇒ y = <span class=\"frac\"><span>7</span><span>4</span></span>, 2 (1.75, 2).<br>Since 0.25 &lt; 1.75 &lt; 2 &lt; 3, the intervals overlap ⇒ <strong>no relation can be established</strong>."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__qa-24",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "I. 3x<sup>3</sup> = −<span class=\"frac\"><span>8</span><span>9</span></span><br>II. 18y<sup>2</sup> + 21y + 5 = 0",
+          "image": null,
+          "options": [
+            "if x &gt; y",
+            "if x ≥ y",
+            "if x &lt; y",
+            "if x ≤ y",
+            "if x = y or no relation can be established between x and y"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "quadratics",
+          "subtopic": "roots-discriminant",
+          "topics": [
+            "quadratics",
+            "inequalities"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Put on common denominator 6: x = −4/6 lies strictly between y = −5/6 and −2/6.",
+          "explanation": "I. x<sup>3</sup> = −<span class=\"frac\"><span>8</span><span>27</span></span> ⇒ x = −<span class=\"frac\"><span>2</span><span>3</span></span> (−0.667).<br>II. 18y<sup>2</sup> + 15y + 6y + 5 = 0 ⇒ (6y + 5)(3y + 1) = 0 ⇒ y = −<span class=\"frac\"><span>5</span><span>6</span></span>, −<span class=\"frac\"><span>1</span><span>3</span></span> (−0.833, −0.333).<br>Since −0.833 &lt; −0.667 &lt; −0.333, <strong>no relation can be established</strong>."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__qa-25",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "I. 2x<sup>2</sup> − 7x + 6 = 0<br>II. 12y<sup>2</sup> − 31y + 20 = 0",
+          "image": null,
+          "options": [
+            "if x &gt; y",
+            "if x ≥ y",
+            "if x &lt; y",
+            "if x ≤ y",
+            "if x = y or no relation can be established between x and y"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "quadratics",
+          "subtopic": "roots-discriminant",
+          "topics": [
+            "quadratics",
+            "inequalities"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Compare min(x) = 1.5 with max(y) = 1.33 → x &gt; y.",
+          "explanation": "I. (2x − 3)(x − 2) = 0 ⇒ x = <span class=\"frac\"><span>3</span><span>2</span></span>, 2 (1.5, 2).<br>II. (4y − 5)(3y − 4) = 0 ⇒ y = <span class=\"frac\"><span>5</span><span>4</span></span>, <span class=\"frac\"><span>4</span><span>3</span></span> (1.25, 1.333).<br>Smallest x (1.5) &gt; largest y (1.333) ⇒ <strong>x &gt; y</strong>."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__qa-26",
+          "passageId": null,
+          "type": "mcq",
+          "text": "A garden is in the form of a rectangle having its sides (length and breadth) in the ratio 7:5 respectively, and the area of the garden is 3500 m<sup>2</sup>. Find the perimeter of the garden.",
+          "image": null,
+          "options": [
+            "240 m",
+            "140 m",
+            "180 m",
+            "290 m",
+            "320 m"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "geometry",
+          "topic": "mensuration-2d-3d",
+          "subtopic": "2d-area-perimeter",
+          "topics": [
+            "mensuration-2d-3d",
+            "ratio-proportion"
+          ],
+          "duplicateOf": null,
+          "shortcut": "35u² = 3500 ⇒ u = 10; perimeter = 2(7+5)×10 = 240 m.",
+          "explanation": "Let length = 7u, breadth = 5u. Area = 35u<sup>2</sup> = 3500 ⇒ u<sup>2</sup> = 100 ⇒ u = 10 m.<br>So l = 70 m, b = 50 m. Perimeter = 2(70 + 50) = <strong>240 m</strong>."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__qa-27",
+          "passageId": null,
+          "type": "mcq",
+          "text": "The average of eight numbers is 40 and the average of the first two numbers is 25. If the average of the last four numbers is 40, find the sum of the third and fourth numbers.",
+          "image": null,
+          "options": [
+            "120",
+            "110",
+            "100",
+            "90",
+            "130"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "averages",
+          "subtopic": "simple-average",
+          "topics": [
+            "averages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Deviation trick: last 4 have 0 deviation; first 2 are −30 total → 3rd+4th = 2×40 + 30 = 110.",
+          "explanation": "Sum of all 8 = 8 × 40 = 320. Sum of first 2 = 2 × 25 = 50. Sum of last 4 = 4 × 40 = 160.<br>Sum of 3rd &amp; 4th = 320 − 50 − 160 = <strong>110</strong>."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__qa-28",
+          "passageId": null,
+          "type": "mcq",
+          "text": "8 men and 5 women together can complete a work in 5 days, and 4 men and 4 women can complete the work in 8 days. In how many days can 2 men and 2 women complete the work?",
+          "image": null,
+          "options": [
+            "18 days",
+            "8 days",
+            "12 days",
+            "16 days",
+            "17 days"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "time-work-pipes",
+          "subtopic": "man-days",
+          "topics": [
+            "time-work-pipes"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Spot the ratio instantly! (2m + 2w) = ½(4m + 4w) ⇒ time = 2 × 8 = 16 days. First sentence isn't even needed!",
+          "explanation": "Shortcut! <strong>2 men + 2 women</strong> is exactly <strong>half</strong> of <strong>4 men + 4 women</strong>, who take 8 days.<br>So half the workforce takes double the time = 8 × 2 = <strong>16 days</strong>."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__qa-29",
+          "passageId": null,
+          "type": "mcq",
+          "text": "P, Q, and R started a business with investments of Rs. 20,000, Rs. 25,000, and Rs. 30,000 respectively. After 4 months, P invested Rs. 4,000 more and Q invested Rs. 3,000 more. At the end of the year, the profit earned by Q is Rs. 3,240. Find the amount earned by R.",
+          "image": null,
+          "options": [
+            "Rs 3,500",
+            "Rs 2,700",
+            "Rs 3,600",
+            "Rs 2,200",
+            "Rs 4,500"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "ratio-proportion",
+          "subtopic": "partnership",
+          "topics": [
+            "ratio-proportion"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Notice Q = 324 and profit Q = 3240 (×10!) → R = 360 × 10 = Rs. 3,600!",
+          "explanation": "Investment-months ratio (in ₹1,000s):<br>P = 20×4 + 24×8 = 80 + 192 = 272<br>Q = 25×4 + 28×8 = 100 + 224 = 324<br>R = 30×12 = 360<br>Ratio = 272 : 324 : 360 = 68 : 81 : 90.<br>Given 81u = 3240 ⇒ u = 40. R’s share = 90 × 40 = <strong>Rs. 3,600</strong>."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__qa-30",
+          "passageId": null,
+          "type": "mcq",
+          "text": "A boy is walking at a speed of 10 km/h along a railway track. If he is 800 m ahead of a train which is 400 m long and runs at a speed of 160 km/h in the same direction, what is the time required for the train to pass the boy?",
+          "image": null,
+          "options": [
+            "15.2 sec",
+            "18.3 sec",
+            "12.5 sec",
+            "28.8 sec",
+            "8.6 sec"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "tsd-boats-races",
+          "subtopic": "trains",
+          "topics": [
+            "tsd-boats-races"
+          ],
+          "duplicateOf": null,
+          "shortcut": "3600/125 = 28.8 s (multiply num &amp; den by 8: 28800/1000 = 28.8).",
+          "explanation": "Total distance to cover = gap + train length = 800 + 400 = 1200 m.<br>Relative speed (same direction) = 160 − 10 = 150 km/h = 150 × <span class=\"frac\"><span>5</span><span>18</span></span> m/s = <span class=\"frac\"><span>125</span><span>3</span></span> m/s.<br>Time = 1200 ÷ <span class=\"frac\"><span>125</span><span>3</span></span> = <span class=\"frac\"><span>3600</span><span>125</span></span> = <strong>28.8 sec</strong>."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__qa-31",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Three pipes A, B, and C are opened to fill a tank such that B and C can fill the tank alone in 18 hours and 12 hours respectively, and pipe A can empty it in 15 hours. If after 5 hours pipe A is closed, then in how many hours will the remaining tank be filled?",
+          "image": null,
+          "options": [
+            "None of these",
+            "2 hours 50 min.",
+            "1 hour 45 min.",
+            "1 hour 15 min.",
+            "4 hours 36 min."
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "time-work-pipes",
+          "subtopic": "pipes-cisterns",
+          "topics": [
+            "time-work-pipes"
+          ],
+          "duplicateOf": null,
+          "shortcut": "115/25 = 4.6 hrs → 0.6 × 60 = 36 min.",
+          "explanation": "LCM(15, 18, 12) = 180 units (tank capacity).<br>Rates: A = −12 u/h, B = +10 u/h, C = +15 u/h.<br>In 5 hours (all open): 5 × (10 + 15 − 12) = 5 × 13 = 65 units filled.<br>Remaining = 180 − 65 = 115 units. With A closed, B + C rate = 25 u/h.<br>Time = <span class=\"frac\"><span>115</span><span>25</span></span> = <span class=\"frac\"><span>23</span><span>5</span></span> hrs = 4 hrs <span class=\"frac\"><span>3</span><span>5</span></span>×60 min = <strong>4 hours 36 min.</strong>"
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__qa-32",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Neeraj buys an article for Rs. 3,000. He sells it at a profit of 20% and from that money he buys another article and sells it at a 25% loss. What was the net profit/loss from the transaction?",
+          "image": null,
+          "options": [
+            "Rs. 500 profit",
+            "Rs. 300 loss",
+            "Rs. 300 profit",
+            "Rs. 500 loss",
+            "Neither profit nor loss"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "profit-loss-discount",
+          "subtopic": "cp-sp-mp",
+          "topics": [
+            "profit-loss-discount",
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "6/5 × 3/4 = 9/10 ⇒ flat 10% loss = Rs. 300.",
+          "explanation": "Successive change: +20% and −25% ⇒ +20 − 25 − (20×25)/100 = −10%.<br>Net loss = 10% of Rs. 3,000 = <strong>Rs. 300 loss</strong>. (Check: 3000 × 1.2 = 3600; 3600 × 0.75 = 2700.)"
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__qa-33",
+          "passageId": null,
+          "type": "mcq",
+          "text": "In an election between 2 candidates, 10% of voters didn’t vote and 15% of total voters’ votes were declared invalid. If the winner gets 60% of the valid votes and gets 180 votes, find the number of voters in the voting list.",
+          "image": null,
+          "options": [
+            "400",
+            "410",
+            "435",
+            "475",
+            "480"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "percentages",
+          "subtopic": "basic-percent",
+          "topics": [
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "60% of 75% = 45%; 45% = 180 ⇒ 1% = 4 ⇒ 100% = 400.",
+          "explanation": "Let total voters = 100u. Valid votes = 100u − 10u − 15u = 75u (since invalid is out of total voters).<br>Winner’s votes = 60% of 75u = 45u = 180 ⇒ u = 4.<br>Total voters = 100u = <strong>400</strong>."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__qa-34",
+          "passageId": null,
+          "type": "mcq",
+          "text": "A boat can travel 60 km along the flow of a river in 6 hours. If it takes 10 hours to return the same distance, what is the speed of the flow of the river?",
+          "image": null,
+          "options": [
+            "3.5 km/h",
+            "2 km/h",
+            "4 km/h",
+            "1 km/h",
+            "0.5 km/h"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "tsd-boats-races",
+          "subtopic": "boats-streams",
+          "topics": [
+            "tsd-boats-races"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Stream speed = ½(D − U) = ½(10 − 6) = 2 km/h.",
+          "explanation": "Downstream speed D = 60/6 = 10 km/h. Upstream speed U = 60/10 = 6 km/h.<br>Stream speed = (D − U)/2 = (10 − 6)/2 = <strong>2 km/h</strong>."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__qa-35",
+          "passageId": null,
+          "type": "mcq",
+          "text": "A mixture of milk and water contains 40 liters of water and y liters of milk. If 50 liters of milk is added to the mixture, the ratio of milk to water in the resultant mixture becomes 3:2. Find the value of y.",
+          "image": null,
+          "options": [
+            "5 liters",
+            "15 liters",
+            "25 liters",
+            "10 liters",
+            "20 liters"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "mixtures-alligation",
+          "subtopic": "two-vessel-mixing",
+          "topics": [
+            "mixtures-alligation",
+            "ratio-proportion"
+          ],
+          "duplicateOf": null,
+          "shortcut": "2 parts = 40 L ⇒ 3 parts = 60 L ⇒ y = 60 − 50 = 10 L.",
+          "explanation": "Water stays 40 L. Final ratio M : W = 3 : 2 ⇒ <span class=\"frac\"><span>y + 50</span><span>40</span></span> = <span class=\"frac\"><span>3</span><span>2</span></span> ⇒ y + 50 = 60 ⇒ y = <strong>10 liters</strong>."
+        }
+      ]
+    },
+    {
+      "id": "re",
+      "name": "Reasoning Ability",
+      "durationMinutes": 20,
+      "passages": [
+        {
+          "id": "p1",
+          "title": "Day-Based Scheduling Puzzle (Q1–Q5)",
+          "text": "<p>Seven persons P, Q, R, S, T, U, and V are going for shopping on seven different days of the same week starting from Monday to Sunday, not necessarily in the same order. Each of them goes on one day of the week.</p><ul><li>Only two persons go for shopping between U and V. V goes after U.</li><li>P goes immediately before R.</li><li>Only two persons go between P and S, who goes after V.</li><li>Q goes before T.</li><li>More than three persons go between T and S.</li></ul>"
+        },
+        {
+          "id": "p2",
+          "title": "Box Stack Puzzle (Q9–Q12)",
+          "text": "<p>Seven boxes are placed one above the other in a shelf.</p><ul><li>Either two or five boxes are placed above box T.</li><li>Three boxes are placed between box T and box S.</li><li>Box R is placed just above box S.</li><li>The number of boxes placed above box R is same as the number of boxes placed below box D.</li><li>Box C is placed adjacent to box D.</li><li>Box B is placed above box M.</li></ul>"
+        },
+        {
+          "id": "p3",
+          "title": "Blood Relations (Q14–Q15)",
+          "text": "<p>In a family of seven members with two generations, all males are married. The members are X, P, Q, Y, Z, A, and B.</p><ul><li>X is the brother-in-law of A.</li><li>A has only two children and both are of different genders.</li><li>Mother-in-law of Q is the sister of X.</li><li>Mother of P is the sister-in-law of Y.</li><li>P and B are of the same gender.</li></ul>"
+        },
+        {
+          "id": "p4",
+          "title": "Three-Digit Number Series (Q19–Q23)",
+          "text": "<p>Study the following number series carefully to answer the questions:</p><p style=\"font-size:1.15em;letter-spacing:0.12em;text-align:center;font-weight:700;\">264 &nbsp;&nbsp; 945 &nbsp;&nbsp; 748 &nbsp;&nbsp; 457 &nbsp;&nbsp; 523</p>"
+        },
+        {
+          "id": "p5",
+          "title": "Direction Sense (Q24–Q26)",
+          "text": "<p>Reem went 8 m towards east from her house, then she took a right turn and walked 6 m. Now she went 14 m towards her left. From here, she took two consecutive left turns of 17 m and 10 m respectively and reached her office.</p>"
+        },
+        {
+          "id": "p6",
+          "title": "Month & Date Puzzle (Q27–Q31)",
+          "text": "<p>Eight persons A to H joined different offices in four different months — June, July, August, and September — in the same year, on either the 9th or the 15th of the month. Only one person joined on each given date.</p><ul><li>At most three and at least one person joined after C.</li><li>A joined on 9th July.</li><li>Three persons joined between H and D.</li><li>B joined just before H, but both joined in different months.</li><li>E is the 2nd person to join after G.</li></ul>"
+        },
+        {
+          "id": "p7",
+          "title": "Chinese Coding-Decoding (Q32–Q35)",
+          "text": "<p>In a certain code language:</p><ul><li>‘Commitment to quality product’ → ‘tc &nbsp; lc &nbsp; bd &nbsp; js’</li><li>‘Quality must to good’ → ‘lc &nbsp; js &nbsp; ar &nbsp; ap’</li><li>‘Good product quality maintained’ → ‘ar &nbsp; bd &nbsp; qy &nbsp; lc’</li><li>‘Commitment to quality’ → ‘tc &nbsp; lc &nbsp; js’</li></ul>"
+        }
+      ],
+      "questions": [
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__re-01",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Who among the following goes on Wednesday?",
+          "image": null,
+          "options": [
+            "U",
+            "R",
+            "S",
+            "P",
+            "None of these"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "day-week-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Anchor P–R–_–S or S–_–_–P–R; ‘more than 3 between T and S’ pins T near Mon/Tue and S at Sun.",
+          "explanation": "Unique valid schedule:<div style=\"overflow-x:auto;margin:8px 0;\"><table class=\"data-tbl\"><thead><tr><th>Day</th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th></tr></thead><tbody><tr><td><strong>Person</strong></td><td>Q</td><td>T</td><td>U</td><td>P</td><td>R</td><td>V</td><td>S</td></tr></tbody></table></div>Checks: U(Wed)–V(Sat) has 2 between (V after U); P(Thu) immediately before R(Fri); P(Thu)–S(Sun) has 2 between (S after V); Q(Mon) before T(Tue) with 4 persons between T and S (&gt;3).<br>Hence <strong>U</strong> goes on Wednesday."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__re-02",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Who among the following goes exactly between P and V?",
+          "image": null,
+          "options": [
+            "S",
+            "Q",
+            "R",
+            "T",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "day-week-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Thu → <strong>Fri (R)</strong> → Sat.",
+          "explanation": "From the final schedule:<div style=\"overflow-x:auto;margin:8px 0;\"><table class=\"data-tbl\"><thead><tr><th>Day</th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th></tr></thead><tbody><tr><td><strong>Person</strong></td><td>Q</td><td>T</td><td>U</td><td>P</td><td>R</td><td>V</td><td>S</td></tr></tbody></table></div>P is on Thursday and V is on Saturday, so <strong>R</strong> (Friday) goes exactly between them."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__re-03",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "On which of the following days does T go?",
+          "image": null,
+          "options": [
+            "Saturday",
+            "Tuesday",
+            "Friday",
+            "Thursday",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "day-week-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Read directly from the solved week table.",
+          "explanation": "From the final schedule:<div style=\"overflow-x:auto;margin:8px 0;\"><table class=\"data-tbl\"><thead><tr><th>Day</th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th></tr></thead><tbody><tr><td><strong>Person</strong></td><td>Q</td><td>T</td><td>U</td><td>P</td><td>R</td><td>V</td><td>S</td></tr></tbody></table></div><strong>T</strong> goes on <strong>Tuesday</strong>."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__re-04",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Which among the following combinations is true?",
+          "image": null,
+          "options": [
+            "U - Thursday",
+            "V - Saturday",
+            "Q - Friday",
+            "P - Wednesday",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "day-week-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Check each pair against the solved table.",
+          "explanation": "From the final schedule:<div style=\"overflow-x:auto;margin:8px 0;\"><table class=\"data-tbl\"><thead><tr><th>Day</th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th></tr></thead><tbody><tr><td><strong>Person</strong></td><td>Q</td><td>T</td><td>U</td><td>P</td><td>R</td><td>V</td><td>S</td></tr></tbody></table></div>U = Wednesday, Q = Monday, P = Thursday, and <strong>V = Saturday</strong> (true)."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__re-05",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "How many persons go before R?",
+          "image": null,
+          "options": [
+            "Two",
+            "Six",
+            "Five",
+            "Four",
+            "None of these"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "day-week-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Friday is day 5 → 4 persons before it.",
+          "explanation": "From the final schedule:<div style=\"overflow-x:auto;margin:8px 0;\"><table class=\"data-tbl\"><thead><tr><th>Day</th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th></tr></thead><tbody><tr><td><strong>Person</strong></td><td>Q</td><td>T</td><td>U</td><td>P</td><td>R</td><td>V</td><td>S</td></tr></tbody></table></div>Q, T, U, and P go before R (Friday) — total <strong>Four</strong> persons."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__re-06",
+          "passageId": null,
+          "type": "mcq",
+          "text": "<strong>Statements:</strong><br>No tree is neem.<br>No neem is root.<br>All neem is fruit.<br><strong>Conclusions:</strong><br>I. No root is fruit.<br>II. Some tree are not fruit.",
+          "image": null,
+          "options": [
+            "If only conclusion I follows",
+            "If only conclusion II follows",
+            "If either conclusion I or II follows",
+            "If neither conclusion I nor II follows",
+            "If both conclusions I and II follow"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "syllogism",
+          "subtopic": "basic-syllogism",
+          "topics": [
+            "syllogism"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Think in Venn possibilities: draw both ‘tree’ and ‘root’ inside ‘fruit − neem’.",
+          "explanation": "• <strong>I ✗</strong>: ‘No neem is root’ and ‘All neem is fruit’ only block root from the <em>neem</em> part of fruit; root can still overlap the remaining fruit.<br>• <strong>II ✗</strong>: ‘No tree is neem’ allows all trees to lie completely inside the non-neem region of fruit.<br>Hence <strong>neither conclusion I nor II follows</strong>."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__re-07",
+          "passageId": null,
+          "type": "mcq",
+          "text": "<strong>Statements:</strong><br>Only hp is dell.<br>Only a few core is hp.<br>Only a few intel is core.<br><strong>Conclusions:</strong><br>I. No dell is core.<br>II. Some intel can be hp.",
+          "image": null,
+          "options": [
+            "If only conclusion I follows",
+            "If only conclusion II follows",
+            "If either conclusion I or II follows",
+            "If neither conclusion I nor II follows",
+            "If both conclusions I and II follow"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "syllogism",
+          "subtopic": "only-a-few",
+          "topics": [
+            "syllogism"
+          ],
+          "duplicateOf": null,
+          "shortcut": "‘Only A is B’ locks B exclusively inside A — B has ‘No’ relation with every other circle.",
+          "explanation": "• <strong>I ✓</strong>: ‘Only hp is dell’ means <em>all dell are hp</em> and <em>dell cannot have any relation with anything except hp</em>. So no dell is core.<br>• <strong>II ✓</strong>: No negative statement connects intel and hp, so ‘some intel can be hp’ is a valid possibility.<br>Hence <strong>both conclusions I and II follow</strong>."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__re-08",
+          "passageId": null,
+          "type": "mcq",
+          "text": "<strong>Statements:</strong><br>Only a few A are B.<br>All B are C.<br>No B is D.<br><strong>Conclusions:</strong><br>I. Some C is not A.<br>II. Some A is not B.",
+          "image": null,
+          "options": [
+            "If only conclusion I follows",
+            "If only conclusion II follows",
+            "If either conclusion I or II follows",
+            "If neither conclusion I nor II follows",
+            "If both conclusions I and II follow"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "syllogism",
+          "subtopic": "only-a-few",
+          "topics": [
+            "syllogism"
+          ],
+          "duplicateOf": null,
+          "shortcut": "‘Only a few A are B’ directly yields ‘Some A are not B’.",
+          "explanation": "• <strong>I ✗</strong>: C can lie entirely inside A (keeping some A outside B), so ‘some C is not A’ is not guaranteed.<br>• <strong>II ✓</strong>: ‘Only a few A are B’ explicitly means <em>some A are B AND some A are not B</em>.<br>Hence <strong>only conclusion II follows</strong>."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__re-09",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "How many boxes are placed below box M?",
+          "image": null,
+          "options": [
+            "One",
+            "Two",
+            "Three",
+            "Four",
+            "Five"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "box-stack",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Eliminate case 2 (T at pos 2 → S at pos 6 → R at pos 7 → D at pos 1 fails adjacency if B&gt;M).",
+          "explanation": "Unique valid stack (Top→Bottom):<div style=\"overflow-x:auto;margin:8px 0;\"><table class=\"data-tbl\"><thead><tr><th>Position (Top→Bottom)</th><th>7</th><th>6</th><th>5</th><th>4</th><th>3</th><th>2</th><th>1</th></tr></thead><tbody><tr><td><strong>Box</strong></td><td>C</td><td>D</td><td>T</td><td>B</td><td>M</td><td>R</td><td>S</td></tr></tbody></table></div>Checks: 2 boxes above T (pos 5); 3 between T and S (pos 1); R just above S (pos 2); 5 above R = 5 below D (pos 6); C adjacent to D (pos 7); B (pos 4) above M (pos 3). (The other case with 5 above T fails because R can’t match D’s symmetric slot with C adjacent.)<br>Below M sit R and S — <strong>Two</strong> boxes."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__re-10",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "How many boxes are placed between box C and box B?",
+          "image": null,
+          "options": [
+            "Two",
+            "One",
+            "Three",
+            "Four",
+            "None of these"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "box-stack",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "7 − 4 − 1 = 2 boxes.",
+          "explanation": "Stack (Top→Bottom):<div style=\"overflow-x:auto;margin:8px 0;\"><table class=\"data-tbl\"><thead><tr><th>Position (Top→Bottom)</th><th>7</th><th>6</th><th>5</th><th>4</th><th>3</th><th>2</th><th>1</th></tr></thead><tbody><tr><td><strong>Box</strong></td><td>C</td><td>D</td><td>T</td><td>B</td><td>M</td><td>R</td><td>S</td></tr></tbody></table></div>Between C (7) and B (4) lie D (6) and T (5) — <strong>Two</strong> boxes."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__re-11",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "If all the boxes are arranged in alphabetical order from bottom to top, how many boxes will remain at their previous positions?",
+          "image": null,
+          "options": [
+            "Four",
+            "Three",
+            "Two",
+            "One",
+            "None"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "box-stack",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "List both sequences bottom→top side-by-side and count exact matches.",
+          "explanation": "Actual (bottom→top): S, R, M, B, T, D, C.<br>Alphabetical (bottom→top): B, C, D, M, R, S, T.<br>Comparing slot-by-slot: S≠B, R≠C, M≠D, B≠M, T≠R, D≠S, C≠T → <strong>None</strong> remain unchanged."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__re-12",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "Which among the following boxes is placed at the bottommost position in the shelf?",
+          "image": null,
+          "options": [
+            "Box C",
+            "Box D",
+            "None of these",
+            "Box S",
+            "Box M"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "box-stack",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Direct lookup from solved stack.",
+          "explanation": "Stack (Top→Bottom):<div style=\"overflow-x:auto;margin:8px 0;\"><table class=\"data-tbl\"><thead><tr><th>Position (Top→Bottom)</th><th>7</th><th>6</th><th>5</th><th>4</th><th>3</th><th>2</th><th>1</th></tr></thead><tbody><tr><td><strong>Box</strong></td><td>C</td><td>D</td><td>T</td><td>B</td><td>M</td><td>R</td><td>S</td></tr></tbody></table></div><strong>Box S</strong> is at position 1 (bottommost)."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__re-13",
+          "passageId": null,
+          "type": "mcq",
+          "text": "In a class, Roma is 21st from the top and Sona is 17th from the bottom. If three students are there between them, find the total number of students in the class.",
+          "image": null,
+          "options": [
+            "40",
+            "38",
+            "None of these",
+            "Can’t be determined",
+            "41"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "order-ranking",
+          "subtopic": "rank-position",
+          "topics": [
+            "order-ranking"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Whenever between-count &lt; min(rank<sub>1</sub>, rank<sub>2</sub>) − 1, BOTH overlap and non-overlap exist → CBD!",
+          "explanation": "Two valid cases exist:<br>• <strong>Non-overlapping (maximum):</strong> 21 + 3 + 17 = <strong>41</strong> students.<br>• <strong>Overlapping (minimum):</strong> 21 + 17 − 3 − 2 = <strong>33</strong> students (valid since 3 &lt; 17 − 1).<br>Since the question doesn’t specify maximum or minimum, total <strong>Can’t be determined</strong>."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__re-14",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "According to the given information, B is the spouse of _____.",
+          "image": null,
+          "options": [
+            "Q",
+            "X",
+            "A",
+            "Either Q or X",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "blood-relations",
+          "subtopic": "family-tree",
+          "topics": [
+            "blood-relations"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Count ‘all males married’ with 7 members → 3 males, 4 females (one unmarried female = P).",
+          "explanation": "Two generations, 7 members, all males married → must be 3 couples + 1 unmarried female. A(+) is married to B(−) (brother X(+) is brother-in-law of A, married to Y(−)). A and B’s two children are Z(+) (married to Q(−)) and unmarried daughter P(−) (same gender as B).<div style=\"overflow-x:auto;margin:8px 0;\"><svg viewBox=\"0 0 460 140\" style=\"width:100%;max-width:460px;height:auto;display:block;margin:auto;font-family:sans-serif;\" role=\"img\" aria-label=\"Family tree\"><line x1=\"70\" y1=\"35\" x2=\"145\" y2=\"35\" stroke=\"#0284c7\" stroke-width=\"2\"/><line x1=\"70\" y1=\"41\" x2=\"145\" y2=\"41\" stroke=\"#0284c7\" stroke-width=\"2\"/><line x1=\"175\" y1=\"38\" x2=\"245\" y2=\"38\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"275\" y1=\"35\" x2=\"345\" y2=\"35\" stroke=\"#0284c7\" stroke-width=\"2\"/><line x1=\"275\" y1=\"41\" x2=\"345\" y2=\"41\" stroke=\"#0284c7\" stroke-width=\"2\"/><line x1=\"310\" y1=\"38\" x2=\"310\" y2=\"75\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"260\" y1=\"75\" x2=\"345\" y2=\"75\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"260\" y1=\"75\" x2=\"260\" y2=\"95\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"345\" y1=\"75\" x2=\"345\" y2=\"95\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"365\" y1=\"107\" x2=\"415\" y2=\"107\" stroke=\"#0284c7\" stroke-width=\"2\"/><line x1=\"365\" y1=\"113\" x2=\"415\" y2=\"113\" stroke=\"#0284c7\" stroke-width=\"2\"/><rect x=\"30\" y=\"23\" width=\"44\" height=\"28\" rx=\"6\" fill=\"var(--bg-card,#fff)\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"52\" y=\"42\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">Y(−)</text><rect x=\"140\" y=\"23\" width=\"44\" height=\"28\" rx=\"6\" fill=\"var(--bg-card,#fff)\" stroke=\"#0284c7\" stroke-width=\"2\"/><text x=\"162\" y=\"42\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">X(+)</text><rect x=\"236\" y=\"23\" width=\"44\" height=\"28\" rx=\"6\" fill=\"var(--bg-card,#fff)\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"258\" y=\"42\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">B(−)</text><rect x=\"340\" y=\"23\" width=\"44\" height=\"28\" rx=\"6\" fill=\"var(--bg-card,#fff)\" stroke=\"#0284c7\" stroke-width=\"2\"/><text x=\"362\" y=\"42\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">A(+)</text><rect x=\"238\" y=\"95\" width=\"44\" height=\"28\" rx=\"6\" fill=\"var(--bg-card,#fff)\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"260\" y=\"114\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">P(−)</text><rect x=\"323\" y=\"95\" width=\"44\" height=\"28\" rx=\"6\" fill=\"var(--bg-card,#fff)\" stroke=\"#0284c7\" stroke-width=\"2\"/><text x=\"345\" y=\"114\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">Z(+)</text><rect x=\"408\" y=\"95\" width=\"44\" height=\"28\" rx=\"6\" fill=\"var(--bg-card,#fff)\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"430\" y=\"114\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">Q(−)</text></svg></div>Hence B is the spouse of <strong>A</strong>."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__re-15",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "What is the relation of P with respect to B?",
+          "image": null,
+          "options": [
+            "Daughter",
+            "Sister-in-law",
+            "Mother",
+            "Daughter-in-law",
+            "None of these"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "blood-relations",
+          "subtopic": "family-tree",
+          "topics": [
+            "blood-relations"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Follow the vertical line straight down from B.",
+          "explanation": "<div style=\"overflow-x:auto;margin:8px 0;\"><svg viewBox=\"0 0 460 140\" style=\"width:100%;max-width:460px;height:auto;display:block;margin:auto;font-family:sans-serif;\" role=\"img\" aria-label=\"Family tree\"><line x1=\"70\" y1=\"35\" x2=\"145\" y2=\"35\" stroke=\"#0284c7\" stroke-width=\"2\"/><line x1=\"70\" y1=\"41\" x2=\"145\" y2=\"41\" stroke=\"#0284c7\" stroke-width=\"2\"/><line x1=\"175\" y1=\"38\" x2=\"245\" y2=\"38\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"275\" y1=\"35\" x2=\"345\" y2=\"35\" stroke=\"#0284c7\" stroke-width=\"2\"/><line x1=\"275\" y1=\"41\" x2=\"345\" y2=\"41\" stroke=\"#0284c7\" stroke-width=\"2\"/><line x1=\"310\" y1=\"38\" x2=\"310\" y2=\"75\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"260\" y1=\"75\" x2=\"345\" y2=\"75\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"260\" y1=\"75\" x2=\"260\" y2=\"95\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"345\" y1=\"75\" x2=\"345\" y2=\"95\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"365\" y1=\"107\" x2=\"415\" y2=\"107\" stroke=\"#0284c7\" stroke-width=\"2\"/><line x1=\"365\" y1=\"113\" x2=\"415\" y2=\"113\" stroke=\"#0284c7\" stroke-width=\"2\"/><rect x=\"30\" y=\"23\" width=\"44\" height=\"28\" rx=\"6\" fill=\"var(--bg-card,#fff)\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"52\" y=\"42\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">Y(−)</text><rect x=\"140\" y=\"23\" width=\"44\" height=\"28\" rx=\"6\" fill=\"var(--bg-card,#fff)\" stroke=\"#0284c7\" stroke-width=\"2\"/><text x=\"162\" y=\"42\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">X(+)</text><rect x=\"236\" y=\"23\" width=\"44\" height=\"28\" rx=\"6\" fill=\"var(--bg-card,#fff)\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"258\" y=\"42\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">B(−)</text><rect x=\"340\" y=\"23\" width=\"44\" height=\"28\" rx=\"6\" fill=\"var(--bg-card,#fff)\" stroke=\"#0284c7\" stroke-width=\"2\"/><text x=\"362\" y=\"42\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">A(+)</text><rect x=\"238\" y=\"95\" width=\"44\" height=\"28\" rx=\"6\" fill=\"var(--bg-card,#fff)\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"260\" y=\"114\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">P(−)</text><rect x=\"323\" y=\"95\" width=\"44\" height=\"28\" rx=\"6\" fill=\"var(--bg-card,#fff)\" stroke=\"#0284c7\" stroke-width=\"2\"/><text x=\"345\" y=\"114\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">Z(+)</text><rect x=\"408\" y=\"95\" width=\"44\" height=\"28\" rx=\"6\" fill=\"var(--bg-card,#fff)\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"430\" y=\"114\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">Q(−)</text></svg></div>P(−) is the unmarried female child of A(+) and B(−), so P is the <strong>Daughter</strong> of B."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__re-16",
+          "passageId": null,
+          "type": "mcq",
+          "text": "<strong>Statement:</strong> D ≥ G ≥ Y = P ≥ N &gt; E ≥ L<br><strong>Conclusions:</strong><br>I. D ≥ P &emsp;&emsp; II. Y &gt; L",
+          "image": null,
+          "options": [
+            "If only conclusion I is true",
+            "If only conclusion II is true",
+            "If either conclusion I or II is true",
+            "If neither conclusion I nor II is true",
+            "If both conclusions I and II are true"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "inequalities-coded",
+          "subtopic": "direct-inequality",
+          "topics": [
+            "inequalities-coded"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Chain rule: any strict sign (&gt;) upgrades ≥ to &gt; as long as no sign reverses.",
+          "explanation": "• <strong>I. D ≥ P ✓</strong> (from D ≥ G ≥ Y = P, minimum relation is ≥).<br>• <strong>II. Y &gt; L ✓</strong> (from Y = P ≥ N &gt; E ≥ L, strict &gt; overrides ≥ and =).<br>Both I and II are true."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__re-17",
+          "passageId": null,
+          "type": "mcq",
+          "text": "<strong>Statement:</strong> B &gt; Y ≤ J ≤ E = Q &gt; F ≥ G ≥ H<br><strong>Conclusions:</strong><br>I. B &gt; Q &emsp;&emsp; II. J &gt; H",
+          "image": null,
+          "options": [
+            "If only conclusion I is true",
+            "If only conclusion II is true",
+            "If either conclusion I or II is true",
+            "If neither conclusion I nor II is true",
+            "If both conclusions I and II are true"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "inequalities-coded",
+          "subtopic": "direct-inequality",
+          "topics": [
+            "inequalities-coded"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Spot opposing arrows (&gt; ... ≤) to cancel both conclusions in 2 seconds.",
+          "explanation": "• <strong>I. B &gt; Q ✗</strong> (opposite signs between B and Q: B &gt; Y ≤ J ≤ E = Q).<br>• <strong>II. J &gt; H ✗</strong> (opposite signs between J and H: J ≤ E = Q &gt; F ≥ G ≥ H).<br>Neither conclusion is true."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__re-18",
+          "passageId": null,
+          "type": "mcq",
+          "text": "<strong>Statement:</strong> A = B ≤ C = D ≤ E &lt; F = G<br><strong>Conclusions:</strong><br>I. G &gt; D &emsp;&emsp; II. F ≥ C",
+          "image": null,
+          "options": [
+            "If only conclusion I is true",
+            "If only conclusion II is true",
+            "If either conclusion I or II is true",
+            "If neither conclusion I nor II is true",
+            "If both conclusions I and II are true"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "inequalities-coded",
+          "subtopic": "direct-inequality",
+          "topics": [
+            "inequalities-coded"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Definite strict inequality F &gt; C rejects weak conclusion F ≥ C.",
+          "explanation": "• <strong>I. G &gt; D ✓</strong> (from D ≤ E &lt; F = G ⇒ D &lt; G, i.e. G &gt; D).<br>• <strong>II. F ≥ C ✗</strong> (from C = D ≤ E &lt; F ⇒ strictly F &gt; C; in banking inequalities, definite ‘&gt;’ makes ‘≥’ false).<br>Hence <strong>only conclusion I is true</strong>."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__re-19",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "If all the numbers are arranged in reverse order, which of the following numbers will become 2nd from the right end?",
+          "image": null,
+          "options": [
+            "457",
+            "523",
+            "264",
+            "945",
+            "748"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "alpha-numeric-series",
+          "subtopic": "number-operations",
+          "topics": [
+            "alpha-numeric-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Shortcut: 2nd from right after reversing = 2nd from left originally (945)!",
+          "explanation": "Original: 264, 945, 748, 457, 523.<br>Reversed: 523, 457, 748, <strong>945</strong>, 264.<br>2nd from the right = <strong>945</strong>."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__re-20",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "What will be the sum of all the digits of the 3rd lowest number in the series?",
+          "image": null,
+          "options": [
+            "10",
+            "19",
+            "9",
+            "12",
+            "None of these"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "alpha-numeric-series",
+          "subtopic": "number-operations",
+          "topics": [
+            "alpha-numeric-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Middle of 5 numbers = 3rd lowest = 523 → 5+2+3 = 10.",
+          "explanation": "Ascending order: 264, 457, <strong>523</strong>, 748, 945.<br>3rd lowest number = 523. Sum of digits = 5 + 2 + 3 = <strong>10</strong>."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__re-21",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "If the 1st digit is interchanged with the 3rd digit within each number, which among the following numbers will become the highest number?",
+          "image": null,
+          "options": [
+            "457",
+            "945",
+            "523",
+            "264",
+            "748"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "alpha-numeric-series",
+          "subtopic": "number-operations",
+          "topics": [
+            "alpha-numeric-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Just scan the largest last digit: 8 in 748 → becomes 847!",
+          "explanation": "Swapping 1st &amp; 3rd digits: 462, 549, <strong>847</strong>, 754, 325.<br>Highest = 847, which came from <strong>748</strong>."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__re-22",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "If all the digits within each number are arranged in ascending order from the left, how many numbers will become even numbers?",
+          "image": null,
+          "options": [
+            "Three",
+            "Four",
+            "Two",
+            "One",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "alpha-numeric-series",
+          "subtopic": "number-operations",
+          "topics": [
+            "alpha-numeric-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "A sorted number is even iff its <strong>largest</strong> digit is even (6 and 8 → 2 numbers).",
+          "explanation": "Digits sorted ascending: <strong>246</strong>, 459, <strong>478</strong>, 457, 235.<br>Even numbers end in an even digit → only 246 and 478 (<strong>Two</strong>)."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__re-23",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "What will be the resultant if we add the 2nd digit of each number?",
+          "image": null,
+          "options": [
+            "22",
+            "21",
+            "20",
+            "31",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "alpha-numeric-series",
+          "subtopic": "number-operations",
+          "topics": [
+            "alpha-numeric-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Pair up: (6+4) + (4+5+2) = 10 + 11 = 21.",
+          "explanation": "2nd digits: 6, 4, 4, 5, 2.<br>Sum = 6 + 4 + 4 + 5 + 2 = <strong>21</strong>."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__re-24",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "Reem’s house is in which direction from Reem’s office?",
+          "image": null,
+          "options": [
+            "South-west",
+            "North-east",
+            "South",
+            "West",
+            "None of these"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "direction-sense",
+          "subtopic": "distance-direction",
+          "topics": [
+            "direction-sense"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Always check wording: ‘House FROM Office’ → subtract Office coords from House coords.",
+          "explanation": "Coordinates with House at (0, 0): East 8 → (8, 0); South 6 → (8, −6); East 14 → (22, −6); North 17 → (22, 11); West 10 → Office at (12, 11).<br>House − Office = (−12, −11) = West + South = <strong>South-west</strong>.<div style=\"overflow-x:auto;margin:8px 0;\"><svg viewBox=\"0 0 360 225\" style=\"width:100%;max-width:360px;height:auto;display:block;margin:auto;font-family:sans-serif;\" role=\"img\" aria-label=\"Reem direction path\"><polyline points=\"40,120 120,120 120,180 260,180 260,25 160,25\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"2.5\"/><line x1=\"160\" y1=\"25\" x2=\"160\" y2=\"120\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"5,4\"/><line x1=\"40\" y1=\"120\" x2=\"160\" y2=\"120\" stroke=\"#16a34a\" stroke-width=\"2\" stroke-dasharray=\"5,4\"/><circle cx=\"40\" cy=\"120\" r=\"4.5\" fill=\"#16a34a\"/><circle cx=\"160\" cy=\"25\" r=\"4.5\" fill=\"#0284c7\"/><circle cx=\"160\" cy=\"120\" r=\"4.5\" fill=\"#dc2626\"/><text x=\"38\" y=\"108\" font-size=\"11\" font-weight=\"700\" fill=\"currentColor\">House</text><text x=\"155\" y=\"16\" font-size=\"11\" font-weight=\"700\" fill=\"currentColor\" text-anchor=\"middle\">Office</text><text x=\"172\" y=\"124\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">Cafe</text><text x=\"80\" y=\"114\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"middle\">8m</text><text x=\"108\" y=\"153\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"end\">6m</text><text x=\"190\" y=\"195\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"middle\">14m</text><text x=\"270\" y=\"105\" font-size=\"10\" fill=\"currentColor\">17m</text><text x=\"210\" y=\"19\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"middle\">10m</text><text x=\"152\" y=\"75\" font-size=\"10\" fill=\"#dc2626\" text-anchor=\"end\">11m</text><text x=\"100\" y=\"136\" font-size=\"10\" font-weight=\"700\" fill=\"#16a34a\" text-anchor=\"middle\">12m</text><text x=\"328\" y=\"25\" font-size=\"10\" font-weight=\"700\" fill=\"currentColor\" text-anchor=\"middle\">N</text><line x1=\"328\" y1=\"29\" x2=\"328\" y2=\"55\" stroke=\"currentColor\" stroke-width=\"1.2\"/><line x1=\"315\" y1=\"42\" x2=\"341\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"345\" y=\"45\" font-size=\"9\" fill=\"currentColor\">E</text></svg></div>"
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__re-25",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "What is the total distance travelled between Reem’s house and Reem’s office?",
+          "image": null,
+          "options": [
+            "54 m",
+            "56 m",
+            "35 m",
+            "55 m",
+            "None of these"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "direction-sense",
+          "subtopic": "distance-direction",
+          "topics": [
+            "direction-sense"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Total distance = sum of all segments (unlike shortest/displacement distance).",
+          "explanation": "Total distance walked = 8 + 6 + 14 + 17 + 10 = <strong>55 m</strong>."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__re-26",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "If a cafe is 11 m south from Reem’s office, what will be the shortest distance between Reem’s house and the cafe?",
+          "image": null,
+          "options": [
+            "18 m",
+            "12 m",
+            "16 m",
+            "22 m",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "direction-sense",
+          "subtopic": "distance-direction",
+          "topics": [
+            "direction-sense"
+          ],
+          "duplicateOf": null,
+          "shortcut": "East-West net = 8 + 14 − 10 = 12 m; North-South net = −6 + 17 − 11 = 0 m!",
+          "explanation": "Office = (12, 11) ⇒ Cafe (11 m south) = (12, 0).<br>House = (0, 0) ⇒ shortest distance = √(12<sup>2</sup> + 0<sup>2</sup>) = <strong>12 m</strong>.<div style=\"overflow-x:auto;margin:8px 0;\"><svg viewBox=\"0 0 360 225\" style=\"width:100%;max-width:360px;height:auto;display:block;margin:auto;font-family:sans-serif;\" role=\"img\" aria-label=\"Reem direction path\"><polyline points=\"40,120 120,120 120,180 260,180 260,25 160,25\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"2.5\"/><line x1=\"160\" y1=\"25\" x2=\"160\" y2=\"120\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"5,4\"/><line x1=\"40\" y1=\"120\" x2=\"160\" y2=\"120\" stroke=\"#16a34a\" stroke-width=\"2\" stroke-dasharray=\"5,4\"/><circle cx=\"40\" cy=\"120\" r=\"4.5\" fill=\"#16a34a\"/><circle cx=\"160\" cy=\"25\" r=\"4.5\" fill=\"#0284c7\"/><circle cx=\"160\" cy=\"120\" r=\"4.5\" fill=\"#dc2626\"/><text x=\"38\" y=\"108\" font-size=\"11\" font-weight=\"700\" fill=\"currentColor\">House</text><text x=\"155\" y=\"16\" font-size=\"11\" font-weight=\"700\" fill=\"currentColor\" text-anchor=\"middle\">Office</text><text x=\"172\" y=\"124\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">Cafe</text><text x=\"80\" y=\"114\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"middle\">8m</text><text x=\"108\" y=\"153\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"end\">6m</text><text x=\"190\" y=\"195\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"middle\">14m</text><text x=\"270\" y=\"105\" font-size=\"10\" fill=\"currentColor\">17m</text><text x=\"210\" y=\"19\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"middle\">10m</text><text x=\"152\" y=\"75\" font-size=\"10\" fill=\"#dc2626\" text-anchor=\"end\">11m</text><text x=\"100\" y=\"136\" font-size=\"10\" font-weight=\"700\" fill=\"#16a34a\" text-anchor=\"middle\">12m</text><text x=\"328\" y=\"25\" font-size=\"10\" font-weight=\"700\" fill=\"currentColor\" text-anchor=\"middle\">N</text><line x1=\"328\" y1=\"29\" x2=\"328\" y2=\"55\" stroke=\"currentColor\" stroke-width=\"1.2\"/><line x1=\"315\" y1=\"42\" x2=\"341\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"345\" y=\"45\" font-size=\"9\" fill=\"currentColor\">E</text></svg></div>"
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__re-27",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "Who joined just after C?",
+          "image": null,
+          "options": [
+            "F",
+            "E",
+            "B",
+            "D",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "month-date-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "B–H must cross a month boundary → try (Jun15,Jul9), (Jul15,Aug9), (Aug15,Sep9) — only (Jul15,Aug9) fits all clues.",
+          "explanation": "Unique valid schedule:<div style=\"overflow-x:auto;margin:8px 0;\"><table class=\"data-tbl\"><thead><tr><th>Month</th><th>9th</th><th>15th</th></tr></thead><tbody><tr><td><strong>June</strong></td><td>D</td><td>F</td></tr><tr><td><strong>July</strong></td><td>A</td><td>B</td></tr><tr><td><strong>August</strong></td><td>H</td><td>G</td></tr><tr><td><strong>September</strong></td><td>C</td><td>E</td></tr></tbody></table></div>Checks: A = Jul 9; C at Sep 9 (1 person after C, between 1 and 3); B(Jul 15)–H(Aug 9) consecutive across different months; 3 between H and D(Jun 9); E(Sep 15) is 2nd after G(Aug 15).<br>Hence <strong>E</strong> joined just after C."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__re-28",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "If all the persons are arranged in alphabetical order from June to September, the position of how many persons will remain the same?",
+          "image": null,
+          "options": [
+            "None",
+            "One",
+            "Three",
+            "Two",
+            "Four"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "month-date-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Compare slot-by-slot from Jun 9 to Sep 15.",
+          "explanation": "Actual order: D, F, A, B, H, G, C, E.<br>Alphabetical: A, B, C, D, E, F, G, H.<br>No slot matches → <strong>None</strong>."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__re-29",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "Four of the following five are alike in a certain way and hence form a group. Who among them does not belong to that group?",
+          "image": null,
+          "options": [
+            "H",
+            "A",
+            "F",
+            "D",
+            "C"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "month-date-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Odd-one-out in month-date puzzles is almost always date (9th vs 15th) or 30 vs 31 days.",
+          "explanation": "From the schedule:<div style=\"overflow-x:auto;margin:8px 0;\"><table class=\"data-tbl\"><thead><tr><th>Month</th><th>9th</th><th>15th</th></tr></thead><tbody><tr><td><strong>June</strong></td><td>D</td><td>F</td></tr><tr><td><strong>July</strong></td><td>A</td><td>B</td></tr><tr><td><strong>August</strong></td><td>H</td><td>G</td></tr><tr><td><strong>September</strong></td><td>C</td><td>E</td></tr></tbody></table></div>H (Aug 9), A (Jul 9), D (Jun 9), and C (Sep 9) all joined on the <strong>9th</strong>, while <strong>F</strong> joined on the <strong>15th</strong> (June 15)."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__re-30",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "Who among the following persons joined on 15th June?",
+          "image": null,
+          "options": [
+            "H",
+            "B",
+            "E",
+            "D",
+            "F"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "month-date-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Direct table lookup.",
+          "explanation": "From the schedule:<div style=\"overflow-x:auto;margin:8px 0;\"><table class=\"data-tbl\"><thead><tr><th>Month</th><th>9th</th><th>15th</th></tr></thead><tbody><tr><td><strong>June</strong></td><td>D</td><td>F</td></tr><tr><td><strong>July</strong></td><td>A</td><td>B</td></tr><tr><td><strong>August</strong></td><td>H</td><td>G</td></tr><tr><td><strong>September</strong></td><td>C</td><td>E</td></tr></tbody></table></div><strong>F</strong> joined on 15th June."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__re-31",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "The number of persons who joined between D and G is the same as the number of persons who joined between ___ and ___.",
+          "image": null,
+          "options": [
+            "F, E",
+            "B, C",
+            "A, C",
+            "F, C",
+            "B, E"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "month-date-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Both D–G and F–C span 5 positions (gap = 4).",
+          "explanation": "From the schedule:<div style=\"overflow-x:auto;margin:8px 0;\"><table class=\"data-tbl\"><thead><tr><th>Month</th><th>9th</th><th>15th</th></tr></thead><tbody><tr><td><strong>June</strong></td><td>D</td><td>F</td></tr><tr><td><strong>July</strong></td><td>A</td><td>B</td></tr><tr><td><strong>August</strong></td><td>H</td><td>G</td></tr><tr><td><strong>September</strong></td><td>C</td><td>E</td></tr></tbody></table></div>Between D (Jun 9) and G (Aug 15): 4 persons (F, A, B, H).<br>Checking pairs: F–E = 5, B–C = 2, A–C = 3, <strong>F–C = 4</strong> (A, B, H, G), B–E = 3.<br>Hence <strong>F, C</strong>."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__re-32",
+          "passageId": "p7",
+          "type": "mcq",
+          "text": "What is the code for the word ‘Good’?",
+          "image": null,
+          "options": [
+            "ap",
+            "js",
+            "ar",
+            "lc",
+            "Can’t be determined"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "coding-decoding",
+          "subtopic": "chinese-substitution",
+          "topics": [
+            "coding-decoding"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Intersect sentences 2 &amp; 3 and drop ‘quality’ (lc).",
+          "explanation": "Complete decoded mapping:<div style=\"overflow-x:auto;margin:8px 0;\"><table class=\"data-tbl\"><thead><tr><th>Word</th><th>Code</th><th>Word</th><th>Code</th></tr></thead><tbody><tr><td>Commitment</td><td><strong>tc</strong></td><td>Must</td><td><strong>ap</strong></td></tr><tr><td>To</td><td><strong>js</strong></td><td>Good</td><td><strong>ar</strong></td></tr><tr><td>Quality</td><td><strong>lc</strong></td><td>Maintained</td><td><strong>qy</strong></td></tr><tr><td>Product</td><td><strong>bd</strong></td><td></td><td></td></tr></tbody></table></div>‘Good’ appears only in sentences 2 &amp; 3 along with ‘quality’, whose code is <strong>lc</strong> (common to all 4). Removing <strong>lc</strong> leaves <strong>ar</strong> for <strong>Good</strong>."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__re-33",
+          "passageId": "p7",
+          "type": "mcq",
+          "text": "What is the code for the word ‘must’?",
+          "image": null,
+          "options": [
+            "ap",
+            "ar",
+            "js",
+            "Either ap or js",
+            "Either ap or ar"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "coding-decoding",
+          "subtopic": "chinese-substitution",
+          "topics": [
+            "coding-decoding"
+          ],
+          "duplicateOf": null,
+          "shortcut": "‘must’ is unique to sentence 2 → unique code ‘ap’.",
+          "explanation": "<div style=\"overflow-x:auto;margin:8px 0;\"><table class=\"data-tbl\"><thead><tr><th>Word</th><th>Code</th><th>Word</th><th>Code</th></tr></thead><tbody><tr><td>Commitment</td><td><strong>tc</strong></td><td>Must</td><td><strong>ap</strong></td></tr><tr><td>To</td><td><strong>js</strong></td><td>Good</td><td><strong>ar</strong></td></tr><tr><td>Quality</td><td><strong>lc</strong></td><td>Maintained</td><td><strong>qy</strong></td></tr><tr><td>Product</td><td><strong>bd</strong></td><td></td><td></td></tr></tbody></table></div>In sentence 2 (‘Quality must to good’ → ‘lc js ar ap’), Quality = lc, to = js, Good = ar → remaining code <strong>ap</strong> = <strong>must</strong>."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__re-34",
+          "passageId": "p7",
+          "type": "mcq",
+          "text": "Which of the following words is coded as ‘bd’?",
+          "image": null,
+          "options": [
+            "Good",
+            "To",
+            "Quality",
+            "Product",
+            "None of these"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "coding-decoding",
+          "subtopic": "chinese-substitution",
+          "topics": [
+            "coding-decoding"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Instant 1-second difference between lines 1 and 4!",
+          "explanation": "<div style=\"overflow-x:auto;margin:8px 0;\"><table class=\"data-tbl\"><thead><tr><th>Word</th><th>Code</th><th>Word</th><th>Code</th></tr></thead><tbody><tr><td>Commitment</td><td><strong>tc</strong></td><td>Must</td><td><strong>ap</strong></td></tr><tr><td>To</td><td><strong>js</strong></td><td>Good</td><td><strong>ar</strong></td></tr><tr><td>Quality</td><td><strong>lc</strong></td><td>Maintained</td><td><strong>qy</strong></td></tr><tr><td>Product</td><td><strong>bd</strong></td><td></td><td></td></tr></tbody></table></div>Subtract sentence 4 (‘Commitment to quality’ → ‘tc lc js’) from sentence 1 (‘Commitment to quality product’ → ‘tc lc bd js’) → <strong>bd = product</strong>."
+        },
+        {
+          "id": "sbi-clerk-pre-2022-1119-shift-2__re-35",
+          "passageId": "p7",
+          "type": "mcq",
+          "text": "What is the code for ‘Maintained To’?",
+          "image": null,
+          "options": [
+            "qy lc",
+            "js bd",
+            "ar lc",
+            "None of these",
+            "qy js"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "coding-decoding",
+          "subtopic": "chinese-substitution",
+          "topics": [
+            "coding-decoding"
+          ],
+          "duplicateOf": null,
+          "shortcut": "Eliminate (a), (b), (c) because lc/bd/ar belong to quality/product/good.",
+          "explanation": "<div style=\"overflow-x:auto;margin:8px 0;\"><table class=\"data-tbl\"><thead><tr><th>Word</th><th>Code</th><th>Word</th><th>Code</th></tr></thead><tbody><tr><td>Commitment</td><td><strong>tc</strong></td><td>Must</td><td><strong>ap</strong></td></tr><tr><td>To</td><td><strong>js</strong></td><td>Good</td><td><strong>ar</strong></td></tr><tr><td>Quality</td><td><strong>lc</strong></td><td>Maintained</td><td><strong>qy</strong></td></tr><tr><td>Product</td><td><strong>bd</strong></td><td></td><td></td></tr></tbody></table></div>‘Maintained’ (unique to line 3) = <strong>qy</strong>; ‘To’ (in lines 1, 2, 4 but not 3) = <strong>js</strong> → <strong>qy js</strong>."
+        }
+      ]
+    }
+  ]
+}

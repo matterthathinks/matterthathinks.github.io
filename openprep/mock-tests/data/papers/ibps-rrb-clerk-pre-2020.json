@@ -1,0 +1,2349 @@
+{
+  "id": "ibps-rrb-clerk-pre-2020",
+  "family": "ibps-rrb",
+  "post": "clerk",
+  "stage": "pre",
+  "kind": "pyq",
+  "exam": "ibps-rrb-clerk",
+  "examType": "IBPS RRB Clerk",
+  "year": 2020,
+  "date": null,
+  "slot": null,
+  "title": "IBPS RRB Clerk Prelims 2020",
+  "instructions": [
+    "80 questions across Reasoning Ability (40 Qs) and Numerical Ability (40 Qs).",
+    "Composite time: 45 minutes. Marking: +1 / −0.25."
+  ],
+  "sections": [
+    {
+      "id": "re",
+      "name": "Reasoning Ability",
+      "durationMinutes": 25,
+      "passages": [
+        {
+          "id": "p1",
+          "title": "Directions (Q1–Q5)",
+          "text": "Study the following information<br>carefully and answer the questions given below:<br>Eight persons i.e. D, Q, G, H, K, S, E and W are sitting around<br>a square table in such a way that four persons sit at the<br>corner side of the table and other four persons sit in the<br>middle side of the table. The persons who sit at the corner<br>side are facing away from the center and the persons who<br>sit in the middle side are facing towards the center. D sits<br>at the corner side of the table. One person sits between D<br>and G. Q sits third to the right of G. Three persons sit<br>between Q and E. W sits second to the right of E. W is not<br>an immediate neighbour of D. H sits second to the right of<br>K."
+        },
+        {
+          "id": "p2",
+          "title": "Directions (Q6–Q9)",
+          "text": "Study the following sequence of<br>numbers and alphabets and answer the given questions-<br>P 4 S A W 5 8 F 9 1 R E 7 2 O 3 7 5 1 B 6 K G N"
+        },
+        {
+          "id": "p3",
+          "title": "Directions (Q10–Q12)",
+          "text": "Study the following information<br>carefully and answer the questions given below:<br>Five persons A, B, C, D and E have different heights. Less<br>than two persons are shorter than D. As many persons are<br>taller than D as shorter than C. A is taller than B but shorter<br>than E. B is not the shortest person. The height of third<br>tallest person is 86 cm."
+        },
+        {
+          "id": "p4",
+          "title": "Directions (Q13–Q16)",
+          "text": "In each of the questions below are<br>given some statements followed by some conclusions. You<br>have to take the given statements to be true even if they<br>seem to be at variance with commonly known facts. Read<br>all the conclusions and then decide which of the given<br>conclusions logically follows from the given statements<br>disregarding commonly known facts.<br>REASONING ABILITY<br>Visit: adda247.com"
+        },
+        {
+          "id": "p5",
+          "title": "Directions (Q17–Q21)",
+          "text": "Study the following information<br>carefully and answer the questions given below:<br>Seven persons A, B, C, D, E, F and G are sitting in row and<br>all are facing towards north but not necessarily in the same<br>order. B sits second from one of the extreme ends. Three<br>persons sit between D and B. Two persons sit between D<br>and A. C sits to the immediate left of A. F sits to left of C but<br>is not an immediate neighbour of C. More than two persons<br>sit between F and E."
+        },
+        {
+          "id": "p6",
+          "title": "Directions (Q22–Q23)",
+          "text": "Study the following information<br>carefully and answer the questions given below:<br>Point D is 10m north of point P. Point Y is 14m east of point<br>D. Point Q is 8m north of point Y. Point S is 20m west of<br>point Q. Point H is 8m south of point S."
+        },
+        {
+          "id": "p7",
+          "title": "Directions (Q24–Q27)",
+          "text": "Study the following information<br>carefully and answer the questions given below:<br>There are certain number of persons sitting in a row facing<br>towards north direction. A sits fifth to the right of B. Two<br>persons sit between C and B. D sits fourth to the left of C.<br>Four persons sit to the left of D. The number of persons sit<br>between D and B is same as the number of persons sit<br>between B and F. F sits at fourth position from one of the<br>extreme ends."
+        },
+        {
+          "id": "p8",
+          "title": "Directions (Q29–Q33)",
+          "text": "Study the following sequence<br>carefully and answer the given questions.<br>COT IVY PEA<br>FOX MRU"
+        },
+        {
+          "id": "p9",
+          "title": "Directions (Q35–Q39)",
+          "text": "Study the following information<br>carefully and answer the questions given below:<br>Six people P, Q, R, S, T and U have events on different dates<br>7th and 12th of different months i.e. January, February and<br>March. D has event on even numbered date in the month<br>having 31 days. The number of persons have event before<br>D is same as the number of persons have event after A. One<br>person has event between A and C. F has event before C. B<br>has event just before E."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ibps-rrb-clerk-pre-2020__re-01",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Who among the following sits second to the right of S?",
+          "image": null,
+          "options": [
+            "Q",
+            "E",
+            "D",
+            "W",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "circular-seating",
+          "subtopic": "square-rectangular-table",
+          "topics": [
+            "circular-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) E</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__re-02",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "How many persons sit between D and W when counted<br>from the right of D?",
+          "image": null,
+          "options": [
+            "Three",
+            "Four",
+            "One",
+            "Two",
+            "None of these"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "circular-seating",
+          "subtopic": "square-rectangular-table",
+          "topics": [
+            "circular-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) Two</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__re-03",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Who among the following sits second to the left of G?",
+          "image": null,
+          "options": [
+            "D",
+            "K",
+            "H",
+            "S",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "circular-seating",
+          "subtopic": "square-rectangular-table",
+          "topics": [
+            "circular-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) H</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__re-04",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Who among the following are the immediate<br>neighbours to each other?",
+          "image": null,
+          "options": [
+            "K, E",
+            "Q, D",
+            "G, H",
+            "W, S",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "circular-seating",
+          "subtopic": "square-rectangular-table",
+          "topics": [
+            "circular-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) Q, D</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__re-05",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Four of the following five are alike in a certain way and<br>hence form a group. Find the one who does not belong<br>to that group?",
+          "image": null,
+          "options": [
+            "E",
+            "D",
+            "G",
+            "K",
+            "H"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "circular-seating",
+          "subtopic": "square-rectangular-table",
+          "topics": [
+            "circular-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) E</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__re-06",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "How many numbers are there which are immediately<br>preceded by a vowel?",
+          "image": null,
+          "options": [
+            "One",
+            "None",
+            "Two",
+            "Three",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "year-age-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) Two</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__re-07",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "If all the numbers are removed from the given series,<br>then which among the following element is seventh<br>from the right end?",
+          "image": null,
+          "options": [
+            "E",
+            "O",
+            "F",
+            "R",
+            "None of these"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "year-age-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) R</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__re-08",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "If all the consonants are removed from the given series,<br>then which among the following element is ninth from<br>the left end?",
+          "image": null,
+          "options": [
+            "2",
+            "O",
+            "3",
+            "7",
+            "None of these"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "blood-relations",
+          "subtopic": "family-tree",
+          "topics": [
+            "blood-relations"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) 2</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__re-09",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "Which among the following element is fifth to the left<br>of twelfth element from the left end?",
+          "image": null,
+          "options": [
+            "F",
+            "8",
+            "9",
+            "1",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "year-age-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 8</strong><br>Directions (10-12):<br>C > E > A (86) > B > D"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__re-10",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "If the height of shortest person is 68 cm, then what may<br>be the height of B?",
+          "image": null,
+          "options": [
+            "69 cm",
+            "81 cm",
+            "78 cm",
+            "All the given heights",
+            "None of these"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "blood-relations",
+          "subtopic": "family-tree",
+          "topics": [
+            "blood-relations"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) All the given heights</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__re-11",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "How many persons are taller than C?",
+          "image": null,
+          "options": [
+            "None",
+            "One",
+            "Two",
+            "Three",
+            "None of these"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "blood-relations",
+          "subtopic": "family-tree",
+          "topics": [
+            "blood-relations"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) None</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__re-12",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "Who among the following is just shorter than E?",
+          "image": null,
+          "options": [
+            "None",
+            "C",
+            "A",
+            "D",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "blood-relations",
+          "subtopic": "family-tree",
+          "topics": [
+            "blood-relations"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) A</strong><br>Directions (13-16):"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__re-13",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "Statements: All Greens are Yellows. No Yellows are<br>Black.<br>Conclusions: I. No Greens are Black.<br>II. Some Greens are Black.",
+          "image": null,
+          "options": [
+            "If only conclusion I follows.",
+            "If only conclusion II follows.",
+            "If either conclusion I or II follows.",
+            "If neither conclusion I nor II follows.",
+            "If both conclusions I and II follow."
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "syllogism",
+          "subtopic": "basic-syllogism",
+          "topics": [
+            "syllogism"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) If only conclusion I follows.</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__re-14",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "Statements:<br>All Chairs are Sofas. Only a few Sofas<br>are Beds. No Beds are Curtains.<br>Conclusions: I. Some Sofas are not Beds.<br>II. Some Sofas are not Curtains.",
+          "image": null,
+          "options": [
+            "If only conclusion I follows.",
+            "If only conclusion II follows.",
+            "If either conclusion I or II follows.",
+            "If neither conclusion I nor II follows.",
+            "If both conclusions I and II follow."
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "syllogism",
+          "subtopic": "only-a-few",
+          "topics": [
+            "syllogism"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) If both conclusions I and II follow.</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__re-15",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "Statements:<br>Only a few Coffee are Tea. All Tea is<br>Drinks. Only a few Drinks are Cold<br>drinks.<br>Conclusions: I.<br>Some Tea is not Cold drinks.<br>II. No Coffee are Drinks.",
+          "image": null,
+          "options": [
+            "If only conclusion I follows.",
+            "If only conclusion II follows.",
+            "If either conclusion I or II follows.",
+            "If neither conclusion I nor II follows.",
+            "If both conclusions I and II follow."
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "syllogism",
+          "subtopic": "only-a-few",
+          "topics": [
+            "syllogism"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) If neither conclusion I nor II follows.</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__re-16",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "Statements:<br>All Flowers are Trees. Only a few<br>Trees are Gardens. No Gardens are<br>Lawns.<br>Conclusions: I. All Lawns can never be Trees<br>II. Some Flowers can be Gardens",
+          "image": null,
+          "options": [
+            "If only conclusion I follows.",
+            "If only conclusion II follows.",
+            "If either conclusion I or II follows.",
+            "If neither conclusion I nor II follows.",
+            "If both conclusions I and II follow."
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "syllogism",
+          "subtopic": "only-a-few",
+          "topics": [
+            "syllogism"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) If only conclusion II follows.</strong><br>Directions (17-21):"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__re-17",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "How many persons sit to the left of F?",
+          "image": null,
+          "options": [
+            "Two",
+            "None",
+            "One",
+            "Three",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "blood-relations",
+          "subtopic": "family-tree",
+          "topics": [
+            "blood-relations"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) None</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__re-18",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "Who among the following sits third to the right of G?",
+          "image": null,
+          "options": [
+            "E",
+            "C",
+            "B",
+            "F",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "blood-relations",
+          "subtopic": "family-tree",
+          "topics": [
+            "blood-relations"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) B</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__re-19",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "Who among the following persons sit at the extreme<br>ends?",
+          "image": null,
+          "options": [
+            "F, A",
+            "A, E",
+            "G, E",
+            "F, E",
+            "None of these"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "blood-relations",
+          "subtopic": "family-tree",
+          "topics": [
+            "blood-relations"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) F, E</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__re-20",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "How many persons sit between D and E?",
+          "image": null,
+          "options": [
+            "Two",
+            "Four",
+            "Three",
+            "One",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "blood-relations",
+          "subtopic": "family-tree",
+          "topics": [
+            "blood-relations"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) Four</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__re-21",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "Who among the following sits to the immediate left of<br>E?",
+          "image": null,
+          "options": [
+            "G",
+            "A",
+            "B",
+            "D",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "blood-relations",
+          "subtopic": "family-tree",
+          "topics": [
+            "blood-relations"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) B</strong><br>Directions (22-23):"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__re-22",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "What is the shortest distance between point H and<br>point D?",
+          "image": null,
+          "options": [
+            "8m",
+            "6m",
+            "4m",
+            "10m",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "direction-sense",
+          "subtopic": "distance-direction",
+          "topics": [
+            "direction-sense"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 6m</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__re-23",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "In which direction is point P with respect to point Q?",
+          "image": null,
+          "options": [
+            "South east",
+            "North west",
+            "South west",
+            "North east",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "direction-sense",
+          "subtopic": "distance-direction",
+          "topics": [
+            "direction-sense"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) South west</strong><br>Directions (24-27):"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__re-24",
+          "passageId": "p7",
+          "type": "mcq",
+          "text": "How many persons sit between B and D?",
+          "image": null,
+          "options": [
+            "None",
+            "Six",
+            "Five",
+            "Four",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "linear-seating",
+          "subtopic": "uncertain-number",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) Six</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__re-25",
+          "passageId": "p7",
+          "type": "mcq",
+          "text": "How many persons sit in the row?",
+          "image": null,
+          "options": [
+            "Twenty",
+            "Twenty-one",
+            "Twenty-two",
+            "Nineteen",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "linear-seating",
+          "subtopic": "uncertain-number",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) Twenty-two</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__re-26",
+          "passageId": "p7",
+          "type": "mcq",
+          "text": "Who among the following sits second to the right of A?",
+          "image": null,
+          "options": [
+            "None",
+            "C",
+            "D",
+            "F",
+            "None of these"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "linear-seating",
+          "subtopic": "uncertain-number",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) F</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__re-27",
+          "passageId": "p7",
+          "type": "mcq",
+          "text": "How many persons sit to the right of B?",
+          "image": null,
+          "options": [
+            "Nine",
+            "Ten",
+            "Eight",
+            "Eleven",
+            "None of these 3 Visit: adda247.com"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "linear-seating",
+          "subtopic": "uncertain-number",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) Ten</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__re-28",
+          "passageId": null,
+          "type": "mcq",
+          "text": "How many such pairs of letters are there in the<br>meaningful word ‘MATCHES’ each of which has as<br>many letters between them in the word as in the<br>English alphabet (From both backward and forward)?",
+          "image": null,
+          "options": [
+            "Two",
+            "One",
+            "More than three",
+            "Three",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "alpha-numeric-series",
+          "subtopic": "word-pair-formation",
+          "topics": [
+            "alpha-numeric-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) More than three</strong><br>Directions (29-33):"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__re-29",
+          "passageId": "p8",
+          "type": "mcq",
+          "text": "If we add ‘L’ after first letter in every word, then how<br>many meaningful words will be formed?",
+          "image": null,
+          "options": [
+            "None",
+            "Three",
+            "Two",
+            "One",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "alpha-numeric-series",
+          "subtopic": "word-pair-formation",
+          "topics": [
+            "alpha-numeric-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) Two</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__re-30",
+          "passageId": "p8",
+          "type": "mcq",
+          "text": "If third letter of each word is replaced by its succeeding<br>letter according to English alphabetical order, then in<br>how many words vowels will appear more than once?",
+          "image": null,
+          "options": [
+            "Two",
+            "One",
+            "None",
+            "Three",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "alpha-numeric-series",
+          "subtopic": "symbol-number-letter",
+          "topics": [
+            "alpha-numeric-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) One</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__re-31",
+          "passageId": "p8",
+          "type": "mcq",
+          "text": "If all the words are arranged according to English<br>alphabetical order from left to right, then which word<br>will appear fourth from the left end?",
+          "image": null,
+          "options": [
+            "MRU",
+            "FOX",
+            "PEA",
+            "IVY",
+            "None of these"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "alpha-numeric-series",
+          "subtopic": "symbol-number-letter",
+          "topics": [
+            "alpha-numeric-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) MRU</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__re-32",
+          "passageId": "p8",
+          "type": "mcq",
+          "text": "If all the letters are arranged according to English<br>alphabetical order within each word, then in how<br>many words vowel will appear at second position?",
+          "image": null,
+          "options": [
+            "One",
+            "None",
+            "Two",
+            "Three",
+            "None of these"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "alpha-numeric-series",
+          "subtopic": "symbol-number-letter",
+          "topics": [
+            "alpha-numeric-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) Three</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__re-33",
+          "passageId": "p8",
+          "type": "mcq",
+          "text": "How many letters are there in English alphabetical<br>series between the first letter of the second word from<br>the left end and third letter of the third word from the<br>right end?",
+          "image": null,
+          "options": [
+            "Five",
+            "Six",
+            "Seven",
+            "Four",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "year-age-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) Seven</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__re-34",
+          "passageId": null,
+          "type": "mcq",
+          "text": "If in the number ‘35982476’, 1 is added to each even<br>digit and 2 is subtracted from each odd digit, then<br>which digits will not appear twice in the number thus<br>obtained?",
+          "image": null,
+          "options": [
+            "Only 1",
+            "Only 9",
+            "Both ‘1’ and ‘9’",
+            "Only 5",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "year-age-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) Both ‘1’ and ‘9’</strong><br>3 5 9 8 2 4 7 6<br>1 3 7 9 3 5 5 7"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__re-35",
+          "passageId": "p9",
+          "type": "mcq",
+          "text": "How many persons have event before B?",
+          "image": null,
+          "options": [
+            "Two",
+            "None",
+            "Three",
+            "One",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "month-date-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) Three</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__re-36",
+          "passageId": "p9",
+          "type": "mcq",
+          "text": "Who among the following has event just after D?",
+          "image": null,
+          "options": [
+            "C",
+            "None",
+            "B",
+            "F",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "month-date-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) None</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__re-37",
+          "passageId": "p9",
+          "type": "mcq",
+          "text": "How many persons have event between F and D?",
+          "image": null,
+          "options": [
+            "One",
+            "Three",
+            "None",
+            "Two",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "month-date-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) Three</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__re-38",
+          "passageId": "p9",
+          "type": "mcq",
+          "text": "E has event on which among the following date?",
+          "image": null,
+          "options": [
+            "12th February",
+            "12th March",
+            "7th March",
+            "7th January",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "month-date-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 7th March</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__re-39",
+          "passageId": "p9",
+          "type": "mcq",
+          "text": "Four of the following five are alike in a certain way and<br>hence form a group. Which is the one that does not<br>belong to that group?",
+          "image": null,
+          "options": [
+            "A, F",
+            "E, F",
+            "F, C",
+            "E, B",
+            "C, B"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "month-date-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) E, F</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__re-40",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Four of the following five are alike in a certain way and<br>hence form a group. Which is the one that does not<br>belong to that group?",
+          "image": null,
+          "options": [
+            "RUY",
+            "SQO",
+            "OMK",
+            "FDB",
+            "YWU 4 Visit: adda247.com"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "year-age-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) RUY</strong><br>REASONING ABILITY<br>Visit: adda247.com"
+        }
+      ]
+    },
+    {
+      "id": "qa",
+      "name": "Numerical Ability",
+      "durationMinutes": 20,
+      "passages": [
+        {
+          "id": "p1",
+          "title": "Directions (Q1–Q5)",
+          "text": "Line graph given below shows number of passengers travelling in five (A, B, C, D & E) different<br>compartment of a trains. Read the data carefully and answer the questions.<div style=\"overflow-x:auto;margin:10px 0;\"><svg viewBox=\"0 0 540 265\" style=\"width:100%;max-width:540px;height:auto;display:block;margin:auto;font-family:system-ui,sans-serif;\"><text x=\"270.0\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">Passengers in Five Train Compartments</text><line x1=\"48\" y1=\"213.0\" x2=\"512\" y2=\"213.0\" stroke=\"currentColor\" stroke-opacity=\"0.16\" stroke-width=\"1\"/><text x=\"42\" y=\"216.5\" text-anchor=\"end\" font-size=\"10\" fill=\"currentColor\" fill-opacity=\"0.75\">0</text><line x1=\"48\" y1=\"169.2\" x2=\"512\" y2=\"169.2\" stroke=\"currentColor\" stroke-opacity=\"0.16\" stroke-width=\"1\"/><text x=\"42\" y=\"172.8\" text-anchor=\"end\" font-size=\"10\" fill=\"currentColor\" fill-opacity=\"0.75\">10</text><line x1=\"48\" y1=\"125.5\" x2=\"512\" y2=\"125.5\" stroke=\"currentColor\" stroke-opacity=\"0.16\" stroke-width=\"1\"/><text x=\"42\" y=\"129.0\" text-anchor=\"end\" font-size=\"10\" fill=\"currentColor\" fill-opacity=\"0.75\">20</text><line x1=\"48\" y1=\"81.8\" x2=\"512\" y2=\"81.8\" stroke=\"currentColor\" stroke-opacity=\"0.16\" stroke-width=\"1\"/><text x=\"42\" y=\"85.2\" text-anchor=\"end\" font-size=\"10\" fill=\"currentColor\" fill-opacity=\"0.75\">30</text><line x1=\"48\" y1=\"38.0\" x2=\"512\" y2=\"38.0\" stroke=\"currentColor\" stroke-opacity=\"0.16\" stroke-width=\"1\"/><text x=\"42\" y=\"41.5\" text-anchor=\"end\" font-size=\"10\" fill=\"currentColor\" fill-opacity=\"0.75\">40</text><line x1=\"48\" y1=\"213\" x2=\"512\" y2=\"213\" stroke=\"currentColor\" stroke-opacity=\"0.45\" stroke-width=\"1.2\"/><text x=\"48.0\" y=\"229\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"600\" fill=\"currentColor\">A</text><text x=\"164.0\" y=\"229\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"600\" fill=\"currentColor\">B</text><text x=\"280.0\" y=\"229\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"600\" fill=\"currentColor\">C</text><text x=\"396.0\" y=\"229\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"600\" fill=\"currentColor\">D</text><text x=\"512.0\" y=\"229\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"600\" fill=\"currentColor\">E</text><polyline fill=\"none\" stroke=\"#0284c7\" stroke-width=\"2.4\" points=\"48.0,55.5 164.0,134.2 280.0,94.9 396.0,116.7 512.0,68.6\"/><circle cx=\"48.0\" cy=\"55.5\" r=\"3.8\" fill=\"#0284c7\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.2\"/><text x=\"48.0\" y=\"46.5\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#0284c7\">36</text><circle cx=\"164.0\" cy=\"134.2\" r=\"3.8\" fill=\"#0284c7\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.2\"/><text x=\"164.0\" y=\"125.2\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#0284c7\">18</text><circle cx=\"280.0\" cy=\"94.9\" r=\"3.8\" fill=\"#0284c7\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.2\"/><text x=\"280.0\" y=\"85.9\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#0284c7\">27</text><circle cx=\"396.0\" cy=\"116.7\" r=\"3.8\" fill=\"#0284c7\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.2\"/><text x=\"396.0\" y=\"107.7\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#0284c7\">22</text><circle cx=\"512.0\" cy=\"68.6\" r=\"3.8\" fill=\"#0284c7\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.2\"/><text x=\"512.0\" y=\"59.6\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#0284c7\">33</text></svg></div>"
+        },
+        {
+          "id": "p2",
+          "title": "Directions (Q6–Q10)",
+          "text": "What will come in the place of<br>question (?) mark in following questions."
+        },
+        {
+          "id": "p3",
+          "title": "Directions (Q21–Q25)",
+          "text": "Table given below shows number of<br>orders received by three (P, Q & R) companies of their<br>three (A, B & C) items. Read the data carefully and answer<br>the questions.<div style=\"overflow-x:auto;margin:10px 0;\"><div style=\"font-size:0.92em;font-weight:600;margin-bottom:4px;\">Orders Received by Companies P, Q, R</div><table class=\"data-tbl\"><thead><tr><th>Company</th><th>Item A</th><th>Item B</th><th>Item C</th></tr></thead><tbody><tr><td><strong>P</strong></td><td>80</td><td>60</td><td>50</td></tr><tr><td><strong>Q</strong></td><td>40</td><td>70</td><td>90</td></tr><tr><td><strong>R</strong></td><td>80</td><td>100</td><td>30</td></tr></tbody></table></div>"
+        },
+        {
+          "id": "p4",
+          "title": "Directions (Q26–Q40)",
+          "text": "What should come in place of<br>question mark (?) in following questions?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ibps-rrb-clerk-pre-2020__qa-01",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Total passengers in E are what percent less than total<br>passengers in A?",
+          "image": null,
+          "options": [
+            "6 ¼ %",
+            "8 ⅓%",
+            "6 ⅓%",
+            "6 ⅔%",
+            "5%"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "line-chart",
+          "topics": [
+            "bar-line-pie",
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 8 ⅓%</strong><br>Required percentage =<br>36−33<br>36 × 100<br>=<br>36 × 100 = 8<br>3 %"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__qa-02",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Find average number of passengers in A, C & E?",
+          "image": null,
+          "options": [
+            "32",
+            "30",
+            "36",
+            "33",
+            "27"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "line-chart",
+          "topics": [
+            "bar-line-pie",
+            "averages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) 32</strong><br>Required average =<br>36+27+33<br>= 32"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__qa-03",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Find the ratio of total passenger in B to that of in D?",
+          "image": null,
+          "options": [
+            "7 : 9",
+            "9 : 10",
+            "11 : 9",
+            "9 : 13",
+            "9 : 11"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "line-chart",
+          "topics": [
+            "bar-line-pie",
+            "ratio-proportion"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) 9 : 11</strong><br>Required ratio = 18 : 22 = 9 : 11"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__qa-04",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Total passenger in C and E together are what percent<br>more than total passenger in A?",
+          "image": null,
+          "options": [
+            "33 ⅓%",
+            "66 ⅔%",
+            "66 ⅓%",
+            "50%",
+            "60%"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "line-chart",
+          "topics": [
+            "bar-line-pie",
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 66 ⅔%</strong><br>Total passenger in C and E = 27 + 33 = 60<br>Required percentage =<br>60−36<br>36 × 100<br>=<br>36 × 100 = 66<br>3 %"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__qa-05",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Find total number of passengers traveling in B, C & D<br>together?",
+          "image": null,
+          "options": [
+            "69",
+            "65",
+            "67",
+            "63",
+            "71"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "line-chart",
+          "topics": [
+            "bar-line-pie"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 67</strong><br>Required number of passengers = 18 + 27 + 22 ="
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__qa-06",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "12, 12, 24, 72, ?, 1440",
+          "image": null,
+          "options": [
+            "256",
+            "288",
+            "284",
+            "296",
+            "316"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "sequences-series",
+          "subtopic": "number-series-missing-wrong",
+          "topics": [
+            "sequences-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 288</strong><br>Pattern of series –<br>12 × 1 = 12<br>12 × 2 = 24<br>24 × 3 = 72<br>? = 72 × 4 = 288<br>288 × 5 = 1440"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__qa-07",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "16, 17.8, 21.4, 28.6, 43, ?",
+          "image": null,
+          "options": [
+            "69.8",
+            "72.8",
+            "73.8",
+            "70.8",
+            "71.8"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "percentages",
+          "subtopic": "basic-percent",
+          "topics": [
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) 71.8</strong><br>Pattern of series –<br>16 + 1.8 = 17.8<br>17.8 + 3.6 = 21.4<br>21.4 + 7.2 = 28.6<br>28.6 + 14.4 = 43<br>? = 43 + 28.8 = 71.8"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__qa-08",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "12, 7, 8, 13, ?, 68.5",
+          "image": null,
+          "options": [
+            "28",
+            "27",
+            "26",
+            "27.5",
+            "26.5"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "sequences-series",
+          "subtopic": "number-series-missing-wrong",
+          "topics": [
+            "sequences-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 27</strong><br>Pattern of series –<br>12 × 0.5 + 1 = 7<br>7 × 1 + 1 = 8<br>8 × 1.5 + 1 = 13<br>? = 13 × 2 + 1 = 27<br>27 × 2.5 + 1 = 68.5"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__qa-09",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "72, 79, 65, 93, ?, 149",
+          "image": null,
+          "options": [
+            "36",
+            "31",
+            "33",
+            "37",
+            "35"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "sequences-series",
+          "subtopic": "number-series-missing-wrong",
+          "topics": [
+            "sequences-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) 37</strong><br>Pattern of series –<br>72 + 7 = 79<br>79 – 14 = 65<br>65 + 28 = 93<br>? = 93 – 56 = 37<br>37 + 112 = 149"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__qa-10",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "8, 9, 19, 58, 233, ?",
+          "image": null,
+          "options": [
+            "1164",
+            "1166",
+            "1156",
+            "1152",
+            "1158"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "sequences-series",
+          "subtopic": "number-series-missing-wrong",
+          "topics": [
+            "sequences-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 1166</strong><br>Pattern of series –<br>8 × 1 + 1 = 9<br>9 × 2 + 1 = 19<br>19 × 3 + 1 = 58<br>58 × 4 + 1 = 233<br>233 × 5 + 1 = 1166"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__qa-11",
+          "passageId": null,
+          "type": "mcq",
+          "text": "If the difference between the present age of P and Q is<br>three years and the ratio between the age of P and Q<br>after two years will be 5 : 4, then find the age of P after<br>two years (in years)?",
+          "image": null,
+          "options": [
+            "15",
+            "13",
+            "18",
+            "16",
+            "14"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "averages",
+          "subtopic": "age-problems",
+          "topics": [
+            "averages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) 15</strong><br>Let present age of Q = t years<br>So, present age of P = (t + 3) years<br>ATQ –<br>t+2<br>(t+3)+2 =<br>t = 10 years<br>So, Age of P after two years= (10 + 3) + 2 = 15<br>year"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__qa-12",
+          "passageId": null,
+          "type": "mcq",
+          "text": "A and B both spend 30% of their income together<br>which is equal to Rs. 26400. If income of A is 20% more<br>than that of B, then find the income of B (in Rs.)?",
+          "image": null,
+          "options": [
+            "52000",
+            "48000",
+            "40000",
+            "36000",
+            "30000"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "percentages",
+          "subtopic": "basic-percent",
+          "topics": [
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 40000</strong><br>Let total income of B = 100x Rs.<br>So, total income of A<br>= 100x × (1 +<br>100) = 120x Rs.<br>ATQ –<br>(100x + 120x) ×<br>100 = 26400<br>66x = 26400<br>x = 400 Rs.<br>So, income of B = 400 × 100 = 40000 Rs."
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__qa-13",
+          "passageId": null,
+          "type": "mcq",
+          "text": "If a man invests equal sum at the same rate of interest<br>on simple interest for T and T+4 years and the<br>respective ratio of interest gets by man is 1:2<br>respectively, then find ‘T’?",
+          "image": null,
+          "options": [
+            "6",
+            "2",
+            "5",
+            "3",
+            "4 Quantitative Aptitude 5 Visit: adda247.com"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "si-ci",
+          "subtopic": "simple-interest",
+          "topics": [
+            "si-ci"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) 4 Quantitative Aptitude 5 Visit: adda247.com</strong><br>Let sum invested by man = Rs. X<br>And, rate of interest = r%<br>ATQ-<br>X ×r×T<br>X×r×(T+4) =<br>T<br>(T+4) =<br>2 ⇒ T = 4"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__qa-14",
+          "passageId": null,
+          "type": "mcq",
+          "text": "12 women can complete a work in 64 day, then find<br>how many women will be required to complete 2/3 rd<br>of the same work in 16 days?",
+          "image": null,
+          "options": [
+            "28",
+            "24",
+            "36",
+            "32",
+            "48"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "percentages",
+          "subtopic": "basic-percent",
+          "topics": [
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) 32</strong><br>Let total work = 12 × 64 = 768 units<br>Required women = 768 ×<br>3 ×<br>16 = 32"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__qa-15",
+          "passageId": null,
+          "type": "mcq",
+          "text": "A train running at the speed of 72 kmph crosses a pole<br>in 30 seconds. Find the time taken by the same train to<br>cross the pole with the speed of 54 kmph (in sec)?",
+          "image": null,
+          "options": [
+            "42",
+            "48",
+            "54",
+            "45",
+            "40"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "tsd-boats-races",
+          "subtopic": "trains",
+          "topics": [
+            "tsd-boats-races"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) 40</strong><br>Let length of train be ‘l’ meters<br>ATQ –<br>72 ×<br>18 =<br>l<br>l = 600 meters<br>Required time =<br>54× 5<br>= 40 sec"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__qa-16",
+          "passageId": null,
+          "type": "mcq",
+          "text": "The upstream speed and downstream speed of a boat<br>is 10 kmph and 14 kmph respectively and boat<br>travelled for T hours & 6 hours in upstream and<br>downstream respectively. If the distance travelled in<br>downstream is 44 km more than upstream, then find<br>the value of ‘T’",
+          "image": null,
+          "options": [
+            "4",
+            "3",
+            "6",
+            "5",
+            "8"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "tsd-boats-races",
+          "subtopic": "boats-streams",
+          "topics": [
+            "tsd-boats-races"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) 4</strong><br>ATQ –<br>14 × 6 −10 × T= 44<br>10T = 40<br>T = 4"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__qa-17",
+          "passageId": null,
+          "type": "mcq",
+          "text": "An article was marked up by 50% above cost price and<br>allowed Rs 50 discount on marked price. If shopkeeper<br>still made a profit of Rs. 50, then find the selling price<br>of the article (in Rs.)?",
+          "image": null,
+          "options": [
+            "350 Rs.",
+            "300 Rs.",
+            "250 Rs.",
+            "200 Rs.",
+            "150 Rs."
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "profit-loss-discount",
+          "subtopic": "cp-sp-mp",
+          "topics": [
+            "profit-loss-discount"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 250 Rs.</strong><br>Let cost price of article = 100x Rs.<br>So, marked price of article = 100x × (1 +<br>100) =<br>150x Rs.<br>And, selling price of article = (150x – 50) Rs.<br>ATQ –<br>(150x – 50) – 100x = 50<br>50x = 100<br>x = 2 Rs.<br>So, selling price of article = (150 × 2 −50) =<br>250 Rs."
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__qa-18",
+          "passageId": null,
+          "type": "mcq",
+          "text": "A & B invested Rs. X and Rs. (X + 800) for same period<br>of time in a business. If A gets Rs. 3200 as profit share<br>out of total profit of Rs. 6800, then find ‘X’?",
+          "image": null,
+          "options": [
+            "7800",
+            "6000",
+            "8400",
+            "7200",
+            "6400"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "profit-loss-discount",
+          "subtopic": "cp-sp-mp",
+          "topics": [
+            "profit-loss-discount"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) 6400</strong><br>ATQ –<br>X<br>(X+800) =<br>3200<br>(6800−3200)<br>X = 6400"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__qa-19",
+          "passageId": null,
+          "type": "mcq",
+          "text": "A vessel contains mixture of milk and water in the<br>ration of 3 : 1 respectively. If 20 liters mixture taken<br>out from the vessel and now the difference between<br>milk and water in the remaining mixture is 70 liters,<br>then find initial mixture in vessel (in liters)?",
+          "image": null,
+          "options": [
+            "240",
+            "160",
+            "120",
+            "80",
+            "180"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "mixtures-alligation",
+          "subtopic": "two-vessel-mixing",
+          "topics": [
+            "mixtures-alligation"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 160</strong><br>Let total initial mixture in vessel = 4x<br>So, milk in vessel = 3x<br>And water in vessel = x<br>ATQ –<br>(3x – 20 ×<br>3x<br>4x) −(x−20 ×<br>x<br>4x) = 70<br>Quantitative Aptitude<br>Visit: adda247.com<br>(3x – 15) – (x – 5) = 70<br>2x = 80<br>x = 40<br>So, initial mixture in vessel = 4x = 4 × 40 =<br>160 liters"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__qa-20",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Perimeter of a rectangle is 2 cm more than<br>circumference of a circle and area of circle is 616 cm².<br>If breath of rectangle is equal to radius of circle, then<br>find length of rectangle (in cm)?",
+          "image": null,
+          "options": [
+            "35",
+            "33",
+            "31",
+            "21",
+            "27"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "geometry",
+          "topic": "mensuration-2d-3d",
+          "subtopic": "2d-area-perimeter",
+          "topics": [
+            "mensuration-2d-3d"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 31</strong><br>Let radius of circle be ‘r’ cm<br>ATQ –<br>7 × r× r= 616<br>r = 14 cm = breath of rectangle<br>Let length of rectangle be ‘l’ cm<br>Perimeter of rectangle = circumference of a circle<br>+ 2<br>2(14 + l) = 2 ×<br>7 × 14 + 2<br>2(14 + l) = 90<br>l = 31 cm"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__qa-21",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "Total orders of item A & B received by R is how much<br>more than total orders of item B & C received by Q?",
+          "image": null,
+          "options": [
+            "50",
+            "10",
+            "40",
+            "20",
+            "30"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "tables",
+          "subtopic": "percentage-tables",
+          "topics": [
+            "tables"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) 20</strong><br>Required difference = (80 + 100) – (70 + 90) = 20"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__qa-22",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "Find total orders (all three items) received by R is what<br>percent more than that of total orders (all three items)<br>received by Q?",
+          "image": null,
+          "options": [
+            "5%",
+            "12.5%",
+            "10%",
+            "15%",
+            "20%"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "tables",
+          "subtopic": "percentage-tables",
+          "topics": [
+            "tables",
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) 5%</strong><br>Total orders (all three items) received by R = (80<br>+ 100 + 30) = 210<br>Total orders (all three items) received by Q = (40<br>+ 70 + 90) = 200<br>Required percentage =<br>210−200<br>× 100 = 5%"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__qa-23",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "Find ratio of total orders of item A & B received by P to<br>total orders of item B & C received by Q?",
+          "image": null,
+          "options": [
+            "7 : 9",
+            "8 : 7",
+            "4 : 7",
+            "5 : 6",
+            "7 : 8"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "tables",
+          "subtopic": "percentage-tables",
+          "topics": [
+            "tables",
+            "ratio-proportion"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) 7 : 8</strong><br>Total orders of item A & B received by P = 80 + 60<br>= 140<br>Total orders of item B & C received by Q = 70 +<br>90 = 160<br>Required ratio = 140 : 160 = 7 : 8"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__qa-24",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "Find average number of orders of item B received by Q<br>& R is what percent of total orders of item A received<br>by P?",
+          "image": null,
+          "options": [
+            "104 ¼ %",
+            "106 ¼ %",
+            "108 ¼ %",
+            "102 ¼ %",
+            "110 ¼ %"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "tables",
+          "subtopic": "percentage-tables",
+          "topics": [
+            "tables",
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 106 ¼ %</strong><br>Average number of orders of item B received by<br>Q & R =<br>70+100<br>= 85<br>Required percentage =<br>80 × 100 = 106<br>4 %"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__qa-25",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "Find total orders of item A, B & C received by P?",
+          "image": null,
+          "options": [
+            "210",
+            "220",
+            "190",
+            "180",
+            "200"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "tables",
+          "subtopic": "percentage-tables",
+          "topics": [
+            "tables"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 190</strong><br>Required sum = 80 + 60 + 50 = 190"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__qa-26",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "(48% of 625) ÷ 0.75 = ?",
+          "image": null,
+          "options": [
+            "800",
+            "None of these",
+            "40",
+            "4000",
+            "400"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "number-system",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) 400</strong><br>100 × 625 ×<br>3 =? ⇒ ? = 400"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__qa-27",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "<span class=\"frac\"><span>(4)<sup>3</sup> + (18)<sup>2</sup></span><span>7<sup>2</sup> + 121 − 73</span></span> = ?",
+          "image": null,
+          "options": [
+            "1",
+            "2",
+            "4",
+            "5",
+            "3"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "percentages",
+          "subtopic": "basic-percent",
+          "topics": [
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 4</strong><br>64+324<br>=?<br>? = 4"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__qa-28",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "(4)<sup>?</sup> × 2 = <span class=\"frac\"><span>(16)<sup>2</sup></span><span>√16</span></span>",
+          "image": null,
+          "options": [
+            "2",
+            "3",
+            "4",
+            "1",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "number-system",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 3</strong><br>4? × 2 =<br>4? = 64<br>4? = (4)3<br>? = 3"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__qa-29",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "4 × (? + 120) = (8)<sup>3</sup>",
+          "image": null,
+          "options": [
+            "6",
+            "12",
+            "8",
+            "4",
+            "16"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "number-system",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 8</strong><br>4 × ? = 512 − 480<br>? =<br>? = 8"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__qa-30",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "? + 432 – 205 = 550",
+          "image": null,
+          "options": [
+            "384",
+            "244",
+            "224",
+            "276",
+            "324"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "percentages",
+          "subtopic": "basic-percent",
+          "topics": [
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) 324</strong><br>? + 432 – 206 = 550<br>? = 550 – 226<br>? = 324"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__qa-31",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "12 × 8 + (?)<sup>2</sup> = (14)<sup>2</sup>",
+          "image": null,
+          "options": [
+            "10",
+            "12",
+            "8",
+            "6",
+            "9"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "number-system",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) 10</strong><br>(?)2 = 196 – 96<br>?2 = 100 ⇒ ? = 10"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__qa-32",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "40% of 400 + ? % of 300 = 250",
+          "image": null,
+          "options": [
+            "40",
+            "36",
+            "25",
+            "30",
+            "20"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "number-system",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) 30</strong><br>100 × 400 +<br>100 ×? = 250<br>160 + 3 × ? = 250<br>? =<br>3 = 30"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__qa-33",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "√441 ÷ 7 = ? − 180",
+          "image": null,
+          "options": [
+            "185",
+            "183",
+            "187",
+            "184",
+            "182 6 Visit: adda247.com"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "number-system",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 183</strong><br>÷ 7 = ? −180<br>? = 183"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__qa-34",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "√576 − √144 + √729 = 36 + ?",
+          "image": null,
+          "options": [
+            "1",
+            "4",
+            "5",
+            "2",
+            "3"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "number-system",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) 3</strong><br>24 – 12 + 27 = 36 + ?<br>?= 3"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__qa-35",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "119 + 41 + 9 = ?<sup>2</sup>",
+          "image": null,
+          "options": [
+            "10",
+            "13",
+            "17",
+            "8",
+            "16"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "percentages",
+          "subtopic": "basic-percent",
+          "topics": [
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 13</strong><br>119 + 41 + 9 =?2<br>? = 13"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__qa-36",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "12% (? + 100) = 18",
+          "image": null,
+          "options": [
+            "40",
+            "50",
+            "30",
+            "100",
+            "60"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "number-system",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 50</strong><br>100 × (? +100) = 18<br>? = 150 – 100<br>? = 50"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__qa-37",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "<span class=\"frac\"><span>∛1331</span><span>11</span></span> + √81 + ? = 27",
+          "image": null,
+          "options": [
+            "19",
+            "18",
+            "17",
+            "16",
+            "15"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "number-system",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 17</strong><br>11 + 9+? = 27<br>1 + 9 + ? = 27<br>? = 17"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__qa-38",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "?<sup>2</sup> + √400 = 6<sup>2</sup>",
+          "image": null,
+          "options": [
+            "3",
+            "4",
+            "2",
+            "1",
+            "5"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "number-system",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 4</strong><br>?2 + 20 = 36<br>?2 = 16 ⇒ ? = 4"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__qa-39",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "9<span class=\"frac\"><span>1</span><span>3</span></span> + 7<span class=\"frac\"><span>1</span><span>2</span></span> = ? + 5<span class=\"frac\"><span>1</span><span>6</span></span> + 6<span class=\"frac\"><span>1</span><span>3</span></span>",
+          "image": null,
+          "options": [
+            "4",
+            "4 ½",
+            "5",
+            "5⅙",
+            "6"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "percentages",
+          "subtopic": "basic-percent",
+          "topics": [
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) 5⅙</strong><br>? = 9<br>3 + 7<br>2 −5<br>6 −6<br>? = 9 + 7 −5 −6 (<br>3 +<br>2 −<br>6 −<br>3)<br>? = 5"
+        },
+        {
+          "id": "ibps-rrb-clerk-pre-2020__qa-40",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "(3<sup>4</sup> × 9<sup>7</sup>) ÷ 27<sup>6</sup> = 3<sup>?</sup>",
+          "image": null,
+          "options": [
+            "2",
+            "3",
+            "0",
+            "6",
+            "7"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "number-system",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 0</strong><br>34×37×2<br>36×3<br>= 3?<br>3? = 34+14-18<br>3? = 30<br>? = 0"
+        }
+      ]
+    }
+  ]
+}

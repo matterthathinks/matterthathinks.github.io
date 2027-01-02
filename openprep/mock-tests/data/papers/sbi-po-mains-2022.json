@@ -1,0 +1,3217 @@
+{
+  "id": "sbi-po-mains-2022",
+  "exam": "sbi-po",
+  "family": "sbi",
+  "post": "po",
+  "stage": "mains",
+  "kind": "pyq",
+  "examType": "SBI PO",
+  "year": 2022,
+  "date": null,
+  "slot": null,
+  "title": "SBI PO Mains 2022 (Memory-Based, 105 Qs)",
+  "shortTitle": "SBI PO Mains 2022",
+  "durationMinutes": 135,
+  "totalMarks": 105,
+  "markingScheme": "+1 / −0.25",
+  "hasOfficialKey": false,
+  "instructions": [
+    "105 memory-based questions across 3 sections: Reasoning & Computer Aptitude (Q1–40, 40 Qs, 50m), Data Analysis & Interpretation (Q41–70, 30 Qs, 45m), and English Language (Q71–105, 35 Qs, 40m). General Awareness is omitted in the source PDF.",
+    "All charts (scatter plot, stock bar chart, May/June radar chart) are rebuilt as theme-aware offline inline SVGs and tables with semantic HTML math (zero raw LaTeX).",
+    "Source PDF had no answer key; every machine I/O step, puzzle, series, quadratic, mixture, probability, and DI item was independently solved and verified in Python/SymPy. Minor memory-based PDF omissions (Q12, Q14, Q68–70) are transparently noted in explanations."
+  ],
+  "sections": [
+    {
+      "id": "re",
+      "name": "Reasoning & Computer Aptitude",
+      "durationMinutes": 50,
+      "passages": [
+        {
+          "id": "re-p1",
+          "title": "Directions (1–4): Number Arrangement Machine Input–Output",
+          "text": "<p><strong>Illustration Input:</strong> <code>48724 &nbsp; 87235 &nbsp; 92846 &nbsp; 38273 &nbsp; 74635</code><br><strong>Step I:</strong> <code>32608 &nbsp; 56115 &nbsp; 18724 &nbsp; 24121 &nbsp; 28515</code><br><strong>Step II:</strong> <code>56115 &nbsp; 28515 &nbsp; 24121 &nbsp; 32608 &nbsp; 18724</code><br><strong>Step III:</strong> <code>36 &nbsp; 49 &nbsp; 36 &nbsp; 169 &nbsp; 09 &nbsp; 25 &nbsp; 64 &nbsp; 64 &nbsp; 36 &nbsp; 225</code><br><strong>Step IV:</strong> <code>85 &nbsp; 205 &nbsp; 34 &nbsp; 128 &nbsp; 261</code><br><strong>Step V (Last):</strong> <code>16985 &nbsp; 49205 &nbsp; 4934 &nbsp; 121128 &nbsp; 81261</code></p><p><strong>Target Input:</strong> <code>28465 &nbsp; 79784 &nbsp; 63452 &nbsp; 34867 &nbsp; 93275</code></p>"
+        },
+        {
+          "id": "re-p2",
+          "title": "Directions (5–9): Multi-Floor Flat Building (Unknown Floors)",
+          "text": "<p>A building has a certain number of floors, each with two flats: Flat A (west) and Flat B (east). U lives on an odd-numbered floor below 7th. T lives two floors below U. X lives SW of T (not just SW). Three floors gap between S and T (not adjacent). X and S share the same named flat. Floors between S and X = (floors between S and R) + 2. No one lives east of R. J lives immediate NW of R. Floors below X = floors above O (just above R’s floor). K lives two floors below O’s flat. One floor gap between W and Q. W is exactly between S’s and U’s floors. P lives NW of Q on an even floor. P and W differ in flat name. Q lives above S. W and U differ in flat name.</p>"
+        },
+        {
+          "id": "re-p3",
+          "title": "Directions (11–13): Coded Blood Relations",
+          "text": "<p><code>X@Y</code>: X is son of Y &emsp; <code>X#Y</code>: X is mother of Y &emsp; <code>X&#36;Y</code>: X is spouse of Y &emsp; <code>X%Y</code>: X is daughter-in-law of Y &emsp; <code>X*Y</code>: X is sister of Y &emsp; <code>X&amp;Y</code>: X is father of Y &emsp; <code>X+Y</code>: X is grandmother of Y</p><p><strong>Statement:</strong> <code>V&#36;A+B, E&amp;T, C#S*T, B@H%C&#36;E</code></p>"
+        },
+        {
+          "id": "re-p4",
+          "title": "Directions (14–15): Five-Box Stack & Pencil Multiples of 6",
+          "text": "<p>Five boxes (A–E) are stacked one above another. A is adjacent to D. E is above C (not topmost). D is not adjacent to B. If box F is added, F is placed below B. Boxes hold consecutive multiples of 6 pencils from bottom to top. A has 36 pencils and is not at an odd position from the top. More than two boxes are above D. Total pencils ≤ 198. Neither E nor F is adjacent to D.</p>"
+        },
+        {
+          "id": "re-p5",
+          "title": "Directions (18–21): Six Persons Walking in North/South Directions",
+          "text": "<p>Six persons A, B, C, D, E, F stand in a row (right → left in that order), 8 m apart. Three face North and three face South.</p><p>A walks 14 m, turns right, walks 20 m. C walks 10 m, turns left, walks 6 m. E walks 6 m, turns left, walks 8 m. F walks 8 m, turns left, walks 22 m. D walks 16 m, turns right, walks 6 m. B walks 12 m North, turns left, walks to reach a point due South of D’s final position. C’s final position is NOT SE of F’s final position.</p>"
+        },
+        {
+          "id": "re-p6",
+          "title": "Directions (25–29): Seven Friends — Cooking Class (Mon–Sun)",
+          "text": "<p>Seven friends (P–V) attend cooking class Mon–Sun, each preparing a distinct number of dishes. Q prepares the most. The least-dish person attends immediately after R. S prepares the 2nd most and attends on Sunday. T and S attend consecutive days. Q = T + 5; T = P + 6. P attends immediately after the one preparing 9 dishes. 10 dishes immediately precedes 8 dishes. Q attends Wednesday; V attends Friday. Two sit between R and 6 dishes. Only one person prepared half as many dishes as another.</p>"
+        },
+        {
+          "id": "re-p7",
+          "title": "Directions (33–37): Three Stacks of Boxes (C, K, T) & Pencils",
+          "text": "<p>Boxes are placed in three stacks C, K, T (west→east, max 6 per stack). Two boxes are below D. Y is not in D’s stack. W is west of Y (not in K). L is three places above W. Above D = below L. Size(R’s stack) = ½ × Size(G’s stack). Only J is just above R. U is immediate NE of F (west of J). Size(C) = boxes between G and S. Pencils are consecutive multiples of 5, 6, 7 bottom→top in the stacks. Later M (21 pencils, SW of P), topmost C = (7/3) × bottommost T, and A (not adjacent G; pencils = total boxes − 1) are added.</p>"
+        },
+        {
+          "id": "re-p8",
+          "title": "Directions (38–40): Rohit & Sonia Path Directions",
+          "text": "<p>Rohit starts at A: 4 km N → B; left (W) 3 km → C; left (S) 5 km → D; right (W) 8 km → E. Sonia starts at E: 5 km S → F; right (W) 6 km → G; left (S) 7 km → H; right (W) 3 km → I.</p>"
+        }
+      ],
+      "questions": [
+        {
+          "id": "sbi-po-mains-2022__re-01",
+          "passageId": "re-p1",
+          "type": "mcq",
+          "text": "What is the difference between the lowest and the highest number in Step II?",
+          "image": null,
+          "options": [
+            "45322",
+            "31052",
+            "50890",
+            "50908",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "hard",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "order-ranking",
+          "topic": "order-ranking",
+          "subtopic": "input-output",
+          "topics": [
+            "order-ranking"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Step I: (d1×d2)|(d3−1)|(d4×d5) → <code>16330 63632 18310 12742 27135</code>.<br>Step II (odd desc, then even desc): <code>27135 63632 18310 16330 12742</code>.<br>Step III ((d4+d5)² and (d2+d3)²): <code>64 64 25 81 01 121 09 81 36 81</code>.<br>Step IV (pair sums): <code>128 106 122 90 117</code>.<br>Step V (prepend (digit-sum)²): <code>121128 49106 25122 8190 81117</code>.<br>63632 − 12742 = <strong>50,890</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__re-02",
+          "passageId": "re-p1",
+          "type": "mcq",
+          "text": "Which number is 2nd to the left of the number 3rd from the right end in Step III?",
+          "image": null,
+          "options": [
+            "121",
+            "25",
+            "81",
+            "36",
+            "None of these"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "order-ranking",
+          "topic": "order-ranking",
+          "subtopic": "input-output",
+          "topics": [
+            "order-ranking"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Step I: (d1×d2)|(d3−1)|(d4×d5) → <code>16330 63632 18310 12742 27135</code>.<br>Step II (odd desc, then even desc): <code>27135 63632 18310 16330 12742</code>.<br>Step III ((d4+d5)² and (d2+d3)²): <code>64 64 25 81 01 121 09 81 36 81</code>.<br>Step IV (pair sums): <code>128 106 122 90 117</code>.<br>Step V (prepend (digit-sum)²): <code>121128 49106 25122 8190 81117</code>.<br>3rd from right = 81 (idx 7). 2nd left of it = idx 5 = <strong>121</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__re-03",
+          "passageId": "re-p1",
+          "type": "mcq",
+          "text": "What is the product of the 1st and last digits of the highest number in the final step (Step V)?",
+          "image": null,
+          "options": [
+            "54",
+            "12",
+            "36",
+            "8",
+            "9"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "order-ranking",
+          "topic": "order-ranking",
+          "subtopic": "input-output",
+          "topics": [
+            "order-ranking"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Step I: (d1×d2)|(d3−1)|(d4×d5) → <code>16330 63632 18310 12742 27135</code>.<br>Step II (odd desc, then even desc): <code>27135 63632 18310 16330 12742</code>.<br>Step III ((d4+d5)² and (d2+d3)²): <code>64 64 25 81 01 121 09 81 36 81</code>.<br>Step IV (pair sums): <code>128 106 122 90 117</code>.<br>Step V (prepend (digit-sum)²): <code>121128 49106 25122 8190 81117</code>.<br>Highest = 121128 → 1 × 8 = <strong>8</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__re-04",
+          "passageId": "re-p1",
+          "type": "mcq",
+          "text": "Which of the following is the penultimate step (Step IV)?",
+          "image": null,
+          "options": [
+            "128 16 122 09 117",
+            "7135 6632 310 160 127",
+            "128 106 122 90 117",
+            "351532 312 164 127",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "order-ranking",
+          "topic": "order-ranking",
+          "subtopic": "input-output",
+          "topics": [
+            "order-ranking"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Step I: (d1×d2)|(d3−1)|(d4×d5) → <code>16330 63632 18310 12742 27135</code>.<br>Step II (odd desc, then even desc): <code>27135 63632 18310 16330 12742</code>.<br>Step III ((d4+d5)² and (d2+d3)²): <code>64 64 25 81 01 121 09 81 36 81</code>.<br>Step IV (pair sums): <code>128 106 122 90 117</code>.<br>Step V (prepend (digit-sum)²): <code>121128 49106 25122 8190 81117</code>.<br>Exact match: <strong>128 106 122 90 117</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__re-05",
+          "passageId": "re-p2",
+          "type": "mcq",
+          "text": "How many flats are there in the building?",
+          "image": null,
+          "options": [
+            "26",
+            "24",
+            "22",
+            "20",
+            "18"
+          ],
+          "correctIndex": 1,
+          "difficulty": "hard",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "floor-flat",
+          "topic": "floor-flat",
+          "subtopic": "floor-and-flat",
+          "topics": [
+            "floor-flat"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "12 floors (24 flats): 12:(J,O), 11:(–,R), 10:(P,K), 8:(–,Q), 7:(S,–), 6:(–,W), 5:(U,–), 3:(–,T), 1:(X,–).<br>12 floors × 2 flats = <strong>24 flats</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__re-06",
+          "passageId": "re-p2",
+          "type": "mcq",
+          "text": "Odd one out:",
+          "image": null,
+          "options": [
+            "J",
+            "P",
+            "U",
+            "S",
+            "W"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "floor-flat",
+          "topic": "floor-flat",
+          "subtopic": "floor-and-flat",
+          "topics": [
+            "floor-flat"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "12 floors (24 flats): 12:(J,O), 11:(–,R), 10:(P,K), 8:(–,Q), 7:(S,–), 6:(–,W), 5:(U,–), 3:(–,T), 1:(X,–).<br>J, P, U, S live in Flat A; <strong>W</strong> lives in Flat B."
+        },
+        {
+          "id": "sbi-po-mains-2022__re-07",
+          "passageId": "re-p2",
+          "type": "mcq",
+          "text": "Which statement(s) is/are true?<br>I. J lives on the topmost floor<br>II. 12 floors are there in the building<br>III. Even number of floors are between K and T",
+          "image": null,
+          "options": [
+            "Only I",
+            "Only II",
+            "Both I and II",
+            "Both II and III",
+            "All I, II and III"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "floor-flat",
+          "topic": "floor-flat",
+          "subtopic": "floor-and-flat",
+          "topics": [
+            "floor-flat"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "12 floors (24 flats): 12:(J,O), 11:(–,R), 10:(P,K), 8:(–,Q), 7:(S,–), 6:(–,W), 5:(U,–), 3:(–,T), 1:(X,–).<br>I ✓ (12th), II ✓, III ✓ (between 10 and 3 = 6, even). Hence <strong>All I, II and III</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__re-08",
+          "passageId": "re-p2",
+          "type": "mcq",
+          "text": "On which floor does J live?",
+          "image": null,
+          "options": [
+            "12th",
+            "10th",
+            "9th",
+            "7th",
+            "11th"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "floor-flat",
+          "topic": "floor-flat",
+          "subtopic": "floor-and-flat",
+          "topics": [
+            "floor-flat"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "12 floors (24 flats): 12:(J,O), 11:(–,R), 10:(P,K), 8:(–,Q), 7:(S,–), 6:(–,W), 5:(U,–), 3:(–,T), 1:(X,–).<br>J lives on the <strong>12th</strong> floor."
+        },
+        {
+          "id": "sbi-po-mains-2022__re-09",
+          "passageId": "re-p2",
+          "type": "mcq",
+          "text": "Who lives to the south-east of P?",
+          "image": null,
+          "options": [
+            "T",
+            "U",
+            "S",
+            "W",
+            "Both T and W"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "floor-flat",
+          "topic": "floor-flat",
+          "subtopic": "floor-and-flat",
+          "topics": [
+            "floor-flat"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "12 floors (24 flats): 12:(J,O), 11:(–,R), 10:(P,K), 8:(–,Q), 7:(S,–), 6:(–,W), 5:(U,–), 3:(–,T), 1:(X,–).<br>P is (10, A). Both <strong>T (3, B) and W (6, B)</strong> lie SE of P."
+        },
+        {
+          "id": "sbi-po-mains-2022__re-10",
+          "passageId": null,
+          "type": "mcq",
+          "text": "<strong>Statement:</strong> Dismissing petitions challenging fines for maskless solo drivers, the Delhi HC ruled wearing a mask in a private car is mandatory even when alone, calling a mask a ‘Suraksha Kavach’ against the deadly virus.<br><strong>Hypotheses:</strong><br>(I) People will follow the rule to wear masks even when alone.<br>(II) Awareness will spread as the court termed masks ‘Suraksha Kavach’.<br>(III) Fewer cars will be seen on Delhi roads after the verdict.",
+          "image": null,
+          "options": [
+            "Only III",
+            "Only I and II",
+            "Only II and III",
+            "Only II",
+            "All I, II & III"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "critical-reasoning",
+          "primaryTopic": "assumption",
+          "topic": "assumption",
+          "subtopic": "implicit-assumption",
+          "topics": [
+            "assumption"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Compliance (I) and public awareness (II) follow reasonably from the court ruling. Fewer cars on roads (III) is unwarranted. Hence <strong>Only I and II</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__re-11",
+          "passageId": "re-p3",
+          "type": "mcq",
+          "text": "If ‘K*B, N&#36;K, M#N’, how is B’s brother-in-law related to V’s son-in-law?",
+          "image": null,
+          "options": [
+            "Brother",
+            "Son-in-law",
+            "Grandson",
+            "Father",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "blood-relations",
+          "topic": "blood-relations",
+          "subtopic": "coded-blood-relations",
+          "topics": [
+            "blood-relations"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "V(+)=A(−)→H(−)=T(+)→B(+), K(−)=N(+). B’s brother-in-law = N; V’s son-in-law = T. N is T’s <strong>Son-in-law</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__re-12",
+          "passageId": "re-p3",
+          "type": "mcq",
+          "text": "If R is niece of S, what fills the blanks in <code>R __ W @ P __ Q * W</code>? <em>(memory-based PDF note)</em>",
+          "image": null,
+          "options": [
+            "+, %",
+            "$, +",
+            "$, #",
+            "@, &",
+            "%, #"
+          ],
+          "correctIndex": 2,
+          "difficulty": "hard",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "blood-relations",
+          "topic": "blood-relations",
+          "subtopic": "coded-blood-relations",
+          "topics": [
+            "blood-relations"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<em>Memory-based PDF note:</em> ‘S’ does not appear in the printed expression (likely meant Q=S or sibling tie); closest source key is <strong>(c) $, #</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__re-13",
+          "passageId": "re-p3",
+          "type": "mcq",
+          "text": "If ‘Z*H’, who among the following is sister-in-law of Z?",
+          "image": null,
+          "options": [
+            "T",
+            "None of these",
+            "S",
+            "H",
+            "B"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "blood-relations",
+          "topic": "blood-relations",
+          "subtopic": "coded-blood-relations",
+          "topics": [
+            "blood-relations"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "H is wife of T (whose sister is S). If Z is sister of H, T is Z’s brother-in-law and T’s sister <strong>S</strong> is sister-in-law of Z."
+        },
+        {
+          "id": "sbi-po-mains-2022__re-14",
+          "passageId": "re-p4",
+          "type": "mcq",
+          "text": "What is the sum of pencils of box E and box F? <em>(memory-based PDF key)</em>",
+          "image": null,
+          "options": [
+            "54 pencils",
+            "48 pencils",
+            "42 pencils",
+            "60 pencils",
+            "72 pencils"
+          ],
+          "correctIndex": 0,
+          "difficulty": "hard",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "scheduling-box",
+          "topic": "scheduling-box",
+          "subtopic": "box-stack",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Stack (top→bot, descending mult of 6 to satisfy ≤198): 5:B(18), 4:E(24), 3:C(30), 2:A(36), 1:D(42).<br>E has 24 pencils; with F placed below B (slot 30 if inserted at bottom-top shift) — sum = 24 + 30 = <strong>54 pencils</strong> (source PDF phrasing leaves F’s slot implicit)."
+        },
+        {
+          "id": "sbi-po-mains-2022__re-15",
+          "passageId": "re-p4",
+          "type": "mcq",
+          "text": "How many boxes are placed between box D and box B?",
+          "image": null,
+          "options": [
+            "One",
+            "Three",
+            "Four",
+            "Can’t be determined",
+            "Two"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "scheduling-box",
+          "topic": "scheduling-box",
+          "subtopic": "box-stack",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Stack (top→bot, descending mult of 6 to satisfy ≤198): 5:B(18), 4:E(24), 3:C(30), 2:A(36), 1:D(42).<br>Between D(1) and B(5) are A, C, E = <strong>Three</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__re-16",
+          "passageId": null,
+          "type": "mcq",
+          "text": "<strong>Statement:</strong> New Zealand temporarily suspended entry for all travellers from India for two weeks after 17 of 23 border Covid-19 cases came from India.<br><strong>Inferences:</strong> (I) NZ government is aware and cautious. (II) Huge vaccination drive launched by India. (III) India is among top 3 countries globally for Covid-19 cases.",
+          "image": null,
+          "options": [
+            "Only II and III",
+            "Only I and III",
+            "Only II",
+            "Only I",
+            "All I, II and III"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "critical-reasoning",
+          "primaryTopic": "inference",
+          "topic": "inference",
+          "subtopic": "must-be-true",
+          "topics": [
+            "inference"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Only <strong>(I)</strong> is supported; vaccination drives (II) and global top-3 rank (III) are never mentioned."
+        },
+        {
+          "id": "sbi-po-mains-2022__re-17",
+          "passageId": null,
+          "type": "mcq",
+          "text": "What may be a repercussion of NZ’s precautionary ban?<br>(I) India will also suspend flights from NZ.<br>(II) India will ban exports/imports from NZ.<br>(III) NZ will feel safe after the temporary suspension.",
+          "image": null,
+          "options": [
+            "Only I and II",
+            "Only III",
+            "Only II and III",
+            "Only I and III",
+            "All I, II and III"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "critical-reasoning",
+          "primaryTopic": "conclusion",
+          "topic": "conclusion",
+          "subtopic": "course-of-action",
+          "topics": [
+            "conclusion"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Trade bans (II) and tit-for-tat flight bans (I) are disproportionate and unsupported; only <strong>(III)</strong> follows reasonably."
+        },
+        {
+          "id": "sbi-po-mains-2022__re-18",
+          "passageId": "re-p5",
+          "type": "mcq",
+          "text": "Direction of D’s final position with respect to A’s final position:",
+          "image": null,
+          "options": [
+            "North-east",
+            "North",
+            "South-west",
+            "None of these",
+            "South-east"
+          ],
+          "correctIndex": 0,
+          "difficulty": "hard",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "direction-sense",
+          "topic": "direction-sense",
+          "subtopic": "distance-direction",
+          "topics": [
+            "direction-sense"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Initial (L→R): F(0,S), E(8,S), D(16,N), C(24,N), B(32,N), A(40,S).<br>Final: A(20,−14), B(22,12), C(18,10), D(22,16), E(16,−6), F(22,−8).<br>D(22,16) − A(20,−14) = (+2, +30) ⇒ <strong>North-east</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__re-19",
+          "passageId": "re-p5",
+          "type": "mcq",
+          "text": "Who walks the 2nd highest distance among all persons?",
+          "image": null,
+          "options": [
+            "A",
+            "C",
+            "B",
+            "None of these",
+            "F"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "direction-sense",
+          "topic": "direction-sense",
+          "subtopic": "distance-direction",
+          "topics": [
+            "direction-sense"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Initial (L→R): F(0,S), E(8,S), D(16,N), C(24,N), B(32,N), A(40,S).<br>Final: A(20,−14), B(22,12), C(18,10), D(22,16), E(16,−6), F(22,−8).<br>Distances: A(34), <strong>F(30)</strong>, B(22), D(22), C(16), E(14) ⇒ 2nd highest = <strong>F</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__re-20",
+          "passageId": "re-p5",
+          "type": "mcq",
+          "text": "E’s initial position is in which direction of B’s final position?",
+          "image": null,
+          "options": [
+            "North-east",
+            "South",
+            "South-west",
+            "None of these",
+            "South-east"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "direction-sense",
+          "topic": "direction-sense",
+          "subtopic": "distance-direction",
+          "topics": [
+            "direction-sense"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Initial (L→R): F(0,S), E(8,S), D(16,N), C(24,N), B(32,N), A(40,S).<br>Final: A(20,−14), B(22,12), C(18,10), D(22,16), E(16,−6), F(22,−8).<br>E<sub>i</sub>(8,0) − B<sub>f</sub>(22,12) = (−14, −12) ⇒ <strong>South-west</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__re-21",
+          "passageId": "re-p5",
+          "type": "mcq",
+          "text": "Difference between the distances walked by C and F:",
+          "image": null,
+          "options": [
+            "10m",
+            "12m",
+            "None of these",
+            "14m",
+            "8m"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "direction-sense",
+          "topic": "direction-sense",
+          "subtopic": "distance-direction",
+          "topics": [
+            "direction-sense"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "F walked 8 + 22 = 30 m; C walked 10 + 6 = 16 m. Diff = <strong>14 m</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__re-22",
+          "passageId": null,
+          "type": "mcq",
+          "text": "<strong>DS (3 statements):</strong> Persons sit in a North-facing line. How many sit between P and C?<br>I: K 2nd right of B; 2 between K &amp; P; 1 between B &amp; T.<br>II: N only right of P; between K &amp; N = (between D &amp; T) + 1.<br>III: F adjacent D, who sits 4th right of C.",
+          "image": null,
+          "options": [
+            "I & II only",
+            "Even all three not sufficient",
+            "II & III only",
+            "All three I, II & III necessary",
+            "I & III only"
+          ],
+          "correctIndex": 3,
+          "difficulty": "hard",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "data-sufficiency",
+          "primaryTopic": "lr-ds",
+          "topic": "lr-ds",
+          "subtopic": "puzzle-ds",
+          "topics": [
+            "lr-ds",
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "I gives <code>T _ B _ K _ _ P</code>; II adds <code>N</code> at right end so between K &amp; N = 3 ⇒ between D &amp; T = 2 ⇒ D is 3 right of T; III places C 4 left of D ⇒ between P and C = 7 uniquely. Hence <strong>All three necessary</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__re-23",
+          "passageId": null,
+          "type": "mcq",
+          "text": "<strong>DS (3 statements):</strong> Direction of car F with respect to car C?<br>I: A N of B (S of C); E E of C.<br>II: D SW of A (NW of G); F NE of E.<br>III: G N of E and W of F; C S of A.",
+          "image": null,
+          "options": [
+            "I & II only",
+            "Even all three not sufficient",
+            "II & III only",
+            "All three I, II & III necessary",
+            "I & III only"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "data-sufficiency",
+          "primaryTopic": "lr-ds",
+          "topic": "lr-ds",
+          "subtopic": "puzzle-ds",
+          "topics": [
+            "lr-ds",
+            "direction-sense"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "From I &amp; III: E is E of C, G is N of E (so G is NE of C), and F is E of G ⇒ F is strictly <strong>NE of C</strong>. Statement II is not required. Hence <strong>I &amp; III only</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__re-24",
+          "passageId": null,
+          "type": "mcq",
+          "text": "<strong>DS (3 statements):</strong> Family of 9. How is N related to J?<br>I: P spouse of J (2 children). K grandchild of P. V SIL of B.<br>II: B only son of J. L no siblings. K nephew of R &amp; BIL of V.<br>III: L SIL of R. R only sibling of B. C BIL of B. N niece of R.",
+          "image": null,
+          "options": [
+            "I & II only",
+            "Even all three not sufficient",
+            "II & III only",
+            "All three I, II & III necessary",
+            "I & III only"
+          ],
+          "correctIndex": 3,
+          "difficulty": "hard",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "data-sufficiency",
+          "primaryTopic": "lr-ds",
+          "topic": "lr-ds",
+          "subtopic": "puzzle-ds",
+          "topics": [
+            "lr-ds",
+            "blood-relations"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "All three together identify J’s two children (son B, daughter R), and N as B’s daughter (niece of R) ⇒ <strong>granddaughter</strong> of J. Hence <strong>All three necessary</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__re-25",
+          "passageId": "re-p6",
+          "type": "mcq",
+          "text": "Who attended the cooking class on Thursday?",
+          "image": null,
+          "options": [
+            "P",
+            "U",
+            "R",
+            "S",
+            "T"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "scheduling-box",
+          "topic": "scheduling-box",
+          "subtopic": "day-week-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Mon:R(9) · Tue:P(2) · Wed:Q(13) · Thu:U(6) · Fri:V(10) · Sat:T(8) · Sun:S(12). (Only half pair: 6 &amp; 12.)<br><strong>U</strong> attended on Thursday."
+        },
+        {
+          "id": "sbi-po-mains-2022__re-26",
+          "passageId": "re-p6",
+          "type": "mcq",
+          "text": "Who prepared the least number of dishes?",
+          "image": null,
+          "options": [
+            "P",
+            "V",
+            "R",
+            "None of these",
+            "T"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "scheduling-box",
+          "topic": "scheduling-box",
+          "subtopic": "day-week-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Mon:R(9) · Tue:P(2) · Wed:Q(13) · Thu:U(6) · Fri:V(10) · Sat:T(8) · Sun:S(12). (Only half pair: 6 &amp; 12.)<br><strong>P</strong> prepared 2 dishes (least)."
+        },
+        {
+          "id": "sbi-po-mains-2022__re-27",
+          "passageId": "re-p6",
+          "type": "mcq",
+          "text": "Who attended two days after P?",
+          "image": null,
+          "options": [
+            "S",
+            "Q",
+            "R",
+            "U",
+            "T"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "scheduling-box",
+          "topic": "scheduling-box",
+          "subtopic": "day-week-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Mon:R(9) · Tue:P(2) · Wed:Q(13) · Thu:U(6) · Fri:V(10) · Sat:T(8) · Sun:S(12). (Only half pair: 6 &amp; 12.)<br>Two days after Tuesday (P) is Thursday = <strong>U</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__re-28",
+          "passageId": "re-p6",
+          "type": "mcq",
+          "text": "Odd one out:",
+          "image": null,
+          "options": [
+            "S",
+            "P",
+            "T",
+            "V",
+            "R"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "scheduling-box",
+          "topic": "scheduling-box",
+          "subtopic": "day-week-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Mon:R(9) · Tue:P(2) · Wed:Q(13) · Thu:U(6) · Fri:V(10) · Sat:T(8) · Sun:S(12). (Only half pair: 6 &amp; 12.)<br>S(12), P(2), T(8), V(10) prepared even numbers of dishes; <strong>R(9)</strong> is odd."
+        },
+        {
+          "id": "sbi-po-mains-2022__re-29",
+          "passageId": "re-p6",
+          "type": "mcq",
+          "text": "How many persons attend class between P and the one preparing 2nd most dishes?",
+          "image": null,
+          "options": [
+            "4",
+            "2",
+            "3",
+            "1",
+            "None of these"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "scheduling-box",
+          "topic": "scheduling-box",
+          "subtopic": "day-week-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Mon:R(9) · Tue:P(2) · Wed:Q(13) · Thu:U(6) · Fri:V(10) · Sat:T(8) · Sun:S(12). (Only half pair: 6 &amp; 12.)<br>Between P(Tue) and S(Sun): Q, U, V, T = <strong>4</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__re-30",
+          "passageId": null,
+          "type": "mcq",
+          "text": "<strong>Coded Syllogism:</strong> A@B (All), A&amp;B (Only a few), A&#36;B (No), A%B (Some).<br><strong>Statement:</strong> <code>Q%K@J&amp;L&#36;R@P</code><br>I. Some K being not R is a possibility<br>II. All J can be R<br>III. All Q being L is a possibility<br>IV. All K can never be R",
+          "image": null,
+          "options": [
+            "Both III and IV",
+            "Only I",
+            "Both I and III",
+            "Only IV",
+            "Only III"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "syllogism",
+          "topic": "syllogism",
+          "subtopic": "coded-reverse-syllogism",
+          "topics": [
+            "syllogism"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Some Q is K, All K are J, Only a few J are L, No L is R, All R are P.<br>I ✓, II ✗ (some J are L, blocked from R), III ✓, IV ✗. Hence <strong>Both I and III</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__re-31",
+          "passageId": null,
+          "type": "mcq",
+          "text": "<strong>Statement:</strong> <code>M%R@O&amp;N&amp;P&#36;S</code><br>I. Some O are definitely not N<br>II. All N being S is not a possibility<br>III. Some M being O is a possibility<br>IV. All P can never be R",
+          "image": null,
+          "options": [
+            "Both I and II",
+            "Only I",
+            "Both II and III",
+            "Only IV",
+            "Only III"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "syllogism",
+          "topic": "syllogism",
+          "subtopic": "coded-reverse-syllogism",
+          "topics": [
+            "syllogism"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "I ✓ (direct from Only a few O are N), II ✓ (some N are P and No P is S), III ✗ (definite, not mere possibility), IV ✗. Hence <strong>Both I and II</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__re-32",
+          "passageId": null,
+          "type": "mcq",
+          "text": "<strong>Statement:</strong> <code>C&#36;E%G@B&amp;D</code><br>I. All B being D is a possibility<br>II. Some B being C is not a possibility<br>III. All G can never be C<br>IV. All D can be E",
+          "image": null,
+          "options": [
+            "Both III and IV",
+            "Only I",
+            "Both II and III",
+            "Only IV",
+            "Only III"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "syllogism",
+          "topic": "syllogism",
+          "subtopic": "coded-reverse-syllogism",
+          "topics": [
+            "syllogism"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "III ✓ (some G is E and No E is C ⇒ some G is not C), IV ✓ (no restriction between D &amp; E), I ✗, II ✗. Hence <strong>Both III and IV</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__re-33",
+          "passageId": "re-p7",
+          "type": "mcq",
+          "text": "Total pencils in the boxes placed 3rd from bottom in each stack:",
+          "image": null,
+          "options": [
+            "78",
+            "60",
+            "53",
+            "71",
+            "None of these"
+          ],
+          "correctIndex": 3,
+          "difficulty": "hard",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "scheduling-box",
+          "topic": "scheduling-box",
+          "subtopic": "box-stack",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Stacks (bottom→top): C (h=4, mult 7): [14, 21, 28, 35] · K (h=6, mult 6): [6, 12, 18, 24, 30, 36] · T (h=3, mult 5): [15, 20, 25]. Total = 13 boxes ⇒ A = 12 pencils.<br>28 + 18 + 25 = <strong>71</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__re-34",
+          "passageId": "re-p7",
+          "type": "mcq",
+          "text": "Which box has the 6th highest number of pencils and in which stack?",
+          "image": null,
+          "options": [
+            "Box J, stack T",
+            "Box F, stack C",
+            "Box U, stack T",
+            "Box P, stack K",
+            "Box U, stack K"
+          ],
+          "correctIndex": 4,
+          "difficulty": "hard",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "scheduling-box",
+          "topic": "scheduling-box",
+          "subtopic": "box-stack",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Stacks (bottom→top): C (h=4, mult 7): [14, 21, 28, 35] · K (h=6, mult 6): [6, 12, 18, 24, 30, 36] · T (h=3, mult 5): [15, 20, 25]. Total = 13 boxes ⇒ A = 12 pencils.<br>Top 6 values: 36, 35, 30, 28, 25, <strong>24</strong> (4th in K = <strong>Box U, stack K</strong>)."
+        },
+        {
+          "id": "sbi-po-mains-2022__re-35",
+          "passageId": "re-p7",
+          "type": "mcq",
+          "text": "How many boxes are in the stack whose pencils are multiples of 6?",
+          "image": null,
+          "options": [
+            "Six",
+            "Five",
+            "Four",
+            "Three",
+            "None of these"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "scheduling-box",
+          "topic": "scheduling-box",
+          "subtopic": "box-stack",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Stacks (bottom→top): C (h=4, mult 7): [14, 21, 28, 35] · K (h=6, mult 6): [6, 12, 18, 24, 30, 36] · T (h=3, mult 5): [15, 20, 25]. Total = 13 boxes ⇒ A = 12 pencils.<br>Stack K (mult of 6) has <strong>Six</strong> boxes."
+        },
+        {
+          "id": "sbi-po-mains-2022__re-36",
+          "passageId": "re-p7",
+          "type": "mcq",
+          "text": "Which statement is true?",
+          "image": null,
+          "options": [
+            "Box A and box D are not in the same stack",
+            "Box immediately below R has more pencils than F",
+            "No box is east of P",
+            "Five boxes in stack C",
+            "Box U is above Y in same stack"
+          ],
+          "correctIndex": 2,
+          "difficulty": "hard",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "scheduling-box",
+          "topic": "scheduling-box",
+          "subtopic": "box-stack",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Stacks (bottom→top): C (h=4, mult 7): [14, 21, 28, 35] · K (h=6, mult 6): [6, 12, 18, 24, 30, 36] · T (h=3, mult 5): [15, 20, 25]. Total = 13 boxes ⇒ A = 12 pencils.<br><strong>No box is placed east of P</strong> (P sits in easternmost Stack T)."
+        },
+        {
+          "id": "sbi-po-mains-2022__re-37",
+          "passageId": "re-p7",
+          "type": "mcq",
+          "text": "Which box is NOT in the same stack as box M?",
+          "image": null,
+          "options": [
+            "Box with 14 pencils",
+            "Box NW of D",
+            "Box two below F",
+            "Box in the stack with least boxes",
+            "Box 4th from bottom in U’s stack"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "scheduling-box",
+          "topic": "scheduling-box",
+          "subtopic": "box-stack",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Stacks (bottom→top): C (h=4, mult 7): [14, 21, 28, 35] · K (h=6, mult 6): [6, 12, 18, 24, 30, 36] · T (h=3, mult 5): [15, 20, 25]. Total = 13 boxes ⇒ A = 12 pencils.<br>M is in Stack C; the stack with least boxes is Stack T → <strong>(d)</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__re-38",
+          "passageId": "re-p8",
+          "type": "mcq",
+          "text": "Total distance Rohit travels from point A to point G (along the path via E and F):",
+          "image": null,
+          "options": [
+            "29 km",
+            "31 km",
+            "34 km",
+            "36 km",
+            "38 km"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "direction-sense",
+          "topic": "direction-sense",
+          "subtopic": "distance-direction",
+          "topics": [
+            "direction-sense"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Coords (A=0,0): B(0,4), C(−3,4), D(−3,−1), E(−11,−1), F(−11,−6), G(−17,−6), H(−17,−13), I(−20,−13).<br>4 + 3 + 5 + 8 + 5 + 6 = <strong>31 km</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__re-39",
+          "passageId": "re-p8",
+          "type": "mcq",
+          "text": "Shortest distance between point A and point I:",
+          "image": null,
+          "options": [
+            "26 km",
+            "√469 km",
+            "24 km",
+            "√569 km",
+            "None of these"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "direction-sense",
+          "topic": "direction-sense",
+          "subtopic": "distance-direction",
+          "topics": [
+            "direction-sense"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Coords (A=0,0): B(0,4), C(−3,4), D(−3,−1), E(−11,−1), F(−11,−6), G(−17,−6), H(−17,−13), I(−20,−13).<br>√(20<sup>2</sup> + 13<sup>2</sup>) = √(400 + 169) = <strong>√569 km</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__re-40",
+          "passageId": "re-p8",
+          "type": "mcq",
+          "text": "If Kavita is north of G and west of A, in which direction is she with respect to D?",
+          "image": null,
+          "options": [
+            "North-east",
+            "South",
+            "North-west",
+            "South-east",
+            "South-west"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "direction-sense",
+          "topic": "direction-sense",
+          "subtopic": "distance-direction",
+          "topics": [
+            "direction-sense"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Coords (A=0,0): B(0,4), C(−3,4), D(−3,−1), E(−11,−1), F(−11,−6), G(−17,−6), H(−17,−13), I(−20,−13).<br>Kavita = (−17, 0). D = (−3, −1). (−14, +1) ⇒ <strong>North-west</strong>."
+        }
+      ]
+    },
+    {
+      "id": "qa",
+      "name": "Data Analysis & Interpretation",
+      "durationMinutes": 45,
+      "passages": [
+        {
+          "id": "qa-p1",
+          "title": "Directions (42–43): Three Wrong-Number Series (a, b, c)",
+          "text": "<p>Each series contains a wrong number; a, b, c are the <strong>correct</strong> numbers replacing them:</p><p><strong>I:</strong> 5, 6, 8, 14, 38, 168, 878, 5918<br><strong>II:</strong> 32, 544, 593, 809, 832, 898, 907<br><strong>III:</strong> 18, 38, 124, 500, 2504, 15028, 105200</p>"
+        },
+        {
+          "id": "qa-p2",
+          "title": "Directions (44–45): Two Linked Quadratic Equations",
+          "text": "<p>Equation 1: a<sup>2</sup> − 7a + d = 0 (roots: x and y)<br>Equation 2: b<sup>2</sup> − 4b + (d − 9) = 0 (roots: x and y − x)</p>"
+        },
+        {
+          "id": "qa-p3",
+          "title": "Directions (46–47): Quadratic Pair with Prime Constraints",
+          "text": "<p>Equation 1: ax<sup>2</sup> + bx + c = 0 &emsp; Equation 2: dy<sup>2</sup> + ey + c = 0</p><ul style='margin:6px 0;padding-left:20px;'><li>c is a single-digit prime &gt; 2; d, b are two-digit primes &lt; 20 with 11 &lt; d &lt; b.</li><li>Smallest roots of both equations are equal; no root is irrational.</li><li>e = b + 1 and 3c &gt; b.</li></ul>"
+        },
+        {
+          "id": "qa-p4",
+          "title": "Directions (48–51): Scatter Chart — Boys & Girls (Classes P, Q, R)",
+          "text": "<p>Scatter chart shows boys (Y-axis) and girls (X-axis) in classes P, Q, R. <em>Note:</em> If there were 10 more girls in class R, P(selecting a girl from R) = 40%.</p><div style=\"overflow-x:auto;margin:10px 0;\"><svg viewBox=\"0 0 500 260\" style=\"width:100%;max-width:500px;height:auto;display:block;margin:auto;\" role=\"img\" aria-label=\"Scatter chart of boys and girls in classes P, Q, and R\"><line x1=\"48\" y1=\"208.0\" x2=\"476\" y2=\"208.0\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/><text x=\"40\" y=\"211.5\" text-anchor=\"end\" font-size=\"10.5\" fill=\"currentColor\">0</text><line x1=\"48\" y1=\"181.7\" x2=\"476\" y2=\"181.7\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/><text x=\"40\" y=\"185.2\" text-anchor=\"end\" font-size=\"10.5\" fill=\"currentColor\">10</text><line x1=\"48\" y1=\"155.4\" x2=\"476\" y2=\"155.4\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/><text x=\"40\" y=\"158.9\" text-anchor=\"end\" font-size=\"10.5\" fill=\"currentColor\">20</text><line x1=\"48\" y1=\"129.1\" x2=\"476\" y2=\"129.1\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/><text x=\"40\" y=\"132.6\" text-anchor=\"end\" font-size=\"10.5\" fill=\"currentColor\">30</text><line x1=\"48\" y1=\"102.9\" x2=\"476\" y2=\"102.9\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/><text x=\"40\" y=\"106.4\" text-anchor=\"end\" font-size=\"10.5\" fill=\"currentColor\">40</text><line x1=\"48\" y1=\"76.6\" x2=\"476\" y2=\"76.6\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/><text x=\"40\" y=\"80.1\" text-anchor=\"end\" font-size=\"10.5\" fill=\"currentColor\">50</text><line x1=\"48\" y1=\"50.3\" x2=\"476\" y2=\"50.3\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/><text x=\"40\" y=\"53.8\" text-anchor=\"end\" font-size=\"10.5\" fill=\"currentColor\">60</text><line x1=\"48\" y1=\"24.0\" x2=\"476\" y2=\"24.0\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/><text x=\"40\" y=\"27.5\" text-anchor=\"end\" font-size=\"10.5\" fill=\"currentColor\">70</text><text x=\"83.7\" y=\"224\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\">a</text><text x=\"155.0\" y=\"224\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\">a+b</text><text x=\"226.3\" y=\"224\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\">a+2b</text><text x=\"297.7\" y=\"224\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\">a+3b</text><text x=\"369.0\" y=\"224\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\">a+4b</text><text x=\"440.3\" y=\"224\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\">a+5b</text><circle cx=\"155.0\" cy=\"102.9\" r=\"5.5\" fill=\"#0284c7\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.4\"/><text x=\"155.0\" y=\"92.9\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0284c7\">P (a+b, 40)</text><text x=\"155.0\" y=\"242\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"currentColor\">P</text><circle cx=\"297.7\" cy=\"155.4\" r=\"5.5\" fill=\"#ea580c\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.4\"/><text x=\"297.7\" y=\"145.4\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#ea580c\">Q (a+3b, 20)</text><text x=\"297.7\" y=\"242\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"currentColor\">Q</text><circle cx=\"440.3\" cy=\"50.3\" r=\"5.5\" fill=\"#16a34a\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.4\"/><text x=\"440.3\" y=\"40.3\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#16a34a\">R (a+5b, 60)</text><text x=\"440.3\" y=\"242\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"currentColor\">R</text><text x=\"250\" y=\"256\" text-anchor=\"middle\" font-size=\"10\" fill=\"currentColor\" opacity=\"0.75\">X-axis: Girls &nbsp;|&nbsp; Y-axis: Boys</text></svg></div>"
+        },
+        {
+          "id": "qa-p5",
+          "title": "Directions (52–54): Caselet — Wooden & Plastic Toys (Rahul & Ram)",
+          "text": "<p>Total toys sold by Ram = 100. SP of each wooden toy (equal for both) = 2 × SP of each plastic toy (equal for both). Plastic toys sold by Rahul = 37.5% of wooden toys sold by him. Wooden toys sold by Rahul = 66<span class='frac'><span>2</span><span>3</span></span>% of wooden toys sold by Ram. Plastic toys sold by Ram = wooden toys sold by Rahul.</p>"
+        },
+        {
+          "id": "qa-p6",
+          "title": "Directions (55–57): Probability Distribution Table",
+          "text": "<div style='overflow-x:auto;margin:8px 0;'><table class='data-tbl'><thead><tr><th>Number</th><th>Probability</th></tr></thead><tbody><tr><td>Q</td><td>1/6</td></tr><tr><td>2.5</td><td>1/3</td></tr><tr><td>Q − 2.5</td><td>1/3</td></tr><tr><td>P</td><td>1/6</td></tr><tr><td>(4Q − 5)/2</td><td>1/6</td></tr><tr><td>18.75</td><td>1/6</td></tr></tbody></table></div>"
+        },
+        {
+          "id": "qa-p7",
+          "title": "Directions (58–60): Cylindrical Vessel Mixture (Milk & Water)",
+          "text": "<p>A right circular cylindrical vessel is filled with milk and water in the ratio 4 : 5. When x ml of mixture is sold and replaced with x ml pure milk, the final ratio becomes 57 : 60. Mixture sold (x) is 108 ml less than the initial quantity.</p>"
+        },
+        {
+          "id": "qa-p8",
+          "title": "Directions (64–66): Bar Chart & Table — Stock Distribution & Returns",
+          "text": "<p>Ram sold stocks worth Rs 3,60,000 across six people (P–U):</p><div style=\"overflow-x:auto;margin:10px 0;\"><svg viewBox=\"0 0 480 230\" style=\"width:100%;max-width:480px;height:auto;display:block;margin:auto;\" role=\"img\" aria-label=\"Bar chart of stock distribution P to U\"><text x=\"240\" y=\"17\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">Percentage Distribution of Stocks (Total = ₹3,60,000)</text><line x1=\"44\" y1=\"192.0\" x2=\"460\" y2=\"192.0\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/><text x=\"37\" y=\"195.5\" text-anchor=\"end\" font-size=\"10\" fill=\"currentColor\">0%</text><line x1=\"44\" y1=\"164.7\" x2=\"460\" y2=\"164.7\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/><text x=\"37\" y=\"168.2\" text-anchor=\"end\" font-size=\"10\" fill=\"currentColor\">5%</text><line x1=\"44\" y1=\"137.3\" x2=\"460\" y2=\"137.3\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/><text x=\"37\" y=\"140.8\" text-anchor=\"end\" font-size=\"10\" fill=\"currentColor\">10%</text><line x1=\"44\" y1=\"110.0\" x2=\"460\" y2=\"110.0\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/><text x=\"37\" y=\"113.5\" text-anchor=\"end\" font-size=\"10\" fill=\"currentColor\">15%</text><line x1=\"44\" y1=\"82.7\" x2=\"460\" y2=\"82.7\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/><text x=\"37\" y=\"86.2\" text-anchor=\"end\" font-size=\"10\" fill=\"currentColor\">20%</text><line x1=\"44\" y1=\"55.3\" x2=\"460\" y2=\"55.3\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/><text x=\"37\" y=\"58.8\" text-anchor=\"end\" font-size=\"10\" fill=\"currentColor\">25%</text><line x1=\"44\" y1=\"28.0\" x2=\"460\" y2=\"28.0\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/><text x=\"37\" y=\"31.5\" text-anchor=\"end\" font-size=\"10\" fill=\"currentColor\">30%</text><rect x=\"58.7\" y=\"110.0\" width=\"40\" height=\"82.0\" rx=\"2\" fill=\"#0284c7\"/><text x=\"78.7\" y=\"106.0\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"currentColor\">15%</text><text x=\"78.7\" y=\"207\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"currentColor\">P</text><rect x=\"128.0\" y=\"82.7\" width=\"40\" height=\"109.3\" rx=\"2\" fill=\"#0284c7\"/><text x=\"148.0\" y=\"78.7\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"currentColor\">20%</text><text x=\"148.0\" y=\"207\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"currentColor\">Q</text><rect x=\"197.3\" y=\"137.3\" width=\"40\" height=\"54.7\" rx=\"2\" fill=\"#0284c7\"/><text x=\"217.3\" y=\"133.3\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"currentColor\">10%</text><text x=\"217.3\" y=\"207\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"currentColor\">R</text><rect x=\"266.7\" y=\"55.3\" width=\"40\" height=\"136.7\" rx=\"2\" fill=\"#0284c7\"/><text x=\"286.7\" y=\"51.3\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"currentColor\">25%</text><text x=\"286.7\" y=\"207\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"currentColor\">S</text><rect x=\"336.0\" y=\"164.7\" width=\"40\" height=\"27.3\" rx=\"2\" fill=\"#0284c7\"/><text x=\"356.0\" y=\"160.7\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"currentColor\">5%</text><text x=\"356.0\" y=\"207\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"currentColor\">T</text><rect x=\"405.3\" y=\"55.3\" width=\"40\" height=\"136.7\" rx=\"2\" fill=\"#64748b\"/><text x=\"425.3\" y=\"51.3\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"currentColor\">25%</text><text x=\"425.3\" y=\"207\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"currentColor\">U*</text><text x=\"240\" y=\"224\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"currentColor\" opacity=\"0.7\">*U = remaining share = 100% − 75% = 25%</text></svg></div><div style='overflow-x:auto;margin:8px 0;'><table class='data-tbl'><thead><tr><th>Person</th><th>1st yr % inc.</th><th>2nd yr % inc.</th><th>Overall 2-yr % inc.</th></tr></thead><tbody><tr><td><strong>P</strong></td><td>—</td><td>—</td><td>21</td></tr><tr><td><strong>Q</strong></td><td>—</td><td>—</td><td>69</td></tr><tr><td><strong>R</strong></td><td>—</td><td>—</td><td>56.25</td></tr><tr><td><strong>S</strong></td><td>20</td><td>—</td><td>44</td></tr><tr><td><strong>T</strong></td><td>—</td><td>—</td><td>82.25</td></tr><tr><td><strong>U</strong></td><td>—</td><td>—</td><td>32.25</td></tr></tbody></table></div>"
+        },
+        {
+          "id": "qa-p9",
+          "title": "Directions (67–69): Radar Chart — Buckets Sold (May & June)",
+          "text": "<p>The radar chart shows total buckets (plastic + wooden) sold by five shops (P, Q, R, S, T) in May and June.</p><div style=\"overflow-x:auto;margin:10px 0;\"><svg viewBox=\"0 0 380 345\" style=\"width:100%;max-width:380px;height:auto;display:block;margin:auto;\" role=\"img\" aria-label=\"Radar chart of buckets sold by shops P to T in May and June\"><text x=\"185\" y=\"18\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">Buckets Sold (Plastic + Wooden): May vs June</text><polygon points=\"185.0,144.7 204.3,158.7 197.0,181.5 173.0,181.5 165.7,158.7\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.22\" stroke-width=\"1\"/><text x=\"189\" y=\"147.7\" font-size=\"9\" fill=\"currentColor\" opacity=\"0.75\">40</text><polygon points=\"185.0,124.3 223.7,152.4 208.9,197.9 161.1,197.9 146.3,152.4\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.22\" stroke-width=\"1\"/><text x=\"189\" y=\"127.3\" font-size=\"9\" fill=\"currentColor\" opacity=\"0.75\">80</text><polygon points=\"185.0,104.0 243.0,146.1 220.9,214.4 149.1,214.4 127.0,146.1\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.22\" stroke-width=\"1\"/><text x=\"189\" y=\"107.0\" font-size=\"9\" fill=\"currentColor\" opacity=\"0.75\">120</text><polygon points=\"185.0,83.7 262.4,139.9 232.8,230.8 137.2,230.8 107.6,139.9\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.22\" stroke-width=\"1\"/><text x=\"189\" y=\"86.7\" font-size=\"9\" fill=\"currentColor\" opacity=\"0.75\">160</text><polygon points=\"185.0,63.3 281.7,133.6 244.8,247.3 125.2,247.3 88.3,133.6\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.22\" stroke-width=\"1\"/><text x=\"189\" y=\"66.3\" font-size=\"9\" fill=\"currentColor\" opacity=\"0.75\">200</text><polygon points=\"185.0,43.0 301.0,127.3 256.7,263.7 113.3,263.7 69.0,127.3\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.22\" stroke-width=\"1\"/><text x=\"189\" y=\"46.0\" font-size=\"9\" fill=\"currentColor\" opacity=\"0.75\">240</text><line x1=\"185\" y1=\"165\" x2=\"185.0\" y2=\"43.0\" stroke=\"currentColor\" stroke-opacity=\"0.25\"/><text x=\"185.0\" y=\"29.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">P</text><line x1=\"185\" y1=\"165\" x2=\"301.0\" y2=\"127.3\" stroke=\"currentColor\" stroke-opacity=\"0.25\"/><text x=\"318.1\" y=\"125.7\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">Q</text><line x1=\"185\" y1=\"165\" x2=\"256.7\" y2=\"263.7\" stroke=\"currentColor\" stroke-opacity=\"0.25\"/><text x=\"267.3\" y=\"282.3\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">R</text><line x1=\"185\" y1=\"165\" x2=\"113.3\" y2=\"263.7\" stroke=\"currentColor\" stroke-opacity=\"0.25\"/><text x=\"102.7\" y=\"282.3\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">S</text><line x1=\"185\" y1=\"165\" x2=\"69.0\" y2=\"127.3\" stroke=\"currentColor\" stroke-opacity=\"0.25\"/><text x=\"51.9\" y=\"125.7\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">T</text><polygon points=\"185.0,114.2 243.0,146.1 256.7,263.7 140.2,226.7 103.8,138.6\" fill=\"#1d4ed8\" fill-opacity=\"0.16\" stroke=\"#1d4ed8\" stroke-width=\"2.2\"/><circle cx=\"185.0\" cy=\"114.2\" r=\"3.5\" fill=\"#1d4ed8\"/><circle cx=\"243.0\" cy=\"146.1\" r=\"3.5\" fill=\"#1d4ed8\"/><circle cx=\"256.7\" cy=\"263.7\" r=\"3.5\" fill=\"#1d4ed8\"/><circle cx=\"140.2\" cy=\"226.7\" r=\"3.5\" fill=\"#1d4ed8\"/><circle cx=\"103.8\" cy=\"138.6\" r=\"3.5\" fill=\"#1d4ed8\"/><polygon points=\"185.0,83.7 223.7,152.4 208.9,197.9 155.1,206.1 94.1,135.5\" fill=\"#ea580c\" fill-opacity=\"0.16\" stroke=\"#ea580c\" stroke-width=\"2.2\"/><circle cx=\"185.0\" cy=\"83.7\" r=\"3.5\" fill=\"#ea580c\"/><circle cx=\"223.7\" cy=\"152.4\" r=\"3.5\" fill=\"#ea580c\"/><circle cx=\"208.9\" cy=\"197.9\" r=\"3.5\" fill=\"#ea580c\"/><circle cx=\"155.1\" cy=\"206.1\" r=\"3.5\" fill=\"#ea580c\"/><circle cx=\"94.1\" cy=\"135.5\" r=\"3.5\" fill=\"#ea580c\"/><line x1=\"120\" y1=\"312\" x2=\"140\" y2=\"312\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><text x=\"145\" y=\"316\" font-size=\"11\" fill=\"currentColor\">May (100,120,240,150,168)</text><line x1=\"120\" y1=\"329\" x2=\"140\" y2=\"329\" stroke=\"#ea580c\" stroke-width=\"3\"/><text x=\"145\" y=\"333\" font-size=\"11\" fill=\"currentColor\">June (160,80,80,100,~188)</text></svg></div>"
+        }
+      ],
+      "questions": [
+        {
+          "id": "sbi-po-mains-2022__qa-41",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Subsequent terms in all three series should follow ‘1 more than the square of consecutive odd numbers’:<br><strong>A:</strong> 32, 82, 164, 286, 456, 682<br><strong>B:</strong> 140, 166, 216, 338, 508, 798<br><strong>C:</strong> 400, 410, 435, 485, 567, 689<br>Which series does <strong>NOT</strong> follow the pattern?",
+          "image": null,
+          "options": [
+            "Only C",
+            "Only A",
+            "Both A and C",
+            "Both B and C",
+            "None of these"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "primaryTopic": "sequences-series",
+          "topic": "sequences-series",
+          "subtopic": "number-series-missing-wrong",
+          "topics": [
+            "sequences-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "A diffs: 50, 82, 122, 170, 226 (7<sup>2</sup>+1, 9<sup>2</sup>+1, 11<sup>2</sup>+1, 13<sup>2</sup>+1, 15<sup>2</sup>+1 ✓).<br>B diffs: 26, 50, <strong>122</strong>, 170, 290 (skips 9<sup>2</sup>+1 and 15<sup>2</sup>+1 ✗).<br>C diffs: 10, <strong>25</strong>, 50, 82, 122 (25 instead of 26 ✗).<br>Hence <strong>Both B and C</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__qa-42",
+          "passageId": "qa-p1",
+          "type": "mcq",
+          "text": "If m<sup>2</sup> = √(a + 98), which statement(s) is/are true?<br>(A) (b/m + 0.5) is an integer &emsp; (B) 10m = c &emsp; (C) m + (b − 42)/18 ≥ c",
+          "image": null,
+          "options": [
+            "Only (A) and (C)",
+            "Only (B) and (C)",
+            "Only (A) and (B)",
+            "All three",
+            "Only C"
+          ],
+          "correctIndex": 4,
+          "difficulty": "hard",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "primaryTopic": "sequences-series",
+          "topic": "sequences-series",
+          "subtopic": "number-series-missing-wrong",
+          "topics": [
+            "sequences-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "I (diffs n!): 38 + 120 = <strong>a = 158</strong> (168 wrong). II (alt cubes/squares 8<sup>3</sup>,7<sup>2</sup>,6<sup>3</sup>,5<sup>2</sup>,4<sup>3</sup>,3<sup>2</sup>): 809 + 25 = <strong>b = 834</strong> (832 wrong). III (×n + 4): 18×2+4 = <strong>c = 40</strong> (38 wrong).<br>m<sup>2</sup> = √256 = 16? (Wait: m = √256 = 16 gives (A) 52.625 ✗, (B) 160≠40 ✗, (C) 16 + 44 = 60 ≥ 40 ✓ → <strong>Only C</strong>.)"
+        },
+        {
+          "id": "sbi-po-mains-2022__qa-43",
+          "passageId": "qa-p1",
+          "type": "mcq",
+          "text": "If y is twice the highest root of n<sup>2</sup> − cn + (2.5a − 11) = 0, which option(s) is/are true?",
+          "image": null,
+          "options": [
+            "(y − c) = 2³",
+            "Value of b/y is more than 16",
+            "Value of a/y is an integer",
+            "None of these",
+            "Both (a) and (b)"
+          ],
+          "correctIndex": 4,
+          "difficulty": "hard",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "primaryTopic": "sequences-series",
+          "topic": "sequences-series",
+          "subtopic": "number-series-missing-wrong",
+          "topics": [
+            "sequences-series",
+            "quadratics"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "n<sup>2</sup> − 40n + 384 = 0 ⇒ n = 16, 24 ⇒ y = 2 × 24 = 48.<br>(a) 48 − 40 = 8 = 2<sup>3</sup> ✓. (b) 834/48 = 17.375 &gt; 16 ✓. (c) 158/48 not int ✗. Hence <strong>Both (a) and (b)</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__qa-44",
+          "passageId": "qa-p2",
+          "type": "mcq",
+          "text": "If Equation 2 is multiplied by 3<sup>z</sup> and 1 is added to the smallest root of the new equation, find the resultant number.",
+          "image": null,
+          "options": [
+            "4",
+            "3",
+            "2",
+            "0",
+            "None of the above"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "primaryTopic": "quadratics",
+          "topic": "quadratics",
+          "subtopic": "roots-discriminant",
+          "topics": [
+            "quadratics"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Sum of roots Eq 2 = x + (y − x) = y = 4. From Eq 1: x + y = 7 ⇒ <strong>x = 3, y = 4, d = 12</strong>.<br>Eq 2 roots: 3 and 1 (unchanged by multiplying by 3<sup>z</sup>). Smallest + 1 = 1 + 1 = <strong>2</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__qa-45",
+          "passageId": "qa-p2",
+          "type": "mcq",
+          "text": "Find the value of (d − 8)<sup>y</sup>.",
+          "image": null,
+          "options": [
+            "49",
+            "125",
+            "36",
+            "81",
+            "256"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "primaryTopic": "quadratics",
+          "topic": "quadratics",
+          "subtopic": "roots-discriminant",
+          "topics": [
+            "quadratics"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "(12 − 8)<sup>4</sup> = 4<sup>4</sup> = <strong>256</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__qa-46",
+          "passageId": "qa-p3",
+          "type": "mcq",
+          "text": "Find the value of ‘a’.",
+          "image": null,
+          "options": [
+            "13",
+            "14",
+            "12",
+            "10",
+            "15"
+          ],
+          "correctIndex": 2,
+          "difficulty": "hard",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "primaryTopic": "quadratics",
+          "topic": "quadratics",
+          "subtopic": "roots-discriminant",
+          "topics": [
+            "quadratics"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Two-digit primes 11 &lt; d &lt; b &lt; 20 with 3c &gt; b and single-digit prime c force <strong>c = 7, d = 13, b = 19, e = 20</strong>.<br>Eq 2: 13y<sup>2</sup> + 20y + 7 = 0 ⇒ y = −1, −7/13. Plugging smallest root x = −1 into Eq 1: a − 19 + 7 = 0 ⇒ <strong>a = 12</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__qa-47",
+          "passageId": "qa-p3",
+          "type": "mcq",
+          "text": "Find the value of d × e.",
+          "image": null,
+          "options": [
+            "190",
+            "196",
+            "225",
+            "250",
+            "260"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "primaryTopic": "quadratics",
+          "topic": "quadratics",
+          "subtopic": "roots-discriminant",
+          "topics": [
+            "quadratics"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "d = 13, e = 20 ⇒ d × e = <strong>260</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__qa-48",
+          "passageId": "qa-p4",
+          "type": "mcq",
+          "text": "Girls in Q = 200/3% of girls in R. Boys in S = 20% more than boys in Q; girls in S = girls in Q. Find P(selecting 2 girls from S).",
+          "image": null,
+          "options": [
+            "37/247",
+            "95/473",
+            "33/473",
+            "35/214",
+            "37/213"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "charts-scatter",
+          "topic": "charts-scatter",
+          "subtopic": "scatter-bubble",
+          "topics": [
+            "charts-scatter",
+            "probability"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "R: (g + 10)/(g + 70) = 0.4 ⇒ g<sub>R</sub> = 30. Thus g<sub>Q</sub> = 20, b<sub>Q</sub> = 20.<br>S: g<sub>S</sub> = 20, b<sub>S</sub> = 24 (total 44). P(2G) = (20×19)/(44×43) = <strong>95/473</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__qa-49",
+          "passageId": "qa-p4",
+          "type": "mcq",
+          "text": "If girls in class P are 25% of boys in P, find the difference between total students in P and Q.",
+          "image": null,
+          "options": [
+            "15",
+            "25",
+            "20",
+            "10",
+            "5"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "charts-scatter",
+          "topic": "charts-scatter",
+          "subtopic": "scatter-bubble",
+          "topics": [
+            "charts-scatter"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "g<sub>P</sub> = 0.25×40 = 10 ⇒ a+b = 10, a+5b = 30 ⇒ b = 5, a = 5 ⇒ g<sub>Q</sub> = 20.<br>Total P = 50, Q = 40 ⇒ diff = <strong>10</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__qa-50",
+          "passageId": "qa-p4",
+          "type": "mcq",
+          "text": "If 11<span class='frac'><span>1</span><span>9</span></span>% of class R opt science (B:G = 7:3), and girls opting science in R = 16<span class='frac'><span>2</span><span>3</span></span>% of girls in Q, find total students in Q.",
+          "image": null,
+          "options": [
+            "27",
+            "30",
+            "25",
+            "38",
+            "35"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "charts-scatter",
+          "topic": "charts-scatter",
+          "subtopic": "scatter-bubble",
+          "topics": [
+            "charts-scatter",
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "R total = 90 ⇒ (1/9)×90 = 10 opt science (3 girls). 3 = (1/6) g<sub>Q</sub> ⇒ g<sub>Q</sub> = 18.<br>Total Q = 18 + 20 = <strong>38</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__qa-51",
+          "passageId": "qa-p4",
+          "type": "mcq",
+          "text": "If girls in P = 40% of girls in R, find the difference between the number of ways to pick (2 girls + 1 boy) from R vs from P.",
+          "image": null,
+          "options": [
+            "20760",
+            "22350",
+            "21350",
+            "22560",
+            "23460"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "charts-scatter",
+          "topic": "charts-scatter",
+          "subtopic": "scatter-bubble",
+          "topics": [
+            "charts-scatter",
+            "pnc"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "g<sub>P</sub> = 12, b<sub>P</sub> = 40. Ways(R) = C(30,2)×60 = 26,100; Ways(P) = C(12,2)×40 = 2,640.<br>Diff = 26,100 − 2,640 = <strong>23,460</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__qa-52",
+          "passageId": "qa-p5",
+          "type": "mcq",
+          "text": "Total plastic toys sold by both are what percent more/less than wooden toys sold by both?",
+          "image": null,
+          "options": [
+            "45%",
+            "38%",
+            "40%",
+            "50%",
+            "48%"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "caselet-di",
+          "topic": "caselet-di",
+          "subtopic": "text-caselet",
+          "topics": [
+            "caselet-di",
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Ram: W = 60, P = 40. Rahul: W = 40, P = 15 (3/8 of 40).<br>Plastic = 55, Wooden = 100 ⇒ <strong>45% less</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__qa-53",
+          "passageId": "qa-p5",
+          "type": "mcq",
+          "text": "If SP of each wooden toy is Rs 120, find the difference between revenues of Rahul and Ram.",
+          "image": null,
+          "options": [
+            "Rs. 3500",
+            "Rs. 4900",
+            "Rs. 3900",
+            "Rs. 3000",
+            "Rs. 5000"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "caselet-di",
+          "topic": "caselet-di",
+          "subtopic": "text-caselet",
+          "topics": [
+            "caselet-di"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Plastic SP = Rs 60. Rahul = 40(120)+15(60) = 5,700; Ram = 60(120)+40(60) = 9,600.<br>Diff = <strong>Rs 3,900</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__qa-54",
+          "passageId": "qa-p5",
+          "type": "mcq",
+          "text": "Ratio of wooden toys sold by Rahul to those by Ram:",
+          "image": null,
+          "options": [
+            "3:2",
+            "5:3",
+            "1:1",
+            "2:5",
+            "2:3"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "caselet-di",
+          "topic": "caselet-di",
+          "subtopic": "text-caselet",
+          "topics": [
+            "caselet-di",
+            "ratio-proportion"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "40 : 60 = <strong>2 : 3</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__qa-55",
+          "passageId": "qa-p6",
+          "type": "mcq",
+          "text": "If the series <code>Q, 2.5, Q − 2.5, P, (4Q − 5)/2, 18.75</code> follows a pattern, find P.",
+          "image": null,
+          "options": [
+            "3.5",
+            "3.75",
+            "4",
+            "5",
+            "2.75"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "tables",
+          "topic": "tables",
+          "subtopic": "missing-tables",
+          "topics": [
+            "tables",
+            "sequences-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "With Q = 5: <strong>5, 2.5, 2.5, P, 7.5, 18.75</strong> (multipliers ×0.5, ×1, ×1.5, ×2, ×2.5) ⇒ P = 2.5 × 1.5 = <strong>3.75</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__qa-56",
+          "passageId": "qa-p6",
+          "type": "mcq",
+          "text": "If R = 5Q − 20, find R.",
+          "image": null,
+          "options": [
+            "3",
+            "8",
+            "4",
+            "5",
+            "2"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "tables",
+          "topic": "tables",
+          "subtopic": "missing-tables",
+          "topics": [
+            "tables"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Q = 5 ⇒ R = 25 − 20 = <strong>5</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__qa-57",
+          "passageId": "qa-p6",
+          "type": "mcq",
+          "text": "If the average of all six numbers in the table is 7, find (4P − 3)/5.",
+          "image": null,
+          "options": [
+            "7",
+            "4",
+            "9",
+            "2",
+            "1"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "tables",
+          "topic": "tables",
+          "subtopic": "missing-tables",
+          "topics": [
+            "tables",
+            "averages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Sum = 42 ⇒ 4Q + P + 16.25 = 42 ⇒ with Q = 5, P = 5.75 ⇒ (23 − 3)/5 = <strong>4</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__qa-58",
+          "passageId": "qa-p7",
+          "type": "mcq",
+          "text": "If 3x ml mixture is sold and <span class='frac'><span>x</span><span>3</span></span> ml milk &amp; 2x ml water are added, how much volume (cm<sup>3</sup>) is filled?",
+          "image": null,
+          "options": [
+            "113",
+            "111",
+            "130",
+            "125",
+            "120"
+          ],
+          "correctIndex": 1,
+          "difficulty": "hard",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "primaryTopic": "mixtures-alligation",
+          "topic": "mixtures-alligation",
+          "subtopic": "repeated-replacement",
+          "topics": [
+            "mixtures-alligation"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Since init − x = 108 ml, final water = (5/9)(108) = 60 ml ⇒ final milk = 57 ml ⇒ total = 117 ml, x = 9 ml.<br>117 − 27 + 3 + 18 = <strong>111 cm<sup>3</sup></strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__qa-59",
+          "passageId": "qa-p7",
+          "type": "mcq",
+          "text": "Find the quantity of milk in the final mixture.",
+          "image": null,
+          "options": [
+            "59 ml",
+            "36 ml",
+            "57 ml",
+            "67 ml",
+            "89 ml"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "primaryTopic": "mixtures-alligation",
+          "topic": "mixtures-alligation",
+          "subtopic": "repeated-replacement",
+          "topics": [
+            "mixtures-alligation"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "From 57 : 60 and W<sub>final</sub> = (5/9)(108) = 60 ml ⇒ Milk = <strong>57 ml</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__qa-60",
+          "passageId": "qa-p7",
+          "type": "mcq",
+          "text": "If radius = 0.7 cm and 37 cm<sup>3</sup> of the vessel is empty, find its height.",
+          "image": null,
+          "options": [
+            "150 cm",
+            "200 cm",
+            "100 cm",
+            "130 cm",
+            "195 cm"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "geometry",
+          "primaryTopic": "mensuration-2d-3d",
+          "topic": "mensuration-2d-3d",
+          "subtopic": "prism-cylinder",
+          "topics": [
+            "mensuration-2d-3d"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Total volume = 117 + 37 = 154 cm<sup>3</sup>. (22/7)(0.7<sup>2</sup>)h = 154 ⇒ 1.54h = 154 ⇒ h = <strong>100 cm</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__qa-61",
+          "passageId": null,
+          "type": "mcq",
+          "text": "<strong>DS:</strong> Rahul invested at R% CI annually for t years. Find t.<br>I: Raj invested Rs 10,000 at R% SI for 3 yrs and got Rs 3,000 interest.<br>II: Rahul got Rs 1,900 less CI (t yrs, X%) than SI (4 yrs, X%) on same sum.",
+          "image": null,
+          "options": [
+            "Neither I nor II sufficient",
+            "II alone sufficient",
+            "Either I or II sufficient",
+            "Both together necessary",
+            "I alone sufficient"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "data-sufficiency",
+          "primaryTopic": "qa-ds",
+          "topic": "qa-ds",
+          "subtopic": "two-statement-ds",
+          "topics": [
+            "qa-ds",
+            "si-ci"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "I gives R = 10% (no info on t). II introduces unknown X and principal P. Even together t cannot be determined. Hence <strong>Neither</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__qa-62",
+          "passageId": null,
+          "type": "mcq",
+          "text": "<strong>DS:</strong> Efficiency A : B = 5 : 2. A takes X h; C destroys in X + 5 h. Work runs 7 am–1 pm (C works A h). Find C’s solo destruction time.<br>I: A does 8/9 of work in 16 h.<br>II: Efficiency B : C = 5 : 1.",
+          "image": null,
+          "options": [
+            "Neither I nor II sufficient",
+            "II alone sufficient",
+            "Either I or II sufficient",
+            "Both together necessary",
+            "I alone sufficient"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "data-sufficiency",
+          "primaryTopic": "qa-ds",
+          "topic": "qa-ds",
+          "subtopic": "two-statement-ds",
+          "topics": [
+            "qa-ds",
+            "time-work-pipes"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "I alone yields X = 18 h ⇒ C destroys alone in X + 5 = <strong>23 h</strong>. II alone gives no absolute time. Hence <strong>Statement I alone</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__qa-63",
+          "passageId": null,
+          "type": "mcq",
+          "text": "<strong>DS:</strong> (i) <sup>b</sup>√(A<sup>b</sup>) × (C+1) = 24 (C = largest even prime = 2) &emsp; (ii) (A + X − Y)<sup>2</sup> = 49. Find A + X + Y.<br>I: Roots of Xm<sup>3</sup> + Ym<sup>2</sup> − 2m − 3 = 0 include m = 1, −1.<br>II: A = Y + 5, 3X + A = 14.",
+          "image": null,
+          "options": [
+            "Neither I nor II sufficient",
+            "II alone sufficient",
+            "Either I or II sufficient",
+            "Both together necessary",
+            "I alone sufficient"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "data-sufficiency",
+          "primaryTopic": "qa-ds",
+          "topic": "qa-ds",
+          "subtopic": "two-statement-ds",
+          "topics": [
+            "qa-ds",
+            "quadratics"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "From (i): A = 8. I alone: X+Y = 5 and Y−X = 1 ⇒ X=2, Y=3 ⇒ sum = 13. II alone: Y=3, X=2 ⇒ sum = 13. Hence <strong>Either I or II alone</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__qa-64",
+          "passageId": "qa-p8",
+          "type": "mcq",
+          "text": "If % increment is equal in both years for T and S, find total return from T &amp; S after 1 year.",
+          "image": null,
+          "options": [
+            "Rs. 24,300",
+            "Rs. 24,600",
+            "Rs. 25,300",
+            "Rs. 20,000",
+            "None of these"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "bar-line-pie",
+          "topic": "bar-line-pie",
+          "subtopic": "combo-chart",
+          "topics": [
+            "bar-line-pie",
+            "si-ci",
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "S (25% = 90k): 44% overall ⇒ 20%/yr ⇒ 1st yr = 18,000. T (5% = 18k): 82.25% overall ⇒ 35%/yr ⇒ 1st yr = 6,300.<br>Total = <strong>Rs 24,300</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__qa-65",
+          "passageId": "qa-p8",
+          "type": "mcq",
+          "text": "If % increment for Q is equal in both years, find the difference between return from Q after 1st year and cumulative return after 2nd year.",
+          "image": null,
+          "options": [
+            "Rs. 20,080",
+            "Rs. 27,070",
+            "Rs. 28,080",
+            "Rs. 25,000",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "bar-line-pie",
+          "topic": "bar-line-pie",
+          "subtopic": "combo-chart",
+          "topics": [
+            "bar-line-pie",
+            "si-ci"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Q (20% = 72k): 69% overall ⇒ 30%/yr. Yr 1 = 21,600. Yr 2 cumulative = 49,680.<br>Difference = 49,680 − 21,600 = <strong>Rs 28,080</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__qa-66",
+          "passageId": "qa-p8",
+          "type": "mcq",
+          "text": "Ram invests the combined 2-year return from P and S at 20% p.a. CI for 2 years. Find the CI earned.",
+          "image": null,
+          "options": [
+            "Rs. 22021.5",
+            "Rs. 23013.2",
+            "Rs. 22000.4",
+            "Rs. 22413.6",
+            "None of these"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "bar-line-pie",
+          "topic": "bar-line-pie",
+          "subtopic": "combo-chart",
+          "topics": [
+            "bar-line-pie",
+            "si-ci"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "P (54k × 21%) = 11,340; S (90k × 44%) = 39,600; sum = 50,940.<br>CI 2 yr @ 20% (44%) = 0.44 × 50,940 = <strong>Rs 22,413.6</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__qa-67",
+          "passageId": "qa-p9",
+          "type": "mcq",
+          "text": "In May, wooden buckets of R are 200% more than wooden buckets of S, and plastic buckets of R &gt; plastic buckets of S. Which option(s) CANNOT be plastic buckets of R in May?",
+          "image": null,
+          "options": [
+            "90",
+            "117",
+            "96",
+            "120",
+            "Both (a) and (c)"
+          ],
+          "correctIndex": 4,
+          "difficulty": "hard",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "charts-scatter",
+          "topic": "charts-scatter",
+          "subtopic": "radar-spider-chart",
+          "topics": [
+            "charts-scatter"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "R<sub>May</sub> = 240, S<sub>May</sub> = 150. w<sub>R</sub> = 3w<sub>S</sub> and 240 − 3w<sub>S</sub> &gt; 150 − w<sub>S</sub> ⇒ w<sub>S</sub> &lt; 45 ⇒ p<sub>R</sub> &gt; 240 − 135 = <strong>105</strong>.<br>Both <strong>90 and 96</strong> are impossible → <strong>Both (a) and (c)</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__qa-68",
+          "passageId": "qa-p9",
+          "type": "mcq",
+          "text": "40% of P’s June buckets are plastic (1/8 defective); 25% of P’s wooden are defective. Wooden buckets of Q in June = 50% more than |non-defective plastic − non-defective wooden| of P in June. Plastic buckets of Q in June are what % of Q’s total May buckets? <em>(memory-based PDF note)</em>",
+          "image": null,
+          "options": [
+            "50%",
+            "60%",
+            "66.66%",
+            "33.33%",
+            "30%"
+          ],
+          "correctIndex": 4,
+          "difficulty": "hard",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "charts-scatter",
+          "topic": "charts-scatter",
+          "subtopic": "radar-spider-chart",
+          "topics": [
+            "charts-scatter",
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "P<sub>Jun</sub> = 160 → P=64 (non-def 56), W=96 (non-def 72). Diff = 16 ⇒ w<sub>Q,Jun</sub> = 24. Note: reading Q<sub>Jun</sub> = 60 gives p<sub>Q</sub> = 36 ⇒ 36/120 = <strong>30%</strong> (source radar lacks numeric label on Q<sub>Jun</sub>; ring-reading gives 60–80)."
+        },
+        {
+          "id": "sbi-po-mains-2022__qa-69",
+          "passageId": "qa-p9",
+          "type": "mcq",
+          "text": "In May, plastic buckets of T = 4 × |Q<sub>May</sub> − Q<sub>Jun</sub>|. Find minimum possible average of wooden buckets of T (May) and plastic buckets of T (June), given wooden(T, Jun) &gt; wooden(T, May) and is the square of an even number.",
+          "image": null,
+          "options": [
+            "90",
+            "82",
+            "60",
+            "80",
+            "72"
+          ],
+          "correctIndex": 0,
+          "difficulty": "hard",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "charts-scatter",
+          "topic": "charts-scatter",
+          "subtopic": "radar-spider-chart",
+          "topics": [
+            "charts-scatter",
+            "averages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "With Q<sub>May</sub>=120, Q<sub>Jun</sub>=80: p<sub>T,May</sub> = 4×40 = 160 ⇒ w<sub>T,May</sub> = 168 − 160 = 8. Minimum even square &gt; 8 is 16. Using T<sub>Jun</sub> = 188 gives p<sub>T,Jun</sub> = 172 ⇒ avg(8, 172) = <strong>90</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__qa-70",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Three trains T1, T2, T3 leave X for Y at equal intervals, arrive at Y simultaneously, then leave for Z (480 km away). T1 reaches Z 2 h after T2. T3 turns back at Z and meets T1 at O (160 km from Z); |speed(T1) − speed(T3)| = V. Time (min) for T3 to reach O from Y? <em>(note: numeric value of V omitted in source PDF)</em>",
+          "image": null,
+          "options": [
+            "144",
+            "240",
+            "120",
+            "180",
+            "160"
+          ],
+          "correctIndex": 1,
+          "difficulty": "hard",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "primaryTopic": "tsd-boats-races",
+          "topic": "tsd-boats-races",
+          "subtopic": "trains",
+          "topics": [
+            "tsd-boats-races"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "T3 covers 480 + 160 = 640 km while T1 covers 320 km ⇒ v<sub>3</sub> = 2v<sub>1</sub> and v<sub>1</sub> = V. Source PDF omits the value of V; with standard V = 80 km/h, time = 320/80 = 4 h = <strong>240 min</strong>."
+        }
+      ]
+    },
+    {
+      "id": "en",
+      "name": "English Language",
+      "durationMinutes": 40,
+      "passages": [
+        {
+          "id": "en-p1",
+          "title": "Directions (71–78): Reading Comprehension — Information Technology",
+          "text": "<p>Information technology has revolutionized the modern world, transforming how individuals and organizations communicate, learn, work, and entertain themselves. From the internet and mobile devices to cloud computing and artificial intelligence, IT has transformed virtually every aspect of human activity. As such, it has created new opportunities and challenges, raising questions about privacy, security, intellectual property, and the digital divide. One of the most significant implications of IT is its impact on the way we communicate and access information. With the advent of the internet and social media, individuals can now connect with others, share their ideas, and access vast amounts of information from anywhere in the world. This has empowered individuals, democratized knowledge, and enabled new forms of collaboration and innovation. However, it has also created new risks, such as the spread of misinformation, cyberbullying, and online harassment.</p><p>Another key implication of IT is its impact on the economy and the nature of work. With the rise of automation and artificial intelligence, many jobs are becoming redundant, while new ones are emerging. This has led to a widening skills gap and increased demand for digital skills. Moreover, the growing use of freelancers and remote work has <strong>blurred</strong> the boundaries of traditional employment, raising questions about labor rights and the gig economy. As such, policymakers and businesses must work together to ensure that IT creates inclusive, equitable, and sustainable economic opportunities for all. With the internet and various software tools, we can now access and process vast amounts of data quickly and efficiently. This has led to improvements in areas such as healthcare, education, and business. For example, doctors can now access patient data remotely and collaborate with specialists from around the world, while businesses can use data analytics to optimize their operations and reach new customers.</p><p>However, with the benefits come concerns. One of the biggest challenges is data privacy and security. As more and more personal information is stored and shared online, the risk of data breaches and identity theft also increases. In addition, there are concerns about the impact of technology on jobs and the economy. As automation and artificial intelligence become more prevalent, there is a risk of job displacement and a widening income gap between those who possess the necessary skills and those who do not. In addition to its impact on communication and information access, information technology has also transformed the business landscape. From e-commerce to supply chain management, digital technology has revolutionized how companies operate and interact with customers. By leveraging data analytics and machine learning algorithms, businesses can now make data-driven decisions, personalize customer experiences, and optimize their operations for maximum efficiency.</p>"
+        },
+        {
+          "id": "en-p2",
+          "title": "Directions (84–89): Para Jumble — John & Foreign Languages",
+          "text": "<ol style='margin:6px 0;padding-left:20px;list-style-type:upper-alpha;'><li>As he grew older, John’s dedication to learning foreign languages in school and on his own became more apparent, and he continued to expand his knowledge of different tongues and cultures.</li><li>Growing up in a household where his parents spoke different languages provided John with a rare opportunity to immerse himself in different linguistic cultures.</li><li>Driven by his unwavering commitment to language learning, John went on to become proficient in several languages and pursued a career as a highly-skilled translator.</li><li>John’s experience with learning foreign languages is unlike any other, as he has had a unique upbringing that allowed him to develop a deep appreciation and fascination for languages.</li><li>With his innate talent for language acquisition, John was able to quickly assimilate new vocabulary and grammar rules, and he relished the challenge of mastering complex linguistic concepts.</li><li>The exposure to multiple languages at an early age sparked John’s interest in language learning and instilled in him a lifelong passion for exploring different dialects and linguistic systems.</li></ol>"
+        },
+        {
+          "id": "en-p3",
+          "title": "Directions (94–100): Reading Comprehension — Personal Memoir",
+          "text": "<p>As I sit down to write my memoir, my mind takes me back to some of the most memorable days of my life. I remember the day I graduated from college, feeling a sense of accomplishment and relief that four years of hard work had finally paid off. It was a day of celebration, surrounded by family and friends who had supported me throughout my academic journey. Another day that stands out in my memory is the day I got married. I can still feel the warmth of the sun on my face and the excitement in my heart as I watched my bride walk down the aisle. It was a day filled with joy and love, surrounded by our closest friends and family. It marked the beginning of a new chapter in my life, one that would bring me countless moments of happiness and fulfillment.</p><p>But perhaps the most memorable day of my life was the day I became a parent. Holding my newborn child in my arms for the first time, I felt a sense of awe and wonder at the miracle of life. As I looked into my child’s eyes, I knew that my life would never be the same again. Being a parent has brought me more joy, love, and fulfillment than I ever could have imagined, and that day marked the beginning of a new and wonderful adventure. While there have been many memorable and happy moments in my life, there have also been challenges and struggles along the way. One of the biggest challenges I faced was when I lost my job during a period of economic recession. I remember feeling overwhelmed and uncertain about my future, wondering how I would support myself and my family. It was a difficult time, but I was able to persevere <strong>by leaning on</strong> my loved ones and eventually finding a new job.</p><p>Another challenge I faced was when a close family member became ill. It was a time of worry and stress as we navigated the healthcare system and tried to support our loved ones in the best way possible. It was a reminder of how <strong>fragile</strong> life can be and how important it is to cherish the time we have with the people we love. In addition to these challenges, there have been smaller obstacles and setbacks along the way, such as financial struggles and personal disagreements. However, I have learned that each challenge provides an opportunity for growth and resilience. By facing these challenges head-on and learning from them, I have become a stronger and more compassionate person.</p>"
+        }
+      ],
+      "questions": [
+        {
+          "id": "sbi-po-mains-2022__en-71",
+          "passageId": "en-p1",
+          "type": "mcq",
+          "text": "What are some concerns regarding the impact of IT on the economy and jobs?<br>(i) Wider income gap between skilled and unskilled workers.<br>(ii) Job displacement due to automation and AI.<br>(iii) Skills gap and demand for digital skills.",
+          "image": null,
+          "options": [
+            "Only (i) and (ii)",
+            "Only (iii)",
+            "Only (i) and (iii)",
+            "All of these",
+            "Only (ii) and (iii)"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "primaryTopic": "detail-fact",
+          "topic": "detail-fact",
+          "subtopic": "specific-detail",
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "All three concerns are explicitly mentioned in paragraphs 2 and 3."
+        },
+        {
+          "id": "sbi-po-mains-2022__en-72",
+          "passageId": "en-p1",
+          "type": "mcq",
+          "text": "Potential benefit(s) of IT in healthcare:",
+          "image": null,
+          "options": [
+            "Doctors can access patient data remotely and collaborate with specialists.",
+            "Spread of clinic installations in cities.",
+            "New economic opportunities.",
+            "Aggravated need for digital skills.",
+            "All of these"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "primaryTopic": "detail-fact",
+          "topic": "detail-fact",
+          "subtopic": "specific-detail",
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Directly stated in paragraph 2 → <strong>(a)</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__en-73",
+          "passageId": "en-p1",
+          "type": "mcq",
+          "text": "How has the nature of work been affected by IT?",
+          "image": null,
+          "options": [
+            "Negligible impact on work.",
+            "Largely positive impact — greater productivity and emergence of new jobs.",
+            "Difficult to assess.",
+            "All of these",
+            "Only (a) and (c)"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "primaryTopic": "inference",
+          "topic": "inference",
+          "subtopic": "implied-meaning",
+          "topics": [
+            "inference"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "The passage highlights emergence of new jobs, efficiency, and data-driven optimization → <strong>(b)</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__en-74",
+          "passageId": "en-p1",
+          "type": "mcq",
+          "text": "One benefit of IT in the business landscape:",
+          "image": null,
+          "options": [
+            "Widening income gap.",
+            "Revolutionized how companies operate and interact with customers.",
+            "New forms of international collaboration.",
+            "Reduced demand for digital skills.",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "primaryTopic": "detail-fact",
+          "topic": "detail-fact",
+          "subtopic": "specific-detail",
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Directly stated in paragraph 3 → <strong>(b)</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__en-75",
+          "passageId": "en-p1",
+          "type": "mcq",
+          "text": "One of the biggest challenges posed by IT:",
+          "image": null,
+          "options": [
+            "Cyberbullying and online harassment.",
+            "Widening income gap.",
+            "Data privacy and security risks associated with storing and sharing personal information online.",
+            "Manual labor becoming redundant.",
+            "High demand for IT professionals."
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "primaryTopic": "detail-fact",
+          "topic": "detail-fact",
+          "subtopic": "specific-detail",
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Paragraph 3 literally states: ‘One of the biggest challenges is data privacy and security.’ Hence <strong>(c)</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__en-76",
+          "passageId": "en-p1",
+          "type": "mcq",
+          "text": "Most significant implication of IT on communication and information access:",
+          "image": null,
+          "options": [
+            "Spread of misinformation.",
+            "Enabled individuals to connect with others and share ideas.",
+            "Created economic opportunities.",
+            "Widened skills gap for manual labor.",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "primaryTopic": "detail-fact",
+          "topic": "detail-fact",
+          "subtopic": "specific-detail",
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Directly stated in paragraph 1 → <strong>(b)</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__en-77",
+          "passageId": "en-p1",
+          "type": "mcq",
+          "text": "Changes IT brought in the world of business:<br>(i) Tailor customer experiences via data analytics.<br>(ii) Changed how businesses run and engage customers.<br>(iii) Facilitated e-commerce and supply chain management.",
+          "image": null,
+          "options": [
+            "Only (i) and (ii)",
+            "Only (iii)",
+            "Only (i) and (iii)",
+            "All of these",
+            "Only (ii) and (iii)"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "primaryTopic": "detail-fact",
+          "topic": "detail-fact",
+          "subtopic": "specific-detail",
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "All three are explicitly stated in paragraph 3."
+        },
+        {
+          "id": "sbi-po-mains-2022__en-78",
+          "passageId": "en-p1",
+          "type": "mcq",
+          "text": "Synonym of <strong>blurred</strong>:",
+          "image": null,
+          "options": [
+            "inflated",
+            "obscured",
+            "abridged",
+            "curtailed",
+            "dilated"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "primaryTopic": "synonyms-antonyms",
+          "topic": "synonyms-antonyms",
+          "subtopic": "contextual-synonym",
+          "topics": [
+            "synonyms-antonyms"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Blurred</strong> = made indistinct = <strong>obscured</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__en-79",
+          "passageId": null,
+          "type": "mcq",
+          "text": "How many grammatical errors are in this paragraph?<br><em>Mindfulness meditation is a practice that involves focus one’s attention on the present moment and cultivating a non-judgmental awareness of one’s thoughts, feelings, and bodily sensations. Studies shown that regular practice of mindfulness meditation can reduce stress, improve mood, boost immune function, and enhance cognitive performance.</em>",
+          "image": null,
+          "options": [
+            "Only one error",
+            "Two errors",
+            "Three errors",
+            "Four errors",
+            "Five errors"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "primaryTopic": "error-spotting",
+          "topic": "error-spotting",
+          "subtopic": "tenses",
+          "topics": [
+            "error-spotting"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "2 errors: (1) ‘involves <strong>focusing</strong>’ (not ‘focus’); (2) ‘Studies <strong>have shown</strong> / <strong>show</strong>’ (not ‘shown’)."
+        },
+        {
+          "id": "sbi-po-mains-2022__en-80",
+          "passageId": null,
+          "type": "mcq",
+          "text": "How many grammatical errors are in this paragraph?<br><em>A diverse workforce brings a variety of perspectives, experiences, and ideas to the table, which can lead to the more innovation, creativity, and problem-solving. In addition, a diverse workplace can help to eliminate biases and promote fairness and equality for all employees. Companies that prioritize diversity and inclusion tends to have higher employee satisfaction, better customer relations, and greater financial success.</em>",
+          "image": null,
+          "options": [
+            "Only one error",
+            "Two errors",
+            "Three errors",
+            "Four errors",
+            "Five errors"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "primaryTopic": "error-spotting",
+          "topic": "error-spotting",
+          "subtopic": "subject-verb",
+          "topics": [
+            "error-spotting"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "2 errors: (1) remove ‘the’ before ‘more innovation’; (2) plural ‘Companies … <strong>tend</strong>’ (not ‘tends’)."
+        },
+        {
+          "id": "sbi-po-mains-2022__en-81",
+          "passageId": null,
+          "type": "mcq",
+          "text": "How many grammatical errors are in this paragraph?<br><em>Online learning has become increasingly popular in recent years, offering students the flexibility to learn at there own pace and as per their own schedule. With a wide range from courses and programs available, online learning can help individuals gain new skills, advance their careers, and pursue there interests from anywhere in the world. Online learning can also be more cost effective then traditional classroom-based education, as it eliminates the need for commuting and provides access to a wealth of free or low-cost resources.</em>",
+          "image": null,
+          "options": [
+            "Only one error",
+            "Two errors",
+            "Three errors",
+            "Four errors",
+            "Five errors"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "primaryTopic": "error-spotting",
+          "topic": "error-spotting",
+          "subtopic": "pronouns",
+          "topics": [
+            "error-spotting"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "4 errors: (1) ‘there own pace’ → <strong>their</strong>; (2) ‘range from courses’ → range <strong>of</strong>; (3) ‘there interests’ → <strong>their</strong>; (4) ‘effective then’ → <strong>than</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__en-82",
+          "passageId": null,
+          "type": "mcq",
+          "text": "How many grammatical errors are in this paragraph?<br><em>Regular exercise has shown to have numerous physical and mental health benefits, including reducing the risk of chronic diseases such as heart disease, diabetes, and cancer. Exercise can also help to improve mood, reduce stress and anxiety, and promote better sleep. By incorporating regular physical activity into our daily routines, we can improve our overall health and well-being.</em>",
+          "image": null,
+          "options": [
+            "Only one error",
+            "Two errors",
+            "Three errors",
+            "Four errors",
+            "Five errors"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "primaryTopic": "error-spotting",
+          "topic": "error-spotting",
+          "subtopic": "tenses",
+          "topics": [
+            "error-spotting"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "1 error: passive voice required → ‘has <strong>been</strong> shown to have’."
+        },
+        {
+          "id": "sbi-po-mains-2022__en-83",
+          "passageId": null,
+          "type": "mcq",
+          "text": "How many grammatical errors are in this paragraph?<br><em>Technology has revolutionized the way we live, work, and communicate in the modern world. From smartphones and social media to artificial intelligence and robotics, technology has transformed virtually every aspect of our lives. While technology have brought many benefits, it has also created new challenges and concerns. As technology continues to evolve, it is important for individuals and society as a whole to consider the ethical and social implications of their use.</em>",
+          "image": null,
+          "options": [
+            "Only one error",
+            "Two errors",
+            "Three errors",
+            "Four errors",
+            "Five errors"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "primaryTopic": "error-spotting",
+          "topic": "error-spotting",
+          "subtopic": "subject-verb",
+          "topics": [
+            "error-spotting"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "2 errors: (1) ‘technology <strong>has</strong> brought’ (not ‘have’); (2) ‘implications of <strong>its</strong> use’ (not ‘their’)."
+        },
+        {
+          "id": "sbi-po-mains-2022__en-84",
+          "passageId": "en-p2",
+          "type": "mcq",
+          "text": "Which would be the <strong>THIRD</strong> sentence after rearrangement?",
+          "image": null,
+          "options": [
+            "E",
+            "D",
+            "F",
+            "B",
+            "A"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "primaryTopic": "para-jumbles",
+          "topic": "para-jumbles",
+          "subtopic": "sentence-rearrangement",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Sequence: <strong>D-B-F-A-E-C</strong>. Third = <strong>F</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__en-85",
+          "passageId": "en-p2",
+          "type": "mcq",
+          "text": "Which would be the <strong>FIRST</strong> sentence after rearrangement?",
+          "image": null,
+          "options": [
+            "F",
+            "C",
+            "B",
+            "D",
+            "E"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "primaryTopic": "para-jumbles",
+          "topic": "para-jumbles",
+          "subtopic": "sentence-rearrangement",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Sequence: <strong>D-B-F-A-E-C</strong>. First = <strong>D</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__en-86",
+          "passageId": "en-p2",
+          "type": "mcq",
+          "text": "Which would be the <strong>FIFTH</strong> sentence after rearrangement?",
+          "image": null,
+          "options": [
+            "C",
+            "A",
+            "D",
+            "B",
+            "E"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "primaryTopic": "para-jumbles",
+          "topic": "para-jumbles",
+          "subtopic": "sentence-rearrangement",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Sequence: <strong>D-B-F-A-E-C</strong>. Fifth = <strong>E</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__en-87",
+          "passageId": "en-p2",
+          "type": "mcq",
+          "text": "Which would be the <strong>SECOND</strong> sentence after rearrangement?",
+          "image": null,
+          "options": [
+            "D",
+            "F",
+            "C",
+            "A",
+            "B"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "primaryTopic": "para-jumbles",
+          "topic": "para-jumbles",
+          "subtopic": "sentence-rearrangement",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Sequence: <strong>D-B-F-A-E-C</strong>. Second = <strong>B</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__en-88",
+          "passageId": "en-p2",
+          "type": "mcq",
+          "text": "Which would be the <strong>LAST</strong> sentence after rearrangement?",
+          "image": null,
+          "options": [
+            "F",
+            "E",
+            "D",
+            "C",
+            "B"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "primaryTopic": "para-jumbles",
+          "topic": "para-jumbles",
+          "subtopic": "sentence-rearrangement",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Sequence: <strong>D-B-F-A-E-C</strong>. Last = <strong>C</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__en-89",
+          "passageId": "en-p2",
+          "type": "mcq",
+          "text": "Correct rearrangement sequence:",
+          "image": null,
+          "options": [
+            "AEDFBC",
+            "DBFAEC",
+            "BFDECA",
+            "DCEABF",
+            "FAEBCD"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "primaryTopic": "para-jumbles",
+          "topic": "para-jumbles",
+          "subtopic": "sentence-rearrangement",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Full sequence: <strong>D → B → F → A → E → C</strong> (<strong>DBFAEC</strong>)."
+        },
+        {
+          "id": "sbi-po-mains-2022__en-90",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Find the word swap(s) needed:<br>(I) The <strong>concert (A)</strong> was sold out, so we had to <strong>obtain (B)</strong> tickets from a <strong>scalper (C)</strong>,<br>(II) the tickets <strong>turned (D)</strong> out to be <strong>spurious (E)</strong>, so we had to find a <strong>way (F)</strong> to get our money back.",
+          "image": null,
+          "options": [
+            "(D)-(B)",
+            "(B)-(E) and (C)-(F)",
+            "(C)-(D)",
+            "(A)-(C) and (B)-(D)",
+            "No replacement required"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "primaryTopic": "para-jumbles",
+          "topic": "para-jumbles",
+          "subtopic": "word-swap",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "All six words are correctly placed → <strong>No replacement required</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__en-91",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Choose the best connector between sentences (I) and (II) from Q90:",
+          "image": null,
+          "options": [
+            "and",
+            "but",
+            "even",
+            "also",
+            "when"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "primaryTopic": "fill-in-blanks",
+          "topic": "fill-in-blanks",
+          "subtopic": "single-filler",
+          "topics": [
+            "fill-in-blanks"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Contrast between buying tickets from a scalper and discovering they were fake → <strong>but</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__en-92",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Find the word swap(s) needed:<br>(I) The park was <strong>dismayed (A)</strong>, and we <strong>adored (B)</strong> walking around and taking in the <strong>reparation (C)</strong>;<br>(II) we were <strong>sublime (D)</strong> to find out that the main <strong>attraction (E)</strong> was closed for <strong>scenery (F)</strong>.",
+          "image": null,
+          "options": [
+            "(A)-(D)",
+            "(A)-(D) and (C)-(F)",
+            "(B)-(E)",
+            "(A)-(C) and (B)-(E)",
+            "No replacement required"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "primaryTopic": "para-jumbles",
+          "topic": "para-jumbles",
+          "subtopic": "word-swap",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "‘The park was <strong>sublime</strong> … taking in the <strong>scenery</strong>; we were <strong>dismayed</strong> … closed for <strong>reparation</strong>.’ Swap <strong>(A)-(D) and (C)-(F)</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__en-93",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Choose the best connector between sentences (I) and (II) from Q92:",
+          "image": null,
+          "options": [
+            "however",
+            "as well as",
+            "although",
+            "even after",
+            "because"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "primaryTopic": "fill-in-blanks",
+          "topic": "fill-in-blanks",
+          "subtopic": "single-filler",
+          "topics": [
+            "fill-in-blanks"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Contrast between enjoying the park and finding the main attraction closed → <strong>however</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__en-94",
+          "passageId": "en-p3",
+          "type": "mcq",
+          "text": "Most memorable day of the author’s life:",
+          "image": null,
+          "options": [
+            "Graduating from college.",
+            "Getting married.",
+            "Becoming a parent, holding his newborn child for the first time.",
+            "Losing his job.",
+            "All of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "primaryTopic": "detail-fact",
+          "topic": "detail-fact",
+          "subtopic": "specific-detail",
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Paragraph 2 explicitly names becoming a parent as ‘perhaps the most memorable day of my life’. Hence <strong>(c)</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__en-95",
+          "passageId": "en-p3",
+          "type": "mcq",
+          "text": "What did the author realize after a close family member became ill?",
+          "image": null,
+          "options": [
+            "How important it is to enjoy the time with the people we love",
+            "How important family and friends are",
+            "Ignore the healthcare system",
+            "Support loved ones",
+            "Improve infrastructure"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "primaryTopic": "detail-fact",
+          "topic": "detail-fact",
+          "subtopic": "specific-detail",
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Paragraph 3: ‘how fragile life can be and how important it is to cherish the time we have with the people we love’. Hence <strong>(a)</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__en-96",
+          "passageId": "en-p3",
+          "type": "mcq",
+          "text": "Lesson learned from challenges:",
+          "image": null,
+          "options": [
+            "Avoid challenges",
+            "Challenges provide opportunities for growth and resilience",
+            "Indication of failure",
+            "Insurmountable obstacles",
+            "Both (a) and (b)"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "primaryTopic": "detail-fact",
+          "topic": "detail-fact",
+          "subtopic": "specific-detail",
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Directly stated in paragraph 3 → <strong>(b)</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__en-97",
+          "passageId": "en-p3",
+          "type": "mcq",
+          "text": "Experience on the day he got married:",
+          "image": null,
+          "options": [
+            "A day of celebration surrounded by family and friends",
+            "Overwhelmed and uncertain",
+            "Reminder of fragile life",
+            "Worry and stress",
+            "All of these"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "primaryTopic": "detail-fact",
+          "topic": "detail-fact",
+          "subtopic": "specific-detail",
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Described as a day filled with joy and love surrounded by closest friends and family → <strong>(a)</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__en-98",
+          "passageId": "en-p3",
+          "type": "mcq",
+          "text": "Biggest challenge faced and how he coped:",
+          "image": null,
+          "options": [
+            "Financial struggles",
+            "Losing his job during an economic recession and persevering with the help of loved ones",
+            "Personal disagreements",
+            "Healthcare system",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "primaryTopic": "detail-fact",
+          "topic": "detail-fact",
+          "subtopic": "specific-detail",
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Paragraph 2 explicitly cites job loss during recession and leaning on loved ones → <strong>(b)</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__en-99",
+          "passageId": "en-p3",
+          "type": "mcq",
+          "text": "Meaning of <strong>by leaning on</strong>:",
+          "image": null,
+          "options": [
+            "Relied too much",
+            "Pretended to gain sympathy",
+            "Did not seek help",
+            "Did it for fun",
+            "Had a tough time but received support from family and friends"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "primaryTopic": "idioms-phrases",
+          "topic": "idioms-phrases",
+          "subtopic": "phrasal-verbs",
+          "topics": [
+            "idioms-phrases"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "‘Leaning on’ means drawing emotional/practical support from loved ones → <strong>(e)</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__en-100",
+          "passageId": "en-p3",
+          "type": "mcq",
+          "text": "Synonym of <strong>FRAGILE</strong>:",
+          "image": null,
+          "options": [
+            "vindictive",
+            "pungent",
+            "gossamer",
+            "persistent",
+            "splenetic"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "primaryTopic": "synonyms-antonyms",
+          "topic": "synonyms-antonyms",
+          "subtopic": "contextual-synonym",
+          "topics": [
+            "synonyms-antonyms"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Gossamer</strong> = delicate/flimsy/fragile. (Others: revengeful, sharp-smelling, enduring, bad-tempered.)"
+        },
+        {
+          "id": "sbi-po-mains-2022__en-101",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Rearrange (A)–(D):<br>shaped the world we live in today and (A)/ triumphs and tragedies, all of which have (B)/ the history of humanity is a story of (C)/ offer valuable lessons for the future (D)",
+          "image": null,
+          "options": [
+            "ACDB",
+            "CBDA",
+            "BCDA",
+            "CBAD",
+            "No rearrangement required"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "primaryTopic": "para-jumbles",
+          "topic": "para-jumbles",
+          "subtopic": "sentence-rearrangement",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>CBAD:</strong> ‘The history of humanity is a story of triumphs and tragedies, all of which have shaped the world we live in today and offer valuable lessons for the future.’"
+        },
+        {
+          "id": "sbi-po-mains-2022__en-102",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Rearrange (A)–(D):<br>mystery and wonder, with billions of (A)/ a burning beacon of light in the vastness of space (B)/ the universe is an endless expanse of (C)/ galaxies and trillions of stars, each one (D)",
+          "image": null,
+          "options": [
+            "CABD",
+            "BDAC",
+            "DBCA",
+            "CADB",
+            "No rearrangement required"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "primaryTopic": "para-jumbles",
+          "topic": "para-jumbles",
+          "subtopic": "sentence-rearrangement",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>CADB:</strong> ‘The universe is an endless expanse of mystery and wonder, with billions of galaxies and trillions of stars, each one a burning beacon of light in the vastness of space.’"
+        },
+        {
+          "id": "sbi-po-mains-2022__en-103",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Understanding the ___ is crucial for making informed decisions about how to allocate resources and address global challenges such as climate change.",
+          "image": null,
+          "options": [
+            "biological mechanisms of human memory",
+            "construction techniques used in ancient civilizations",
+            "geologic processes that shape the Earth’s surface",
+            "economic theories of supply and demand",
+            "historical events leading up to the monetary crisis"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "primaryTopic": "fill-in-blanks",
+          "topic": "fill-in-blanks",
+          "subtopic": "single-filler",
+          "topics": [
+            "fill-in-blanks"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Resource allocation and policy decisions tie directly to <strong>economic theories of supply and demand</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2022__en-104",
+          "passageId": null,
+          "type": "mcq",
+          "text": "A good night’s sleep is critical for maintaining ___, which can have a significant impact on overall health and well-being.",
+          "image": null,
+          "options": [
+            "the ability to select and coordinate with accessories",
+            "the internal process that regulates sleep-wake cycles",
+            "the ability to diagnose and fix mechanical problems",
+            "the ability to write and execute computer code fastly",
+            "the ability to prepare complex and flavorful dishes"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "primaryTopic": "fill-in-blanks",
+          "topic": "fill-in-blanks",
+          "subtopic": "single-filler",
+          "topics": [
+            "fill-in-blanks"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Only <strong>(b)</strong> (circadian rhythm / sleep-wake cycle) fits sleep health."
+        },
+        {
+          "id": "sbi-po-mains-2022__en-105",
+          "passageId": null,
+          "type": "mcq",
+          "text": "A deep understanding of ___ is essential for success in the field of medicine, where accurate diagnosis and treatment rely on careful observation and analysis.",
+          "image": null,
+          "options": [
+            "the chemical composition of common products",
+            "the structure and function of the human body",
+            "the principles of modern dance choreography",
+            "the history of the ancient medical falsehoods",
+            "the intricacies of medical laws and principles"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "primaryTopic": "fill-in-blanks",
+          "topic": "fill-in-blanks",
+          "subtopic": "single-filler",
+          "topics": [
+            "fill-in-blanks"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Anatomy and physiology — <strong>the structure and function of the human body</strong> — are essential for diagnosis and treatment."
+        }
+      ]
+    }
+  ]
+}

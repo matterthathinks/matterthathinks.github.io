@@ -1,0 +1,3521 @@
+{
+  "id": "ibps-rrb-po-mains-2021",
+  "family": "ibps-rrb",
+  "post": "po",
+  "stage": "mains",
+  "kind": "pyq",
+  "exam": "ibps-rrb-po",
+  "examType": "IBPS RRB PO",
+  "year": 2021,
+  "date": null,
+  "slot": null,
+  "title": "IBPS RRB PO Mains 2021 (RE, QA, EN)",
+  "instructions": [
+    "120 questions across Reasoning (40, +1.25/−0.3125), Quantitative Aptitude (40, +1.25/−0.3125), and English Language (40, +1/−0.25).",
+    "Note: GA and Computer Knowledge were omitted in the source PDF. Q66–Q70 line-graph values were recovered from the PDF solution key."
+  ],
+  "sections": [
+    {
+      "id": "re",
+      "name": "Reasoning Ability",
+      "durationMinutes": 30,
+      "passages": [
+        {
+          "id": "p1",
+          "title": "Directions (Q1–Q3)",
+          "text": "Study the following information and answer the questions below:<br>Two friends Roy and Jay starts walking from point A. Jay starts walking towards west and walks 2m then<br>he turns his right and walks 3m. Now he walks 2m after tuning left. Finally, he takes two consecutive right<br>turns and walks 3m and 7m respectively and reached his final position.<br>Roy walks 4m towards south then turns right and walks 3m. Now he takes two consecutive left turns and<br>covers 2m and 1m distance respectively. Then he turns to his right and walks 3m, now he walks 4m<br>towards east then turns to his left. After walking 4m, he turns to his right and covers 3m distance. Finally,<br>he takes two consecutive left turns of 5m and 2m respectively and reached his final position."
+        },
+        {
+          "id": "p2",
+          "title": "Directions (Q5–Q9)",
+          "text": "Study the following instructions carefully and answer the questions given below:<br>Eight persons K, P, T, U, S, Q, R and M live in a four-floor building but not necessarily in the same order.<br>Ground floor is numbered as 1, above it is 2 till the topmost floor is numbered as 4. Each of the floor has<br>two flats as flat-1 and flat-2. Falt-1 is in the west of flat-2. Flat-1 of floor 2 is immediate above the flat-1 of<br>floor 1 and immediate below the flat-1 of floor 3. In the same way, flat-2 of floor 2 is just above the flat-2 of<br>floor 1 and just below the flat-2 of floor 3. They also like different flowers.<br>P lives on an even numbered floor just below the one who like marigold in the same flat. There is one floor<br>gap between S and the one who likes marigold and both live in different flats. Two floors gap between S<br>and M who likes hibiscus. Two floors gap between the one who likes hibiscus and the one who likes lily in<br>the same flat. S does not like lily. K lives to the west of the one who likes tulip. S does not like tulip. R lives<br>three floors above the one who likes lotus. T lives just above Q who lives to the east of the one who likes<br>jasmine. U neither likes daisy nor lives on the floor which is just below the floor of the one who likes<br>lavender."
+        },
+        {
+          "id": "p3",
+          "title": "Directions (Q10–Q12)",
+          "text": "Study the information carefully and answer the questions given below.<br>Nine members are living in the family of three generations. S is the mother-in-law of Q. T is the sister-in-<br>law of Q. R is the only son of S. V has only two children. E is the niece of R. P is the father of K who is the<br>brother of E. L is the grand parent of E. V is grandfather of E. L is not married with S."
+        },
+        {
+          "id": "p4",
+          "title": "Directions (Q14–Q18)",
+          "text": "Study the following information and answer the questions given below:<br>A certain number of persons sit in a linear row and all face north. Some of them like different colors. Four<br>persons sit between P and Q who likes yellow color. Two persons sit between P and E who is third from<br>one of the extreme ends of the row. Number of persons sit between P and Q is same as the number of<br>persons sit between Q and Z. M sits second to the right of Z and likes brown color. The one who likes red<br>sits adjacent to Z and M and fourth to the left of L who is second from one of the extreme ends of the row.<br>The one who sits third to the right of E likes white color."
+        },
+        {
+          "id": "p5",
+          "title": "Directions (Q21–Q23)",
+          "text": "In each of the questions below are given some statements followed by some<br>Conclusions. You have to take the given statements to be true even, if they seem to be at variance from<br>commonly known facts. Read all the conclusions and then decide which of the given conclusions logically<br>follows from the given statements disregarding commonly known facts.<br>(a) If only conclusion I follows.<br>(b) If only conclusion II follows.<br>(c) If either conclusion I or II follows.<br>(d) If neither conclusion I nor II follows.<br>(e) If both conclusions I and II follow."
+        },
+        {
+          "id": "p6",
+          "title": "Directions (Q24–Q28)",
+          "text": "Study the following information carefully and answer the question given below:<br>Eight persons were born in eight different months viz. January, February, march, April, May, June, August<br>and October but not necessarily in the same order. They also born in eight different cities i.e., Bangalore,<br>Bhopal, Jaipur, Mumbai, Chennai, Pune, Raipur and Udaipur but not necessarily in the same order.<br>Q was born in the month which has even number of days but after March. Three persons were born<br>between Q and the one who was born in Mumbai. Only one person was born between the one who was<br>born in Mumbai and the one who was in Raipur. Three persons were born between the A and the one who<br>was born in Raipur. B was born in the month having even number of days but does not belong from<br>Mumbai. D was born just after B and just before L. Three persons were born between D and the one who<br>belong form Bhopal. Five persons were born between Z and the one who belongs from Chennai. S was born<br>just before the one who was born in Pune. V was not born in Jaipur. The one who was born in Udaipur is<br>born before the one who was born in Jaipur."
+        },
+        {
+          "id": "p7",
+          "title": "Directions (Q32–Q36)",
+          "text": "Study the following information carefully and answer the questions given below:<br>Eight persons P, Q, R, S, T, U, V and W have different designations - General Manager (GM), Managing<br>director (MD), Deputy General Manager (DGM), Assistant General Manager (AGM), Manager (MG),<br>Assistant Manager (AM), Section Officer (SO), and Clerk (CL) in a company. The order of seniority is the<br>same as given above - GM is the senior-most designation and Clerk is the junior-most designation. Each of<br>them like different animals – Lion, Ostrich, Zebra, Snack, Tiger, Eagle, Elephant and Giraffe. (All the data<br>was not necessarily in the same order). Less than two persons junior to R. Two designations gap between<br>R and the one who likes Zebra. The number of persons junior to the one who likes Zebra is same as the<br>number of persons senior to the one who likes Eagle. Two designations gap between V and the one who<br>likes Zebra. Q is just senior to the one who likes Snack and senior to AGM. Three designations gap between<br>Q and the one who likes Tiger. The one who likes elephant is just junior to W and just senior to T. S is just<br>junior to the one who likes Ostrich. P is senior to U and junior to the one who likes Lion."
+        },
+        {
+          "id": "p8",
+          "title": "Directions (Q37–Q39)",
+          "text": "Each of the questions below consists of a question and two statements numbered I,<br>and II given below it. You have to decide whether the data provided in the statements are sufficient to<br>answer the question. Read all the statements and answer the following questions.<br>(a) If the data in statement I alone are sufficient<br>(b) If the data in statement II alone are sufficient<br>(c) If the data either in statement I alone or statement II alone are sufficient to answer<br>(d) If the data given in both I and II together are not sufficient<br>(e) If the data in both the statements I and II together are necessary to answer"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ibps-rrb-po-mains-2021__re-01",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "What is the direction and distance of Roy’s final position from Jay’s final position?",
+          "image": null,
+          "options": [
+            "South, 5m",
+            "South-west, 6m",
+            "South, 6m",
+            "North-east, 5m",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "direction-sense",
+          "subtopic": "distance-direction",
+          "topics": [
+            "direction-sense"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) South, 6m</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__re-02",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "If point P is 1m east of Jay’s final position then what is the direction of Roy’s final position with respect<br>to point P?",
+          "image": null,
+          "options": [
+            "North-east",
+            "South-west",
+            "South",
+            "North",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "direction-sense",
+          "subtopic": "distance-direction",
+          "topics": [
+            "direction-sense"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) South-west</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__re-03",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "What is the shortest distance point A and Jay’s final position?",
+          "image": null,
+          "options": [
+            "45m",
+            "17m",
+            "3√5m",
+            "5√3m",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "direction-sense",
+          "subtopic": "distance-direction",
+          "topics": [
+            "direction-sense"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 3√5m</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__re-04",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Study the following information in which a statement is followed<br>by five conclusions, read carefully and answer the question below-<br>Statement: Other than being an essential source of water for Indian<br>agriculture, the monsoon plays a critical role in flushing out<br>pollutants over Asia. However, recently increased pollution —<br>particularly from coal burning — could potentially weaken this<br>ability of the monsoon.<br>Which of the following can be deduced from the given statement?",
+          "image": null,
+          "options": [
+            "The unusually high concentration of particulate matter in the last few days in India clearly shows that air pollution is emerging as a big problem.",
+            "As the climate gets warmer and frequency of rains reduces, such spurts in coarse particles making breathing difficult will become a new normal and the government is not waking up to the alarm.",
+            "Both the periodicity and duration of dry spells in the country were rising as total rainfall events in a year had fallen even though the average rainfall in a year has not changed much, a direct consequence of climate change.",
+            "The annual average rainfall has remained the same because the frequency of heavy downpours increased in the past two decades.",
+            "The air quality in the region deteriorated because of dust storms in western India, particularly Rajasthan."
+          ],
+          "correctIndex": 0,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "syllogism",
+          "subtopic": "basic-syllogism",
+          "topics": [
+            "syllogism"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) The unusually high concentration of particulate matter in the last few days in India clearly shows that air pollution is emerging as a big problem.</strong><br>Only statement (a) can be deduced from the given statement as by burning the coal the concentration<br>of its particles is increased which lead to excessive amount of air pollution. But for others (b) and (e) can<br>be assumed but cannot be deduced. While for (c) and (d) the amount of average rainfall and its consistency<br>in not directly given in the statement.<br>Solutions (5-9):<br>Floor<br>Flat-1<br>Flat-2<br>M (hibiscus)<br>R (lavender)<br>K (marigold)<br>T (tulip)<br>P (jasmine)<br>Q (daisy)<br>U (lily)<br>S (lotus)"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__re-05",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "Who among the following likes daisy?",
+          "image": null,
+          "options": [
+            "R",
+            "M",
+            "K",
+            "Q",
+            "None of these"
+          ],
+          "correctIndex": 3,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "floor-flat",
+          "subtopic": "floor-and-flat",
+          "topics": [
+            "floor-flat"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) Q</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__re-06",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "R likes which among the following flower?",
+          "image": null,
+          "options": [
+            "Lavender",
+            "Marigold",
+            "Lily",
+            "Tulip",
+            "None of these 3"
+          ],
+          "correctIndex": 0,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "floor-flat",
+          "subtopic": "floor-and-flat",
+          "topics": [
+            "floor-flat"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) Lavender</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__re-07",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "Who among the following lives on floor-3?",
+          "image": null,
+          "options": [
+            "R",
+            "P",
+            "K",
+            "The one who like daisy",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "floor-flat",
+          "subtopic": "floor-and-flat",
+          "topics": [
+            "floor-flat"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) K</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__re-08",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "Four among the following five are alike in a certain way and they form a group, who among the<br>following does not belong to that group?",
+          "image": null,
+          "options": [
+            "R",
+            "S",
+            "Q",
+            "T",
+            "M"
+          ],
+          "correctIndex": 4,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "floor-flat",
+          "subtopic": "floor-and-flat",
+          "topics": [
+            "floor-flat"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) M</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__re-09",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "Who among the following lives in flat-1 of floor 2?",
+          "image": null,
+          "options": [
+            "The one who likes daisy",
+            "The one who likes jasmine",
+            "K",
+            "The one who likes lily",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "floor-flat",
+          "subtopic": "floor-and-flat",
+          "topics": [
+            "floor-flat"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) The one who likes jasmine</strong><br>utions (10-12):"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__re-10",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "How is Q related to K?",
+          "image": null,
+          "options": [
+            "Uncle",
+            "Aunt",
+            "Sister",
+            "Mother-in-law",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "blood-relations",
+          "subtopic": "family-tree",
+          "topics": [
+            "blood-relations"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) Aunt</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__re-11",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "If M is the husband of L then, how L is related to R?",
+          "image": null,
+          "options": [
+            "Son in law",
+            "Mother",
+            "Mother-in-law",
+            "Son",
+            "None of these 4"
+          ],
+          "correctIndex": 2,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "blood-relations",
+          "subtopic": "family-tree",
+          "topics": [
+            "blood-relations"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) Mother-in-law</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__re-12",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "Who among the following is son of V?",
+          "image": null,
+          "options": [
+            "R",
+            "T",
+            "K",
+            "E",
+            "None of these"
+          ],
+          "correctIndex": 0,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "blood-relations",
+          "subtopic": "family-tree",
+          "topics": [
+            "blood-relations"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) R</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__re-13",
+          "passageId": null,
+          "type": "mcq",
+          "text": "If the 2nd letters from left end of all the words of the set are taken as it is to form a new meaningful<br>word, then find which of the following set of words will form a meaningful word?<br>I. Green, New, Tell<br>II. Passage, Pattern, Here<br>III. Sprint, Long, Not",
+          "image": null,
+          "options": [
+            "Only I",
+            "Both II and IV",
+            "Only III",
+            "Only IV",
+            "None of these"
+          ],
+          "correctIndex": 4,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "alpha-numeric-series",
+          "subtopic": "word-pair-formation",
+          "topics": [
+            "alpha-numeric-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) None of these</strong><br>utions (14-18):"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__re-14",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "How many total numbers of persons sit in the row?",
+          "image": null,
+          "options": [
+            "22",
+            "21",
+            "24",
+            "23",
+            "None of these"
+          ],
+          "correctIndex": 0,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "linear-seating",
+          "subtopic": "uncertain-number",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) 22</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__re-15",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "How many persons sit to the right of the one who likes brown<br>color?",
+          "image": null,
+          "options": [
+            "Three",
+            "Two",
+            "Four",
+            "Five",
+            "None of these 5"
+          ],
+          "correctIndex": 2,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "linear-seating",
+          "subtopic": "uncertain-number",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) Four</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__re-16",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "The number of persons sit to the right the one who likes Red is same as the number of persons sit to<br>the left of ___.",
+          "image": null,
+          "options": [
+            "E",
+            "Z",
+            "M",
+            "P",
+            "None of these"
+          ],
+          "correctIndex": 3,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "linear-seating",
+          "subtopic": "uncertain-number",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) P</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__re-17",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "What is the position of E with respect to Q?",
+          "image": null,
+          "options": [
+            "Sixth to the left",
+            "Eight to the left",
+            "Seventh to the left",
+            "Ninth to the right",
+            "Immediate left"
+          ],
+          "correctIndex": 1,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "linear-seating",
+          "subtopic": "uncertain-number",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) Eight to the left</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__re-18",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "Who among the following sits exactly between L and the one who likes yellow color?",
+          "image": null,
+          "options": [
+            "M",
+            "The one who likes red color",
+            "An immediate neighbour of the one who likes brown color",
+            "The one who sits second to the left of M",
+            "None of these"
+          ],
+          "correctIndex": 3,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "linear-seating",
+          "subtopic": "uncertain-number",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) The one who sits second to the left of M</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__re-19",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Statement: Start to think of travelling by train for a holiday. A train journey can give one a better<br>view of places on the way which an air journey cannot give. You can walk around whenever you want, meet<br>other travelers and locals, relax and watch the landscape go peacefully by. Train travel is both a beautiful<br>and affordable way to see the country, and no trip is more scenic than the trip by trains.<br>Conclusions:<br>I. While going for a holiday, people want to enjoy the view of the places on the way.<br>II. People should not travel by air when they are going for a holiday.<br>Which of the following can be concluded from the given statement?",
+          "image": null,
+          "options": [
+            "Only I follows",
+            "Only II follows",
+            "Both I and II follow",
+            "None follows",
+            "Either I or II follows"
+          ],
+          "correctIndex": 3,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "syllogism",
+          "subtopic": "basic-syllogism",
+          "topics": [
+            "syllogism"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) None follows</strong><br>I is an assumption. II is a suggestion but not a conclusion. Hence,<br>neither I nor II follows."
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__re-20",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Statement: World Bank doubles funding to $200 billion to tackle climate change, sending an<br>important signal to the wider global community to do the same.<br>Which of the following can be assumed from the given statement?<br>Assumption: I. Climate change is one of the greatest environmental threat humanity has ever faced and it<br>is harming people and ecosystems around the globe.<br>II. The issue of climate change requires more attention than poverty, corruption and financial crisis, which<br>in turn require more funds.",
+          "image": null,
+          "options": [
+            "Only II",
+            "Either I or II",
+            "Only I",
+            "Neither I nor II",
+            "Both I and II"
+          ],
+          "correctIndex": 2,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "critical-reasoning",
+          "topic": "assumption",
+          "subtopic": "implicit-assumption",
+          "topics": [
+            "assumption"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) Only I</strong><br>Assumption I can be assumed from the given statement as the<br>reason behind increase in funding can be the alarming challenge of<br>climate change which require more focus and fund to deal with it.<br>Assumption II can’t be assumed from the given statement as we can’t<br>compare the problem of climate change with other global issues.<br>Solutions (21-23):"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__re-21",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "Statements: Only a few office are house.<br>No house is school.<br>All school are cabin.<br>Conclusions:<br>I. Some school are not house<br>II. All office are cabin is a possibility",
+          "image": null,
+          "options": [
+            "If only conclusion I follows.",
+            "If only conclusion II follows.",
+            "If either conclusion I or II follows.",
+            "If neither conclusion I nor II follows.",
+            "If both conclusions I and II follow."
+          ],
+          "correctIndex": 4,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "syllogism",
+          "subtopic": "only-a-few",
+          "topics": [
+            "syllogism"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) If both conclusions I and II follow.</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__re-22",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "Statements: All vehicle are bus.<br>All bus are bike.<br>Only a few scooter are bike.<br>Conclusions:<br>I. All sooter can be bike<br>II. Some bus are not vehicle",
+          "image": null,
+          "options": [
+            "If only conclusion I follows.",
+            "If only conclusion II follows.",
+            "If either conclusion I or II follows.",
+            "If neither conclusion I nor II follows.",
+            "If both conclusions I and II follow."
+          ],
+          "correctIndex": 3,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "syllogism",
+          "subtopic": "only-a-few",
+          "topics": [
+            "syllogism"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) If neither conclusion I nor II follows.</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__re-23",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "Statements: Only game are play.<br>Some game are sport.<br>No sport is team.<br>Conclusions:<br>I. All team are not game<br>II. Some sport are not play",
+          "image": null,
+          "options": [
+            "If only conclusion I follows.",
+            "If only conclusion II follows.",
+            "If either conclusion I or II follows.",
+            "If neither conclusion I nor II follows.",
+            "If both conclusions I and II follow."
+          ],
+          "correctIndex": 1,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "syllogism",
+          "subtopic": "either-or",
+          "topics": [
+            "syllogism"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) If only conclusion II follows.</strong><br>Solutions (24-28):<br>Month<br>Persons<br>City<br>January<br>Z<br>Udaipur<br>February<br>A<br>Jaipur<br>March<br>S<br>Bhopal<br>April<br>Q<br>Pune<br>May<br>V<br>Bangalore<br>June<br>B<br>Raipur<br>August<br>D<br>Chennai<br>October<br>L<br>Mumbai"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__re-24",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "Who among the following was born in Bangalore?",
+          "image": null,
+          "options": [
+            "Z",
+            "V",
+            "D",
+            "L",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "month-date-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) V</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__re-25",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "How many persons were born before Q?",
+          "image": null,
+          "options": [
+            "Two",
+            "Four",
+            "Three",
+            "Five",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "month-date-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) Three</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__re-26",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "How many persons were born between Z and the one who was born in August?",
+          "image": null,
+          "options": [
+            "Three",
+            "Four",
+            "Six",
+            "Five",
+            "None of these"
+          ],
+          "correctIndex": 3,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "month-date-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) Five</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__re-27",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "The one born in February was born in which of the following city?",
+          "image": null,
+          "options": [
+            "Jaipur",
+            "Raipur",
+            "Pune",
+            "Bhopal",
+            "None of these"
+          ],
+          "correctIndex": 0,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "month-date-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) Jaipur</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__re-28",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "Four among the following five pairs are alike in a certain way so they belong to a group, which among<br>the following does not belong to the group?",
+          "image": null,
+          "options": [
+            "March-S",
+            "L-Mumbai",
+            "April-Pune",
+            "Z-Bhopal",
+            "June-B 8"
+          ],
+          "correctIndex": 3,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "month-date-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) Z-Bhopal</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__re-29",
+          "passageId": null,
+          "type": "mcq",
+          "text": "You have to take the given statements to be true even if they seem to be at variance with commonly<br>known facts. Read all the conclusions and then decide which of the given conclusions logically follows from<br>the given statements disregarding commonly known facts.<br>Statements: Only Doraemon is Panda. Some Shinchan is Doraemon. Only a few Shinchan is Pikachu. No<br>Pikachu is Popeye.<br>Conclusions:<br>I. No Shinchan is Panda<br>II. All Doraemon being Pikachu is a possibility<br>III. Some Shinchan being Popeye is a possibility",
+          "image": null,
+          "options": [
+            "Only I follows",
+            "Only III follows",
+            "Both I and III follow",
+            "All I, II and III follow",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "syllogism",
+          "subtopic": "only-a-few",
+          "topics": [
+            "syllogism"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) Both I and III follow</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__re-30",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Study the following information in which a statement is followed by five conclusions, read carefully<br>and answer the question below-<br>Other than being an essential source of water for Indian agriculture, the monsoon plays a critical role in<br>flushing out pollutants over Asia. However, recently increased pollution — particularly from coal burning<br>— could potentially weaken this ability of the monsoon.<br>Which of the following can be deduced from the given statement?",
+          "image": null,
+          "options": [
+            "The unusually high concentration of particulate matter in the last few days in India clearly shows that air pollution is emerging as a big problem.",
+            "As the climate gets warmer and frequency of rains reduces, such spurts in coarse particles making breathing difficult will become a new normal and the government is not waking up to the alarm.",
+            "Both the periodicity and duration of dry spells in the country were rising as total rainfall events in a year had fallen even though the average rainfall in a year has not changed much, a direct consequence of climate change.",
+            "The annual average rainfall has remained the same because the frequency of heavy downpours increased in the past two decades.",
+            "The air quality in the region deteriorated because of dust storms in western India, particularly Rajasthan."
+          ],
+          "correctIndex": 0,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "syllogism",
+          "subtopic": "basic-syllogism",
+          "topics": [
+            "syllogism"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) The unusually high concentration of particulate matter in the last few days in India clearly shows that air pollution is emerging as a big problem.</strong><br>Only statement (a) can be deduced from the given statement as by burning the coal the concentration<br>of its particles is increased which lead to excessive amount of air pollution. But for others (b) and (e) can<br>be assumed but cannot be deduced. While for (c) and (d) the amount of average rainfall and its consistency<br>in not directly given in the statement."
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__re-31",
+          "passageId": null,
+          "type": "mcq",
+          "text": "If 1 is subtracted from all the odd digits and 2 is added to all the even digits then, which is the 2nd<br>highest number among the given options?",
+          "image": null,
+          "options": [
+            "23649535",
+            "49274956",
+            "21937536",
+            "75312645",
+            "34274654 9"
+          ],
+          "correctIndex": 3,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "year-age-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) 75312645</strong><br>75312645<br>64204864<br>Solutions (32-36):<br>Designation Persons<br>Animal<br>GM<br>V<br>Lion<br>MD<br>Q<br>Ostrich<br>DGM<br>S<br>Snack<br>AGM<br>P<br>Zebra<br>MG<br>U<br>Eagle<br>AM<br>W<br>Tiger<br>SO<br>R<br>Elephant<br>CL<br>T<br>Giraffe"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__re-32",
+          "passageId": "p7",
+          "type": "mcq",
+          "text": "How many persons junior to P?",
+          "image": null,
+          "options": [
+            "One",
+            "More than three",
+            "Two",
+            "None",
+            "Three"
+          ],
+          "correctIndex": 1,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "year-age-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) More than three</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__re-33",
+          "passageId": "p7",
+          "type": "mcq",
+          "text": "Who among the following likes Elephant?",
+          "image": null,
+          "options": [
+            "U",
+            "S",
+            "R",
+            "Q",
+            "V"
+          ],
+          "correctIndex": 2,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "year-age-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) R</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__re-34",
+          "passageId": "p7",
+          "type": "mcq",
+          "text": "Who among the following is just senior to P?",
+          "image": null,
+          "options": [
+            "The one who is MD",
+            "The one who likes Snack",
+            "Q",
+            "The one who likes Eagle",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "year-age-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) The one who likes Snack</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__re-35",
+          "passageId": "p7",
+          "type": "mcq",
+          "text": "Four of the following five are alike in a certain way and so form a group. Find the one who does not<br>belong to that group?",
+          "image": null,
+          "options": [
+            "S-Tiger",
+            "V-Zebra",
+            "Snack-eagle",
+            "T-Eagle",
+            "U-Ostrich 10"
+          ],
+          "correctIndex": 2,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "year-age-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) Snack-eagle</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__re-36",
+          "passageId": "p7",
+          "type": "mcq",
+          "text": "Who among the following is SO?",
+          "image": null,
+          "options": [
+            "P",
+            "U",
+            "R",
+            "W",
+            "T"
+          ],
+          "correctIndex": 2,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "year-age-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) R</strong><br>utions (37-39):"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__re-37",
+          "passageId": "p8",
+          "type": "mcq",
+          "text": "Eight persons sit in a row facing to the north. How many persons sit left of A?<br>Statements:<br>I. A sits immediate left of B. Three persons sit between A and D.<br>II. E sits 2nd to the left of D. More than two persons sit between B and D.",
+          "image": null,
+          "options": [
+            "If the data in statement I alone are sufficient",
+            "If the data in statement II alone are sufficient",
+            "If the data either in statement I alone or statement II alone are sufficient to answer",
+            "If the data given in both I and II together are not sufficient",
+            "If the data in both the statements I and II together are necessary to answer"
+          ],
+          "correctIndex": 4,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "linear-seating",
+          "subtopic": "single-row",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) If the data in both the statements I and II together are necessary to answer</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__re-38",
+          "passageId": "p8",
+          "type": "mcq",
+          "text": "Six persons sit around a circular table facing to the centre. Who among the following sits immediate<br>right of D?<br>Statements:<br>I. Two persons sit between A and B. E faces F, who is an immediate neighbour of A. C sits immediate right<br>of B.<br>II. E is not and immediate neighbour of B. B sits 3rd to the left of A. C sits immediate left of D, who is not an<br>immediate neighbour of A.",
+          "image": null,
+          "options": [
+            "If the data in statement I alone are sufficient",
+            "If the data in statement II alone are sufficient",
+            "If the data either in statement I alone or statement II alone are sufficient to answer",
+            "If the data given in both I and II together are not sufficient",
+            "If the data in both the statements I and II together are necessary to answer"
+          ],
+          "correctIndex": 2,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "circular-seating",
+          "subtopic": "facing-center",
+          "topics": [
+            "circular-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) If the data either in statement I alone or statement II alone are sufficient to answer</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__re-39",
+          "passageId": "p8",
+          "type": "mcq",
+          "text": "In a certain code language. What is the code for “phase one”?<br>Statements:<br>I. “student phase exam” is coded as “ml ny ts” and “number one rank” is coded as “qs tr py”<br>II. “student rank matter” is coded as “ny gp mp” and “rank one student” is coded as “qs py ny”",
+          "image": null,
+          "options": [
+            "If the data in statement I alone are sufficient",
+            "If the data in statement II alone are sufficient",
+            "If the data either in statement I alone or statement II alone are sufficient to answer",
+            "If the data given in both I and II together are not sufficient",
+            "If the data in both the statements I and II together are necessary to answer"
+          ],
+          "correctIndex": 3,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "coding-decoding",
+          "subtopic": "chinese-substitution",
+          "topics": [
+            "coding-decoding"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) If the data given in both I and II together are not sufficient</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__re-40",
+          "passageId": null,
+          "type": "mcq",
+          "text": "In the questions given below, a statement is given, followed by two conclusions. You have to read the<br>statement and decide which of the given conclusions can be drawn from the given statement.<br>Statement: More houses in city X have lifts in them as compared to the houses in city Y.<br>I. People of city X are too lazy.<br>II. People of city X are richer than the people of city Y.",
+          "image": null,
+          "options": [
+            "Only I",
+            "Only II",
+            "Both I and II",
+            "Either I or II",
+            "None of these 11"
+          ],
+          "correctIndex": 4,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "syllogism",
+          "subtopic": "basic-syllogism",
+          "topics": [
+            "syllogism"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) None of these 11</strong><br>More lifts in city X than city Y could be due to the differences in the average heights of the buildings or<br>the difference in the total number of houses of the two cities. So, neither I nor II can be concluded from<br>given statement."
+        }
+      ]
+    },
+    {
+      "id": "qa",
+      "name": "Quantitative Aptitude",
+      "durationMinutes": 35,
+      "passages": [
+        {
+          "id": "p1",
+          "title": "Directions (Q1–Q6)",
+          "text": "In the given questions, two quantities are given, one as ‘Quantity 1’ and another as<br>‘Quantity 2’. You have to determine relationship between two quantities and choose the appropriate<br>option:<br>(a) Quantity 1 > Quantity 2<br>(b) Quantity 1 ≥ Quantity 2<br>(c) Quantity 2 > Quantity 1<br>(d) Quantity 2 ≥ Quantity 1<br>(e) Quantity 1 = Quantity 2 or Relation cannot be established"
+        },
+        {
+          "id": "p2",
+          "title": "Directions (Q11–Q15)",
+          "text": "Find out the missing term in given series:"
+        },
+        {
+          "id": "p3",
+          "title": "Directions (Q16–Q20)",
+          "text": "The following table shows the quantity of wheat distributed by the whole seller to five<br>different shopkeepers; A, B, C, D and E. Total quantity of the wheat was 6000 kg.<br>Shopkeeper<br>Cumulative quantity (%)<br>Percentage of quantity sold out of available<br>quantity with shopkeeper<br>A<br>20%<br>75%<br>B<br>42%<br>70%<br>C<br>57%<br>25%<br>D<br>82%<br>15%<br>E<br>100%<br>50%"
+        },
+        {
+          "id": "p4",
+          "title": "Directions (Q21–Q25)",
+          "text": "Read the given data carefully and answer the following questions.<br>A recruitment drive is organized by three companies i.e. A, B and C. The number of vacancies released by<br>A, B and C are 2, 4 and 1 respectively. The number of candidates, who got interview call for each post in<br>company A are 24, that for company B are 2x and for company C, this number is x. The total number of<br>candidates applied in company C is one fourth of the total number of candidates applied in company B and<br>three fifth of the total number of candidates applied in company A. Difference between number of<br>candidates got interview call in company B and company C is 105."
+        },
+        {
+          "id": "p5",
+          "title": "Directions (Q26–Q30)",
+          "text": "The line graph shows the total number of students enrolled in five different years for<br>yearly examination and students are consider as passed/ qualified if they pass in at least one subject.<br>Note: Total students enrolled = Students passed + students not passed.<div style=\"overflow-x:auto;margin:10px 0;\"><div style=\"font-size:0.92em;font-weight:600;margin-bottom:4px;\">Note: Source PDF line-graph image was blanked out; exact values recovered from the PDF solution key (Q66–Q70).</div><table class=\"data-tbl\"><thead><tr><th>Year</th><th>Students Enrolled</th><th>Students Passed</th><th>Students Not Passed</th></tr></thead><tbody><tr><td><strong>2012</strong></td><td>200</td><td>90</td><td>110</td></tr><tr><td><strong>2013</strong></td><td>—</td><td>75</td><td>—</td></tr><tr><td><strong>2014</strong></td><td>—</td><td>120</td><td>—</td></tr><tr><td><strong>2015</strong></td><td>250</td><td>110</td><td>140</td></tr><tr><td><strong>2016</strong></td><td>450</td><td>150</td><td>300</td></tr></tbody></table></div>"
+        },
+        {
+          "id": "p6",
+          "title": "Directions (Q36–Q40)",
+          "text": "In each of these questions, two equations (I) and (II) are given, You have to solve<br>both the equations and give answer."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ibps-rrb-po-mains-2021__qa-01",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Three containers A, B and C have equal quantity of milk and water mixture, in ratio 2: 3, 3: 4 and 4: 5<br>respectively mixed in container Y.<br>Quantity 1: concentration of water in container Y.<br>Quantity 2: concentration of water in container X (milk and water mixture), which has 75% milk.",
+          "image": null,
+          "options": [
+            "Quantity 1 > Quantity 2",
+            "Quantity 1 ≥ Quantity 2",
+            "Quantity 2 > Quantity 1",
+            "Quantity 2 ≥ Quantity 1",
+            "Quantity 1 = Quantity 2 or Relation cannot be established"
+          ],
+          "correctIndex": 0,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "mixtures-alligation",
+          "subtopic": "alligation-rule",
+          "topics": [
+            "mixtures-alligation"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) Quantity 1 > Quantity 2</strong><br>Let quantity of mixture in each container i.e. A, B and C be 315 liter.<br>Quantity of milk in container A =<br>5 × 315 = 126 liter<br>Quantity of water in container A = 315 −126 = 189 liter<br>Quantity of milk in container B =<br>7 × 315 = 135 liter<br>Quantity of water in container B = 315 −135 = 180 liter<br>Quantity of milk in container C =<br>9 × 315 = 140 liter<br>Quantity of water in container C = 315 −140 = 175 liter<br>Quantity I:<br>Concentration of water in container Y =<br>189+180+175<br>315×3<br>× 100<br>≈57%<br>Quantity 2:<br>Concentration of water in container X = 25%<br>So, quantity I > quantity II"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__qa-02",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Quantity 1: (p2 −p) (q2 −q)<br>Quantity 2: (pq−p2) (q2 −q)<br>Given, p&lt; 0 &lt; q&lt; 1",
+          "image": null,
+          "options": [
+            "Quantity 1 > Quantity 2",
+            "Quantity 1 ≥ Quantity 2",
+            "Quantity 2 > Quantity 1",
+            "Quantity 2 ≥ Quantity 1",
+            "Quantity 1 = Quantity 2 or Relation cannot be established"
+          ],
+          "correctIndex": 2,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "percentages",
+          "subtopic": "basic-percent",
+          "topics": [
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) Quantity 2 > Quantity 1</strong><br>Quantity 1:<br>(p2 −p) = +ive (as p is negative)<br>(q2 −q) = −ive (as 0 &lt; q &lt; 1, so q2 &lt; q)<br>Quantity 1: (+ive)(-ive) = -ive<br>Quantity 2:<br>(pq −p2) = −ive<br>So, quantity 2: (-ive ) (-ive) =+ive<br>So, quantity 2 > quantity 1"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__qa-03",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "x2−b2<br>+ ab= ax; given x, a and b are positive integers.<br>Quantity 1: value of a<br>Quantity 2: value of b",
+          "image": null,
+          "options": [
+            "Quantity 1 > Quantity 2",
+            "Quantity 1 ≥ Quantity 2",
+            "Quantity 2 > Quantity 1",
+            "Quantity 2 ≥ Quantity 1",
+            "Quantity 1 = Quantity 2 or Relation cannot be established"
+          ],
+          "correctIndex": 4,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "percentages",
+          "subtopic": "basic-percent",
+          "topics": [
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) Quantity 1 = Quantity 2 or Relation cannot be established</strong><br>x2−b2<br>= ax −ab<br>(x + b)(x −b) = 2a(x −b)<br>x + b = 2a<br>So, value of quantity 1 and quantity 2 cannot be determined."
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__qa-04",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Train A of length 100 meter travelling at 50 kmph running in same direction overtakes train B of<br>length 120 meter in 60 seconds.<br>Quantity 1: speed of train B (in kmph)<br>Quantity 2: 40",
+          "image": null,
+          "options": [
+            "Quantity 1 > Quantity 2",
+            "Quantity 1 ≥ Quantity 2",
+            "Quantity 2 > Quantity 1",
+            "Quantity 2 ≥ Quantity 1",
+            "Quantity 1 = Quantity 2 or Relation cannot be established"
+          ],
+          "correctIndex": 2,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "tsd-boats-races",
+          "subtopic": "trains",
+          "topics": [
+            "tsd-boats-races"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) Quantity 2 > Quantity 1</strong><br>Quantity 1:<br>50 −speed of train B =<br>60 ×<br>50 −speed of train B =<br>Speed of train B = 50 −<br>=<br>5 = 36.8 kmph<br>So, quantity 2 > quantity 1"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__qa-05",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Quantity 1: x; x3 −2x2 −x+ 2 = 0<br>Quantity 2: a+ 3 = 0, hence, value of ’a’.",
+          "image": null,
+          "options": [
+            "Quantity 1 > Quantity 2",
+            "Quantity 1 ≥ Quantity 2",
+            "Quantity 2 > Quantity 1",
+            "Quantity 2 ≥ Quantity 1",
+            "Quantity 1 = Quantity 2 or Relation cannot be established"
+          ],
+          "correctIndex": 0,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "percentages",
+          "subtopic": "basic-percent",
+          "topics": [
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) Quantity 1 > Quantity 2</strong><br>Quantity 1: x3 −2x2 −x + 2 = 0<br>x2(x −2) −1(x −2) = 0<br>(x2 −1)(x −2) = 0<br>(x + 1)(x −1)(x −2) = 0<br>x = −1, 1, 2<br>Quantity 2: a + 3 = 0<br>a = −3<br>So, quantity 1 > quantity 2"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__qa-06",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Given, 1 ≤p≤2; 2 ≤q≤3<br>Quantity 1: q2 + 2pq<br>Quantity 2: 2{pq(p2 + 2pq) + 1}",
+          "image": null,
+          "options": [
+            "Quantity 1 > Quantity 2",
+            "Quantity 1 ≥ Quantity 2",
+            "Quantity 2 > Quantity 1",
+            "Quantity 2 ≥ Quantity 1",
+            "Quantity 1 = Quantity 2 or Relation cannot be established"
+          ],
+          "correctIndex": 2,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "percentages",
+          "subtopic": "basic-percent",
+          "topics": [
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) Quantity 2 > Quantity 1</strong><br>Min. and max. value of p is 1 and 2 respectively.<br>And min. and max. value of q is 2 and 3 respectively.<br>Quantity 1:<br>Min value = 22 + 2 × 1 × 2 = 8<br>Max value = 32 + 2 × 2 × 3 = 21<br>So, quantity 1: lies between 8 and 21.<br>Quantity 2:<br>Min value = 2{1 × 2(12 + 2 × 1 × 2) + 1} = 22<br>Max value = 2{2 × 3(22 + 2 × 2 × 3) + 1} = 194<br>So, quantity 2: lies between 22 and 194.<br>So, quantity 2 > quantity 1"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__qa-07",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Banu invested 25% more than Anu in a joint venture. After 6<br>months from start, both increased their investment in such a way that<br>investment amount became equal for both. If profit share of Banu and<br>Anu at the end of 1 year is in respective ratio of 18: 17, then find by<br>how much percent was investment increased after 6 months by Banu.",
+          "image": null,
+          "options": [
+            "60%",
+            "40%",
+            "125%",
+            "160%",
+            "225% 12"
+          ],
+          "correctIndex": 3,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "profit-loss-discount",
+          "subtopic": "cp-sp-mp",
+          "topics": [
+            "profit-loss-discount"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) 160%</strong><br>Let amount invested by Anu and Banu be 4a and 5a respectively.<br>And further amount invested by Anu and Banu be y and x respectively.<br>So, ratio of profit share of Banu and Anu =<br>= 5a × 6 + (5a + x) × 6 ∶4a × 6 + (4a + y) × 6<br>= (10a + x)(8a + y)<br>ATQ<br>10a+x<br>8a+y =<br>17 …(i)<br>Also given that 5a + x = 4a + y<br>y −x = a ….(ii)<br>From (i) and (ii)<br>x = 8a, y = 9a<br>So, required percentage =<br>8a<br>5a × 100 = 160%"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__qa-08",
+          "passageId": null,
+          "type": "mcq",
+          "text": "A person covers 100 km journey into two parts. First part he travelled in AC car and remaining<br>journey he covered on non-AC car. Rent of AC car is Rs.7 per km and for non-AC car, it is Rs.3 per km. If he<br>paid total rent of Rs.340, then find the distance travelled by non-AC car?",
+          "image": null,
+          "options": [
+            "10 km",
+            "90 km",
+            "40 km",
+            "60 km",
+            "80 km"
+          ],
+          "correctIndex": 1,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "percentages",
+          "subtopic": "basic-percent",
+          "topics": [
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 90 km</strong><br>Let distance travelled by person in non-AC car be D km.<br>ATQ<br>(100 −D) × 7 + D × 3 = 340<br>700 −7D + 3D = 340<br>4D = 360<br>D = 90"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__qa-09",
+          "passageId": null,
+          "type": "mcq",
+          "text": "A rectangle ABCD is given, whose sides AB and CD are equal. It is given that BC = X and CD = 2X+5. If<br>area of rectangle is 168 sq. cm., then find the length of AB.",
+          "image": null,
+          "options": [
+            "17 cm",
+            "21 cm",
+            "15 cm",
+            "23 cm",
+            "CND"
+          ],
+          "correctIndex": 1,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "geometry",
+          "topic": "mensuration-2d-3d",
+          "subtopic": "2d-area-perimeter",
+          "topics": [
+            "mensuration-2d-3d"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 21 cm</strong><br>Area of rectangle = X(2X + 5) = 168<br>2X2 + 5X −168 = 0<br>2X2 −16X + 21X −168 = 0<br>2X(X −8) + 21(X −8)<br>(2X + 21)(X −8) = 0<br>X = 8<br>So, AB = CD = 2 × 8 + 5 = 21 cm"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__qa-10",
+          "passageId": null,
+          "type": "mcq",
+          "text": "A person spent 16% of his income on books from the remaining he spent on travelling and tuition in<br>the ratio of 4: 3. If difference of money spent on travelling and tuition is Rs.602, then find his approximate<br>income.",
+          "image": null,
+          "options": [
+            "Rs.5000",
+            "Rs.4000",
+            "Rs.6000",
+            "Rs.6500",
+            "Rs.5500"
+          ],
+          "correctIndex": 0,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "ratio-proportion",
+          "subtopic": "ratios",
+          "topics": [
+            "ratio-proportion"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) Rs.5000</strong><br>Let total income of person be Rs.100a.<br>Amount spent on books = 16a<br>Amount spent on travelling = (100a −16a) ×<br>7 = 48a<br>Amount spent on tuition = 84a −48a = 36a<br>ATQ<br>48a −36a = 602<br>a ≈50<br>So, approximate income = 100a ≈Rs. 5000"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__qa-11",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "60.75, ?, 27, 18, 12, 8",
+          "image": null,
+          "options": [
+            "45.45",
+            "48.25",
+            "40.5",
+            "42",
+            "50.2"
+          ],
+          "correctIndex": 2,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "percentages",
+          "subtopic": "basic-percent",
+          "topics": [
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 40.5</strong><br>Pattern of the given series:<br>60.75 ×<br>3 = 40.5<br>40.5 ×<br>3 = 27<br>27 ×<br>3 = 18<br>18 ×<br>3 = 12<br>12 ×<br>3 = 8"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__qa-12",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "8, 5, 7, 13.5, 31, ?",
+          "image": null,
+          "options": [
+            "82.5",
+            "67.25",
+            "72.25",
+            "85.75",
+            "91.5 13"
+          ],
+          "correctIndex": 0,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "sequences-series",
+          "subtopic": "number-series-missing-wrong",
+          "topics": [
+            "sequences-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) 82.5</strong><br>The pattern of the series is:<br>8 × 0.5 + 1 = 5<br>5 × 1 + 2 = 7<br>7 × 1.5 + 3 = 13.5<br>13.5 × 2 + 4 = 31<br>31 × 2.5 + 5 = 82.5"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__qa-13",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "209, ?, 217, 187, 255, 125",
+          "image": null,
+          "options": [
+            "203",
+            "207",
+            "196",
+            "202",
+            "199"
+          ],
+          "correctIndex": 1,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "sequences-series",
+          "subtopic": "number-series-missing-wrong",
+          "topics": [
+            "sequences-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 207</strong><br>The pattern of the series is:<br>209 −(13 + 1) = 207<br>207 + (23 + 2) = 217<br>217 −(33 + 3) = 187<br>187 + (43 + 4) = 255<br>255 −(53 + 5) = 125"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__qa-14",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "3, 6, 12, 36, 180, ?",
+          "image": null,
+          "options": [
+            "1188",
+            "1264",
+            "1354",
+            "1292",
+            "1332"
+          ],
+          "correctIndex": 4,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "sequences-series",
+          "subtopic": "number-series-missing-wrong",
+          "topics": [
+            "sequences-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) 1332</strong><br>The pattern of the series is:"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__qa-15",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "9, 28, 55, 66, 101, ?",
+          "image": null,
+          "options": [
+            "103",
+            "108",
+            "104",
+            "111",
+            "124"
+          ],
+          "correctIndex": 2,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "sequences-series",
+          "subtopic": "number-series-missing-wrong",
+          "topics": [
+            "sequences-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 104</strong><br>The pattern of the series is:<br>Sol (56-60):<br>Shopkeeper<br>Quantity of<br>wheat (in kg)<br>Sold Quantity (in<br>kg)<br>Unsold quantity<br>(in kg)<br>A<br>100 × 6000<br>= 1200<br>100 × 1200<br>= 900<br>B<br>42 −20<br>× 6000<br>= 1320<br>100 × 1320<br>= 924<br>C<br>57 −42<br>× 6000<br>= 900<br>100 × 900<br>= 225<br>D<br>82 −57<br>× 6000<br>= 1500<br>100 × 1500<br>= 225<br>1275<br>E<br>100 −82<br>× 6000<br>= 1080<br>100 × 1080<br>= 540<br>Total<br>6000<br>2814<br>3186"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__qa-16",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "Wheat (in kg) sold by B is how much percentage more/less than that by D.",
+          "image": null,
+          "options": [
+            "540%",
+            "450%",
+            "380%",
+            "311%",
+            "420% 14"
+          ],
+          "correctIndex": 3,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "tables",
+          "subtopic": "percentage-tables",
+          "topics": [
+            "tables",
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) 311%</strong><br>Required percentage =<br>924−225<br>× 100<br>≈311%"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__qa-17",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "If shopkeeper F buys unsold wheat of shopkeeper C. Further, he sold 1/3rd part at cost price and<br>remaining at the 20% profit. What is the total profit for shopkeeper F given C sold his unsold wheat at Rs.10<br>per kg to F.",
+          "image": null,
+          "options": [
+            "Rs.900",
+            "Rs.840",
+            "Rs.750",
+            "Rs.960",
+            "Rs.1050"
+          ],
+          "correctIndex": 0,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "tables",
+          "subtopic": "percentage-tables",
+          "topics": [
+            "tables",
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) Rs.900</strong><br>Total cost of wheat for shopkeeper F = 10 × 675 = Rs. 6750<br>Total selling price of wheat for shopkeeper F = 10 × 225 + 12 × 450 = Rs. 7650<br>So, required profit = 7650 −6750 = Rs. 900"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__qa-18",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "What is the average quantity of wheat possessing together by all the shopkeeper that was not sold?",
+          "image": null,
+          "options": [
+            "673.2 kg",
+            "702.6 kg",
+            "637.2 kg",
+            "718.4 kg",
+            "654.8 kg"
+          ],
+          "correctIndex": 2,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "tables",
+          "subtopic": "percentage-tables",
+          "topics": [
+            "tables",
+            "averages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 637.2 kg</strong><br>Required average =<br>3186<br>= 637.2 kg"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__qa-19",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "If total wheat sold by B is 37.5% more than by shop X and 25% of total available quantity of wheat<br>remain unsold for shop X, then find the ratio of total unsold wheat by shop B to total quantity of wheat<br>available for shop X?",
+          "image": null,
+          "options": [
+            "7 : 15",
+            "7 : 18",
+            "7 : 16",
+            "7 : 32",
+            "7 : 28"
+          ],
+          "correctIndex": 2,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "tables",
+          "subtopic": "percentage-tables",
+          "topics": [
+            "tables",
+            "ratio-proportion"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 7 : 16</strong><br>Total wheat sold by X = 924×<br>11 = 672<br>Total quantity of wheat available for shop X = 672 ×<br>75 = 896<br>Required ratio = 392 : 896= 7 : 16"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__qa-20",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "Total wheat sold by E is what percent more than total unsold wheat by A?",
+          "image": null,
+          "options": [
+            "100%",
+            "44.44%",
+            "75%",
+            "80%",
+            "60%"
+          ],
+          "correctIndex": 3,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "tables",
+          "subtopic": "percentage-tables",
+          "topics": [
+            "tables",
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) 80%</strong><br>Required percentage =<br>540−300<br>× 100<br>=<br>300 × 100 = 80%<br>Sol (61-65):<br>Total candidates got interview call in company A = 24 × 2 = 48<br>Total candidates got interview call in company B = 2x × 4 = 8x<br>Total candidates got interview call in company C = x = x<br>And, 8x −x = 7x = 105<br>x = 15<br>Let candidates applied in company C = 3a<br>Candidates applied in company B = 12a<br>Candidates applied in company A = 5a"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__qa-21",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "What is the ratio between the number of candidates who got interview calls in company B and that<br>in company C?",
+          "image": null,
+          "options": [
+            "4: 1",
+            "7: 1",
+            "9: 2",
+            "8: 1",
+            "None of these"
+          ],
+          "correctIndex": 3,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "ratio-proportion",
+          "subtopic": "ratios",
+          "topics": [
+            "ratio-proportion"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) 8: 1</strong><br>Required ratio =<br>= 8: 1"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__qa-22",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "What is the average number of the candidates from these companies who got interview calls?",
+          "image": null,
+          "options": [
+            "57",
+            "53",
+            "59",
+            "63",
+            "61"
+          ],
+          "correctIndex": 4,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "averages",
+          "subtopic": "age-problems",
+          "topics": [
+            "averages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) 61</strong><br>Required average =<br>48+120+15<br>=<br>3 = 61"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__qa-23",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "Total number of candidates who applied for company B is what percent more or less than that for<br>company C?",
+          "image": null,
+          "options": [
+            "300%",
+            "140%",
+            "40%",
+            "200%",
+            "350%"
+          ],
+          "correctIndex": 0,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "percentages",
+          "subtopic": "basic-percent",
+          "topics": [
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) 300%</strong><br>Required percentage =<br>12a−3a<br>3a<br>× 100<br>= 300%"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__qa-24",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "Out of the total number of candidates who got interview call from company A, 75% are females and<br>after recruitment process, company A allotted its posts to male and female equally. Find the number of<br>female candidates who did not get job in that company.",
+          "image": null,
+          "options": [
+            "11",
+            "34",
+            "13",
+            "35",
+            "37"
+          ],
+          "correctIndex": 3,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "percentages",
+          "subtopic": "basic-percent",
+          "topics": [
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) 35</strong><br>Total male candidates got interview call in company A =<br>4 = 12<br>Total female candidates got interview call in company A = 48 −12 = 36<br>As two candidates are selected for job and male and female candidates in are equal. So, number of male<br>candidate and female candidates selected are 1 each.<br>So, number of female candidates who did not got the job = 36 −1 = 35"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__qa-25",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "Number of candidates who got interview call from company B is<br>what percentage of candidate who got interview call from company A<br>and company C together.",
+          "image": null,
+          "options": [
+            "90%",
+            "180%",
+            "170%",
+            "190%",
+            "200% 16"
+          ],
+          "correctIndex": 3,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "averages",
+          "subtopic": "age-problems",
+          "topics": [
+            "averages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) 190%</strong><br>Required % =<br>48+15 × 100 ≈190%"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__qa-26",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "In 2016, out of the total students, who did not pass the exam, 20% re apply for the exam in 2017. (In<br>2017 total students enrolled = reapplied from 2016 + new applicants). The ratio between students passed<br>in 2013 and 2017 is 3: 2. Out of the total passed students in 2017, 96% are new applicants, then find the<br>number of re-applied students from 2016 who did not pass in 2017.",
+          "image": null,
+          "options": [
+            "2",
+            "48",
+            "54",
+            "58",
+            "52"
+          ],
+          "correctIndex": 3,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "line-chart",
+          "topics": [
+            "bar-line-pie",
+            "ratio-proportion"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) 58</strong><br>Re applied students from 2016 = (450 −150) ×<br>100 = 60<br>Students passed in 2017 = 75 ×<br>3 = 50<br>New applicants in 2017, out of passed students = 50 ×<br>100 = 48<br>Number of re applied students who passed in exam in 2017 = 50 −48 = 2<br>So, no. of re applied students who didn’t pass in exam in 2017 = 60 −2<br>= 58"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__qa-27",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "In 2012, there were three subjects i.e. A, B and C in syllabus. 20% students passed in subject A only,<br>30% students passed in subject B only and 20% students passed in subject C only. If number of students<br>passed in all three subjects was 9, then find the number of students who passed in exactly two subjects.",
+          "image": null,
+          "options": [
+            "18",
+            "27",
+            "9",
+            "15",
+            "36"
+          ],
+          "correctIndex": 0,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "line-chart",
+          "topics": [
+            "bar-line-pie",
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) 18</strong><br>Number of students passed in subject A =<br>100 × 90 = 18<br>Number of students passed in subject B =<br>100 × 90 = 27<br>Number of students passed in subject C =<br>100 × 90 = 18<br>So, number of students who passed in exactly two subjects = 90 −18 −27 −18 −9<br>= 18"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__qa-28",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "What was the average number of students, who did not pass in 2012 and 2016?",
+          "image": null,
+          "options": [
+            "185",
+            "145",
+            "125",
+            "240",
+            "205 200 240 300 250 450 90 75 120 110 150 2012 2013 2014 2015 2016 Total Students Students passed 17"
+          ],
+          "correctIndex": 4,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "line-chart",
+          "topics": [
+            "bar-line-pie",
+            "averages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) 205 200 240 300 250 450 90 75 120 110 150 2012 2013 2014 2015 2016 Total Students Students passed 17</strong><br>Required average =<br>[(200−90)+(450−150)]<br>= 205"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__qa-29",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "What was the ratio between number of students, who did not pass in 2012 to number of passed<br>students in 2015?",
+          "image": null,
+          "options": [
+            "1: 2",
+            "2: 3",
+            "1: 1",
+            "4: 3",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "line-chart",
+          "topics": [
+            "bar-line-pie",
+            "ratio-proportion"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 1: 1</strong><br>Required ratio =<br>200−90<br>= 1: 1"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__qa-30",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "Total number of passed students in 2013 and 2014 together is what percentage more/less than<br>number of failed students in 2012 and 2015 together?",
+          "image": null,
+          "options": [
+            "24%",
+            "20%",
+            "22%",
+            "26%",
+            "32%"
+          ],
+          "correctIndex": 2,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "line-chart",
+          "topics": [
+            "bar-line-pie",
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 22%</strong><br>Total number of passed students in 2013 and 2014 together = 75 + 120 = 195<br>Total number of failed students in 2012 and 2015 together = (200 −90) + (150 −110)<br>= 110 + 140 = 250<br>Required percentage =<br>250−195<br>× 100 = 22%"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__qa-31",
+          "passageId": null,
+          "type": "mcq",
+          "text": "X men can complete a piece of work in 41 days and (X+40) men can complete the same piece of work<br>in 20 days less than that of days taken by X men. Find the value of X.",
+          "image": null,
+          "options": [
+            "42",
+            "48",
+            "54",
+            "36",
+            "39"
+          ],
+          "correctIndex": 0,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "time-work-pipes",
+          "subtopic": "efficiency",
+          "topics": [
+            "time-work-pipes"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) 42</strong><br>ATQ<br>X × 41 = (X + 40)(41 −20)<br>41X = 21X + 840<br>X =<br>20 = 42"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__qa-32",
+          "passageId": null,
+          "type": "mcq",
+          "text": "A’s age, 8 years hence, will be twice the B’s present age. C’s age 6 years ago was equal to the present<br>age of B. Ratio of A’s age 4 years hence and C’s age 6 years hence is 9: 8. Find B’s age 8 years ago.",
+          "image": null,
+          "options": [
+            "24 years",
+            "12 years",
+            "28 years",
+            "18 years",
+            "34 years"
+          ],
+          "correctIndex": 1,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "averages",
+          "subtopic": "age-problems",
+          "topics": [
+            "averages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 12 years</strong><br>A + 8 = 2B …. (i)<br>C −6 = B … (ii)<br>From (i) and (ii)<br>A −2C = −20 …. (iii)<br>A+4<br>C+6 =<br>8A + 32 = 9C + 54<br>8A −9C = 22 … (iv)<br>From (iii) and (iv)<br>C = 26<br>And A = 32, B = 20<br>So, required age = 20 −8 = 12 years"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__qa-33",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Speeds of train A and train B are in the ratio of 3: 4. These trains covered the same distance but<br>difference between respective time taken by them is 21 min. What is the time taken by train A?",
+          "image": null,
+          "options": [
+            "63 min",
+            "105 min",
+            "84 min",
+            "72 min",
+            "96 min 18"
+          ],
+          "correctIndex": 2,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "tsd-boats-races",
+          "subtopic": "trains",
+          "topics": [
+            "tsd-boats-races"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 84 min</strong><br>Let speed of train A and train B be 3x and 4x respectively.<br>Let time taken by train B be ‘T’ min.<br>ATQ<br>3x(T + 21) = 4x × T<br>3T + 63 = 4T<br>T = 63 min<br>So, time taken by train A = 63 + 21 = 84 min"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__qa-34",
+          "passageId": null,
+          "type": "mcq",
+          "text": "The area of four walls of a room is 128 sq. m. If length and breadth of the room are equal and height<br>of the room is 4 m, then find the area of floor. (in sq. m.)",
+          "image": null,
+          "options": [
+            "81",
+            "49",
+            "64",
+            "96",
+            "100"
+          ],
+          "correctIndex": 2,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "geometry",
+          "topic": "mensuration-2d-3d",
+          "subtopic": "2d-area-perimeter",
+          "topics": [
+            "mensuration-2d-3d"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 64</strong><br>Let length, breadth and height of room be l, b and h respectively.<br>ATQ<br>2(lh + bh) = 128<br>2lh = 64 (l = h)<br>l × 4 = 32<br>l = 8<br>So, area of floor = lb = 64 sq. m."
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__qa-35",
+          "passageId": null,
+          "type": "mcq",
+          "text": "A sold a pen to B at a profit of 20%, who further sold it to C at 10% profit. C sold it to D at 33.33%<br>profit. Hence, difference between selling price of pen for A and cost price of pen for D is Rs.280. Find the<br>cost price of pen for C.",
+          "image": null,
+          "options": [
+            "Rs.660",
+            "Rs.840",
+            "Rs.740",
+            "Rs.580",
+            "Rs.780"
+          ],
+          "correctIndex": 0,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "profit-loss-discount",
+          "subtopic": "cp-sp-mp",
+          "topics": [
+            "profit-loss-discount"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) Rs.660</strong><br>Let cost price of pen for A is Rs.5x<br>Selling price of pen for A = Cost price of pen for B = 5x ×<br>100 = 6x<br>Selling price of pen for B = Cost price of pen for C = 6x ×<br>100 = 6.6x<br>Selling price of pen for C = Cost price of pen for D = 6.6x ×<br>3 = 8.8x<br>ATQ<br>8.8x −6x = 280<br>x = 100<br>So, cost price of pen for C = 6.6x = Rs. 660"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__qa-36",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "I. (5x − 7)<sup>2</sup> = 4 − x(3x − 1)<br>II. (4y − 3)<sup>2</sup> = y(4y − 1) − 1",
+          "image": null,
+          "options": [
+            "x = y or no relation.",
+            "x &lt; y",
+            "x ≤ y",
+            "x > y",
+            "x ≥ y"
+          ],
+          "correctIndex": 4,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "quadratics",
+          "subtopic": "roots-discriminant",
+          "topics": [
+            "quadratics"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) x ≥ y</strong><br>I. (5x – 7)² = 4 – x (3x – 1)<br>25x² + 49 – 70x = 4 – 3x² + x<br>⇒ 28x² – 71x + 45 = 0<br>28x² – 36x – 35x + 45 = 0<br>4x (7x – 9) –5 (7x – 9) = 0<br>(7x – 9) (4x – 5) = 0<br>⇒ x =<br>7 ,<br>II. (4y – 3)² = y (4y – 1) – 1<br>16y² + 9 – 24y = 4y² – y – 1<br>⇒ 12y² –23y +10 = 0<br>12y² – 15y – 8y + 10 = 0<br>3y (4y – 5) –2 (4y – 5) = 0<br>(4y – 5) (3y – 2) = 0<br>⇒ y =<br>4 ,<br>So, x ≥ y."
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__qa-37",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "I. 10x<sup>2</sup> − 29x + 21 = 0<br>II. 2y<sup>2</sup> − 19y + 45 = 0",
+          "image": null,
+          "options": [
+            "x = y or no relation.",
+            "x &lt; y",
+            "x ≤ y",
+            "x > y",
+            "x ≥ y"
+          ],
+          "correctIndex": 1,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "quadratics",
+          "subtopic": "roots-discriminant",
+          "topics": [
+            "quadratics"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) x &lt; y</strong><br>I. 10x² – 29x + 21 = 0<br>10x² – 15x – 14x + 21 = 0<br>5x (2x – 3) –7 (2x – 3) = 0<br>(2x – 3) (5x – 7) = 0<br>⇒ x =<br>2 ,<br>II. 2y² – 19y + 45 = 0<br>2y² – 10y – 9y + 45 = 0<br>2y (y – 5) –9 (y – 5) = 0<br>(y – 5) (2y – 9) = 0<br>⇒ y = 5,<br>So, y > x."
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__qa-38",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "I. x<sup>2</sup> + 13x + 42 = 0<br>II. y<sup>2</sup> + 8y + 12 = 0",
+          "image": null,
+          "options": [
+            "x = y or no relation.",
+            "x &lt; y",
+            "x ≤ y",
+            "x > y",
+            "x ≥ y 19"
+          ],
+          "correctIndex": 2,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "quadratics",
+          "subtopic": "roots-discriminant",
+          "topics": [
+            "quadratics"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) x ≤ y</strong><br>I. x² + 13x + 42 = 0<br>x² + 7x + 6x + 42 = 0<br>x (x + 7) +6 (x + 7) = 0<br>(x + 7) (x + 6) = 0<br>⇒ x = – 7, –6<br>II. y² + 8y + 12 = 0<br>y² + 6y + 2y + 12 = 0<br>y (y + 6) +2 (y + 6) = 0<br>(y + 6) (y + 2) = 0<br>⇒ y = –6, –2<br>So, y ≥ x."
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__qa-39",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "I. 1 = <span class=\"frac\"><span>1</span><span>x</span></span>(2 − <span class=\"frac\"><span>11</span><span>36x</span></span>)<br>II. (<span class=\"frac\"><span>14y</span><span>3</span></span> + <span class=\"frac\"><span>9</span><span>y</span></span>) = 13",
+          "image": null,
+          "options": [
+            "x = y or no relation.",
+            "x &lt; y",
+            "x ≤ y",
+            "x > y",
+            "x ≥ y"
+          ],
+          "correctIndex": 0,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "quadratics",
+          "subtopic": "roots-discriminant",
+          "topics": [
+            "quadratics"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) x = y or no relation.</strong><br>I. 1 =<br>x (2 –<br>36x)<br>1 =<br>x −<br>36x2<br>1 =<br>72x –11<br>36x²<br>36x² = 72x – 11<br>36x² – 72x + 11 = 0<br>36x² – 66x – 6x + 11 = 0<br>6x (6x – 11) –1 (6x – 11) = 0<br>(6x – 11) (6x – 1) = 0<br>⇒ x =<br>6 ,<br>II. (<br>14y<br>3 +<br>y) = 13<br>14y2 + 27<br>3y<br>= 13<br>14y² + 27 = 39y<br>14y² – 39y + 27 = 0<br>14y² – 21y – 18y + 27 = 0<br>7y (2y – 3) –9 (2y – 3) = 0<br>(2y – 3) (7y – 9) = 0<br>⇒ y =<br>2 ,<br>So, no relation can be established between x and y."
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__qa-40",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "I. x + <span class=\"frac\"><span>75</span><span>4x</span></span> = <span class=\"frac\"><span>35</span><span>4</span></span><br>II. 1 + <span class=\"frac\"><span>32</span><span>y<sup>2</sup></span></span> = <span class=\"frac\"><span>34</span><span>3y</span></span>",
+          "image": null,
+          "options": [
+            "x = y or no relation.",
+            "x &lt; y",
+            "x ≤ y",
+            "x > y",
+            "x ≥ y"
+          ],
+          "correctIndex": 1,
+          "difficulty": "hard",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "quadratics",
+          "subtopic": "roots-discriminant",
+          "topics": [
+            "quadratics"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) x &lt; y</strong><br>I. Multiply by 4x on both side<br>4x2 + 75 = 35x<br>4x2 −35x + 75 = 0<br>4x2 −20x −15x + 75 = 0<br>4x(x −5) −15(x −5) = 0<br>(x −5) (4x −15) = 0<br>x =<br>4 , 5<br>II. Multiply by 3y2 on both sides<br>3y2 + 96 = 34y<br>3y2 −34y + 96 = 0<br>3y2 −18y −16y + 96 = 0<br>3y(y −6) −16(y −6) = 0<br>(y −6) (3y −16) = 0<br>y =<br>3 , 6<br>So, x &lt; y"
+        }
+      ]
+    },
+    {
+      "id": "en",
+      "name": "English Language",
+      "durationMinutes": 25,
+      "passages": [
+        {
+          "id": "p1",
+          "title": "Directions (Q1–Q8)",
+          "text": "Read the following passage and answer the following questions. Some words<br>are highlighted to help you answer some of the questions.<br>Electricity consumption has been growing rapidly in spite of serious supply constraints caused by delays<br>in implementing new capacity additions, lower utilization of existing capacity due to maintenance<br>problems, coal and oil availability, and drought conditions, which simultaneously reduced hydro energy<br>availability and increased agricultural demand for lift irrigation. Global electricity consumption has<br>continued to go up rapidly at a rate faster than energy consumption. Between 1980 and 2013, the world’s<br>annual electricity consumption rose from 7300 TWh to 22,100 TWh. Emerging economies in Asia and<br>Central and South America have witnessed far more significant growth of electric power consumption<br>compared to the developed regions. North America and Europe experienced growth of electric power<br>consumption by 87 and 148%, respectively, far lower compared to growth in the emerging and developing<br>economies. Electricity consumption in Sweden can be divided into three principal categories, the<br>percentage shares of which, out of the total electricity consumption, have changed since the beginning of<br>the 1950s. This trend has since continued but the development has also been affected by the business<br>recession which has characterized the industry in the last few years.<br>For industry, there is a strong connection between production volume and electricity consumption. As a<br>basis for a prognosis of electricity consumption of the industry, the estimation by industry of the<br>development of production volume and the specific electricity consumption is necessary. A characteristic<br>feature, in the judgment of the industries, is that the uncertainty rapidly increases with the time<br>perspective. In order to pay attention to this uncertainty in the best way, an average prognosis with a<br>dispersion belonging to it is used in planning. As far as industry is concerned there is a special problem in<br>the business variations. In forecasting, it is desirable to separate the variations in season and business from<br>the long-term trend. Prognoses made in boom years can otherwise easily become too optimistic, whilst<br>prognoses made during a recession period may be colored by this and become too low. Annual electricity<br>consumption per capita serves as an important ____________(A)_____________ of a country’s electric power<br>development. Generally speaking, electricity consumption grows faster when the industrialization process<br>develops quickly and goes down rapidly when industrialization is completed or near completion.<br>The United Kingdom saw rising electricity consumption per capita between World War II and the mid-<br>1970s, driven by faster economic growth. In the 1970s and 1980s when the economy slowed, per capita<br>electricity consumption growth went down as well. The other large main group, other consumption, has<br>had a more even growth over many years. This group comprises, inter alia, household, trade and public<br>consumption. The basis for an electricity consumption prognosis in this sector primarily consists of<br>prognoses of population development, dwelling construction and specific consumption in which the<br>saturation degree for different types of electric apparatus is included. The load variations over the 24<br>hours are of great importance for the peak power demand. Along with the increase of the total electricity<br>consumption, there is a simultaneous proportional growth in the load variations. This makes short-term<br>regulation gradually more expensive. In the long run, the power producers will face the choice of building<br>special regulating power, for instance, pumped storage power, or measures directed at the consumers in<br>order to reduce the variations in load."
+        },
+        {
+          "id": "p2",
+          "title": "Directions (Q9–Q15)",
+          "text": "Read each of the following sentences to find out whether there is any<br>grammatical mistake/error in it. The error, if any, will be in only one sentence. Choose the sentence<br>with grammatical error as the correct answer. If all the given sentences are grammatically correct<br>then choose “All are correct”."
+        },
+        {
+          "id": "p3",
+          "title": "Directions (Q16–Q20)",
+          "text": "In the following questions six sentences are given. Further, these sentences<br>may or may not form a contextually meaningful sequence. You have to rearrange these sentences<br>to make a contextually meaningful paragraph. The sentence (E) has already been highlighted as the<br>concluding sentence. Later, answer the follow-up questions.<br>A. This is the first such document signed by the Indian Navy with any country.<br>B. The document was signed for the conduct of the navy to navy talks under the framework of the ‘Joint<br>Guidance for the India-Australia Navy to Navy Relationship’.<br>C. The document set the navy to navy talks as the principal medium for guiding bilateral cooperation.<br>D. The Indian Navy and the Australian Navy on Wednesday signed the ‘Terms of Reference’ (ToR)<br>document.<br>E. Furthermore, the ToR detailed the modalities for an engagement at various levels between the two<br>navies and streamlined the process.<br>F. The document would be pivotal in consolidating the shared commitment to promoting peace and<br>prosperity in the Indo-Pacific region."
+        },
+        {
+          "id": "p4",
+          "title": "Directions (Q21–Q25)",
+          "text": "In each of the questions given below five words are given in bold. These five<br>words may or may not be in their correct position. The sentence is then followed by options with<br>the correct combination of words that should replace each other in order to make the sentence<br>grammatically and contextually correct. Find the correct combination of the words that replace<br>each other."
+        },
+        {
+          "id": "p5",
+          "title": "Directions (Q26–Q30)",
+          "text": "In each of the following sentences there are two blank spaces. Below each<br>sentence, there are five pairs of words denoted by numbers (a), (b), (c),(d) and (e). Find out which<br>pair of words can be filled up in the blanks in the sentence in the same sequence to make the<br>sentence grammatically correct and meaningfully complete."
+        },
+        {
+          "id": "p6",
+          "title": "Directions (Q31–Q35)",
+          "text": "A word has been given in each question and has been used in the sentences<br>given below. Identify the statements where the word has been used in a contextually and<br>grammatically correct manner. If the word has been used incorrectly in all the statements, mark<br>(e), “None of these”, as your answer."
+        },
+        {
+          "id": "p7",
+          "title": "Directions (Q36–Q40)",
+          "text": "Two columns are given with few sentences/phrases in each which are<br>grammatically correct and meaningful. Connect them by the word given below the statements in<br>the best possible way without changing the intended meaning. Choose the best possible<br>combination as your answer accordingly from the options to form a correct, coherent sentence."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ibps-rrb-po-mains-2021__en-01",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Which of the following factors is/are causing a decrease in hydro energy and an increase in<br>agricultural demand for lift irrigation?",
+          "image": null,
+          "options": [
+            "Delays in adding new capacity expansions in place.",
+            "Existing capacity is being used at a lesser rate.",
+            "Rapid growth in the developing economies.",
+            "Only (a) and (b)",
+            "All of these"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "topic": "detail-fact",
+          "subtopic": null,
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) Only (a) and (b)</strong><br>Among the given statements, only (a) and (b) are correct. Hence, option (d) is the right answer choice.<br>Refer to the starting lines of the first paragraph, “Electricity consumption has been growing rapidly in spite<br>of serious supply constraints caused by delays in implementing new capacity additions, lower utilization<br>of existing capacity due to maintenance problems, coal and oil availability, and drought conditions, which<br>simultaneously reduced hydro energy availability and increased agricultural demand for lift irrigation.”"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__en-02",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Which of the following statements is/are correct about the annual electricity consumption per capita?",
+          "image": null,
+          "options": [
+            "It slows down the industrialization process.",
+            "It is a crucial indicator of a country's electric power expansion.",
+            "It aids in the rapid growth of electricity consumption.",
+            "Both (a) and (c)",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "topic": "detail-fact",
+          "subtopic": null,
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) It is a crucial indicator of a country's electric power expansion.</strong><br>Among the given statements, only statement (b) is correct. Hence, option (b) is the right answer choice.<br>Refer to the tenth line of the second paragraph, “Annual electricity consumption per capita serves as an<br>important measure of a country’s electric power development.”"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__en-03",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Which of the following statements is/are correct about the emerging economies in Asia and Central<br>and South America?",
+          "image": null,
+          "options": [
+            "Electric power usage has increased significantly in these regions.",
+            "In comparison to these regions, most developed regions have seen lower electric power use.",
+            "On an aggregate level, the electric power consumption has grown at a much slower rate.",
+            "Only (a) and (c)",
+            "Only (a) and (b)"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "topic": "detail-fact",
+          "subtopic": null,
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) Only (a) and (b)</strong><br>Among the given statements, only (a) and (b) are correct. While statement (c) is incorrect. Hence,<br>option (e) is the right answer choice.<br>Refer to the seventh line of the first paragraph, “Emerging economies in Asia and Central and South<br>America have witnessed far more significant growth of electric power consumption compared to the<br>developed regions.”"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__en-04",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Which of the following statements is/are correct about the electricity consumption of the United<br>Kingdom considering the information provided in the given passage?",
+          "image": null,
+          "options": [
+            "It saw an increase in energy usage, owing to quicker economic expansion between World War II and the mid-1970s.",
+            "When the economy slowed in the 1970s and 1980s, the country's per capita power consumption increased.",
+            "The United Kingdom's annual electricity usage per capita aided in the development of electric power.",
+            "Only (a) and (b)",
+            "None of these 21"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "topic": "detail-fact",
+          "subtopic": null,
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) It saw an increase in energy usage, owing to quicker economic expansion between World War II and the mid-1970s.</strong><br>Among the given statements, only statement (a) is correct about the electricity consumption of the<br>United Kingdom. Hence, option (a) is the right answer choice.<br>Refer to the starting lines of the third paragraph, “The United Kingdom saw rising electricity consumption<br>per capita between World War II and the mid-1970s, driven by faster economic growth. In the 1970s and<br>1980s when the economy slowed, per capita electricity consumption growth went down as well.”"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__en-05",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Choose the most appropriate word from the following options to fill in the blank (A), as highlighted<br>in the given passage.",
+          "image": null,
+          "options": [
+            "component",
+            "factor",
+            "measure",
+            "impediment",
+            "trigger"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "topic": "detail-fact",
+          "subtopic": null,
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) measure</strong><br>Among the given words, ‘measure’ is the most appropriate word to fill in the blank (A). The concerned<br>sentence also states that annual energy consumption per capita is a useful measure of a country's progress<br>in terms of electric power development. Hence, option (c) is the right answer choice.<br>(a) component- part or element of a larger whole, especially a part of a machine or vehicle.<br>(b) factor- a circumstance, fact, or influence that contributes to a result.<br>(c) measure- a standard unit used to express the size, amount, or degree of something.<br>(d) impediment- a hindrance or obstruction in doing something.<br>(e) trigger- cause (a device) to function."
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__en-06",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Which of the following is/are the most appropriate in meaning to the word ‘IMPLEMENTING’, as<br>highlighted in the given passage?",
+          "image": null,
+          "options": [
+            "Executing",
+            "Applying",
+            "Enacting",
+            "All of these",
+            "Only (a) and (c)"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "topic": "detail-fact",
+          "subtopic": null,
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) All of these</strong><br>All the given words are appropriate in meaning to the word ‘IMPLEMENTING’. Hence, option (d) is the<br>right answer choice. Implementing means putting a decision, plan, agreement, etc. into effect.<br>(a) Executing- put (a plan, order, or course of action) into effect.<br>(b) Applying- the act of putting something into operation..<br>(c) Enacting- put into practice (an idea or suggestion)."
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__en-07",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Which of the following is/are the most similar in meaning to the word ‘RECESSION’, as highlighted in<br>the given passage?",
+          "image": null,
+          "options": [
+            "Downturn",
+            "Slump",
+            "Escalation",
+            "Both (a) and (b)",
+            "None of these"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "topic": "detail-fact",
+          "subtopic": "vocab-in-context",
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) Both (a) and (b)</strong><br>Among the given options, both (a) and (b) are similar in meaning<br>to the word ‘RECESSION’. Hence, option (d) is the right answer choice.<br>A recession means a period of temporary economic decline during<br>which trade and industrial activity are reduced.<br>(a) Downturn- a decline in economic, business, or other activity.<br>(b) Slump- a prolonged period of abnormally low economic activity,<br>typically bringing widespread unemployment.<br>(c) Escalation- a rapid increase; a rise."
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__en-08",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Which of the following is/are the most dissimilar in meaning to the word ‘SATURATION’, as<br>highlighted in the given passage?",
+          "image": null,
+          "options": [
+            "Abolition",
+            "Demolish",
+            "Proliferate",
+            "Only (a) and (c)",
+            "All of these"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "topic": "detail-fact",
+          "subtopic": "vocab-in-context",
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) All of these</strong><br>All of the given words are dissimilar in meaning to the word ‘SATURATION’. Hence, option (e) is the<br>right answer choice. Saturation means holding as much moisture as possible.<br>(a) Abolition- the action of abolishing a system, practice, or institution.<br>(b) Demolish- pull or knock down (a building).<br>(c) Proliferate- increase rapidly in number; multiply."
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__en-09",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "Fill in blank (89) in the passage above.",
+          "image": null,
+          "options": [
+            "On Wednesday, the turmoil in the Punjab unit snowballed into a major crisis for Congress.",
+            "A preliminary inquiry by the CBI into the firecracker industry revealed rampant violation of its ban on the use of toxic ingredients.",
+            "The biggest Ramlila events that the Capital have been hosting for decades are likely to be cancelled this year.",
+            "The chaos in the Congress’s Punjab unit refused to show any sign of settling.",
+            "All are correct. 22"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "topic": "detail-fact",
+          "subtopic": null,
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) The biggest Ramlila events that the Capital have been hosting for decades are likely to be cancelled this year.</strong><br>The error lies in statement (c). Here, ‘have’ should be replaced with ‘has’ to make the sentence<br>grammatically correct. While the rest of the sentences are correct. Hence, option (c) is the right answer<br>choice."
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__en-10",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "Fill in blank (90) in the passage above.",
+          "image": null,
+          "options": [
+            "Nipah virus antibodies were detected in bat samples collected near the panchayat where a Nipah infection was confirmed last month.",
+            "The equipment used by Olympic and Paralympic athletes had received bids of around ₹10 crores.",
+            "The documents were collected by the officers as part of the routine investigation.",
+            "There was neither enough time to collect contributions for the event not a way to tide over the prohibition on the use of firecrackers.",
+            "All are correct."
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "topic": "detail-fact",
+          "subtopic": null,
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) There was neither enough time to collect contributions for the event not a way to tide over the prohibition on the use of firecrackers.</strong><br>The error lies in the statement (d). Here, ‘not’ should be replaced with ‘nor’ to make the sentence<br>grammatically correct. While the rest of the sentences are correct. Hence, option (d) is the right answer<br>choice."
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__en-11",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "Fill in blank (91) in the passage above.",
+          "image": null,
+          "options": [
+            "A restaurant that allegedly denied entry to a saree-clad woman was issued a closure notice for operate without a proper trade license.",
+            "Many restaurants and bars in the national capital are reportedly not following COVID-19 safety guidelines.",
+            "Police teams periodically visit markets to ensure people are wearing masks and following social distancing norms.",
+            "Although law enforcement agencies are taking action in certain markets, most violations are going unreported.",
+            "All are correct."
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "topic": "detail-fact",
+          "subtopic": null,
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) A restaurant that allegedly denied entry to a saree-clad woman was issued a closure notice for operate without a proper trade license.</strong><br>The error lies in statement (a). Here, ‘operate’ should be replaced with ‘operating’ to make the sentence<br>grammatically correct. While the rest of the sentences are correct. Hence, option (a) is the right answer<br>choice."
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__en-12",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "Fill in blank (92) in the passage above.",
+          "image": null,
+          "options": [
+            "Several random blood samples have been collected so far as part of the sixth serological survey.",
+            "The city reported no new COVID-19 deaths, according to the health bulletin released by the Delhi government.",
+            "The court orally observed that the ‘right to be forgotten’ depends on how far its has to be stretched.",
+            "The ‘Faceless Services’ initiative envisions providing contact-less, queue-less, hassle-free services.",
+            "All are correct."
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "topic": "detail-fact",
+          "subtopic": null,
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) The court orally observed that the ‘right to be forgotten’ depends on how far its has to be stretched.</strong><br>The error lies in statement (c). Here, ‘its’ should be replaced with ‘it’ to make the sentence<br>grammatically correct. While the rest of the sentences are correct. Hence, option (c) is the right answer<br>choice."
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__en-13",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "Fill in blank (93) in the passage above.",
+          "image": null,
+          "options": [
+            "The Delhi government organized a workshop to connect food business operators with NGOs distributing food to the needy.",
+            "Under the Target Olympic Podium Scheme, more than ₹17 crores were sanctioned to the athletes for preparation.",
+            "Hospital libraries with their wide range of biomedical literature usually caters to healthcare professionals.",
+            "Mr. Gandhi surprised autorickshaw drivers of Wandoor when he accepted their on-the-spot invitation for tea and snacks with them.",
+            "All are correct. 23"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "topic": "detail-fact",
+          "subtopic": null,
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) Hospital libraries with their wide range of biomedical literature usually caters to healthcare professionals.</strong><br>The error lies in statement (c). Here, ‘caters’ should be replaced with ‘cater’ to make the sentence<br>grammatically correct because the sentence is talking about ‘Hospital libraries’ which is in plural form.<br>While the rest of the sentences are correct. Hence, option (c) is the right answer choice."
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__en-14",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "Fill in blank (94) in the passage above.",
+          "image": null,
+          "options": [
+            "It was decided that all remaining classes would be allowed to resume after the festive season ends.",
+            "Delhi Police officers arrested four men for their alleged involvement in a case of burglary.",
+            "They received funding from private companies under the Corporate Social Responsibility (CSR) scheme.",
+            "The four petitioners in the case, who alleged that they were duped by an individual, also arrived to give their statements.",
+            "All are correct."
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "topic": "detail-fact",
+          "subtopic": null,
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) All are correct.</strong><br>All the given sentences are grammatically and contextually correct. Hence, option (e) is the right<br>answer choice."
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__en-15",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "Fill in blank (95) in the passage above.",
+          "image": null,
+          "options": [
+            "The low-cost technical procedures and minimal service charges are the biggest lures for aspirants.",
+            "It may not be an exaggeration to say that when it comes to seeking answers under the RTI Act, the officers are consistent in putting up a screen.",
+            "After identifying a suitable space for the library, the district panchayat will providing the infrastructure and the books required.",
+            "They made promises of easy migration and appointment without clearing mandatory language proficiency tests.",
+            "All are correct."
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "topic": "detail-fact",
+          "subtopic": null,
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) After identifying a suitable space for the library, the district panchayat will providing the infrastructure and the books required.</strong><br>The error lies in statement (c). Here, ‘will providing’ should be replaced with ‘will be providing’ to<br>make the sentence grammatically correct. While the rest of the sentences are correct. Hence, option (c) is<br>the right answer choice."
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__en-16",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "Which of the following would be the SECOND sentence after rearrangement?",
+          "image": null,
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "F"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "topic": "para-jumbles",
+          "subtopic": "sentence-rearrangement",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) B</strong><br>Statement (D) will be the introductory sentence as it best describes the theme of the paragraph. Now,<br>statement (D) will be followed by statement (B) as it best describes the purpose of document signing.<br>Statement (B) will be followed by statement (A) as it further adds to the previous statement. Now,<br>statement (A) will be followed by statement (C) as it states that the document will serve as the most<br>important tool for guiding bilateral collaboration. Now, statement (C) will be followed by statement (F) as<br>it further states the importance of the document signed between the two countries. Finally, statement (E)<br>will be the concluding sentence as highlighted in the question. Therefore, the correct rearrangement will<br>be ‘DBACFE’."
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__en-17",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "Which of the following would be the THIRD sentence after rearrangement?",
+          "image": null,
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "F 24"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "topic": "para-jumbles",
+          "subtopic": "sentence-rearrangement",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) A</strong><br>Statement (D) will be the introductory sentence as it best describes the theme of the paragraph. Now,<br>statement (D) will be followed by statement (B) as it best describes the purpose of document signing.<br>Statement (B) will be followed by statement (A) as it further adds to the previous statement. Now,<br>statement (A) will be followed by statement (C) as it states that the document will serve as the most<br>important tool for guiding bilateral collaboration. Now, statement (C) will be followed by statement (F) as<br>it further states the importance of the document signed between the two countries. Finally, statement (E)<br>will be the concluding sentence as highlighted in the question. Therefore, the correct rearrangement will<br>be ‘DBACFE’."
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__en-18",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "Which of the following would be the FIRST sentence after rearrangement?",
+          "image": null,
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "F"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "topic": "para-jumbles",
+          "subtopic": "sentence-rearrangement",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": "ibps-po-pre-2021-1204__en-21",
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) D</strong><br>Statement (D) will be the introductory sentence as it best describes the theme of the paragraph. Now,<br>statement (D) will be followed by statement (B) as it best describes the purpose of document signing.<br>Statement (B) will be followed by statement (A) as it further adds to the previous statement. Now,<br>statement (A) will be followed by statement (C) as it states that the document will serve as the most<br>important tool for guiding bilateral collaboration. Now, statement (C) will be followed by statement (F) as<br>it further states the importance of the document signed between the two countries. Finally, statement (E)<br>will be the concluding sentence as highlighted in the question. Therefore, the correct rearrangement will<br>be ‘DBACFE’."
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__en-19",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "Which of the following would be the FIFTH sentence after rearrangement?",
+          "image": null,
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "F"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "topic": "para-jumbles",
+          "subtopic": "sentence-rearrangement",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) F</strong><br>Statement (D) will be the introductory sentence as it best describes the theme of the paragraph. Now,<br>statement (D) will be followed by statement (B) as it best describes the purpose of document signing.<br>Statement (B) will be followed by statement (A) as it further adds to the previous statement. Now,<br>statement (A) will be followed by statement (C) as it states that the document will serve as the most<br>important tool for guiding bilateral collaboration. Now, statement (C) will be followed by statement (F) as<br>it further states the importance of the document signed between the two countries. Finally, statement (E)<br>will be the concluding sentence as highlighted in the question. Therefore, the correct rearrangement will<br>be ‘DBACFE’."
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__en-20",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "Which of the following would be the FOURTH sentence after rearrangement?",
+          "image": null,
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "F"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "topic": "para-jumbles",
+          "subtopic": "sentence-rearrangement",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": "ibps-po-pre-2021-1204__en-23",
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) C</strong><br>Statement (D) will be the introductory sentence as it best describes the theme of the paragraph. Now,<br>statement (D) will be followed by statement (B) as it best describes the purpose of document signing.<br>Statement (B) will be followed by statement (A) as it further adds to the previous statement. Now,<br>statement (A) will be followed by statement (C) as it states that the document will serve as the most<br>important tool for guiding bilateral collaboration. Now, statement (C) will be followed by statement (F) as<br>it further states the importance of the document signed between the two countries. Finally, statement (E)<br>will be the concluding sentence as highlighted in the question. Therefore, the correct rearrangement will<br>be ‘DBACFE’."
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__en-21",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "Vehicular parts (A) was disrupted (B) on national and (C) State highways (D) in most movement<br>(E) of Punjab and Haryana.",
+          "image": null,
+          "options": [
+            "Only (A) – (B)",
+            "Both (A)-(B) and (C)-(E)",
+            "Only (B) – (C)",
+            "No rearrangement required",
+            "Only (A) – (E)"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "topic": "sentence-improvement",
+          "subtopic": "phrase-replacement",
+          "topics": [
+            "sentence-improvement"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) Only (A) – (E)</strong><br>By interchanging the word ‘parts’ with ‘movement’, the sentence becomes grammatically correct and<br>contextually meaningful. Hence, option (e) is the right answer choice.<br>The sentence thus formed will be:<br>“Vehicular movement was disrupted on national and State highways in most parts of Punjab and Haryana.”"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__en-22",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "PM-KUSUM is an initiative (A) of the government which incentives (B) farmers with provides (C)<br>to install solar (D) power pumps and plants in their fields (E).",
+          "image": null,
+          "options": [
+            "Only (A) – (B)",
+            "Both (A)-(B) and (C)-(E)",
+            "Only (B) – (C)",
+            "No rearrangement required",
+            "Only (A) – (E) 25"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "topic": "sentence-improvement",
+          "subtopic": "phrase-replacement",
+          "topics": [
+            "sentence-improvement"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) Only (B) – (C)</strong><br>By interchanging the word ‘incentives’ with ‘provides’, the sentence becomes grammatically correct<br>and contextually meaningful. Hence, option (c) is the right answer choice.<br>The sentence thus formed will be:<br>“PM-KUSUM is an initiative of the government which provides farmers with incentives to install solar<br>power pumps and plants in their fields.”"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__en-23",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "The Assam police have allegedly (A) two persons for arrested (B) inciting violence during (C) the<br>eviction drive (D) near Sipajhar in Darrang district (E) on September 23.",
+          "image": null,
+          "options": [
+            "Only (A) – (B)",
+            "Both (A)-(B) and (C)-(E)",
+            "Only (B) – (C)",
+            "No rearrangement required",
+            "Only (A) – (E)"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "topic": "sentence-improvement",
+          "subtopic": "phrase-replacement",
+          "topics": [
+            "sentence-improvement"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) Only (A) – (B)</strong><br>By interchanging the word ‘allegedly’ with ‘arrested’, the sentence becomes grammatically correct and<br>contextually meaningful. Hence, option (a) is the right answer choice.<br>The sentence thus formed will be:<br>“The Assam police have arrested two persons for allegedly inciting violence during the eviction drive near<br>Sipajhar in Darrang district on September 23.”"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__en-24",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "Shops and commercial establishments (A) were closed (B) in many parts (C) of the two states<br>which make (D) up the largest mass (E) of the protesting unions.",
+          "image": null,
+          "options": [
+            "Only (A) – (B)",
+            "Both (A)-(B) and (C)-(E)",
+            "Only (B) – (C)",
+            "No rearrangement required",
+            "Only (A) – (E)"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "topic": "sentence-improvement",
+          "subtopic": "phrase-replacement",
+          "topics": [
+            "sentence-improvement"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) No rearrangement required</strong><br>All the highlighted words are placed in their correct positions. Therefore, no rearrangement is<br>required. Hence, option (d) is the right answer choice."
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__en-25",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "Prime Minister Narendra Modi launched (A) the Ayushman Bharat Digital Mission citizen (B)<br>which every under (C) would get a digital health ID and their health (D) records would be digitally<br>protected (E).",
+          "image": null,
+          "options": [
+            "Only (A) – (B)",
+            "Both (A)-(B) and (C)-(E)",
+            "Only (B) – (C)",
+            "No rearrangement required",
+            "Only (A) – (E)"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "topic": "sentence-improvement",
+          "subtopic": "phrase-replacement",
+          "topics": [
+            "sentence-improvement"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) Only (B) – (C)</strong><br>By interchanging the word ‘citizen’ with ‘under’, the sentence becomes grammatically correct and<br>contextually meaningful. Hence, option (c) is the right answer choice.<br>The sentence thus formed will be:<br>“Prime Minister Narendra Modi launched the Ayushman Bharat Digital Mission under which every citizen<br>would get a digital health ID and their health records would be digitally protected.”"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__en-26",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "India on Thursday ____________ out at China for attempting to _____________ it for the eastern Ladakh<br>standoff.",
+          "image": null,
+          "options": [
+            "marked, free",
+            "hit, blame",
+            "claimed, rest",
+            "urged, convince",
+            "blamed, praise"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "topic": "cloze-test",
+          "subtopic": "single-blank-cloze",
+          "topics": [
+            "cloze-test"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) hit, blame</strong><br>Among the given options ‘hit, blame’ can be filled up in the blanks in the sentence in the same sequence<br>to make the sentence grammatically correct and meaningfully complete. Hence, option (b) is the right<br>answer choice."
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__en-27",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "The Union government last week _______________ the Supreme Court that the caste data ________________<br>in the Socio-Economic Caste Census (SECC) of 2011 was “unusable”.",
+          "image": null,
+          "options": [
+            "packed, diluted",
+            "informed, mitigated",
+            "told, enumerated",
+            "asked, soaked",
+            "criticized, collected 26"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "topic": "cloze-test",
+          "subtopic": "single-blank-cloze",
+          "topics": [
+            "cloze-test"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) told, enumerated</strong><br>Among the given options ‘told, enumerated’ can be filled up in the blanks in the sentence in the same<br>sequence to make the sentence grammatically correct and meaningfully complete. Hence, option (c) is the<br>right answer choice."
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__en-28",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "China's ____________________ and the coercive nature in the resource-rich Indo-Pacific region is a<br>frequent topic of ______________ among the Quad nations.",
+          "image": null,
+          "options": [
+            "augmented, concord",
+            "politeness, debate",
+            "outraged, happiness",
+            "sorrows, auspicious",
+            "aggressiveness, discussion"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "topic": "cloze-test",
+          "subtopic": "single-blank-cloze",
+          "topics": [
+            "cloze-test"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) aggressiveness, discussion</strong><br>Among the given options ‘aggressiveness, discussion’ can be filled up in the blanks in the sentence in<br>the same sequence to make the sentence grammatically correct and meaningfully complete. Hence, option<br>(e) is the right answer choice."
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__en-29",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "The Supreme Court on Monday ______________ the Tamil Nadu State Election Commission (TNSEC)<br>four months to ____________________ the elections to urban local bodies in the State.",
+          "image": null,
+          "options": [
+            "gave, complete",
+            "requested, manage",
+            "completed, urge",
+            "informed, conclude",
+            "directed, surge"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "topic": "cloze-test",
+          "subtopic": "single-blank-cloze",
+          "topics": [
+            "cloze-test"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) gave, complete</strong><br>Among the given options ‘gave, complete’ can be filled up in the blanks in the sentence in the same<br>sequence to make the sentence grammatically correct and meaningfully complete. Hence, option (a) is the<br>right answer choice."
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__en-30",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "The differential _________________ discriminating indigenous and attracting foreign entities<br>_______________ to stop.",
+          "image": null,
+          "options": [
+            "calculus, urged",
+            "policies, needs",
+            "models, helps",
+            "pictures, removes",
+            "monsoon, hopes"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "topic": "cloze-test",
+          "subtopic": "single-blank-cloze",
+          "topics": [
+            "cloze-test"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) policies, needs</strong><br>Among the given options ‘policies, needs’ can be filled up in the blanks in the sentence in the same<br>sequence to make the sentence grammatically correct and meaningfully complete. Hence, option (b) is the<br>right answer choice."
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__en-31",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "Chaos<br>(i) I lost my bag in the ensuing chaos.<br>(ii) There is a need to chaos the system from policy regulations.<br>(iii) Snow and ice have caused chaos on the roads.",
+          "image": null,
+          "options": [
+            "only (i)",
+            "only (ii)",
+            "both (ii) & (iii)",
+            "both (i) & (iii)",
+            "none of these 27"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "topic": "error-spotting",
+          "subtopic": "subject-verb",
+          "topics": [
+            "error-spotting"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) both (i) & (iii)</strong><br>Chaos means complete disorder and confusion. Thus, both (i) and (iii) form a contextually and<br>grammatically correct sentence. While in sentence (ii), ‘chaos’ will be replaced by ‘overhaul’ meaning a<br>thorough examination of machinery or a system. Hence, option (d) is the right answer choice."
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__en-32",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "Fragile<br>(i) My grandmother has extremely fragile health so she sees her doctor once a week.<br>(ii) Because the treaty between the two nations is very fragile, it may be damaged early.<br>(iii) We need to take some fragile measures to boost economic prosperity.",
+          "image": null,
+          "options": [
+            "only (i)",
+            "only (ii)",
+            "both (ii) & (iii)",
+            "both (i) & (ii)",
+            "none of these"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "topic": "error-spotting",
+          "subtopic": "subject-verb",
+          "topics": [
+            "error-spotting"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) both (i) & (ii)</strong><br>Fragile means (of an object) easily broken or damaged. Thus, both (i) and (ii) form a contextually and<br>grammatically correct sentence. While in sentence (iii), ‘fragile’ will be replaced by ‘strong’. Hence, option<br>(d) is the right answer choice."
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__en-33",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "Elude<br>(i) The criminal was able to elude the police in the crowded mall.<br>(ii) I like to go to the market and elude with the shopkeepers there.<br>(iii) During the riots, there was widespread elude in the city",
+          "image": null,
+          "options": [
+            "only (i)",
+            "only (ii)",
+            "both (ii) & (iii)",
+            "both (i) & (ii)",
+            "none of these"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "topic": "error-spotting",
+          "subtopic": "subject-verb",
+          "topics": [
+            "error-spotting"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) only (i)</strong><br>Elude means escape from or avoid (a danger, enemy, or pursuer). Thus, only (i) forms a contextually<br>and grammatically correct sentence. In sentence (ii), ‘elude’ will be replaced by ‘bargain’. In sentence (iii),<br>‘elude’ will be replaced by ‘turmoil’ meaning a state of great disturbance, confusion, or uncertainty. Hence,<br>option (a) is the right answer choice."
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__en-34",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "Turmoil<br>(i) The turmoil in the stock market is causing investors to rethink their buying and selling decisions.<br>(ii) Janet and her family moved to the country in hopes of avoiding the turmoil of city life.<br>(iii) The secret of turmoil lies in the simplification of life.",
+          "image": null,
+          "options": [
+            "only (i)",
+            "only (ii)",
+            "both (ii) & (iii)",
+            "both (i) & (ii)",
+            "none of these"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "topic": "error-spotting",
+          "subtopic": "subject-verb",
+          "topics": [
+            "error-spotting"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) both (i) & (ii)</strong><br>Turmoil means a state of great disturbance, confusion, or uncertainty. Thus, both (i) and (ii) form a<br>contextually and grammatically correct sentence. While in sentence (iii), ‘turmoil’ will be replaced by<br>‘happiness’. Hence, option (d) is the right answer choice."
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__en-35",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "Fierce<br>(i) The diplomats will fierce a range of issues, including counter-terrorism.<br>(ii) Two men were shot during fierce fighting last weekend.<br>(iii) The famous boxer killed a fierce wolf with his bare hands.",
+          "image": null,
+          "options": [
+            "only (i)",
+            "only (ii)",
+            "both (ii) & (iii)",
+            "both (i) & (ii)",
+            "none of these 28"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "topic": "error-spotting",
+          "subtopic": "subject-verb",
+          "topics": [
+            "error-spotting"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) both (ii) & (iii)</strong><br>Fierce means having or displaying an intense or ferocious aggressiveness. Thus, both (ii) and (iii) form<br>a contextually and grammatically correct sentence. While in sentence (i), ‘fierce’ will be replaced by<br>‘discuss’. Hence, option (c) is the right answer choice."
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__en-36",
+          "passageId": "p7",
+          "type": "mcq",
+          "text": "Column I<br>(A) India has nine of the 10 most polluted cities in the world,<br>(B) Omicron is causing significant economic disruptions<br>(C) The Minister of Law and Justice claimed that our country can be made great<br>Column II<br>(D) India's air quality monitor density is still below that of many countries.<br>(E) at making these obligations central and at melding with duties<br>(F) we create a balance between fundamental duties and fundamental rights<br>(i) only if<br>(ii) since<br>(iii) and",
+          "image": null,
+          "options": [
+            "(A)-(ii) -(E)",
+            "(B)-(iii) - (F) and (A)-(ii) -(D)",
+            "(A)-(iii) -(D) and (C)-(i) -(F)",
+            "(C)-(i) -(D) and (B)-(ii) -(F)",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "topic": "para-jumbles",
+          "subtopic": "match-columns",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) (A)-(iii) -(D) and (C)-(i) -(F)</strong><br>Option (c) is the correct choice. Statements (A) and (D) can be joined together using the conjunction<br>“(iii)” which is ‘and’. Statements (C) and (F) can be combined using (i) which is ‘Only if’. Therefore, the<br>sentences will be “India has nine of the 10 most polluted cities in the world, and India's air quality<br>monitor density is still below that of many countries.” and “The Minister of Law and Justice claimed<br>that our country can be made great only if we create a balance between fundamental duties and<br>fundamental rights”"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__en-37",
+          "passageId": "p7",
+          "type": "mcq",
+          "text": "Column I<br>(A) Pakistan has attempted to gesticulate its intent to strengthen diplomatic<br>(B) The world's biggest asset manager BlackRock is positive on stocks<br>(C) The philosopher has argued that we would do well to discuss the duties that rights<br>Column II<br>(D) we do so, our charters of human rights may not by themselves be enough.<br>(E) equity indexes being at or close to their all-time highs and rates ready to rise as central banks<br>(F) Bangladesh without necessarily making the concerted efforts needed for reconciliation.<br>(i) despite<br>(ii) since<br>(iii) but",
+          "image": null,
+          "options": [
+            "(B)-(i) -(E)",
+            "(B)-(iii) - (F) and (A)-(ii) -(D)",
+            "(A)-(iii) -(D) and (C)-(i) -(F)",
+            "(C)-(i) -(D) and (B)-(ii) -(F)",
+            "None of these 29"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "topic": "para-jumbles",
+          "subtopic": "match-columns",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) (B)-(i) -(E)</strong><br>Option (a) is the correct choice. Statements (B) and (E) can be joined together using the conjunction<br>“(i)” which is ‘despite’ therefore the sentence will be “The world's biggest asset manager BlackRock is<br>positive on stocks despite equity indexes being at or close to their all-time highs and rates ready to rise as<br>central banks”"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__en-38",
+          "passageId": "p7",
+          "type": "mcq",
+          "text": "Column I<br>(A) The government lacks power to declare packaged drinking water as an essential article<br>(B) Data shows that the demand in the economy is still sluggish<br>(C) The Serum Institute of India (SII) has said that it will be ready with vaccines for children in the next six<br>months<br>Column II<br>(D) the variant contains several mutations that allow the virus to escape antibodies<br>(E) its order fixing the price of bottled water at Rs 13 per litre was legally unsustainable.<br>(F) so far, no approval has been forthcoming from the Drugs Controller General of India<br>(i) despite<br>(ii) therefore<br>(iii) but",
+          "image": null,
+          "options": [
+            "(B)-(ii) -(D)",
+            "(A)-(ii) - (E) and (C)-(iii) -(F)",
+            "(A)-(iii) -(D) and (C)-(i) -(F)",
+            "(C)-(i) -(D) and (B)-(ii) -(F)",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "topic": "para-jumbles",
+          "subtopic": "match-columns",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) (A)-(ii) - (E) and (C)-(iii) -(F)</strong><br>Option (b) is the correct choice. Statements (A) and (E) can be joined together using the conjunction<br>“(ii)” which is ‘therefore’. Statements (C) and (F) can be combined using (iii) which is ‘but’. Therefore, the<br>sentences will be “The government lacks power to declare packaged drinking water as an essential<br>article therefore its order fixing the price of bottled water at Rs 13 per litre was legally<br>unsustainable.” And “The Serum Institute of India (SII) has said that it will be ready with vaccines<br>for children in the next six months but so far, no approval has been forthcoming from the Drugs<br>Controller General of India”"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__en-39",
+          "passageId": "p7",
+          "type": "mcq",
+          "text": "Column I<br>(A) The technical committee also has not authorised boosters and the argument<br>(B) For skipping Parliament, the President scolded the MP’s and told<br>(C) India’s per capita energy consumption is about one-third<br>Column II<br>(D) in connection with reported levels of corruption in the ministry.<br>(E) global average and one-twelfth of that of the U.S.A.<br>(F) doses must be prioritised for adults who have not yet been inoculated.<br>(i) otherwise<br>(ii) of the<br>(iii) in spite of",
+          "image": null,
+          "options": [
+            "(B)-(ii) -(D)",
+            "(A)-(ii) - (E) and (C)-(iii) -(F)",
+            "(A)-(iii) -(D) and (C)-(i) -(F)",
+            "(C)-(ii) -(E)",
+            "None of these"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "topic": "detail-fact",
+          "subtopic": null,
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) (C)-(ii) -(E)</strong><br>Option (d) is the correct choice. Statements (C) and (E) can be<br>combined using (ii) which is ‘of the’. Therefore, the sentence will be<br>“India’s per capita energy consumption is about one-third of the<br>global average and one-twelfth of that of the U.S.A.”"
+        },
+        {
+          "id": "ibps-rrb-po-mains-2021__en-40",
+          "passageId": "p7",
+          "type": "mcq",
+          "text": "Column I<br>(A) The authors explored how different valuations of methane affect the ranking of mitigation policies in<br>agriculture and,<br>(B) That he cited the example of India’s health-care supply chain vulnerabilities<br>(C) The showdown between the farmers and the government may have ended<br>Column II<br>(D) able to become a more reliable supply chain partner for them<br>(E) the sector’s contribution to global warming<br>(F) decreasing carbon emissions have the same overall effect<br>(i) nevertheless<br>(ii) consequently<br>(iii) but",
+          "image": null,
+          "options": [
+            "(A)-(ii) -(F)",
+            "(A)-(ii) -(E)",
+            "(A)-(iii) -(D) and (C)-(i) -(F)",
+            "(C)-(i) -(D)",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "topic": "detail-fact",
+          "subtopic": null,
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) (A)-(ii) -(E)</strong><br>Option (b) is the correct choice. Statements (A) and (E) can be<br>joined together using the conjunction “(ii)” which is ‘consequently’<br>therefore the sentence will be, “The authors explored how<br>different valuations of methane affect the ranking of mitigation<br>policies in agriculture and, consequently the sector’s<br>contribution to global warming”"
+        }
+      ]
+    }
+  ]
+}

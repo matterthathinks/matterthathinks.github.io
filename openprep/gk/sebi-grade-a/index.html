@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SEBI Grade A Paper 2 — Story-First Course &amp; Practice | Matter That Thinks</title>
+  <meta name="description" content="Story-driven SEBI Grade A Paper 2 (General Stream) course covering Commerce &amp; Accountancy, Management, Finance, Costing, Companies Act 2013, and Economics — with verified formulas, inline SVG diagrams, cheat tables, and scenario MCQs." />
+  <link rel="canonical" href="https://matterthathinks.github.io/openprep/gk/sebi-grade-a/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" /></noscript>
+  <link rel="stylesheet" href="../css/style.css" />
+  <script data-goatcounter="https://ashutoshnayak.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="OpenPrep" />
+  <meta property="og:title" content="SEBI Grade A Paper 2 — Story-First Course &amp; Practice | Matter That Thinks" />
+  <meta property="og:description" content="Master SEBI Grade A Paper 2 (General Stream) through human stories, intuitive analogies, inline SVG visuals, Companies Act anchors, and scenario MCQs." />
+  <meta property="og:url" content="https://matterthathinks.github.io/openprep/gk/sebi-grade-a/" />
+  <meta property="og:image" content="https://matterthathinks.github.io/assets/og-openprep.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://matterthathinks.github.io/assets/og-openprep.png" />
+  <link rel="icon" type="image/svg+xml" href="/openprep/favicon.svg" />
+</head>
+<body>
+  <div id="app"></div>
+  <script src="data/rules.js"></script>
+  <script src="data/questions.js"></script>
+  <script src="data/course-commerce.js"></script>
+  <script src="data/course-management.js"></script>
+  <script src="data/course-finance.js"></script>
+  <script src="data/course-costing.js"></script>
+  <script src="data/course-companies-act.js"></script>
+  <script src="data/course-economics.js"></script>
+  <script src="data/course.js"></script>
+  <script src="../js/app.js"></script>
+  <script>
+    startGkSite({
+      key: "gk.sebi-grade-a.v1",
+      title: "SEBI Grade A Paper 2",
+      chapterLabel: "Chapter 05",
+      homeUrl: "../index.html",
+      topicOrder: [
+        "Commerce & Accountancy",
+        "Management",
+        "Finance",
+        "Costing",
+        "Companies Act, 2013",
+        "Economics"
+      ],
+      questions: window.SEBI_GRADE_A_QUESTIONS,
+      rules: window.SITE_RULES,
+      course: window.SITE_COURSE,
+      ruleMap: Object.fromEntries(window.SITE_RULES.map(r => [r.title, [r.id]]))
+    });
+  </script>
+  <script src="../../../mtt-sync.js" defer></script>
+</body>
+</html>

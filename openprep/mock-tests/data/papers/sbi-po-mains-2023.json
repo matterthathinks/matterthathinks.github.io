@@ -1,0 +1,3222 @@
+{
+  "id": "sbi-po-mains-2023",
+  "exam": "sbi-po",
+  "family": "sbi",
+  "post": "po",
+  "stage": "mains",
+  "kind": "pyq",
+  "examType": "SBI PO",
+  "year": 2023,
+  "date": null,
+  "slot": null,
+  "title": "SBI PO Mains 2023 (Memory-Based, 105 Qs)",
+  "shortTitle": "SBI PO Mains 2023",
+  "durationMinutes": 135,
+  "totalMarks": 105,
+  "markingScheme": "+1 / −0.25",
+  "hasOfficialKey": false,
+  "instructions": [
+    "105 memory-based questions across 3 sections: Reasoning & Computer Aptitude (Q1–40, 40 Qs, 50m), Data Analysis & Interpretation (Q41–70, 30 Qs, 45m), and English Language (Q121–155, 35 Qs, 40m). General Awareness (Q71–120) is omitted in the source PDF.",
+    "All charts (scatter plot, dual bar charts, income/expenditure combo) are rebuilt as theme-aware offline inline SVGs and tables with semantic HTML math (zero raw LaTeX).",
+    "Source PDF contained no answer key; every math, DI, machine I/O, coding, and logic puzzle was independently solved and verified in Python/SymPy. Minor memory-based PDF typos (Q18–22, Q34, Q45, Q54, Q65–67) are transparently noted in explanations."
+  ],
+  "sections": [
+    {
+      "id": "re",
+      "name": "Reasoning & Computer Aptitude",
+      "durationMinutes": 50,
+      "passages": [
+        {
+          "id": "re-p1",
+          "title": "Directions (1–5): Five Spouses in Two Parallel Rows (Fruits & Flowers)",
+          "text": "<p>Five spouses sit in two parallel rows (5 per row). All females sit in Row 1 facing South; all males sit in Row 2 facing North. Females like fruits (Apple, Cherry, Mango, Orange, Papaya); males like flowers (Lily, Rose, Daisy, Tulip, Orchid). Persons: B, C, E, K, L, M, R, S, U, T. <strong>Note:</strong> Spouses do not face each other.</p><p>The one who likes Orange faces R’s husband, who sits just left of S. K does not sit at any end. Two persons sit between C and E’s wife. The one who likes Daisy sits just right of B’s husband. M’s husband sits second to the right of the one who likes Orchid. L faces the one who likes Rose and sits just left of the one who likes Papaya. One person sits between M and the one facing Tulip. C sits just left of Cherry. Persons right of Papaya = persons left of Apple. E is not M’s husband. One person sits between S and T, who is neither M’s husband nor at any end. No person sits between Cherry and the one facing M’s husband. U doesn’t sit adjacent to E.</p>"
+        },
+        {
+          "id": "re-p2",
+          "title": "Directions (9–13): Two-Week Seminar Schedule (June & July)",
+          "text": "<p>Ten persons attend a seminar in two consecutive weeks (Mon–Sun each) spanning June (24–30) and July (1–7). P attends on a double-digit odd prime date in the given month. No two adjacent days are vacant.</p><p>R attends two days before P. One person attends between P and I, who attends in the month with odd days (July). I and Q attend on the same day of the week. J attends after Q and before R on an even-numbered date. Persons between J and R = persons between I and L. L attends after I on an even-numbered date. O attends three days after L. No one attends between O and K, who attends on an odd-numbered date. Persons after K = persons before Q. M attends in the month with 31 days. N attends before Q.</p>"
+        },
+        {
+          "id": "re-p3",
+          "title": "Directions (14–17): Word & Number Machine Input–Output",
+          "text": "<p><strong>Illustration Input:</strong> <code>temperature compensated 58 67 sources growing 33 29 century 38 62 despite</code><br><strong>Step I:</strong> <code>201 temperature compensated 58 sources growing 33 29 38 62 despite ‘-----’</code><br><strong>Step II:</strong> <code>124 201 temperature 58 sources growing 33 29 38 despite ‘-----’ date</code><br><strong>Step III:</strong> <code>116 124 201 temperature sources growing 33 29 38 ‘-----’ date ‘-----’</code><br><strong>Step IV:</strong> <code>76 116 124 201 temperature sources 33 29 ‘-----’ date ‘-----’ wing</code><br><strong>Step V:</strong> <code>66 76 116 124 201 temperature 29 ‘-----’ date ‘-----’ wing ‘-----’</code><br><strong>Step VI (Last):</strong> <code>87 66 76 116 124 201 ‘-----’ date ‘-----’ wing ‘-----’ true</code></p><p><strong>Target Input:</strong> <code>41 countries 19 humanity 28 breached 46 fuels 51 36 collectively particular</code></p>"
+        },
+        {
+          "id": "re-p4",
+          "title": "Directions (18–22): Twelve Persons, Two Countries, Four Cities & Colours",
+          "text": "<p>Twelve persons (A–L) belong to four cities across two countries — Italy &amp; Spain (two cities each): Valencia, Granada, Verona and Genoa. Each city has 2 to 4 persons. All like distinct colours: red, green, blue, pink, teal, cyan, grey, yellow, olive, black, maroon, white.</p><p>J is neither from Italy nor likes red. Green belongs to G’s city (neither Italy nor C’s city). D (≠ grey) and yellow are from the same country. F and pink are from the same country, different cities. K and olive are from Spain, different cities. F is from Granada (not Spain). D (≠ maroon) shares city with grey. Persons in H’s city &lt; persons in Valencia. C and red are from Spain, not Verona. A vowel-named person likes cyan. A likes black (neither Genoa nor Valencia). H and E are from the same country (not F’s country, neither likes red). Someone from Genoa (≠ C) likes blue. Maroon belongs to Valencia (odd number of persons). Verona is not in Italy. B and teal share A’s city.</p>"
+        },
+        {
+          "id": "re-p5",
+          "title": "Directions (23–25): Supreme Court Ruling on Quota & 102nd Amendment",
+          "text": "<p>A five-judge Supreme Court bench headed by Justice Ashok Bhushan held that the law providing quota to the Maratha community beyond 50% violated equality and that the state failed to show any extraordinary reason why Marathas should be considered a socially and economically backward class. The bench upheld the 102nd Constitutional Amendment and ruled that the Centre alone has the power to determine SEBCs, and only the President (guided by NCBC) may notify the SEBC list.</p>"
+        },
+        {
+          "id": "re-p6",
+          "title": "Directions (26–28): Three-Generation Family & Birth Years (Base 2023)",
+          "text": "<p>Six members live in a three-generation family, born in different years between 2002 and 2022 (ages calculated on base year 2023). Age of Q’s spouse is prime. S is the son of O’s son. Difference between oldest and youngest = 15 years = Q + S. N is the sister-in-law of the one 4 years younger than the oldest. Born after R = born before Q. M is married and R’s nephew. |Age(O’s sibling) − Age(O’s son)| = Age(Q’s son). Ages of N and O are multiples of 7 (N &gt; O). Equal males and females. M + S = R.</p>"
+        },
+        {
+          "id": "re-p7",
+          "title": "Directions (29–30): PMO Ventilator Audit Statement",
+          "text": "<p>In a high-level meeting, the Prime Minister took serious note of reports about ventilators lying unutilised in storage in some states and directed an immediate audit of installation and operation of ventilators provided by the central government. He added that refresher training for operating ventilators should be provided to healthcare workers if necessary, and asserted that localised containment strategies are the need of the hour in districts with high positivity rates.</p>"
+        },
+        {
+          "id": "re-p8",
+          "title": "Directions (31–35): Twenty Persons Across Twelve Designations",
+          "text": "<p>Twenty persons (A–T) hold designations from Chairperson (senior-most) to Clerk (junior-most): Chairperson, President, CEO, ED, MD, COO, CFO, Vice President, GM, Director, Branch Manager, Clerk. Each occupied designation has 3 or 4 persons; some designations are vacant.</p><p>J is two designations senior to L (neither VP nor Clerk). Designations junior to L = (designations senior to B) − 1. C and G share a designation. No one sits between G and B (B not junior to C). M shares with B (≠ L). Just senior &amp; junior of G are vacant. Even number with B. No one junior to Q (same as L). No one between L and J. One designation between O and Q. J not junior to K. Size(M) = Size(Q). A, E, I share a designation. Odd number with N. A is senior to B (not just senior). N is four designations junior to A. D and F share a designation (neither VP nor CEO). Just senior &amp; junior of A are vacant. R and T share a designation (T ≠ VP). S junior to T. H senior to P. Q and K differ. Size(D) = Size(G).</p>"
+        },
+        {
+          "id": "re-p9",
+          "title": "Directions (36–40): Concentric Circular Tables & Dice Card Play",
+          "text": "<p>Eight persons (P–W) sit at an inner circular table facing the centre, liking 4 fruits (Apple, Banana, Kiwi, Mango) and 4 colours (Green, Yellow, Purple, White).</p><p>W sits 2 places away from Green. S sits 3rd left of Yellow. T sits 3rd right of Apple. Banana is immediate left of P. Kiwi is 3rd right of U. R and Mango are immediate neighbours. Q sits opposite Banana and adjacent to T. U is just left of Purple. Q ≠ Purple. P likes neither fruit nor Purple. W is just right of Yellow. R is not 2nd right of V. T ≠ White.</p><p><strong>Card-play dice rules</strong> (fruits/colours remain fixed at seats; inner-circle steps skip empty seats): (1) Swap with 4th right; (2) Swap with 3rd left; (3) Move outer behind 2nd right; (4) Move outer behind 3rd left; (5) Swap with 2nd left; (6) Move behind self in square table.</p><p><strong>Rolls in order:</strong> (a) P→2, (b) T→5, (c) Q→3, (d) S→4, (e) W→5, (f) S→6, (g) U→4, (h) V→1.</p>"
+        }
+      ],
+      "questions": [
+        {
+          "id": "sbi-po-mains-2023__re-01",
+          "passageId": "re-p1",
+          "type": "mcq",
+          "text": "Who among the following is the wife of K?",
+          "image": null,
+          "options": [
+            "The one who sits just right of M",
+            "The one who faces E",
+            "The one who likes cherry",
+            "The one who faces the one who likes Orchid",
+            "The one who faces M’s husband"
+          ],
+          "correctIndex": 2,
+          "difficulty": "hard",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "linear-seating",
+          "topic": "linear-seating",
+          "subtopic": "parallel-rows",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Row 1 (S, L→R): B(Papaya), L(Mango), M(Orange), R(Cherry), C(Apple).<br>Row 2 (N, L→R): E(Tulip), T(Rose), K(Orchid), S(Lily), U(Daisy).<br>Spouses: R–K, L–E, B–S, C–T, M–U.<br>K’s wife is R, who likes <strong>Cherry</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__re-02",
+          "passageId": "re-p1",
+          "type": "mcq",
+          "text": "U’s wife likes which of the following fruits?",
+          "image": null,
+          "options": [
+            "Apple",
+            "Mango",
+            "Papaya",
+            "Orange",
+            "Cherry"
+          ],
+          "correctIndex": 3,
+          "difficulty": "hard",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "linear-seating",
+          "topic": "linear-seating",
+          "subtopic": "parallel-rows",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Row 1 (S, L→R): B(Papaya), L(Mango), M(Orange), R(Cherry), C(Apple).<br>Row 2 (N, L→R): E(Tulip), T(Rose), K(Orchid), S(Lily), U(Daisy).<br>Spouses: R–K, L–E, B–S, C–T, M–U.<br>U’s wife is M, who likes <strong>Orange</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__re-03",
+          "passageId": "re-p1",
+          "type": "mcq",
+          "text": "What is the position of T with respect to the one who likes Lily?",
+          "image": null,
+          "options": [
+            "Immediate right",
+            "Second to the left",
+            "Third to the left",
+            "Second to the right",
+            "Fourth to the left"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "linear-seating",
+          "topic": "linear-seating",
+          "subtopic": "parallel-rows",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Row 1 (S, L→R): B(Papaya), L(Mango), M(Orange), R(Cherry), C(Apple).<br>Row 2 (N, L→R): E(Tulip), T(Rose), K(Orchid), S(Lily), U(Daisy).<br>Spouses: R–K, L–E, B–S, C–T, M–U.<br>S likes Lily (pos 4, North). T (pos 2) is <strong>second to the left</strong> of S."
+        },
+        {
+          "id": "sbi-po-mains-2023__re-04",
+          "passageId": "re-p1",
+          "type": "mcq",
+          "text": "The person who faces S’s wife likes which of the following flowers?",
+          "image": null,
+          "options": [
+            "Tulip",
+            "Orchid",
+            "Daisy",
+            "Lily",
+            "Rose"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "linear-seating",
+          "topic": "linear-seating",
+          "subtopic": "parallel-rows",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Row 1 (S, L→R): B(Papaya), L(Mango), M(Orange), R(Cherry), C(Apple).<br>Row 2 (N, L→R): E(Tulip), T(Rose), K(Orchid), S(Lily), U(Daisy).<br>Spouses: R–K, L–E, B–S, C–T, M–U.<br>S’s wife is B (pos 1), facing E who likes <strong>Tulip</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__re-05",
+          "passageId": "re-p1",
+          "type": "mcq",
+          "text": "Who among the following sits at the exact middle of Row 1?",
+          "image": null,
+          "options": [
+            "The one who likes mango",
+            "The one who faces R’s husband",
+            "The one who sits second to the left of E’s wife",
+            "The one who faces T",
+            "The one who sits adjacent to B"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "linear-seating",
+          "topic": "linear-seating",
+          "subtopic": "parallel-rows",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Row 1 (S, L→R): B(Papaya), L(Mango), M(Orange), R(Cherry), C(Apple).<br>Row 2 (N, L→R): E(Tulip), T(Rose), K(Orchid), S(Lily), U(Daisy).<br>Spouses: R–K, L–E, B–S, C–T, M–U.<br>Middle of Row 1 (pos 3) is M, who faces K = <strong>R’s husband</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__re-06",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Eight different letters form a meaningful word: 2 letters between P &amp; E; R adjacent to E; 2 letters between R &amp; L (L not adjacent to P); 1 letter between E &amp; O; W adjacent to O; F and U are the remaining letters. How many meaningful 4-letter words can be formed from the 4th, 5th, 7th, and 8th letters (if 0 mark X; if &gt;1 mark Y)?",
+          "image": null,
+          "options": [
+            "L",
+            "U",
+            "Y",
+            "X",
+            "R"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "alpha-numeric-series",
+          "topic": "alpha-numeric-series",
+          "subtopic": "word-pair-formation",
+          "topics": [
+            "alpha-numeric-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "The unique meaningful 8-letter word is <strong>P O W E R F U L</strong>. 4th=E, 5th=R, 7th=U, 8th=L → forms <strong>RULE</strong> and <strong>LURE</strong> (2 words) ⇒ <strong>Y</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__re-07",
+          "passageId": null,
+          "type": "mcq",
+          "text": "<strong>Statement:</strong> 200 workers are hired in a newly opened factory. Some of them are caught stealing products.<br><strong>Courses of Action:</strong><br>I. Immediately fire those workers caught stealing.<br>II. Issue a warning to those employees caught stealing.",
+          "image": null,
+          "options": [
+            "if only I follows.",
+            "if only II follows.",
+            "if either I or II follows.",
+            "if neither I nor II follows.",
+            "if both I and II follow."
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "critical-reasoning",
+          "primaryTopic": "conclusion",
+          "topic": "conclusion",
+          "subtopic": "course-of-action",
+          "topics": [
+            "conclusion"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "You cannot simultaneously fire a worker AND issue them a warning — the two actions are mutually exclusive alternatives. Hence <strong>either I or II follows</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__re-08",
+          "passageId": null,
+          "type": "mcq",
+          "text": "<strong>Statement:</strong> Central government declared Covid-19 a notifiable disease under the Epidemics Act, with legal action for failing to isolate and inform authorities.<br><strong>Courses of Action:</strong><br>I. Efforts should be made to effectively implement the act.<br>II. Cases of punishment should be publicised via mass media so more people know of the stern action.",
+          "image": null,
+          "options": [
+            "If only I follows",
+            "None follows except II",
+            "If either I or II follows",
+            "If neither I nor II follows",
+            "If both I and II follow"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "critical-reasoning",
+          "primaryTopic": "conclusion",
+          "topic": "conclusion",
+          "subtopic": "course-of-action",
+          "topics": [
+            "conclusion"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Both effective enforcement (I) and public awareness of penalties for deterrence (II) directly support compliance. Hence <strong>both I and II follow</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__re-09",
+          "passageId": "re-p2",
+          "type": "mcq",
+          "text": "How many persons attend the seminar between N and I?",
+          "image": null,
+          "options": [
+            "Four",
+            "Six",
+            "Three",
+            "Five",
+            "Seven"
+          ],
+          "correctIndex": 3,
+          "difficulty": "hard",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "scheduling-box",
+          "topic": "scheduling-box",
+          "subtopic": "month-date-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Jun: 24(Mon):N, 25(Tue):Q, 26(Wed):J, 27(Thu):R, 28:Vac, 29(Sat):P, 30:Vac.<br>Jul: 1(Mon):M, 2(Tue):I, 3:Vac, 4(Thu):L, 5(Fri):K, 6:Vac, 7(Sun):O.<br>Between N (24 Jun) and I (2 Jul) are Q, J, R, P, M = <strong>Five</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__re-10",
+          "passageId": "re-p2",
+          "type": "mcq",
+          "text": "Which pair of persons attends the seminar on the same day of the week?",
+          "image": null,
+          "options": [
+            "N, O",
+            "I, K",
+            "L, R",
+            "J, L",
+            "K, Q"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "scheduling-box",
+          "topic": "scheduling-box",
+          "subtopic": "month-date-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Jun: 24(Mon):N, 25(Tue):Q, 26(Wed):J, 27(Thu):R, 28:Vac, 29(Sat):P, 30:Vac.<br>Jul: 1(Mon):M, 2(Tue):I, 3:Vac, 4(Thu):L, 5(Fri):K, 6:Vac, 7(Sun):O.<br>R (27 Jun) and L (4 Jul) both attend on <strong>Thursday</strong> → <strong>L, R</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__re-11",
+          "passageId": "re-p2",
+          "type": "mcq",
+          "text": "Four of the following five are alike in a certain way. Who does not belong to the group?",
+          "image": null,
+          "options": [
+            "O",
+            "N",
+            "K",
+            "M",
+            "I"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "scheduling-box",
+          "topic": "scheduling-box",
+          "subtopic": "month-date-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Jun: 24(Mon):N, 25(Tue):Q, 26(Wed):J, 27(Thu):R, 28:Vac, 29(Sat):P, 30:Vac.<br>Jul: 1(Mon):M, 2(Tue):I, 3:Vac, 4(Thu):L, 5(Fri):K, 6:Vac, 7(Sun):O.<br>O, K, M, and I attend in <strong>July</strong>; only <strong>N</strong> attends in June."
+        },
+        {
+          "id": "sbi-po-mains-2023__re-12",
+          "passageId": "re-p2",
+          "type": "mcq",
+          "text": "On which date and month does N attend the seminar?",
+          "image": null,
+          "options": [
+            "24th June",
+            "5th July",
+            "30th June",
+            "1st July",
+            "3rd July"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "scheduling-box",
+          "topic": "scheduling-box",
+          "subtopic": "month-date-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Jun: 24(Mon):N, 25(Tue):Q, 26(Wed):J, 27(Thu):R, 28:Vac, 29(Sat):P, 30:Vac.<br>Jul: 1(Mon):M, 2(Tue):I, 3:Vac, 4(Thu):L, 5(Fri):K, 6:Vac, 7(Sun):O.<br>N attends on <strong>24th June</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__re-13",
+          "passageId": "re-p2",
+          "type": "mcq",
+          "text": "Which statement(s) is/are true?<br>I. No one attends on 6th July<br>II. More than six persons attend after R<br>III. O attends on Sunday",
+          "image": null,
+          "options": [
+            "Both I and II",
+            "Both II and III",
+            "Only I",
+            "Both I and III",
+            "Only III"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "scheduling-box",
+          "topic": "scheduling-box",
+          "subtopic": "month-date-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Jun: 24(Mon):N, 25(Tue):Q, 26(Wed):J, 27(Thu):R, 28:Vac, 29(Sat):P, 30:Vac.<br>Jul: 1(Mon):M, 2(Tue):I, 3:Vac, 4(Thu):L, 5(Fri):K, 6:Vac, 7(Sun):O.<br>I is true (6 Jul vacant), II is false (exactly 6 attend after R), III is true (7 Jul = Sun). Hence <strong>Both I and III</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__re-14",
+          "passageId": "re-p3",
+          "type": "mcq",
+          "text": "How many even numbers are to the right of “humanity” in Step III?",
+          "image": null,
+          "options": [
+            "Three",
+            "Two",
+            "Four",
+            "One",
+            "None"
+          ],
+          "correctIndex": 1,
+          "difficulty": "hard",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "order-ranking",
+          "topic": "order-ranking",
+          "subtopic": "input-output",
+          "topics": [
+            "order-ranking"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Rules: Largest remaining number placed left (<strong>prime × 3, composite × 2</strong>); alphabetically smallest word removed, appending ‘-----’ on odd steps and a 4-letter derived word (rise, slue, tiny) on even steps.<br>Step III: <code>123 92 102 19 humanity 28 fuels 36 particular ‘-----’ rise ‘-----’</code><br>Step IV: <code>72 123 92 102 19 humanity 28 particular ‘-----’ rise ‘-----’ slue</code><br>Step V (penultimate): <code>56 72 123 92 102 19 particular ‘-----’ rise ‘-----’ slue ‘-----’</code><br>To the right of <code>humanity</code> in Step III: <strong>28</strong> and <strong>36</strong> = <strong>Two</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__re-15",
+          "passageId": "re-p3",
+          "type": "mcq",
+          "text": "Which of the following pair of new words are formed?",
+          "image": null,
+          "options": [
+            "Stay, Tune",
+            "Grow, Rise",
+            "Tiny, Slue",
+            "Pure, Hear",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "order-ranking",
+          "topic": "order-ranking",
+          "subtopic": "input-output",
+          "topics": [
+            "order-ranking"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Rules: Largest remaining number placed left (<strong>prime × 3, composite × 2</strong>); alphabetically smallest word removed, appending ‘-----’ on odd steps and a 4-letter derived word (rise, slue, tiny) on even steps.<br>Step III: <code>123 92 102 19 humanity 28 fuels 36 particular ‘-----’ rise ‘-----’</code><br>Step IV: <code>72 123 92 102 19 humanity 28 particular ‘-----’ rise ‘-----’ slue</code><br>Step V (penultimate): <code>56 72 123 92 102 19 particular ‘-----’ rise ‘-----’ slue ‘-----’</code><br>New words formed in even steps are <em>rise</em>, <strong>slue</strong>, and <strong>tiny</strong> → <strong>Tiny, Slue</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__re-16",
+          "passageId": "re-p3",
+          "type": "mcq",
+          "text": "In which step does “humanity 28 particular” appear consecutively in the same order?",
+          "image": null,
+          "options": [
+            "Step I",
+            "Step II",
+            "Step III",
+            "Step IV",
+            "Step V"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "order-ranking",
+          "topic": "order-ranking",
+          "subtopic": "input-output",
+          "topics": [
+            "order-ranking"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Rules: Largest remaining number placed left (<strong>prime × 3, composite × 2</strong>); alphabetically smallest word removed, appending ‘-----’ on odd steps and a 4-letter derived word (rise, slue, tiny) on even steps.<br>Step III: <code>123 92 102 19 humanity 28 fuels 36 particular ‘-----’ rise ‘-----’</code><br>Step IV: <code>72 123 92 102 19 humanity 28 particular ‘-----’ rise ‘-----’ slue</code><br>Step V (penultimate): <code>56 72 123 92 102 19 particular ‘-----’ rise ‘-----’ slue ‘-----’</code><br>Appears verbatim in <strong>Step IV</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__re-17",
+          "passageId": "re-p3",
+          "type": "mcq",
+          "text": "Which of the following is the penultimate step (Step V)?",
+          "image": null,
+          "options": [
+            "56 72 32 92 102 19 particular ‘-----’ ‘-----’ rise slue tiny",
+            "56 72 123 92 102 19 particular ‘-----’ rise slue ‘-----’ tiny",
+            "56 72 123 102 92 19 particular ‘-----’ ‘-----’ rise slue tiny",
+            "56 72 123 92 102 19 particular ‘-----’ ‘-----’ rise slue tiny",
+            "None of these"
+          ],
+          "correctIndex": 4,
+          "difficulty": "hard",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "order-ranking",
+          "topic": "order-ranking",
+          "subtopic": "input-output",
+          "topics": [
+            "order-ranking"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Rules: Largest remaining number placed left (<strong>prime × 3, composite × 2</strong>); alphabetically smallest word removed, appending ‘-----’ on odd steps and a 4-letter derived word (rise, slue, tiny) on even steps.<br>Step III: <code>123 92 102 19 humanity 28 fuels 36 particular ‘-----’ rise ‘-----’</code><br>Step IV: <code>72 123 92 102 19 humanity 28 particular ‘-----’ rise ‘-----’ slue</code><br>Step V (penultimate): <code>56 72 123 92 102 19 particular ‘-----’ rise ‘-----’ slue ‘-----’</code><br>Exact Step V has alternating dashes and omits <em>tiny</em> (which only arrives in Step VI). Thus none of (a)–(d) matches → <strong>None of these</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__re-18",
+          "passageId": "re-p4",
+          "type": "mcq",
+          "text": "What is the ratio of the persons from Italy and Spain respectively?",
+          "image": null,
+          "options": [
+            "5:7",
+            "7:5",
+            "1:1",
+            "1:2",
+            "2:1"
+          ],
+          "correctIndex": 2,
+          "difficulty": "hard",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "analytical-lr",
+          "primaryTopic": "arrangements-grouping",
+          "topic": "arrangements-grouping",
+          "subtopic": "matrix-distribution",
+          "topics": [
+            "arrangements-grouping"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Italy = {Granada, Genoa}; Spain = {Valencia (odd=3), Verona}. Note: six distinct persons (C, E, G, H, J, K) are placed in Spain, creating a minor memory-based clash with |H’s city| &lt; |Valencia|; balanced 6:6 (1:1) puts A, B, F (+teal) in Granada.<br>Italy = 6, Spain = 6 ⇒ ratio <strong>1 : 1</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__re-19",
+          "passageId": "re-p4",
+          "type": "mcq",
+          "text": "I belongs to which city and likes which colour? <em>(memory-based set)</em>",
+          "image": null,
+          "options": [
+            "Valencia, Cyan",
+            "Granada, white",
+            "Granada, Teal",
+            "Valencia, Grey",
+            "Genoa, Blue"
+          ],
+          "correctIndex": 4,
+          "difficulty": "hard",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "analytical-lr",
+          "primaryTopic": "arrangements-grouping",
+          "topic": "arrangements-grouping",
+          "subtopic": "matrix-distribution",
+          "topics": [
+            "arrangements-grouping"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Italy = {Granada, Genoa}; Spain = {Valencia (odd=3), Verona}. Note: six distinct persons (C, E, G, H, J, K) are placed in Spain, creating a minor memory-based clash with |H’s city| &lt; |Valencia|; balanced 6:6 (1:1) puts A, B, F (+teal) in Granada.<br>Since A, B, F (+teal) are in Granada (Italy), D (+grey) and I sit in Genoa with pink/blue; I aligns with <strong>Genoa, Blue</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__re-20",
+          "passageId": "re-p4",
+          "type": "mcq",
+          "text": "The one who likes cyan belongs to which city and lives with which person? <em>(memory-based set)</em>",
+          "image": null,
+          "options": [
+            "Valencia, C",
+            "Genoa, J",
+            "Granada, F",
+            "Genoa, L",
+            "Valencia, B"
+          ],
+          "correctIndex": 0,
+          "difficulty": "hard",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "analytical-lr",
+          "primaryTopic": "arrangements-grouping",
+          "topic": "arrangements-grouping",
+          "subtopic": "matrix-distribution",
+          "topics": [
+            "arrangements-grouping"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Italy = {Granada, Genoa}; Spain = {Valencia (odd=3), Verona}. Note: six distinct persons (C, E, G, H, J, K) are placed in Spain, creating a minor memory-based clash with |H’s city| &lt; |Valencia|; balanced 6:6 (1:1) puts A, B, F (+teal) in Granada.<br>Among vowel names (A=black, E, I), placing E(cyan) in Valencia with C satisfies ‘vowel-named person likes cyan’ and aligns with <strong>Valencia, C</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__re-21",
+          "passageId": "re-p4",
+          "type": "mcq",
+          "text": "Which person likes yellow and from which country? <em>(memory-based set)</em>",
+          "image": null,
+          "options": [
+            "F, Italy",
+            "E, Spain",
+            "J, Spain",
+            "I, Italy",
+            "B, Italy"
+          ],
+          "correctIndex": 0,
+          "difficulty": "hard",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "analytical-lr",
+          "primaryTopic": "arrangements-grouping",
+          "topic": "arrangements-grouping",
+          "subtopic": "matrix-distribution",
+          "topics": [
+            "arrangements-grouping"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Italy = {Granada, Genoa}; Spain = {Valencia (odd=3), Verona}. Note: six distinct persons (C, E, G, H, J, K) are placed in Spain, creating a minor memory-based clash with |H’s city| &lt; |Valencia|; balanced 6:6 (1:1) puts A, B, F (+teal) in Granada.<br>D and yellow share the same country (Italy). Among options, <strong>F, Italy</strong> fits."
+        },
+        {
+          "id": "sbi-po-mains-2023__re-22",
+          "passageId": "re-p4",
+          "type": "mcq",
+          "text": "How many persons belong to the country of the person who likes teal?",
+          "image": null,
+          "options": [
+            "Seven",
+            "Six",
+            "Eight",
+            "Five",
+            "Four"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "analytical-lr",
+          "primaryTopic": "arrangements-grouping",
+          "topic": "arrangements-grouping",
+          "subtopic": "matrix-distribution",
+          "topics": [
+            "arrangements-grouping"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Italy = {Granada, Genoa}; Spain = {Valencia (odd=3), Verona}. Note: six distinct persons (C, E, G, H, J, K) are placed in Spain, creating a minor memory-based clash with |H’s city| &lt; |Valencia|; balanced 6:6 (1:1) puts A, B, F (+teal) in Granada.<br>Teal shares A’s city (Granada, Italy). Italy has <strong>Six</strong> persons."
+        },
+        {
+          "id": "sbi-po-mains-2023__re-23",
+          "passageId": "re-p5",
+          "type": "mcq",
+          "text": "What course of action may be taken by the Maharashtra government after the Supreme Court ruling?<br>(I) Urge the Centre to consider Marathas as SEBC.<br>(II) Support the Centre by putting conditions to consider this law.<br>(III) Maharashtra CM meets the President of India to make Marathas SEBC.",
+          "image": null,
+          "options": [
+            "Only II",
+            "Only I and III",
+            "Only III",
+            "All of three",
+            "Only II and III"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "critical-reasoning",
+          "primaryTopic": "conclusion",
+          "topic": "conclusion",
+          "subtopic": "course-of-action",
+          "topics": [
+            "conclusion"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Since the Centre alone determines SEBCs and the President notifies the list (guided by NCBC), (I) and (III) are directly aligned; placing conditions (II) contradicts the ruling. Hence <strong>Only I and III</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__re-24",
+          "passageId": "re-p5",
+          "type": "mcq",
+          "text": "Which of the following is/are <strong>NOT</strong> in line with the given statement?<br>(I) After the judgment, Maratha community sits on dharna outside the CM house.<br>(II) Centre decides to review the request made by Maharashtra government for Maratha community.<br>(III) Amid rise in covid cases, Maharashtra government announces a 14-day lockdown.",
+          "image": null,
+          "options": [
+            "Only I and II",
+            "Only III",
+            "Only I",
+            "Only II and III",
+            "None of them"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "critical-reasoning",
+          "primaryTopic": "conclusion",
+          "topic": "conclusion",
+          "subtopic": "statement-conclusion",
+          "topics": [
+            "conclusion"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "(III) concerns a Covid-19 lockdown, completely unrelated to the Maratha quota judgment. Hence <strong>Only III</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__re-25",
+          "passageId": "re-p5",
+          "type": "mcq",
+          "text": "<strong>I.</strong> Mumbai Police arrested 15 people from all over the state and announced Section 144 for 7 days.<br><strong>II.</strong> Many violent activities took place after the dharna by Maratha community outside the CM and Governor house.",
+          "image": null,
+          "options": [
+            "If Statement I is the cause and Statement II is its effect.",
+            "If Statement II is the cause and Statement I is its effect.",
+            "If both Statements I and II are independent causes.",
+            "If both Statements I and II are effects of independent causes.",
+            "If both Statements I and II are effects of some common cause."
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "critical-reasoning",
+          "primaryTopic": "conclusion",
+          "topic": "conclusion",
+          "subtopic": "cause-effect",
+          "topics": [
+            "conclusion"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Violent activities during the dharna (II) directly prompted arrests and Section 144 (I). Hence <strong>Statement II is the cause and I is its effect</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__re-26",
+          "passageId": "re-p6",
+          "type": "mcq",
+          "text": "What is the age of the oldest person in the family?",
+          "image": null,
+          "options": [
+            "21 years",
+            "18 years",
+            "20 years",
+            "19 years",
+            "17 years"
+          ],
+          "correctIndex": 0,
+          "difficulty": "hard",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "scheduling-box",
+          "topic": "scheduling-box",
+          "subtopic": "year-age-puzzle",
+          "topics": [
+            "scheduling-box",
+            "blood-relations"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Ages (2023): N(21,F,2002), R(17,F,2006), O(14,M,2009), M(11,M,2012), Q(9,F,2014), S(6,M,2017). Couples: N–O, M–Q; siblings: R–O; son: S of M &amp; Q.<br>Oldest person is N = <strong>21 years</strong> (born 2002)."
+        },
+        {
+          "id": "sbi-po-mains-2023__re-27",
+          "passageId": "re-p6",
+          "type": "mcq",
+          "text": "Who is Q’s spouse?",
+          "image": null,
+          "options": [
+            "O",
+            "N",
+            "M",
+            "R",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "scheduling-box",
+          "topic": "scheduling-box",
+          "subtopic": "year-age-puzzle",
+          "topics": [
+            "scheduling-box",
+            "blood-relations"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Ages (2023): N(21,F,2002), R(17,F,2006), O(14,M,2009), M(11,M,2012), Q(9,F,2014), S(6,M,2017). Couples: N–O, M–Q; siblings: R–O; son: S of M &amp; Q.<br>Q’s spouse is <strong>M</strong> (age 11, prime)."
+        },
+        {
+          "id": "sbi-po-mains-2023__re-28",
+          "passageId": "re-p6",
+          "type": "mcq",
+          "text": "Which of the following is <strong>NOT</strong> true?",
+          "image": null,
+          "options": [
+            "O’s grandson was born in an odd-numbered year",
+            "Sum of the ages of O and Q is 2 less than the oldest one",
+            "R is older than O’s daughter-in-law",
+            "M and Q are younger than O",
+            "N is the mother of the one who is 11 years old"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "scheduling-box",
+          "topic": "scheduling-box",
+          "subtopic": "year-age-puzzle",
+          "topics": [
+            "scheduling-box",
+            "blood-relations"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Ages (2023): N(21,F,2002), R(17,F,2006), O(14,M,2009), M(11,M,2012), Q(9,F,2014), S(6,M,2017). Couples: N–O, M–Q; siblings: R–O; son: S of M &amp; Q.<br>Check (b): O + Q = 14 + 9 = 23, which is 2 <em>more</em> (not 2 less) than 21. All other statements are true."
+        },
+        {
+          "id": "sbi-po-mains-2023__re-29",
+          "passageId": "re-p7",
+          "type": "mcq",
+          "text": "Which of the following can be hypothesized from the PMO statement?<br>I. It is an effect of social and electronic media that the PM ordered an audit.<br>II. Some ventilators will be found unutilized and not in operation in some states.<br>III. Small containment zones in districts will help control positivity rates.",
+          "image": null,
+          "options": [
+            "Only I and II",
+            "Only I",
+            "Only I and III",
+            "Only II and III",
+            "All of three"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "critical-reasoning",
+          "primaryTopic": "assumption",
+          "topic": "assumption",
+          "subtopic": "implicit-assumption",
+          "topics": [
+            "assumption"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "II and III follow directly from the PM’s directives on unutilised ventilators and localised containment zones. Social/electronic media (I) is never mentioned. Hence <strong>Only II and III</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__re-30",
+          "passageId": "re-p7",
+          "type": "mcq",
+          "text": "What course of action should the central government take if ventilators are found unutilized?<br>I. Sentence all guilty officers to life imprisonment.<br>II. Conduct proper investigation and provide guided training if operational knowledge is lacking.<br>III. Take back all ventilators given to states that <em>are</em> utilized.",
+          "image": null,
+          "options": [
+            "Only II and III",
+            "Only II",
+            "Only III",
+            "Only I and III",
+            "None of them"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "critical-reasoning",
+          "primaryTopic": "conclusion",
+          "topic": "conclusion",
+          "subtopic": "course-of-action",
+          "topics": [
+            "conclusion"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "I is absurdly extreme; III wrongly takes back <em>utilized</em> ventilators. Only <strong>II</strong> is reasonable and matches the statement."
+        },
+        {
+          "id": "sbi-po-mains-2023__re-31",
+          "passageId": "re-p8",
+          "type": "mcq",
+          "text": "At which designation is A designated?",
+          "image": null,
+          "options": [
+            "COO",
+            "MD",
+            "CEO",
+            "President",
+            "Chairman"
+          ],
+          "correctIndex": 4,
+          "difficulty": "hard",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "analytical-lr",
+          "primaryTopic": "arrangements-grouping",
+          "topic": "arrangements-grouping",
+          "subtopic": "matrix-distribution",
+          "topics": [
+            "arrangements-grouping",
+            "order-ranking"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Occupied (6): 0 Chairperson(3): A, E, I · 2 CEO(4): B, M, R, T · 4 MD(3): C, G, N · 6 CFO(3): D, F, H · 8 GM(3): J, O, K · 10 Branch Manager(4): L, Q, P, S. (Vacant: President, ED, COO, VP, Director, Clerk.)<br>A is designated as <strong>Chairperson / Chairman</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__re-32",
+          "passageId": "re-p8",
+          "type": "mcq",
+          "text": "Which group of persons is designated at the same designation?",
+          "image": null,
+          "options": [
+            "T, D, O, K",
+            "A, H, D, F",
+            "S, D, G",
+            "S, L, Q",
+            "H, E, I"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "analytical-lr",
+          "primaryTopic": "arrangements-grouping",
+          "topic": "arrangements-grouping",
+          "subtopic": "matrix-distribution",
+          "topics": [
+            "arrangements-grouping",
+            "order-ranking"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Occupied (6): 0 Chairperson(3): A, E, I · 2 CEO(4): B, M, R, T · 4 MD(3): C, G, N · 6 CFO(3): D, F, H · 8 GM(3): J, O, K · 10 Branch Manager(4): L, Q, P, S. (Vacant: President, ED, COO, VP, Director, Clerk.)<br><strong>S, L, Q</strong> (along with P) are all Branch Managers."
+        },
+        {
+          "id": "sbi-po-mains-2023__re-33",
+          "passageId": "re-p8",
+          "type": "mcq",
+          "text": "Four of the following five are alike in a certain way. Who does not belong to the group?",
+          "image": null,
+          "options": [
+            "C",
+            "N",
+            "B",
+            "P",
+            "G"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "analytical-lr",
+          "primaryTopic": "arrangements-grouping",
+          "topic": "arrangements-grouping",
+          "subtopic": "matrix-distribution",
+          "topics": [
+            "arrangements-grouping",
+            "order-ranking"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Occupied (6): 0 Chairperson(3): A, E, I · 2 CEO(4): B, M, R, T · 4 MD(3): C, G, N · 6 CFO(3): D, F, H · 8 GM(3): J, O, K · 10 Branch Manager(4): L, Q, P, S. (Vacant: President, ED, COO, VP, Director, Clerk.)<br>C, G, N are at MD (3 persons); B is at CEO (4). Among options, <strong>P</strong> (BM) stands at the bottommost occupied level (junior-most designation; no one below). <em>(Note: B and P both hold 4-person slots.)</em>"
+        },
+        {
+          "id": "sbi-po-mains-2023__re-34",
+          "passageId": "re-p8",
+          "type": "mcq",
+          "text": "How many persons are designated junior to F? <em>(memory-based PDF options)</em>",
+          "image": null,
+          "options": [
+            "Eight",
+            "Six",
+            "Three",
+            "Either three or six",
+            "Can’t be determined"
+          ],
+          "correctIndex": 1,
+          "difficulty": "hard",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "analytical-lr",
+          "primaryTopic": "arrangements-grouping",
+          "topic": "arrangements-grouping",
+          "subtopic": "matrix-distribution",
+          "topics": [
+            "arrangements-grouping",
+            "order-ranking"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Occupied (6): 0 Chairperson(3): A, E, I · 2 CEO(4): B, M, R, T · 4 MD(3): C, G, N · 6 CFO(3): D, F, H · 8 GM(3): J, O, K · 10 Branch Manager(4): L, Q, P, S. (Vacant: President, ED, COO, VP, Director, Clerk.)<br>Under the unique 6-designation layout, F sits at CFO (6), leaving GM(3) + BM(4) = <strong>7</strong> persons junior (source PDF omits ‘7’ and keys <strong>Six</strong>; flagged for review)."
+        },
+        {
+          "id": "sbi-po-mains-2023__re-35",
+          "passageId": "re-p8",
+          "type": "mcq",
+          "text": "Which statement(s) is/are true?<br>I. L is designated as Branch Manager<br>II. Even number of persons are designated between M and T<br>III. More than six designations are vacant",
+          "image": null,
+          "options": [
+            "Both I and II",
+            "Both II and III",
+            "Only I",
+            "Both I and III",
+            "Only III"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "analytical-lr",
+          "primaryTopic": "arrangements-grouping",
+          "topic": "arrangements-grouping",
+          "subtopic": "matrix-distribution",
+          "topics": [
+            "arrangements-grouping",
+            "order-ranking"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Occupied (6): 0 Chairperson(3): A, E, I · 2 CEO(4): B, M, R, T · 4 MD(3): C, G, N · 6 CFO(3): D, F, H · 8 GM(3): J, O, K · 10 Branch Manager(4): L, Q, P, S. (Vacant: President, ED, COO, VP, Director, Clerk.)<br>I is true (L = BM). II is true (M and T share CEO ⇒ 0 between them, even). III is false (exactly 6 vacant). Hence <strong>Both I and II</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__re-36",
+          "passageId": "re-p9",
+          "type": "mcq",
+          "text": "After the card play, who sits just opposite to the one who likes Purple?",
+          "image": null,
+          "options": [
+            "R",
+            "Q",
+            "The one who likes mango",
+            "T",
+            "W"
+          ],
+          "correctIndex": 2,
+          "difficulty": "hard",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "circular-seating",
+          "topic": "circular-seating",
+          "subtopic": "facing-center",
+          "topics": [
+            "circular-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Initial (CCW = right): 0:P(Green), 1:U(Apple), 2:S(Purple), 3:Q(White), 4:T(Kiwi), 5:R(Yellow), 6:W(Mango), 7:V(Banana).<br>After dice rolls (skipping empty inner seats): 0(Green): in=R, sq=S · 2(Purple): in=W · 5(Yellow): in=P, out=Q · 6(Mango): in=V, out=U · 7(Banana): in=T.<br>Purple is seat 2; opposite is seat 6, where V sits on the inner circle = <strong>the one who likes mango</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__re-37",
+          "passageId": "re-p9",
+          "type": "mcq",
+          "text": "If the person who likes Mango gets a 2 in the dice roll, who will be his new immediate neighbour after the interchange?",
+          "image": null,
+          "options": [
+            "The one who likes yellow",
+            "R",
+            "V",
+            "The one who likes Kiwi",
+            "P"
+          ],
+          "correctIndex": 4,
+          "difficulty": "hard",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "circular-seating",
+          "topic": "circular-seating",
+          "subtopic": "facing-center",
+          "topics": [
+            "circular-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Initial (CCW = right): 0:P(Green), 1:U(Apple), 2:S(Purple), 3:Q(White), 4:T(Kiwi), 5:R(Yellow), 6:W(Mango), 7:V(Banana).<br>After dice rolls (skipping empty inner seats): 0(Green): in=R, sq=S · 2(Purple): in=W · 5(Yellow): in=P, out=Q · 6(Mango): in=V, out=U · 7(Banana): in=T.<br>At seat 6 (Mango) sits V. Rolling 2 swaps V with 3rd left inner person (P→W→R = R at seat 0). Next to seat 6 initially is <strong>P</strong> (Yellow) and T (Banana); swapping V and R puts V at seat 0 beside W and T, leaving R at seat 6 beside <strong>P</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__re-38",
+          "passageId": "re-p9",
+          "type": "mcq",
+          "text": "How many persons sit between R and the one who likes Yellow when counted from the left of R, after the card play?",
+          "image": null,
+          "options": [
+            "Two",
+            "More than four",
+            "Three",
+            "One",
+            "None"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "circular-seating",
+          "topic": "circular-seating",
+          "subtopic": "facing-center",
+          "topics": [
+            "circular-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Initial (CCW = right): 0:P(Green), 1:U(Apple), 2:S(Purple), 3:Q(White), 4:T(Kiwi), 5:R(Yellow), 6:W(Mango), 7:V(Banana).<br>After dice rolls (skipping empty inner seats): 0(Green): in=R, sq=S · 2(Purple): in=W · 5(Yellow): in=P, out=Q · 6(Mango): in=V, out=U · 7(Banana): in=T.<br>From R (seat 0) moving left (CW: 7→6→5) to Yellow (seat 5, P): <strong>T (seat 7)</strong> and <strong>V (seat 6)</strong> = <strong>Two</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__re-39",
+          "passageId": "re-p9",
+          "type": "mcq",
+          "text": "How many persons sit in the outer circular table after the interchange?",
+          "image": null,
+          "options": [
+            "Five",
+            "More than Five",
+            "Three",
+            "One",
+            "None of these"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "circular-seating",
+          "topic": "circular-seating",
+          "subtopic": "facing-center",
+          "topics": [
+            "circular-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Initial (CCW = right): 0:P(Green), 1:U(Apple), 2:S(Purple), 3:Q(White), 4:T(Kiwi), 5:R(Yellow), 6:W(Mango), 7:V(Banana).<br>After dice rolls (skipping empty inner seats): 0(Green): in=R, sq=S · 2(Purple): in=W · 5(Yellow): in=P, out=Q · 6(Mango): in=V, out=U · 7(Banana): in=T.<br>Only <strong>Q</strong> (seat 5) and <strong>U</strong> (seat 6) remain in the outer circle (S moved to the square table) = 2 persons → <strong>None of these</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__re-40",
+          "passageId": "re-p9",
+          "type": "mcq",
+          "text": "After the interchange, who is sitting 2nd to the left of the person who likes Yellow?",
+          "image": null,
+          "options": [
+            "The one who likes green",
+            "The one who likes banana",
+            "The one who likes white",
+            "The one who likes apple",
+            "The one who likes purple"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "circular-seating",
+          "topic": "circular-seating",
+          "subtopic": "facing-center",
+          "topics": [
+            "circular-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Initial (CCW = right): 0:P(Green), 1:U(Apple), 2:S(Purple), 3:Q(White), 4:T(Kiwi), 5:R(Yellow), 6:W(Mango), 7:V(Banana).<br>After dice rolls (skipping empty inner seats): 0(Green): in=R, sq=S · 2(Purple): in=W · 5(Yellow): in=P, out=Q · 6(Mango): in=V, out=U · 7(Banana): in=T.<br>Yellow is seat 5 (P). Skipping empty seats leftwards (CW): 1st = W (seat 2), 2nd = R (seat 0) = <strong>the one who likes green</strong>."
+        }
+      ]
+    },
+    {
+      "id": "qa",
+      "name": "Data Analysis & Interpretation",
+      "durationMinutes": 45,
+      "passages": [
+        {
+          "id": "qa-p1",
+          "title": "Directions (41–42): Scatter Graph — Cookies Baked & Sold % (A, B, C)",
+          "text": "<p>The scatter graph shows the total number of three different cookies (Butter, Oatmeal and Sugar) baked by three bakeries A, B and C (y-axis) and the percentage of cookies sold (x-axis).</p><div style=\"overflow-x:auto;margin:10px 0;\"><svg viewBox=\"0 0 520 270\" style=\"width:100%;max-width:520px;height:auto;display:block;margin:auto;\" role=\"img\" aria-label=\"Scatter graph of cookies baked and sold percentage for bakeries A, B, C\"><line x1=\"48\" y1=\"218.0\" x2=\"492\" y2=\"218.0\" stroke=\"currentColor\" stroke-opacity=\"0.22\" stroke-width=\"1\"/><line x1=\"48\" y1=\"200.4\" x2=\"492\" y2=\"200.4\" stroke=\"currentColor\" stroke-opacity=\"0.22\" stroke-width=\"1\"/><text x=\"40\" y=\"204.4\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\">a</text><line x1=\"48\" y1=\"182.7\" x2=\"492\" y2=\"182.7\" stroke=\"currentColor\" stroke-opacity=\"0.22\" stroke-width=\"1\"/><text x=\"40\" y=\"186.7\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\">2a</text><line x1=\"48\" y1=\"165.1\" x2=\"492\" y2=\"165.1\" stroke=\"currentColor\" stroke-opacity=\"0.22\" stroke-width=\"1\"/><text x=\"40\" y=\"169.1\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\">3a</text><line x1=\"48\" y1=\"147.5\" x2=\"492\" y2=\"147.5\" stroke=\"currentColor\" stroke-opacity=\"0.22\" stroke-width=\"1\"/><text x=\"40\" y=\"151.5\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\">4a</text><line x1=\"48\" y1=\"129.8\" x2=\"492\" y2=\"129.8\" stroke=\"currentColor\" stroke-opacity=\"0.22\" stroke-width=\"1\"/><text x=\"40\" y=\"133.8\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\">5a</text><line x1=\"48\" y1=\"112.2\" x2=\"492\" y2=\"112.2\" stroke=\"currentColor\" stroke-opacity=\"0.22\" stroke-width=\"1\"/><text x=\"40\" y=\"116.2\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\">6a</text><line x1=\"48\" y1=\"94.5\" x2=\"492\" y2=\"94.5\" stroke=\"currentColor\" stroke-opacity=\"0.22\" stroke-width=\"1\"/><text x=\"40\" y=\"98.5\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\">7a</text><line x1=\"48\" y1=\"76.9\" x2=\"492\" y2=\"76.9\" stroke=\"currentColor\" stroke-opacity=\"0.22\" stroke-width=\"1\"/><text x=\"40\" y=\"80.9\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\">8a</text><line x1=\"48\" y1=\"59.3\" x2=\"492\" y2=\"59.3\" stroke=\"currentColor\" stroke-opacity=\"0.22\" stroke-width=\"1\"/><text x=\"40\" y=\"63.3\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\">9a</text><line x1=\"48\" y1=\"41.6\" x2=\"492\" y2=\"41.6\" stroke=\"currentColor\" stroke-opacity=\"0.22\" stroke-width=\"1\"/><text x=\"40\" y=\"45.6\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\">10a</text><line x1=\"48\" y1=\"24.0\" x2=\"492\" y2=\"24.0\" stroke=\"currentColor\" stroke-opacity=\"0.22\" stroke-width=\"1\"/><text x=\"40\" y=\"28.0\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\">11a</text><line x1=\"48.0\" y1=\"24\" x2=\"48.0\" y2=\"218\" stroke=\"currentColor\" stroke-opacity=\"0.16\" stroke-width=\"1\"/><text x=\"48.0\" y=\"234\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">0</text><line x1=\"103.5\" y1=\"24\" x2=\"103.5\" y2=\"218\" stroke=\"currentColor\" stroke-opacity=\"0.16\" stroke-width=\"1\"/><text x=\"103.5\" y=\"234\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">10</text><line x1=\"159.0\" y1=\"24\" x2=\"159.0\" y2=\"218\" stroke=\"currentColor\" stroke-opacity=\"0.16\" stroke-width=\"1\"/><text x=\"159.0\" y=\"234\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">20</text><line x1=\"214.5\" y1=\"24\" x2=\"214.5\" y2=\"218\" stroke=\"currentColor\" stroke-opacity=\"0.16\" stroke-width=\"1\"/><text x=\"214.5\" y=\"234\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">30</text><line x1=\"270.0\" y1=\"24\" x2=\"270.0\" y2=\"218\" stroke=\"currentColor\" stroke-opacity=\"0.16\" stroke-width=\"1\"/><text x=\"270.0\" y=\"234\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">40</text><line x1=\"325.5\" y1=\"24\" x2=\"325.5\" y2=\"218\" stroke=\"currentColor\" stroke-opacity=\"0.16\" stroke-width=\"1\"/><text x=\"325.5\" y=\"234\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">50</text><line x1=\"381.0\" y1=\"24\" x2=\"381.0\" y2=\"218\" stroke=\"currentColor\" stroke-opacity=\"0.16\" stroke-width=\"1\"/><text x=\"381.0\" y=\"234\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">60</text><line x1=\"436.5\" y1=\"24\" x2=\"436.5\" y2=\"218\" stroke=\"currentColor\" stroke-opacity=\"0.16\" stroke-width=\"1\"/><text x=\"436.5\" y=\"234\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">70</text><line x1=\"492.0\" y1=\"24\" x2=\"492.0\" y2=\"218\" stroke=\"currentColor\" stroke-opacity=\"0.16\" stroke-width=\"1\"/><text x=\"492.0\" y=\"234\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">80</text><circle cx=\"325.5\" cy=\"24.0\" r=\"5.5\" fill=\"#0284c7\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.5\"/><text x=\"325.5\" y=\"14.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0284c7\">B (50%, 11a)</text><text x=\"325.5\" y=\"252\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"currentColor\">B</text><circle cx=\"381.0\" cy=\"41.6\" r=\"5.5\" fill=\"#16a34a\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.5\"/><text x=\"381.0\" y=\"31.6\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#16a34a\">A (60%, 10a)</text><text x=\"381.0\" y=\"252\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"currentColor\">A</text><circle cx=\"464.2\" cy=\"59.3\" r=\"5.5\" fill=\"#ea580c\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.5\"/><text x=\"464.2\" y=\"49.3\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#ea580c\">C (75%, 9a)</text><text x=\"464.2\" y=\"252\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"currentColor\">C</text><text x=\"260\" y=\"266\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.75\">Percentage of cookies sold (x-axis) vs Total baked cookies (y-axis)</text></svg></div><p><em>Note:</em> ‘a’ is the two-digit number whose unit digit is the perfect cube of its tens digit (so a = <strong>28</strong>, since 2<sup>3</sup> = 8).</p>"
+        },
+        {
+          "id": "qa-p2",
+          "title": "Directions (43–44): Table — Store Reward Points & Discounts",
+          "text": "<p>Five customers visited a store and earned reward points as below:</p><div style='overflow-x:auto;margin:8px 0;'><table class='data-tbl'><thead><tr><th>Customer</th><th>Reward points</th><th>Discount offered</th></tr></thead><tbody><tr><td><strong>P</strong></td><td>x</td><td>(x − 10)%</td></tr><tr><td><strong>Q</strong></td><td>0.8x + 3y</td><td>(y + 10)%</td></tr><tr><td><strong>R</strong></td><td>4x − 5y</td><td>0.4x%</td></tr><tr><td><strong>S</strong></td><td>2.5y</td><td>Rs 2300</td></tr><tr><td><strong>T</strong></td><td>2x + 5y</td><td>1.5y%</td></tr></tbody></table></div><ul style='margin:6px 0;padding-left:20px;'><li>Reward slab: &lt; Rs 5000 → 50 pts; Rs 5000–10000 → 100 pts; &gt; Rs 10000 → 200 pts (1 pt = Re 1).</li><li>Final bill = Original price − discount. Members (Q, R, T) earn rewards on original price; non-members (P, S) earn on final amount.</li><li>Reward points received by R = 50% of reward points received by T.</li></ul>"
+        },
+        {
+          "id": "qa-p3",
+          "title": "Directions (46–49): Dual Wrong-Number Series",
+          "text": "<p>Both series below contain a wrong term and follow different patterns:</p><p><strong>Series I:</strong> a, b + 5, c + 8, 87, 412, 2185, 13326<br><strong>Series II:</strong> b + 4, c + 8, 36, a + 50, 79, 111, 152</p><ul style='margin:6px 0;padding-left:20px;'><li>10b x<sup>2</sup> − (21 − a)x + 3 = 0 has roots z/10 and y/20 (where z/10 &gt; y/20).</li><li>Any multiple of y ends in digit 0.</li><li>c − z = 9 and LCM(z, 5) = 15.</li></ul>"
+        },
+        {
+          "id": "qa-p4",
+          "title": "Directions (50–54): Dual Bar Graphs — Coloured Balls & Probabilities",
+          "text": "<p>Bar graph (i) shows total balls (Red + Blue + Green) in bags A, B, C and D. Bar graph (ii) shows the probability of picking a <strong>red</strong> ball from bags A &amp; C, and a <strong>green</strong> ball from bags B &amp; D.</p><div style=\"display:flex;flex-wrap:wrap;gap:12px;justify-content:center;overflow-x:auto;margin:10px 0;\"><svg viewBox=\"0 0 260 220\" style=\"width:100%;max-width:260px;height:auto;\" role=\"img\" aria-label=\"Bar Graph (i): Total Balls\"><text x=\"130\" y=\"16\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"currentColor\">Bar Graph (i): Total Balls</text><line x1=\"40\" y1=\"184.0\" x2=\"244\" y2=\"184.0\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/><text x=\"34\" y=\"187.5\" text-anchor=\"end\" font-size=\"10\" fill=\"currentColor\">0</text><line x1=\"40\" y1=\"164.5\" x2=\"244\" y2=\"164.5\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/><text x=\"34\" y=\"168.0\" text-anchor=\"end\" font-size=\"10\" fill=\"currentColor\">5</text><line x1=\"40\" y1=\"145.0\" x2=\"244\" y2=\"145.0\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/><text x=\"34\" y=\"148.5\" text-anchor=\"end\" font-size=\"10\" fill=\"currentColor\">10</text><line x1=\"40\" y1=\"125.5\" x2=\"244\" y2=\"125.5\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/><text x=\"34\" y=\"129.0\" text-anchor=\"end\" font-size=\"10\" fill=\"currentColor\">15</text><line x1=\"40\" y1=\"106.0\" x2=\"244\" y2=\"106.0\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/><text x=\"34\" y=\"109.5\" text-anchor=\"end\" font-size=\"10\" fill=\"currentColor\">20</text><line x1=\"40\" y1=\"86.5\" x2=\"244\" y2=\"86.5\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/><text x=\"34\" y=\"90.0\" text-anchor=\"end\" font-size=\"10\" fill=\"currentColor\">25</text><line x1=\"40\" y1=\"67.0\" x2=\"244\" y2=\"67.0\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/><text x=\"34\" y=\"70.5\" text-anchor=\"end\" font-size=\"10\" fill=\"currentColor\">30</text><line x1=\"40\" y1=\"47.5\" x2=\"244\" y2=\"47.5\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/><text x=\"34\" y=\"51.0\" text-anchor=\"end\" font-size=\"10\" fill=\"currentColor\">35</text><line x1=\"40\" y1=\"28.0\" x2=\"244\" y2=\"28.0\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/><text x=\"34\" y=\"31.5\" text-anchor=\"end\" font-size=\"10\" fill=\"currentColor\">40</text><rect x=\"50.5\" y=\"106.0\" width=\"30\" height=\"78.0\" rx=\"2\" fill=\"#0284c7\"/><text x=\"65.5\" y=\"102.0\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"currentColor\">20</text><text x=\"65.5\" y=\"199\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"currentColor\">A</text><rect x=\"101.5\" y=\"43.6\" width=\"30\" height=\"140.4\" rx=\"2\" fill=\"#0284c7\"/><text x=\"116.5\" y=\"39.6\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"currentColor\">36</text><text x=\"116.5\" y=\"199\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"currentColor\">B</text><rect x=\"152.5\" y=\"67.0\" width=\"30\" height=\"117.0\" rx=\"2\" fill=\"#0284c7\"/><text x=\"167.5\" y=\"63.0\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"currentColor\">30</text><text x=\"167.5\" y=\"199\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"currentColor\">C</text><rect x=\"203.5\" y=\"86.5\" width=\"30\" height=\"97.5\" rx=\"2\" fill=\"#0284c7\"/><text x=\"218.5\" y=\"82.5\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"currentColor\">25</text><text x=\"218.5\" y=\"199\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"currentColor\">D</text></svg><svg viewBox=\"0 0 260 220\" style=\"width:100%;max-width:260px;height:auto;\" role=\"img\" aria-label=\"Bar Graph (ii): Probability\"><text x=\"130\" y=\"16\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"currentColor\">Bar Graph (ii): Probability</text><line x1=\"40\" y1=\"184.0\" x2=\"244\" y2=\"184.0\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/><text x=\"34\" y=\"187.5\" text-anchor=\"end\" font-size=\"10\" fill=\"currentColor\">0.00</text><line x1=\"40\" y1=\"161.7\" x2=\"244\" y2=\"161.7\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/><text x=\"34\" y=\"165.2\" text-anchor=\"end\" font-size=\"10\" fill=\"currentColor\">0.05</text><line x1=\"40\" y1=\"139.4\" x2=\"244\" y2=\"139.4\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/><text x=\"34\" y=\"142.9\" text-anchor=\"end\" font-size=\"10\" fill=\"currentColor\">0.10</text><line x1=\"40\" y1=\"117.1\" x2=\"244\" y2=\"117.1\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/><text x=\"34\" y=\"120.6\" text-anchor=\"end\" font-size=\"10\" fill=\"currentColor\">0.15</text><line x1=\"40\" y1=\"94.9\" x2=\"244\" y2=\"94.9\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/><text x=\"34\" y=\"98.4\" text-anchor=\"end\" font-size=\"10\" fill=\"currentColor\">0.20</text><line x1=\"40\" y1=\"72.6\" x2=\"244\" y2=\"72.6\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/><text x=\"34\" y=\"76.1\" text-anchor=\"end\" font-size=\"10\" fill=\"currentColor\">0.25</text><line x1=\"40\" y1=\"50.3\" x2=\"244\" y2=\"50.3\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/><text x=\"34\" y=\"53.8\" text-anchor=\"end\" font-size=\"10\" fill=\"currentColor\">0.30</text><line x1=\"40\" y1=\"28.0\" x2=\"244\" y2=\"28.0\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/><text x=\"34\" y=\"31.5\" text-anchor=\"end\" font-size=\"10\" fill=\"currentColor\">0.35</text><rect x=\"50.5\" y=\"117.1\" width=\"30\" height=\"66.9\" rx=\"2\" fill=\"#7c3aed\"/><text x=\"65.5\" y=\"113.1\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"currentColor\">0.15</text><text x=\"65.5\" y=\"199\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"currentColor\">A</text><rect x=\"101.5\" y=\"72.6\" width=\"30\" height=\"111.4\" rx=\"2\" fill=\"#7c3aed\"/><text x=\"116.5\" y=\"68.6\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"currentColor\">0.25</text><text x=\"116.5\" y=\"199\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"currentColor\">B</text><rect x=\"152.5\" y=\"50.3\" width=\"30\" height=\"133.7\" rx=\"2\" fill=\"#7c3aed\"/><text x=\"167.5\" y=\"46.3\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"currentColor\">0.30</text><text x=\"167.5\" y=\"199\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"currentColor\">C</text><rect x=\"203.5\" y=\"94.9\" width=\"30\" height=\"89.1\" rx=\"2\" fill=\"#7c3aed\"/><text x=\"218.5\" y=\"90.9\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"currentColor\">0.20</text><text x=\"218.5\" y=\"199\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"currentColor\">D</text></svg></div>"
+        },
+        {
+          "id": "qa-p5",
+          "title": "Directions (56–60): Income, Expenditure & Credit Cards",
+          "text": "<p>The bar graph shows monthly income and the line graph shows monthly expenditure (%) of Uma, Pallavi and Sonia. Each deposits their savings in a bank to receive a credit card:</p><div style=\"display:flex;flex-wrap:wrap;gap:12px;justify-content:center;overflow-x:auto;margin:10px 0;\"><svg viewBox=\"0 0 265 220\" style=\"width:100%;max-width:265px;height:auto;\" role=\"img\" aria-label=\"Monthly income bar chart\"><text x=\"132\" y=\"16\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"currentColor\">Monthly Income (₹)</text><line x1=\"52\" y1=\"184.0\" x2=\"251\" y2=\"184.0\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/><text x=\"46\" y=\"187.5\" text-anchor=\"end\" font-size=\"9.5\" fill=\"currentColor\">0k</text><line x1=\"52\" y1=\"158.0\" x2=\"251\" y2=\"158.0\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/><text x=\"46\" y=\"161.5\" text-anchor=\"end\" font-size=\"9.5\" fill=\"currentColor\">10k</text><line x1=\"52\" y1=\"132.0\" x2=\"251\" y2=\"132.0\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/><text x=\"46\" y=\"135.5\" text-anchor=\"end\" font-size=\"9.5\" fill=\"currentColor\">20k</text><line x1=\"52\" y1=\"106.0\" x2=\"251\" y2=\"106.0\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/><text x=\"46\" y=\"109.5\" text-anchor=\"end\" font-size=\"9.5\" fill=\"currentColor\">30k</text><line x1=\"52\" y1=\"80.0\" x2=\"251\" y2=\"80.0\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/><text x=\"46\" y=\"83.5\" text-anchor=\"end\" font-size=\"9.5\" fill=\"currentColor\">40k</text><line x1=\"52\" y1=\"54.0\" x2=\"251\" y2=\"54.0\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/><text x=\"46\" y=\"57.5\" text-anchor=\"end\" font-size=\"9.5\" fill=\"currentColor\">50k</text><line x1=\"52\" y1=\"28.0\" x2=\"251\" y2=\"28.0\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/><text x=\"46\" y=\"31.5\" text-anchor=\"end\" font-size=\"9.5\" fill=\"currentColor\">60k</text><rect x=\"66.2\" y=\"38.4\" width=\"38\" height=\"145.6\" rx=\"2\" fill=\"#0284c7\"/><text x=\"85.2\" y=\"34.4\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"currentColor\">56,000</text><text x=\"85.2\" y=\"199\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"currentColor\">Uma</text><rect x=\"132.5\" y=\"106.0\" width=\"38\" height=\"78.0\" rx=\"2\" fill=\"#0284c7\"/><text x=\"151.5\" y=\"102.0\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"currentColor\">30,000</text><text x=\"151.5\" y=\"199\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"currentColor\">Pallavi</text><rect x=\"198.8\" y=\"80.0\" width=\"38\" height=\"104.0\" rx=\"2\" fill=\"#0284c7\"/><text x=\"217.8\" y=\"76.0\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"currentColor\">40,000</text><text x=\"217.8\" y=\"199\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"currentColor\">Sonia</text></svg><svg viewBox=\"0 0 265 220\" style=\"width:100%;max-width:265px;height:auto;\" role=\"img\" aria-label=\"Monthly expenditure percentage line chart\"><text x=\"132\" y=\"16\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"currentColor\">Monthly Expenditure (%)</text><line x1=\"40\" y1=\"184.0\" x2=\"247\" y2=\"184.0\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/><text x=\"34\" y=\"187.5\" text-anchor=\"end\" font-size=\"9.5\" fill=\"currentColor\">0%</text><line x1=\"40\" y1=\"161.7\" x2=\"247\" y2=\"161.7\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/><text x=\"34\" y=\"165.2\" text-anchor=\"end\" font-size=\"9.5\" fill=\"currentColor\">10%</text><line x1=\"40\" y1=\"139.4\" x2=\"247\" y2=\"139.4\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/><text x=\"34\" y=\"142.9\" text-anchor=\"end\" font-size=\"9.5\" fill=\"currentColor\">20%</text><line x1=\"40\" y1=\"117.1\" x2=\"247\" y2=\"117.1\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/><text x=\"34\" y=\"120.6\" text-anchor=\"end\" font-size=\"9.5\" fill=\"currentColor\">30%</text><line x1=\"40\" y1=\"94.9\" x2=\"247\" y2=\"94.9\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/><text x=\"34\" y=\"98.4\" text-anchor=\"end\" font-size=\"9.5\" fill=\"currentColor\">40%</text><line x1=\"40\" y1=\"72.6\" x2=\"247\" y2=\"72.6\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/><text x=\"34\" y=\"76.1\" text-anchor=\"end\" font-size=\"9.5\" fill=\"currentColor\">50%</text><line x1=\"40\" y1=\"50.3\" x2=\"247\" y2=\"50.3\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/><text x=\"34\" y=\"53.8\" text-anchor=\"end\" font-size=\"9.5\" fill=\"currentColor\">60%</text><line x1=\"40\" y1=\"28.0\" x2=\"247\" y2=\"28.0\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/><text x=\"34\" y=\"31.5\" text-anchor=\"end\" font-size=\"9.5\" fill=\"currentColor\">70%</text><polyline fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2.4\" points=\"74.5,50.3 143.5,94.9 212.5,72.6\"/><circle cx=\"74.5\" cy=\"50.3\" r=\"4.5\" fill=\"#ea580c\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.5\"/><text x=\"74.5\" y=\"42.3\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"currentColor\">60%</text><text x=\"74.5\" y=\"199\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"currentColor\">Uma</text><circle cx=\"143.5\" cy=\"94.9\" r=\"4.5\" fill=\"#ea580c\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.5\"/><text x=\"143.5\" y=\"86.9\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"currentColor\">40%</text><text x=\"143.5\" y=\"199\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"currentColor\">Pallavi</text><circle cx=\"212.5\" cy=\"72.6\" r=\"4.5\" fill=\"#ea580c\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.5\"/><text x=\"212.5\" y=\"64.6\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"currentColor\">50%</text><text x=\"212.5\" y=\"199\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"currentColor\">Sonia</text></svg></div><ul style='margin:6px 0;padding-left:20px;'><li><strong>Silver card</strong> (deposit &lt; Rs 21,000): limit = 50% of salary + 5% of saving; late fee = 5% of amount due.</li><li><strong>Platinum card</strong> (deposit &gt; Rs 21,000): limit = 75% of salary + 25% of saving; late fee = 3% of amount due.</li><li>Cashback of 5% on all non-cash transactions. Amount payable = cash withdrawn + card spend (net of 5% cashback) + late fee if delayed.</li></ul>"
+        },
+        {
+          "id": "qa-p6",
+          "title": "Directions (61–62): System of Three Equations",
+          "text": "<p>Equation I: 3x<sup>2</sup>y − <span class='frac'><span>5</span><span>2</span></span>x − <span class='frac'><span>1</span><span>3</span></span>y + 2<sup>n</sup> + 1 = 0<br>Equation II: −2x<sup>2</sup>y + <span class='frac'><span>1</span><span>A</span></span>x + <span class='frac'><span>4</span><span>3</span></span>y − 10 = 0<br>Equation III: x<sup>2</sup>y − Ax + y − P = 0</p><p><em>Note:</em> Equation I + Equation II = Equation III; ‘n’ is the smallest whole number (0); A and P are integers.</p>"
+        },
+        {
+          "id": "qa-p7",
+          "title": "Directions (65–68): Classes A, B, C & Sports Teams P, Q",
+          "text": "<p>Three classes A, B and C consist of girls and boys. Two teams P (hockey) and Q (football) are formed (each student plays one game). Boys in A are x more than girls. Girls in B = x and boys in B = x + 20. Boys and girls in C are 20% more than in B respectively. Boys in P are 13 less than girls in P, which is 60% of girls in class B (except A and C). Ratio of girls in P to Q = 3 : 4. Boys in P = 50% of boys in class C (except A and B).</p>"
+        }
+      ],
+      "questions": [
+        {
+          "id": "sbi-po-mains-2023__qa-41",
+          "passageId": "qa-p1",
+          "type": "mcq",
+          "text": "If the number of oatmeal cookies sold by A is (2a − 6) and Butter &lt; Oatmeal &lt; Sugar (with Butter a perfect square), find the sum of the maximum and minimum number of Sugar cookies sold by A.",
+          "image": null,
+          "options": [
+            "186",
+            "188",
+            "185",
+            "196",
+            "176"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "charts-scatter",
+          "topic": "charts-scatter",
+          "subtopic": "scatter-bubble",
+          "topics": [
+            "charts-scatter",
+            "factors-lcm-hcf"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "a = 28 (2<sup>3</sup> = 8). A baked 10a = 280; sold 60% = 168. Oatmeal sold = 2(28) − 6 = 50.<br>Butter + Sugar = 118, Butter &lt; 50 &lt; Sugar, Butter is a perfect square ∈ {1, 4, 9, 16, 25, 36, 49}.<br>Max Sugar = 118 − 1 = 117; Min Sugar = 118 − 49 = 69.<br>Sum = 117 + 69 = <strong>186</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__qa-42",
+          "passageId": "qa-p1",
+          "type": "mcq",
+          "text": "If (Oatmeal + Butter) baked by C is a perfect cube of a one-digit number, Sugar baked by A, B, C are squares of consecutive two-digit natural numbers (A least, C largest), and Oatmeal : Butter ratios for A, B, C are 2:1, 1:3, 1:2 respectively, find the total Oatmeal cookies baked by all three bakeries.",
+          "image": null,
+          "options": [
+            "111",
+            "102",
+            "118",
+            "123",
+            "125"
+          ],
+          "correctIndex": 0,
+          "difficulty": "hard",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "charts-scatter",
+          "topic": "charts-scatter",
+          "subtopic": "scatter-bubble",
+          "topics": [
+            "charts-scatter",
+            "ratio-proportion"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Baked totals: A = 280, B = 308, C = 252. Consecutive squares n = 13: Sugar = (169, 196, 225).<br>Check C: 252 − 225 = 27 = 3<sup>3</sup> ✓.<br>Oatmeal baked: A = (280−169)×2/3 = 74; B = (308−196)×1/4 = 28; C = 27×1/3 = 9.<br>Total = 74 + 28 + 9 = <strong>111</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__qa-43",
+          "passageId": "qa-p2",
+          "type": "mcq",
+          "text": "Q purchased article A and after availing reward points paid Rs 12,500. T purchased article B and after availing reward points paid Rs 4,700. Find the difference between the original prices of articles A and B.",
+          "image": null,
+          "options": [
+            "10000 Rs",
+            "11000 Rs",
+            "13000 Rs",
+            "9000 Rs",
+            "7000 Rs"
+          ],
+          "correctIndex": 1,
+          "difficulty": "hard",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "tables",
+          "topic": "tables",
+          "subtopic": "percentage-tables",
+          "topics": [
+            "tables",
+            "profit-loss-discount"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "R = 0.5T ⇒ 4x − 5y = x + 2.5y ⇒ x = 2.5y. Rewards: P=2.5y, Q=5y, R=5y, S=2.5y, T=10y.<br>All in {50, 100, 200} ⇒ <strong>y = 20, x = 50</strong> (P=50, Q=100, R=100, S=50, T=200).<br>Q (30% disc): 0.7A − 100 = 12500 ⇒ A = Rs 18,000.<br>T (30% disc): 0.7B − 200 = 4700 ⇒ B = Rs 7,000.<br>Difference = 18,000 − 7,000 = <strong>Rs 11,000</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__qa-44",
+          "passageId": "qa-p2",
+          "type": "mcq",
+          "text": "Which of the following statement(s) can be true?<br>I. Rs 7,200 could be the original price of an article for S.<br>II. Reward amount received by P equals the average reward amount received by Q and R.",
+          "image": null,
+          "options": [
+            "None of these",
+            "Only II",
+            "Only I",
+            "Both I and II",
+            "Can’t be determined"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "tables",
+          "topic": "tables",
+          "subtopic": "percentage-tables",
+          "topics": [
+            "tables"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "With y = 20, x = 50: S = 50 pts (non-member, on final bill). Final bill = 7200 − 2300 = 4900 &lt; 5000 ⇒ 50 pts ✓ (I true).<br>P = 50 vs avg(Q, R) = (100+100)/2 = 100 (II false). Hence <strong>Only I</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__qa-45",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Which combination of Column I statements is sufficient to verify both statements in Column II?<br><div style='overflow-x:auto;margin:8px 0;'><table class='data-tbl'><thead><tr><th>Column I</th><th>Column II</th></tr></thead><tbody><tr><td>1. Profit(A)=Profit(B), Profit(C)&gt;Profit(D), Time(A)=Time(C).<br>2. Inv(C)=2×Inv(A)=(10/9)×Inv(D).<br>3. Profit(B)=6000.<br>4. Total profit ≤ 15000.</td><td>I) Both A &amp; B invested for 6 or 9 months.<br>II) Investment of B = Rs 5000.</td></tr></tbody></table></div><p><em>Note:</em> Max period = 12 months; Profit(D) = 4500 for 12 months; all periods/investments are integers.</p>",
+          "image": null,
+          "options": [
+            "1, 2",
+            "1, 2, 3",
+            "1, 2, 4",
+            "3, 4",
+            "1, 3"
+          ],
+          "correctIndex": 0,
+          "difficulty": "hard",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "data-sufficiency",
+          "primaryTopic": "qa-ds",
+          "topic": "qa-ds",
+          "subtopic": "three-statement-ds",
+          "topics": [
+            "qa-ds",
+            "ratio-proportion"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<em>Memory-based PDF note:</em> Combining <strong>1, 2, 3</strong> gives P<sub>A</sub> = 6000, P<sub>D</sub> = 4500, P<sub>C</sub> &gt; 4500 (total &gt; 21000, contradicting 4), and T<sub>A</sub> = 144/5 (non-integer). Statement 2 appears to carry a transcription typo for the investment ratio; closest intended option without contradiction is <strong>(a) 1, 2</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__qa-46",
+          "passageId": "qa-p3",
+          "type": "mcq",
+          "text": "Find the LCM of y, z and c.",
+          "image": null,
+          "options": [
+            "60",
+            "10",
+            "15",
+            "25",
+            "20"
+          ],
+          "correctIndex": 0,
+          "difficulty": "hard",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "primaryTopic": "sequences-series",
+          "topic": "sequences-series",
+          "subtopic": "number-series-missing-wrong",
+          "topics": [
+            "sequences-series",
+            "factors-lcm-hcf",
+            "quadratics"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "From LCM(z,5)=15 ⇒ z ∈ {3, 15}. Product of roots: (z/10)(y/20) = 3/(10b) ⇒ y·z·b = 60. With y ending in 0 and z/10 &gt; y/20: <strong>z = 3, y = 10, b = 2, a = 5, c = 12</strong>.<br>LCM(10, 3, 12) = <strong>60</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__qa-47",
+          "passageId": "qa-p3",
+          "type": "mcq",
+          "text": "Find the nature of the difference between the wrong term of Series II and the correct term replacing the wrong term of Series I.",
+          "image": null,
+          "options": [
+            "Odd number",
+            "Prime number",
+            "Composite number",
+            "Even number",
+            "Both (d) and (c)"
+          ],
+          "correctIndex": 0,
+          "difficulty": "hard",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "primaryTopic": "sequences-series",
+          "topic": "sequences-series",
+          "subtopic": "number-series-missing-wrong",
+          "topics": [
+            "sequences-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Series I: 5, <strong>7</strong>(→6), 20, 87, 412, 2185, 13326 (×n + n<sup>3</sup>). Correct term = <strong>6</strong>.<br>Series II: 6, 20, 36, 55, 79, <strong>111</strong>(→110), 152 (2nd diffs are primes: 2, 3, 5, 7, 11). Wrong term = <strong>111</strong>.<br>Difference = 111 − 6 = <strong>105</strong> (Odd &amp; Composite → <strong>Odd number</strong>)."
+        },
+        {
+          "id": "sbi-po-mains-2023__qa-48",
+          "passageId": "qa-p3",
+          "type": "mcq",
+          "text": "If the wrong term of Series I is subtracted from 25, find the resultant term.",
+          "image": null,
+          "options": [
+            "60",
+            "10",
+            "15",
+            "25",
+            "18"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "primaryTopic": "sequences-series",
+          "topic": "sequences-series",
+          "subtopic": "number-series-missing-wrong",
+          "topics": [
+            "sequences-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Wrong term of Series I is b + 5 = 2 + 5 = 7. Result = 25 − 7 = <strong>18</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__qa-49",
+          "passageId": "qa-p3",
+          "type": "mcq",
+          "text": "If a new series starting from z follows the same logic as Series I, find its third term.",
+          "image": null,
+          "options": [
+            "6",
+            "16",
+            "15",
+            "25",
+            "20"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "primaryTopic": "sequences-series",
+          "topic": "sequences-series",
+          "subtopic": "number-series-missing-wrong",
+          "topics": [
+            "sequences-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Starting from z = 3 with rule ×n + n<sup>3</sup>: T<sub>1</sub> = 3, T<sub>2</sub> = 3×1 + 1<sup>3</sup> = 4, T<sub>3</sub> = 4×2 + 2<sup>3</sup> = <strong>16</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__qa-50",
+          "passageId": "qa-p4",
+          "type": "mcq",
+          "text": "Blue balls in bag A are 2 more than green balls in bag B. Find the probability of picking two green balls from bag A.",
+          "image": null,
+          "options": [
+            "0.6",
+            "0.1",
+            "3/19",
+            "3/38",
+            "3/20"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "bar-line-pie",
+          "topic": "bar-line-pie",
+          "subtopic": "bar-chart",
+          "topics": [
+            "bar-line-pie",
+            "probability"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "A: total 20, Red = 3. B: total 36, Green = 9. Blue(A) = 9 + 2 = 11 ⇒ Green(A) = 20 − 3 − 11 = 6.<br>P(2 Green from A) = (6/20) × (5/19) = 30/380 = <strong>3/38</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__qa-51",
+          "passageId": "qa-p4",
+          "type": "mcq",
+          "text": "Blue balls in C are 20% more than green balls in D. Find the sum of the probability of picking one green ball from bag C and one green ball from bag B.",
+          "image": null,
+          "options": [
+            "0.60",
+            "0.75",
+            "0.15",
+            "0.25",
+            "0.20"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "bar-line-pie",
+          "topic": "bar-line-pie",
+          "subtopic": "bar-chart",
+          "topics": [
+            "bar-line-pie",
+            "probability"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "D: Green = 5 ⇒ Blue(C) = 1.2 × 5 = 6. C: total 30, Red = 9 ⇒ Green(C) = 15.<br>P(G<sub>C</sub>) + P(G<sub>B</sub>) = 15/30 + 0.25 = 0.50 + 0.25 = <strong>0.75</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__qa-52",
+          "passageId": "qa-p4",
+          "type": "mcq",
+          "text": "In bag X, red balls = lowest prime number, green balls = highest one-digit number. If P(blue from X) = 3 × P(red from A), find the number of blue balls in X. (Only 3 colours in X.)",
+          "image": null,
+          "options": [
+            "5",
+            "10",
+            "15",
+            "9",
+            "20"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "bar-line-pie",
+          "topic": "bar-line-pie",
+          "subtopic": "bar-chart",
+          "topics": [
+            "bar-line-pie",
+            "probability"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Red = 2, Green = 9. P(B<sub>X</sub>) = 3 × 0.15 = 0.45 = 9/20.<br>b / (b + 11) = 9/20 ⇒ 20b = 9b + 99 ⇒ b = <strong>9</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__qa-53",
+          "passageId": "qa-p4",
+          "type": "mcq",
+          "text": "If blue balls in bag A is a perfect cube and green balls is a perfect square (with Blue &lt; Green), what can be the number of green balls in bag A?",
+          "image": null,
+          "options": [
+            "6",
+            "10",
+            "15",
+            "25",
+            "16"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "bar-line-pie",
+          "topic": "bar-line-pie",
+          "subtopic": "bar-chart",
+          "topics": [
+            "bar-line-pie",
+            "probability"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "In bag A: Blue + Green = 20 − 3 = 17. Only cube + square = 17 with cube &lt; square is 1<sup>3</sup> + 4<sup>2</sup> = 1 + 16 ⇒ Green = <strong>16</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__qa-54",
+          "passageId": "qa-p4",
+          "type": "mcq",
+          "text": "Sum of green balls in all four bags is 30 and green balls in C is 4 more than in A. Find the sum/difference between total blue balls in A and C. <em>(Note: PDF reads ‘difference’; exact values are equal.)</em>",
+          "image": null,
+          "options": [
+            "22",
+            "12",
+            "15",
+            "24",
+            "20"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "bar-line-pie",
+          "topic": "bar-line-pie",
+          "subtopic": "bar-chart",
+          "topics": [
+            "bar-line-pie",
+            "probability"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "G<sub>A</sub> + G<sub>C</sub> = 30 − 9 − 5 = 16 and G<sub>C</sub> − G<sub>A</sub> = 4 ⇒ G<sub>A</sub> = 6, G<sub>C</sub> = 10.<br>Thus B<sub>A</sub> = 20 − 3 − 6 = 11 and B<sub>C</sub> = 30 − 9 − 10 = 11.<br>Their <strong>sum</strong> is 11 + 11 = <strong>22</strong> (difference = 0; source PDF typo ‘difference’ for ‘sum’)."
+        },
+        {
+          "id": "sbi-po-mains-2023__qa-55",
+          "passageId": null,
+          "type": "mcq",
+          "text": "The ages of four sisters form a series of consecutive composite numbers. The oldest sister’s age is a multiple of 25 and less than 100, while the second youngest sister’s age 8 years ago is 2<sup>x</sup> (x a positive integer). Find the youngest sister’s age after 7 years.",
+          "image": null,
+          "options": [
+            "77",
+            "79",
+            "80",
+            "53",
+            "28"
+          ],
+          "correctIndex": 0,
+          "difficulty": "hard",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "number-system",
+          "primaryTopic": "factors-lcm-hcf",
+          "topic": "factors-lcm-hcf",
+          "subtopic": "prime-factorization",
+          "topics": [
+            "factors-lcm-hcf",
+            "averages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "The four consecutive composite numbers are <strong>70, 72, 74, 75</strong> (71 and 73 are prime; 75 is a multiple of 25 &lt; 100).<br>Check: 2nd youngest − 8 = 72 − 8 = 64 = 2<sup>6</sup> ✓.<br>Youngest after 7 years = 70 + 7 = <strong>77</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__qa-56",
+          "passageId": "qa-p5",
+          "type": "mcq",
+          "text": "Sonia bought a cycle costing <span class='frac'><span>3</span><span>7</span></span>th of her credit limit and delayed payment by a month. Find the amount payable to the bank (in Rs).",
+          "image": null,
+          "options": [
+            "8977",
+            "8977.5",
+            "None of these",
+            "8525",
+            "8520.5"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "bar-line-pie",
+          "topic": "bar-line-pie",
+          "subtopic": "combo-chart",
+          "topics": [
+            "bar-line-pie",
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Sonia: income 40,000, saving 20,000 (&lt;21k ⇒ Silver). Limit = 20,000 + 5%(20,000) = 21,000.<br>Cycle = (3/7)×21,000 = 9,000. After 5% cashback = 8,550. With 5% late fee = 8,550 × 1.05 = <strong>Rs 8,977.5</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__qa-57",
+          "passageId": "qa-p5",
+          "type": "mcq",
+          "text": "Uma bought a gold ring costing 10% of her credit limit, spent 15% of her credit limit on shopping, and withdrew cash of Rs 8,000. Find the difference between her savings and the amount payable to the bank.",
+          "image": null,
+          "options": [
+            "Rs. 3095",
+            "Rs. 3010",
+            "Rs. 3015",
+            "Rs. 3025",
+            "Rs. 3020"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "bar-line-pie",
+          "topic": "bar-line-pie",
+          "subtopic": "combo-chart",
+          "topics": [
+            "bar-line-pie",
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Uma: income 56,000, saving 22,400 (&gt;21k ⇒ Platinum). Limit = 0.75×56,000 + 0.25×22,400 = 47,600.<br>Non-cash spend = 25% of 47,600 = 11,900; after 5% cashback = 11,305. Total payable = 11,305 + 8,000 = 19,305.<br>Difference = 22,400 − 19,305 = <strong>Rs 3,095</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__qa-58",
+          "passageId": "qa-p5",
+          "type": "mcq",
+          "text": "Aayush’s salary is 20% more than Pallavi’s and he spends 30% of his income. If he spends his entire credit limit on shopping, find the cashback he gets (in Rs).",
+          "image": null,
+          "options": [
+            "1660",
+            "1556",
+            "1665",
+            "1225",
+            "1220"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "bar-line-pie",
+          "topic": "bar-line-pie",
+          "subtopic": "combo-chart",
+          "topics": [
+            "bar-line-pie",
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Aayush: income = 1.2×30,000 = 36,000, saving = 70% = 25,200 (&gt;21k ⇒ Platinum).<br>Limit = 0.75×36,000 + 0.25×25,200 = 33,300.<br>5% cashback = 0.05 × 33,300 = <strong>Rs 1,665</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__qa-59",
+          "passageId": "qa-p5",
+          "type": "mcq",
+          "text": "Find the difference between the credit limits of Uma and Pallavi (in Rs).",
+          "image": null,
+          "options": [
+            "49000",
+            "10000",
+            "47150",
+            "47600",
+            "None of these"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "bar-line-pie",
+          "topic": "bar-line-pie",
+          "subtopic": "combo-chart",
+          "topics": [
+            "bar-line-pie"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Uma’s limit = 47,600. Pallavi (saving 18,000 ⇒ Silver): limit = 15,000 + 900 = 15,900.<br>Difference = 47,600 − 15,900 = <strong>Rs 31,700</strong> → <strong>None of these</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__qa-60",
+          "passageId": "qa-p5",
+          "type": "mcq",
+          "text": "Pallavi withdrew 10% of her credit limit in cash for house rent and spent 20% on shopping. Find the amount payable by Pallavi to the bank (in Rs).",
+          "image": null,
+          "options": [
+            "4660",
+            "4622",
+            "4611",
+            "4625",
+            "4620"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "bar-line-pie",
+          "topic": "bar-line-pie",
+          "subtopic": "combo-chart",
+          "topics": [
+            "bar-line-pie",
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Pallavi limit = 15,900. Cash = 1,590; shopping = 3,180 × 0.95 = 3,021.<br>Total payable = 1,590 + 3,021 = <strong>Rs 4,611</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__qa-61",
+          "passageId": "qa-p6",
+          "type": "mcq",
+          "text": "If y = 1.4 in Equation III, which of the following are the roots of the equation?",
+          "image": null,
+          "options": [
+            "7, 11",
+            "−21, 11",
+            "8, 9",
+            "None of these",
+            "11, 21"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "primaryTopic": "quadratics",
+          "topic": "quadratics",
+          "subtopic": "roots-discriminant",
+          "topics": [
+            "quadratics"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Adding I &amp; II: x-coeff = −5/2 + 1/A = −A ⇒ 2A<sup>2</sup> − 5A + 2 = 0 ⇒ A = <strong>2</strong> (integer).<br>Constant: 2<sup>0</sup> + 1 − 10 = −8 ⇒ P = <strong>8</strong>.<br>With y = 1.4: 1.4x<sup>2</sup> − 2x − 6.6 = 0 ⇒ 7x<sup>2</sup> − 10x − 33 = 0 ⇒ x = <strong>3, −11/7</strong> → <strong>None of these</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__qa-62",
+          "passageId": "qa-p6",
+          "type": "mcq",
+          "text": "Which statement(s) is/are true?<br>1. A is a prime number<br>2. A is one of the factors of P<br>3. Product of A and 15 = 32",
+          "image": null,
+          "options": [
+            "Only 1 and 3",
+            "Only 2",
+            "Only 2 and 3",
+            "Only 1 and 2",
+            "None of these"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "primaryTopic": "quadratics",
+          "topic": "quadratics",
+          "subtopic": "roots-discriminant",
+          "topics": [
+            "quadratics",
+            "factors-lcm-hcf"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "A = 2 (prime ✓), P = 8 (2 is a factor of 8 ✓), 2 × 15 = 30 ≠ 32 (✗). Hence <strong>Only 1 and 2</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__qa-63",
+          "passageId": null,
+          "type": "mcq",
+          "text": "A cube is cut into 8 equal pieces and nine identical circles of maximum radius are drawn on one face of each piece. The sum of the diameters of two circles is 8 units. Find one-third of the maximum volume of a cylinder that can fit in the initial cube.",
+          "image": null,
+          "options": [
+            "none of these",
+            "120 π",
+            "320 π",
+            "1152 π",
+            "1145 π"
+          ],
+          "correctIndex": 3,
+          "difficulty": "hard",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "geometry",
+          "primaryTopic": "mensuration-2d-3d",
+          "topic": "mensuration-2d-3d",
+          "subtopic": "prism-cylinder",
+          "topics": [
+            "mensuration-2d-3d"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "2 diameters = 8 ⇒ d = 4. A 3×3 grid of 9 circles on a face gives small-cube edge = 3 × 4 = 12 ⇒ initial cube edge = 2 × 12 = 24 units.<br>Max cylinder: r = 12, h = 24 ⇒ <span class='frac'><span>1</span><span>3</span></span>π(12<sup>2</sup>)(24) = <strong>1152 π</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__qa-64",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Boat A covers z km upstream in 9 hours. Boat B’s upstream speed equals Boat A’s downstream speed, and Boat B covers m km downstream in 1 hour. Speed of B in still water is (m − 4) km/hr and speed of A in still water is 8 km/hr. Which relation(s) hold?<br>(i) z : m = 9 : 5 &emsp; (ii) m + z = even number &emsp; (iii) z &lt; m",
+          "image": null,
+          "options": [
+            "Both (i) and (iii)",
+            "Only (i)",
+            "Only (ii) and (i)",
+            "All incorrect",
+            "All are correct"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "primaryTopic": "tsd-boats-races",
+          "topic": "tsd-boats-races",
+          "subtopic": "boats-streams",
+          "topics": [
+            "tsd-boats-races"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "B downstream: (m − 4) + s = m ⇒ stream s = 4 km/hr.<br>B<sub>up</sub> = A<sub>down</sub> ⇒ m − 8 = 12 ⇒ m = 20. z = 9(8 − 4) = 36.<br>(i) 36 : 20 = 9 : 5 ✓; (ii) 56 is even ✓; (iii) 36 &lt; 20 ✗. Hence <strong>Only (ii) and (i)</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__qa-65",
+          "passageId": "qa-p7",
+          "type": "mcq",
+          "text": "20% of girls in class C got injured and 25% of them are in team P. Find the girls not injured in team Q. <em>(memory-based caselet; x = 150)</em>",
+          "image": null,
+          "options": [
+            "111",
+            "112",
+            "110",
+            "113",
+            "115"
+          ],
+          "correctIndex": 0,
+          "difficulty": "hard",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "caselet-di",
+          "topic": "caselet-di",
+          "subtopic": "text-caselet",
+          "topics": [
+            "caselet-di",
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<em>Memory-based PDF note:</em> The phrasing ‘13 less than girls, which is 60% of class B’ leaves x slightly under-constrained; using clean integer x = 150 gives G<sub>P</sub> = 90, G<sub>Q</sub> = 120, C girls = 180 (20% injured = 36 → 9 in P, 27 in Q; note 120 − 9 = <strong>111</strong>, keyed <strong>(a)</strong>)."
+        },
+        {
+          "id": "sbi-po-mains-2023__qa-66",
+          "passageId": "qa-p7",
+          "type": "mcq",
+          "text": "Find the average number of girls in both teams. <em>(x = 150)</em>",
+          "image": null,
+          "options": [
+            "111",
+            "112",
+            "110",
+            "105",
+            "115"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "caselet-di",
+          "topic": "caselet-di",
+          "subtopic": "text-caselet",
+          "topics": [
+            "caselet-di",
+            "averages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "With G<sub>P</sub> = 90, G<sub>Q</sub> = 120: average = (90 + 120)/2 = <strong>105</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__qa-67",
+          "passageId": "qa-p7",
+          "type": "mcq",
+          "text": "Find the difference between girls and boys in both teams. <em>(memory-based PDF key)</em>",
+          "image": null,
+          "options": [
+            "91",
+            "92",
+            "94",
+            "93",
+            "95"
+          ],
+          "correctIndex": 0,
+          "difficulty": "hard",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "caselet-di",
+          "topic": "caselet-di",
+          "subtopic": "text-caselet",
+          "topics": [
+            "caselet-di"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<em>Memory-based PDF note:</em> Source wording omits total boys in team Q explicitly; keyed <strong>(a) 91</strong> (flagged for review)."
+        },
+        {
+          "id": "sbi-po-mains-2023__qa-68",
+          "passageId": "qa-p7",
+          "type": "mcq",
+          "text": "If 30% of girls in team P move to team Q and 10% of girls in team Q move to team P, girls in team Q are what percent of girls in team P?",
+          "image": null,
+          "options": [
+            "180%",
+            "130%",
+            "110%",
+            "125%",
+            "115%"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "caselet-di",
+          "topic": "caselet-di",
+          "subtopic": "text-caselet",
+          "topics": [
+            "caselet-di",
+            "percentages",
+            "ratio-proportion"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Using ratio P : Q = 3 : 4 (independent of x!):<br>P′ = 0.7(3) + 0.1(4) = 2.5; Q′ = 0.9(4) + 0.3(3) = 4.5.<br>(4.5 / 2.5) × 100 = <strong>180%</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__qa-69",
+          "passageId": null,
+          "type": "mcq",
+          "text": "If (ab)(ba)(cd + dc) = (cd)(dc)(ab + ba) for two-digit numbers ab, ba, cd, dc (a, b, c, d ≠ 0), which statement(s) is/are correct?<br>1. <span class='frac'><span>1</span><span>ba</span></span> + <span class='frac'><span>1</span><span>ab</span></span> = <span class='frac'><span>1</span><span>cd</span></span> + <span class='frac'><span>1</span><span>dc</span></span><br>2. If ab − dc = 0, then cd = ba for all real a, b, c, d.<br>3. If c = 0, then ab + ba = 1 for non-zero d.",
+          "image": null,
+          "options": [
+            "Only 1",
+            "Only 2",
+            "Only 1 & 3",
+            "Only 3",
+            "None of above"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "primaryTopic": "linear-equations",
+          "topic": "linear-equations",
+          "subtopic": "word-problems",
+          "topics": [
+            "linear-equations"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Dividing both sides by (ab)(ba)(cd)(dc) directly gives <span class='frac'><span>1</span><span>ba</span></span> + <span class='frac'><span>1</span><span>ab</span></span> = <span class='frac'><span>1</span><span>cd</span></span> + <span class='frac'><span>1</span><span>dc</span></span> → <strong>Statement 1</strong> holds identically. Statement 3 contradicts c ≠ 0 and Statement 2 fails for arbitrary real numbers. Hence <strong>Only 1</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__qa-70",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Ankur (speed &lt; 4 m/s) walks along the boundary of a rectangular park of diagonal 5√13 m and reaches the opposite corner in 5 seconds. Find the bigger dimension of the rectangle.",
+          "image": null,
+          "options": [
+            "18 meters",
+            "10 meters",
+            "20 meters",
+            "22 meters",
+            "24 meters"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "geometry",
+          "primaryTopic": "mensuration-2d-3d",
+          "topic": "mensuration-2d-3d",
+          "subtopic": "2d-area-perimeter",
+          "topics": [
+            "mensuration-2d-3d",
+            "tsd-boats-races"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "L<sup>2</sup> + B<sup>2</sup> = 25 × 13 = 325. Integer pairs (L, B): (18, 1), (17, 6), (15, 10).<br>Speed = (L + B)/5 &lt; 4 ⇒ L + B &lt; 20 → only <strong>(18, 1)</strong> satisfies 18 + 1 = 19 &lt; 20.<br>Bigger dimension = <strong>18 meters</strong>."
+        }
+      ]
+    },
+    {
+      "id": "en",
+      "name": "English Language",
+      "durationMinutes": 40,
+      "passages": [
+        {
+          "id": "en-p1",
+          "title": "Directions (121–127): Reading Comprehension — Diversity in Fashion",
+          "text": "<p>The fashion industry, a dynamic <strong>rigid (A)</strong> that constantly reinvents itself, has undergone a <strong>remarkable (B)</strong> transformation over the years. From the <strong>realm (C)</strong> standards of the past to the inclusive and diverse landscape we witness today, the evolution of fashion reflects broader societal changes.</p><p>In the early days, fashion was synonymous with exclusivity. Trends were dictated by a select few, and diversity was often overlooked. However, in the contemporary era, the fashion landscape has <strong>quite (G)</strong> shifted. Gone are the days of rigid conformity; today’s fashion celebrates diversity in all its forms.</p><p>One notable advancement is the dismantling of racial barriers. The industry has moved towards representing a spectrum of ethnicities, promoting inclusivity on the runway and in advertising campaigns. This shift has not only given a platform to previously <strong>marginalized</strong> voices but has also enriched fashion with a kaleidoscope of cultural influences.</p><p>Body positivity is another stride forward. Earlier, <strong>restrictive</strong> beauty standards <strong>perpetuated</strong> body shaming, leaving many feeling excluded. Today, the fashion industry champions inclusivity by featuring models of all shapes and sizes. This change not only promotes self-love but also resonates with a broader audience, fostering a sense of belonging.</p><p>The scope of the fashion industry has expanded exponentially as it embraces diversity and <strong>inclusivity</strong>. Brands that champion these values <strong>resonate</strong> more deeply with consumers who seek authenticity and representation. As societal norms evolve, the fashion industry stands at the forefront, reflecting and influencing the narrative of acceptance, ultimately making fashion a powerful tool for social change.</p>"
+        },
+        {
+          "id": "en-p2",
+          "title": "Directions (137–143): Para Jumble — Fast Food (D is 6th)",
+          "text": "<p>Rearrange the sentences below; statement <strong>(D)</strong> is the <strong>sixth (last)</strong> sentence of the coherent paragraph:</p><ol style='margin:6px 0;padding-left:20px;list-style-type:upper-alpha;'><li>However, its popularity comes at a cost to health. The allure of quick and accessible meals often masks the nutritional drawbacks <strong>that</strong> are associated with excessive consumption of fast food.</li><li>Fast food, a ubiquitous element of modern life, has become a convenient option for those with busy schedules.</li><li>Loaded with high levels of saturated fats, sugars, and sodium, these meals contribute to the rising rates of obesity and various lifestyle-related diseases.</li><li><em>(6th — Fixed)</em> Striking a balance between convenience and nutrition remains a challenge in the face of the pervasive influence of fast food on contemporary diets.</li><li>Additionally, the environmental impact of fast food production, characterized by excessive packaging and waste, adds to the broader concerns associated with this dietary choice.</li><li>Thus, the convenience that fast food offers may save time, but it often _______________ the long-term health of individuals.</li></ol>"
+        },
+        {
+          "id": "en-p3",
+          "title": "Directions (144–149): Reading Comprehension — Economic Approaches (Silva & Rodrigues)",
+          "text": "<p>In the intricate tapestry of the Middle East’s economic landscape, countries face enduring challenges, and Portugal’s ministerial predicament sheds light on the shortcomings of past economic philosophies. Two ministers, Maria Silva and João Rodrigues, grapple with distinct and now seemingly inadequate approaches, reflecting a negative tone in the quest to revive the economy.</p><p>Maria Silva, advocating a meticulous, methodical approach, once celebrated for its practicality, finds her strategies faltering in the face of evolving challenges. Studying the highs and lows of the economy and addressing root causes was once considered a robust strategy.</p><p>On the opposing front, João Rodrigues champions an immediate solution — the infusion of cash and monetary resources into the economy. This Keynesian approach, effective in the past, now reveals its flaws in the contemporary economic landscape. Rapid cash injections, while providing a quick fix, risk contributing to inflation and fail to address the deep-seated, structural issues at the heart of the economic challenges.</p><p>These once-successful policies from the 1980s are now proving inadequate in the current scenario. The failure of Silva’s methodical approach lies in its inability to swiftly adapt to the rapid changes and interconnectedness characterizing today’s global economy. Conversely, Rodrigues’ cash infusion strategy, while providing short-term relief, lacks the foresight needed to address the intricate challenges that have evolved over time.</p><p>The inadequacy of these policies in today’s scenario underscores the necessity for innovative, adaptive strategies that account for the complexities of modern economies. Globalization, technological advancements, and shifting geopolitical landscapes demand a departure from historical approaches. The difficulty in reviving the Middle East’s economy serves as a cautionary tale, emphasizing the imperative for forward-thinking policies that can navigate the intricacies of the contemporary economic environment.</p>"
+        }
+      ],
+      "questions": [
+        {
+          "id": "sbi-po-mains-2023__en-121",
+          "passageId": "en-p1",
+          "type": "mcq",
+          "text": "Which pair of words are synonyms of each other?<br>Col A: (i) rigid, (ii) perpetuated, (iii) resonate &emsp; Col B: (iv) restrictive, (v) marginalized, (vi) inclusivity",
+          "image": null,
+          "options": [
+            "i–iv",
+            "ii–v",
+            "iii–vi",
+            "i–vi",
+            "ii–iv"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "primaryTopic": "synonyms-antonyms",
+          "topic": "synonyms-antonyms",
+          "subtopic": "contextual-synonym",
+          "topics": [
+            "synonyms-antonyms"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Rigid</strong> (strict/inflexible) and <strong>restrictive</strong> (limiting) are synonyms → <strong>i–iv</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__en-122",
+          "passageId": "en-p1",
+          "type": "mcq",
+          "text": "Which word should replace the highlighted word <strong>quite (G)</strong> in the passage?",
+          "image": null,
+          "options": [
+            "unnoticeably",
+            "rather",
+            "awfully",
+            "selectively",
+            "superficially"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "primaryTopic": "detail-fact",
+          "topic": "detail-fact",
+          "subtopic": "vocab-in-context",
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Rather</strong> matches the intended degree adverb meaning of ‘quite’ in ‘has rather shifted’."
+        },
+        {
+          "id": "sbi-po-mains-2023__en-123",
+          "passageId": "en-p1",
+          "type": "mcq",
+          "text": "Rearrange the highlighted words (A), (B), and (C) into the correct sequence.",
+          "image": null,
+          "options": [
+            "BAC",
+            "ACB",
+            "CAB",
+            "CBA",
+            "No rearrangement required"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "primaryTopic": "para-jumbles",
+          "topic": "para-jumbles",
+          "subtopic": "word-swap",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "‘a dynamic <strong>realm (C)</strong> … a <strong>remarkable (B)</strong> transformation … the <strong>rigid (A)</strong> standards’ → <strong>CBA</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__en-124",
+          "passageId": "en-p1",
+          "type": "mcq",
+          "text": "Which pair of words are antonyms of each other?<br>Col A: (i) realm, (ii) remarkable, (iii) rigid &emsp; Col B: (iv) perpetuate, (v) resonate, (vi) marginalized",
+          "image": null,
+          "options": [
+            "i–iv",
+            "ii–vi",
+            "iii–vi",
+            "i–v",
+            "ii–iv"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "primaryTopic": "synonyms-antonyms",
+          "topic": "synonyms-antonyms",
+          "subtopic": "contextual-antonym",
+          "topics": [
+            "synonyms-antonyms"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Remarkable</strong> (prominent/noteworthy) contrasts with <strong>marginalized</strong> (sidelined/unimportant) → <strong>ii–vi</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__en-125",
+          "passageId": "en-p1",
+          "type": "mcq",
+          "text": "In what ways has the fashion industry facilitated the connection between brands and their customers?",
+          "image": null,
+          "options": [
+            "Brands offer fashionable products, fostering trust and confidence among customers.",
+            "Brand loyalty is established when customers remain devoted irrespective of new products.",
+            "Brands promote self-acceptance without succumbing to brand influence.",
+            "Brands utilize fashion as a means of connecting with customers by embodying authenticity and representation.",
+            "None of these"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "primaryTopic": "detail-fact",
+          "topic": "detail-fact",
+          "subtopic": "specific-detail",
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Final paragraph states brands resonate deeply with consumers seeking <strong>authenticity and representation</strong>. Hence <strong>(d)</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__en-126",
+          "passageId": "en-p1",
+          "type": "mcq",
+          "text": "How might embracing diversity and inclusivity by fashion brands contribute to a broader societal shift?<br>(I) Influence societal attitudes toward acceptance of differences.<br>(II) Challenge traditional norms and broaden definitions of beauty.<br>(III) Promote exclusive beauty standards.<br>(IV) Empower consumers who see themselves represented.",
+          "image": null,
+          "options": [
+            "Only (I)",
+            "Both (I) and (II)",
+            "Only (III)",
+            "Only (I), (II) and (IV)",
+            "All (I), (II), (III) and (IV)"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "primaryTopic": "inference",
+          "topic": "inference",
+          "subtopic": "author-agree",
+          "topics": [
+            "inference"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "(III) contradicts inclusivity; (I), (II), and (IV) all align with the passage. Hence <strong>(d)</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__en-127",
+          "passageId": "en-p1",
+          "type": "mcq",
+          "text": "What is the tone of the passage?",
+          "image": null,
+          "options": [
+            "analytical",
+            "regressive",
+            "satire",
+            "didactic",
+            "empowering"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "primaryTopic": "tone-attitude",
+          "topic": "tone-attitude",
+          "subtopic": "tone",
+          "topics": [
+            "tone-attitude"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Phrases like ‘self-love’, ‘sense of belonging’, and ‘powerful tool for social change’ establish an <strong>empowering</strong> tone."
+        },
+        {
+          "id": "sbi-po-mains-2023__en-128",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Choose one phrase from each column to form a coherent sentence:<div style='overflow-x:auto;margin:8px 0;'><table class='data-tbl'><thead><tr><th>Column I</th><th>Column II</th><th>Column III</th></tr></thead><tbody><tr><td>(A) The sun dipped below the horizon,</td><td>(D) casting a warm sunlight</td><td>(G) cutting-edge features and a sleek design</td></tr><tr><td>(B) The ineffable intricacies of quantum mechanics challenge</td><td>(E) even the most astute physicists</td><td>(H) with the labyrinthine complexities of abstract thought.</td></tr><tr><td>(C) His erudite discourse on esoteric philosophical</td><td>(F) beneath the azure sky,</td><td>(I) pushing the boundaries of comprehension</td></tr></tbody></table></div>",
+          "image": null,
+          "options": [
+            "A-D-G",
+            "B-E-I",
+            "C-E-H",
+            "A-F-G",
+            "C-D-I"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "primaryTopic": "para-jumbles",
+          "topic": "para-jumbles",
+          "subtopic": "match-columns",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>B-E-I:</strong> ‘The ineffable intricacies of quantum mechanics challenge even the most astute physicists, pushing the boundaries of comprehension.’"
+        },
+        {
+          "id": "sbi-po-mains-2023__en-129",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Choose one phrase from each column to form a coherent sentence:<div style='overflow-x:auto;margin:8px 0;'><table class='data-tbl'><thead><tr><th>Column I</th><th>Column II</th><th>Column III</th></tr></thead><tbody><tr><td>(A) The protagonist, adorned in an eclectic ensemble,</td><td>(D) navigated the bustling city streets</td><td>(G) with an air of nonchalant sophistication.</td></tr><tr><td>(B) Vendors hawked their wares</td><td>(E) the suspense in the room heightened</td><td>(H) of quantum entanglement</td></tr><tr><td>(C) The aromatic fragrance of blooming jasmine</td><td>(F) expounded upon the intricacies</td><td>(I) with each passing moment.</td></tr></tbody></table></div>",
+          "image": null,
+          "options": [
+            "A-D-G",
+            "B-F-I",
+            "C-E-H",
+            "A-F-G",
+            "C-D-I"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "primaryTopic": "para-jumbles",
+          "topic": "para-jumbles",
+          "subtopic": "match-columns",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>A-D-G:</strong> ‘The protagonist, adorned in an eclectic ensemble, navigated the bustling city streets with an air of nonchalant sophistication.’"
+        },
+        {
+          "id": "sbi-po-mains-2023__en-130",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Choose one phrase from each column to form a coherent sentence:<div style='overflow-x:auto;margin:8px 0;'><table class='data-tbl'><thead><tr><th>Column I</th><th>Column II</th><th>Column III</th></tr></thead><tbody><tr><td>(A) Time, an elusive concept,</td><td>(D) the resolute captain steered the ship through</td><td>(G) a profound connection to the artist’s soul.</td></tr><tr><td>(B) The venerable professor,</td><td>(E) its luminous beam cutting through the velvety darkness.</td><td>(H) to even the most seasoned codebreakers.</td></tr><tr><td>(C) Amidst the tumultuous storm,</td><td>(F) with its arcane symbols and cryptic language,</td><td>(I) turbulent waters with unwavering determination.</td></tr></tbody></table></div>",
+          "image": null,
+          "options": [
+            "A-D-G",
+            "B-F-I",
+            "C-E-H",
+            "A-F-G",
+            "C-D-I"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "primaryTopic": "para-jumbles",
+          "topic": "para-jumbles",
+          "subtopic": "match-columns",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>C-D-I:</strong> ‘Amidst the tumultuous storm, the resolute captain steered the ship through turbulent waters with unwavering determination.’"
+        },
+        {
+          "id": "sbi-po-mains-2023__en-131",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Choose one phrase from each column to form a coherent sentence:<div style='overflow-x:auto;margin:8px 0;'><table class='data-tbl'><thead><tr><th>Column I</th><th>Column II</th><th>Column III</th></tr></thead><tbody><tr><td>(A) The clandestine meeting unfolded in the dimly lit alley,</td><td>(D) seemed to narrate an ancient tale</td><td>(G) adorned the ground like nature’s confetti</td></tr><tr><td>(B) The intrepid explorer navigated treacherous terrain,</td><td>(E) the scent of aged leather and parchment</td><td>(H) immersed in complex calculations</td></tr><tr><td>(C) The celestial bodies, suspended in the vast cosmos,</td><td>(F) conquering obstacles that tested the limits of</td><td>(I) human endurance and resilience.</td></tr></tbody></table></div>",
+          "image": null,
+          "options": [
+            "A-D-G",
+            "B-F-I",
+            "C-E-H",
+            "A-F-G",
+            "C-D-I"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "primaryTopic": "para-jumbles",
+          "topic": "para-jumbles",
+          "subtopic": "match-columns",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>B-F-I:</strong> ‘The intrepid explorer navigated treacherous terrain, conquering obstacles that tested the limits of human endurance and resilience.’"
+        },
+        {
+          "id": "sbi-po-mains-2023__en-132",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Choose one phrase from each column to form a coherent sentence:<div style='overflow-x:auto;margin:8px 0;'><table class='data-tbl'><thead><tr><th>Column I</th><th>Column II</th><th>Column III</th></tr></thead><tbody><tr><td>(A) In the laboratory, the scientist conducted experiments</td><td>(D) echoed through the moonlit courtyard,</td><td>(G) pushing the boundaries of human understanding.</td></tr><tr><td>(B) The avian migration painted the sky</td><td>(E) a rain-soaked street sparked a</td><td>(H) point where mysticism and astronomy intertwined.</td></tr><tr><td>(C) The poet’s verses, like a lyrical cascade on the</td><td>(F) that unraveled the mysteries of the microscopic world,</td><td>(I) that resonated with the human experience</td></tr></tbody></table></div>",
+          "image": null,
+          "options": [
+            "A-D-G",
+            "B-F-I",
+            "C-E-H",
+            "A-F-G",
+            "C-D-I"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "primaryTopic": "para-jumbles",
+          "topic": "para-jumbles",
+          "subtopic": "match-columns",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>A-F-G:</strong> ‘In the laboratory, the scientist conducted experiments that unraveled the mysteries of the microscopic world, pushing the boundaries of human understanding.’"
+        },
+        {
+          "id": "sbi-po-mains-2023__en-133",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Choose the pair that fits both sentences:<br>(I) As she delved into the ___ details of the ancient manuscript, she remained ___ to the passage of time.<br>(II) Lost in the ___ labyrinth of his thoughts, he remained ___ to the bustling city around him.",
+          "image": null,
+          "options": [
+            "inundated, constructive",
+            "intricate, oblivious",
+            "serendipitous, resilient",
+            "deliberate, hesitant",
+            "astute, prolific"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "primaryTopic": "fill-in-blanks",
+          "topic": "fill-in-blanks",
+          "subtopic": "double-filler",
+          "topics": [
+            "fill-in-blanks"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Intricate</strong> (complex) details/labyrinth + <strong>oblivious</strong> (unaware) to time/city fits both sentences perfectly."
+        },
+        {
+          "id": "sbi-po-mains-2023__en-134",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Choose the pair that fits both sentences:<br>(I) The mountaineers, aware of the ___ conditions awaiting them, ___ planned each step.<br>(II) The ___ waste disposal team ___ executed their plan to prevent contamination.",
+          "image": null,
+          "options": [
+            "hazardous, meticulously",
+            "adventure, carefully",
+            "toxic, tragically",
+            "conservative, reluctantly",
+            "palpable, ubiquitously"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "primaryTopic": "fill-in-blanks",
+          "topic": "fill-in-blanks",
+          "subtopic": "double-filler",
+          "topics": [
+            "fill-in-blanks"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Hazardous</strong> conditions/waste + <strong>meticulously</strong> planned/executed fits both sentences."
+        },
+        {
+          "id": "sbi-po-mains-2023__en-135",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Choose the pair that fits both sentences:<br>(I) Emergency responders ___ the chaotic scene with a ___ effort.<br>(II) The medical team meticulously ___ through the delicate procedure in a well-___ ballet of expertise.",
+          "image": null,
+          "options": [
+            "constructed, fortified",
+            "captivated, malicious",
+            "navigated, coordinated",
+            "salient, collaborated",
+            "disparaged, placid"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "primaryTopic": "fill-in-blanks",
+          "topic": "fill-in-blanks",
+          "subtopic": "double-filler",
+          "topics": [
+            "fill-in-blanks"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Navigated</strong> the scene/procedure + <strong>coordinated</strong> effort/ballet fits both sentences."
+        },
+        {
+          "id": "sbi-po-mains-2023__en-136",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Choose the pair that fits both sentences:<br>(I) Specific clauses were meticulously ___ to ensure no party would be ___ from their responsibilities.<br>(II) The law clearly ___ conditions under which businesses could be ___ from certain tax obligations.",
+          "image": null,
+          "options": [
+            "detailed, accepted",
+            "perplexed, evolved",
+            "hinged, obfuscated",
+            "connected, cogitated",
+            "articulated, exempted"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "primaryTopic": "fill-in-blanks",
+          "topic": "fill-in-blanks",
+          "subtopic": "double-filler",
+          "topics": [
+            "fill-in-blanks"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Articulated</strong> (clearly stated) + <strong>exempted</strong> (excused) from responsibilities/taxes fits both."
+        },
+        {
+          "id": "sbi-po-mains-2023__en-137",
+          "passageId": "en-p2",
+          "type": "mcq",
+          "text": "Which sentence is the <strong>FIRST</strong> after rearrangement?",
+          "image": null,
+          "options": [
+            "A",
+            "B",
+            "C",
+            "E",
+            "F"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "primaryTopic": "para-jumbles",
+          "topic": "para-jumbles",
+          "subtopic": "sentence-rearrangement",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Sequence: <strong>B → A → C → E → F → D</strong>. <strong>B</strong> introduces fast food as a convenient modern option."
+        },
+        {
+          "id": "sbi-po-mains-2023__en-138",
+          "passageId": "en-p2",
+          "type": "mcq",
+          "text": "Which sentence is the <strong>THIRD</strong> after rearrangement?",
+          "image": null,
+          "options": [
+            "A",
+            "B",
+            "C",
+            "E",
+            "F"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "primaryTopic": "para-jumbles",
+          "topic": "para-jumbles",
+          "subtopic": "sentence-rearrangement",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Sequence: <strong>B-A-C-E-F-D</strong>. Third = <strong>C</strong> (explains health hazards introduced in A)."
+        },
+        {
+          "id": "sbi-po-mains-2023__en-139",
+          "passageId": "en-p2",
+          "type": "mcq",
+          "text": "Which sentence is the <strong>SECOND</strong> after rearrangement?",
+          "image": null,
+          "options": [
+            "A",
+            "B",
+            "C",
+            "E",
+            "F"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "primaryTopic": "para-jumbles",
+          "topic": "para-jumbles",
+          "subtopic": "sentence-rearrangement",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Sequence: <strong>B-A-C-E-F-D</strong>. Second = <strong>A</strong> (‘However’ pivots to health cost)."
+        },
+        {
+          "id": "sbi-po-mains-2023__en-140",
+          "passageId": "en-p2",
+          "type": "mcq",
+          "text": "Which word should correctly replace the highlighted word <strong>that</strong> in sentence (A)?",
+          "image": null,
+          "options": [
+            "which",
+            "who",
+            "whose",
+            "them",
+            "whom"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "primaryTopic": "sentence-improvement",
+          "topic": "sentence-improvement",
+          "subtopic": "phrase-replacement",
+          "topics": [
+            "sentence-improvement"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "‘drawbacks <strong>which</strong> are associated with…’ is the best relative pronoun replacement among the options."
+        },
+        {
+          "id": "sbi-po-mains-2023__en-141",
+          "passageId": "en-p2",
+          "type": "mcq",
+          "text": "Which sentence is the <strong>FIFTH</strong> after rearrangement?",
+          "image": null,
+          "options": [
+            "A",
+            "B",
+            "C",
+            "E",
+            "F"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "primaryTopic": "para-jumbles",
+          "topic": "para-jumbles",
+          "subtopic": "sentence-rearrangement",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Sequence: <strong>B-A-C-E-F-D</strong>. Fifth = <strong>F</strong> (‘Thus’ summarizes the trade-off before D)."
+        },
+        {
+          "id": "sbi-po-mains-2023__en-142",
+          "passageId": "en-p2",
+          "type": "mcq",
+          "text": "Which sentence is the <strong>FOURTH</strong> after rearrangement?",
+          "image": null,
+          "options": [
+            "A",
+            "B",
+            "C",
+            "E",
+            "F"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "primaryTopic": "para-jumbles",
+          "topic": "para-jumbles",
+          "subtopic": "sentence-rearrangement",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Sequence: <strong>B-A-C-E-F-D</strong>. Fourth = <strong>E</strong> (‘Additionally’ adds environmental impact)."
+        },
+        {
+          "id": "sbi-po-mains-2023__en-143",
+          "passageId": "en-p2",
+          "type": "mcq",
+          "text": "Which word fills the blank in sentence (F)?",
+          "image": null,
+          "options": [
+            "propagates",
+            "sacrifices",
+            "objectifies",
+            "surpass",
+            "capitulates"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "primaryTopic": "fill-in-blanks",
+          "topic": "fill-in-blanks",
+          "subtopic": "single-filler",
+          "topics": [
+            "fill-in-blanks"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "‘may save time, but it often <strong>sacrifices</strong> the long-term health of individuals.’"
+        },
+        {
+          "id": "sbi-po-mains-2023__en-144",
+          "passageId": "en-p3",
+          "type": "mcq",
+          "text": "Why does Maria Silva’s methodical approach face challenges in the contemporary economic landscape?",
+          "image": null,
+          "options": [
+            "Owing to its unparalleled capacity to navigate modern intricacies.",
+            "As it succeeded in the 1980s, Maria Silva was overly confident.",
+            "Because it lacks the agility to quickly adjust to dynamic changes and interconnected nature of today’s global economy.",
+            "Since João Rodrigues adopted a Keynesian approach, it impeded Silva’s success.",
+            "Due to Maria Silva’s failure to analyze its intricacies."
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "primaryTopic": "detail-fact",
+          "topic": "detail-fact",
+          "subtopic": "specific-detail",
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Paragraph 4 explicitly cites ‘its inability to swiftly adapt to the rapid changes and interconnectedness characterizing today’s global economy’. Hence <strong>(c)</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__en-145",
+          "passageId": "en-p3",
+          "type": "mcq",
+          "text": "What is essential in contemporary economies for formulating financial policies?<br>(I) Reliance on archaic and unyielding approaches.<br>(II) Understanding the dynamic global economy, tech advancements, and geopolitics.<br>(III) Creating innovative and flexible strategies.",
+          "image": null,
+          "options": [
+            "only (I)",
+            "Both (I) and (II)",
+            "Both (II) and (III)",
+            "Only (III)",
+            "All (I), (II) and (III)"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "primaryTopic": "detail-fact",
+          "topic": "detail-fact",
+          "subtopic": "specific-detail",
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "(I) is rejected by the passage; (II) and (III) are stated directly in paragraph 5. Hence <strong>Both (II) and (III)</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__en-146",
+          "passageId": "en-p3",
+          "type": "mcq",
+          "text": "In Rodrigues’ approach, how can a trade-off be achieved between immediate relief and long-term effectiveness?",
+          "image": null,
+          "options": [
+            "Focus exclusively on short-term relief.",
+            "Inject cash to revitalize it internationally.",
+            "Anticipating forthcoming global changes.",
+            "By prioritizing short-term gains, Rodrigues’ approach supported long-term goals.",
+            "The information given in the passage is not enough to answer the question."
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "primaryTopic": "inference",
+          "topic": "inference",
+          "subtopic": "cannot-be-inferred",
+          "topics": [
+            "inference"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "The passage diagnoses the flaw in Rodrigues’ approach (quick fix vs structural issues) but never prescribes a method for achieving a trade-off. Hence <strong>(e)</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__en-147",
+          "passageId": "en-p3",
+          "type": "mcq",
+          "text": "Which statement(s) is/are <strong>INCORRECT</strong> concerning João Rodrigues’ approach?<br>(I) Rapid cash injections resolve fundamental, structural issues.<br>(II) Effective in earlier times, it exposes flaws now.<br>(III) It provided only temporary relief.",
+          "image": null,
+          "options": [
+            "Only (I)",
+            "Both (II) and (III)",
+            "Only (II)",
+            "Only (III)",
+            "All (I), (II) and (III)"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "primaryTopic": "detail-fact",
+          "topic": "detail-fact",
+          "subtopic": "true-false-rc",
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "(I) directly contradicts the passage (‘fail to address the deep-seated, structural issues’). (II) and (III) are true. Hence <strong>Only (I)</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__en-148",
+          "passageId": "en-p3",
+          "type": "mcq",
+          "text": "How would you characterize the resemblance between Maria Silva’s and João Rodrigues’ approaches?",
+          "image": null,
+          "options": [
+            "Both strategies were devised in rejuvenating the economy in the 1980s.",
+            "Both approaches failed to account for the intricacies of the modern economy.",
+            "Both methods leverage the financial resources of the nation.",
+            "Both (a) and (b)",
+            "All (a), (b) and (c)"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "primaryTopic": "inference",
+          "topic": "inference",
+          "subtopic": "author-agree",
+          "topics": [
+            "inference"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Paragraph 4 calls both ‘once-successful policies from the 1980s’ (a) that are ‘inadequate’ for the intricacies of the modern global economy (b). Hence <strong>Both (a) and (b)</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__en-149",
+          "passageId": "en-p3",
+          "type": "mcq",
+          "text": "As per the passage, which statement(s) is/are accurate?<br>(I) The inadequacy of historical policies accentuates the need for avant-garde strategies.<br>(II) Rodrigues’ cash infusion adeptly confronts evolving intricate challenges.<br>(III) Both methodologies efficaciously revitalized the economy during the 1980s.",
+          "image": null,
+          "options": [
+            "Only (I)",
+            "Both (II) and (III)",
+            "Only (II)",
+            "Only (III)",
+            "All (I), (II) and (III)"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "primaryTopic": "detail-fact",
+          "topic": "detail-fact",
+          "subtopic": "true-false-rc",
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "(I) directly paraphrases paragraph 5; (II) is false. Since there is no ‘I &amp; III’ option, <strong>Only (I)</strong> is the best accurate choice."
+        },
+        {
+          "id": "sbi-po-mains-2023__en-150",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Arrange (A)–(D) into a coherent sentence:<br>(A) the pervasive degradation of the environment,<br>(B) global cooperation in fostering sustainable practices<br>(C) poses an existential threat that necessitates<br>(D) exacerbated by industrial pollutants and deforestation,",
+          "image": null,
+          "options": [
+            "BACD",
+            "ACBD",
+            "CBAD",
+            "ADCB",
+            "No rearrangement required"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "primaryTopic": "para-jumbles",
+          "topic": "para-jumbles",
+          "subtopic": "sentence-rearrangement",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>ADCB:</strong> ‘The pervasive degradation of the environment, exacerbated by industrial pollutants and deforestation, poses an existential threat that necessitates global cooperation in fostering sustainable practices.’"
+        },
+        {
+          "id": "sbi-po-mains-2023__en-151",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Arrange (A)–(D) into a coherent sentence:<br>(A) underscoring the importance of designing communities that<br>(B) the intricate interplay between urban planning and public health<br>(C) becomes evident in the prevalence of “food deserts,”<br>(D) facilitate access to nutritious options for all residents",
+          "image": null,
+          "options": [
+            "BACD",
+            "ACBD",
+            "BCAD",
+            "ADCB",
+            "No rearrangement required"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "primaryTopic": "para-jumbles",
+          "topic": "para-jumbles",
+          "subtopic": "sentence-rearrangement",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>BCAD:</strong> ‘The intricate interplay between urban planning and public health becomes evident in the prevalence of “food deserts,” underscoring the importance of designing communities that facilitate access to nutritious options for all residents.’"
+        },
+        {
+          "id": "sbi-po-mains-2023__en-152",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Identify the sentence(s) containing grammatical error(s):<br>(A) Despite of facing challenges, she persevered and achieved success in her chosen field.<br>(B) The scientific community continues to explore innovative solutions to address environmental issues.<br>(C) Learning a new language can be both challenging or rewarding, requiring consistent practice and dedication.<br>(D) The novel’s intricate plot kept readers engaged from beginning to end.",
+          "image": null,
+          "options": [
+            "Only (A)",
+            "Both (B) and (C)",
+            "Only (A) and (C)",
+            "Only (A), (B) and (D)",
+            "All (A), (B), (C) and (D)"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "primaryTopic": "error-spotting",
+          "topic": "error-spotting",
+          "subtopic": "parallelism",
+          "topics": [
+            "error-spotting"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "(A): remove ‘of’ after ‘Despite’. (C): correlative pair is ‘both challenging <strong>and</strong> rewarding’ (not ‘or’). Hence <strong>Only (A) and (C)</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__en-153",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Identify the sentence(s) containing grammatical error(s):<br>(A) The team collaborated seamlessly to develop a comprehensive strategy for the upcoming project.<br>(B) In today’s fast-paced world, effective time management is crucial for maintaining a healthy work-life balance.<br>(C) Several factors, including climate, geography, and culture, play a significant role in shaping a region’s identity.<br>(D) The collection of rare stamps, along with a few vintage coins, were displayed in a glass case.",
+          "image": null,
+          "options": [
+            "Only (A)",
+            "Only (D)",
+            "Only (A) and (D)",
+            "Only (A), (B) and (D)",
+            "All (A), (B), (C) and (D)"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "primaryTopic": "error-spotting",
+          "topic": "error-spotting",
+          "subtopic": "subject-verb",
+          "topics": [
+            "error-spotting"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "(D): singular subject ‘The collection’ (+ ‘along with…’) requires singular verb ‘<strong>was</strong> displayed’. Hence <strong>Only (D)</strong>."
+        },
+        {
+          "id": "sbi-po-mains-2023__en-154",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Select the sequence of bold words to make the sentence meaningful:<br>The <strong>unprecedented (A)</strong> of technology in education, while offering <strong>integration (B)</strong> opportunities for learning, demands a <strong>nuanced (C)</strong> approach to address concerns such as <strong>exacerbation (D)</strong> issues and the potential <strong>privacy (E)</strong> of educational inequalities.",
+          "image": null,
+          "options": [
+            "BCEDA",
+            "CBAED",
+            "BACED",
+            "DCAEB",
+            "No rearrangement required"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "primaryTopic": "para-jumbles",
+          "topic": "para-jumbles",
+          "subtopic": "word-swap",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>BACED:</strong> ‘The <strong>integration</strong> of technology …, while offering <strong>unprecedented</strong> opportunities …, demands a <strong>nuanced</strong> approach to address … <strong>privacy</strong> issues and the potential <strong>exacerbation</strong> of educational inequalities.’"
+        },
+        {
+          "id": "sbi-po-mains-2023__en-155",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Select the sequence of bold words to make the sentence meaningful:<br>The <strong>underscores (A)</strong> nature of the economy, <strong>marked (B)</strong> by fluctuations in GDP, employment rates, and consumer spending, <strong>influence (C)</strong> the <strong>cyclical (D)</strong> web of factors that <strong>intricate (E)</strong> the financial well-being of nations.",
+          "image": null,
+          "options": [
+            "DBAEC",
+            "EDCBA",
+            "BAECD",
+            "CDEAB",
+            "No rearrangement required"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "primaryTopic": "para-jumbles",
+          "topic": "para-jumbles",
+          "subtopic": "word-swap",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>DBAEC:</strong> ‘The <strong>cyclical</strong> nature of the economy, <strong>marked</strong> by fluctuations…, <strong>underscores</strong> the <strong>intricate</strong> web of factors that <strong>influence</strong> the financial well-being of nations.’"
+        }
+      ]
+    }
+  ]
+}

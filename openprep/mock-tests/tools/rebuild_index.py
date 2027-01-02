@@ -56,9 +56,10 @@ STAGE_ORDER = {"pre": 0, "mains": 1, "full": 2, "sectional": 3}
 def derive_short_label(paper: dict[str, Any]) -> str:
     """Compact human label used in 'Also in ...' repeat badges."""
     pid = paper["id"]
-    m = re.match(r"sbi-po-pet-(\d{4})-mock-0?(\d+)", pid)
+    m = re.match(r"sbi-(po|clerk)-pet-(\d{4})-mock-0?(\d+)", pid)
     if m:
-        return f"SBI PO PET {m.group(1)} M{m.group(2)}"
+        post = "PO" if m.group(1) == "po" else "Clerk"
+        return f"SBI {post} PET {m.group(2)} M{m.group(3)}"
     m = re.match(r"cat-full-(\d{4})-slot-(\d+)", pid)
     if m:
         return f"CAT {m.group(1)} S{m.group(2)}"
@@ -89,9 +90,32 @@ def derive_short_label(paper: dict[str, Any]) -> str:
         st = "Pre" if m.group(2) == "pre" else "Mains"
         sh = f" S{m.group(4)}" if m.group(4) else ""
         return f"RRB {post} {st} {m.group(3)}{sh}"
+    m = re.match(r"ibps-(clerk|po)-(pre|mains)-(\d{4})(?:-\d{4})?(?:-(?:shift|slot)-(\d+))?", pid)
+    if m:
+        post = "Clerk" if m.group(1) == "clerk" else "PO"
+        st = "Pre" if m.group(2) == "pre" else "Mains"
+        sh = f" S{m.group(4)}" if m.group(4) else ""
+        return f"IBPS {post} {st} {m.group(3)}{sh}"
     m = re.match(r"rbi-grade-a-(\d{4})-mock-0?(\d+)", pid)
     if m:
         return f"RBI Gr A {m.group(1)} M{m.group(2)}"
+    m = re.match(r"rbi-grade-b-(pre|mains)-(\d{4})(?:-\d{4})?(?:-(?:shift|slot)-(\d+))?", pid)
+    if m:
+        st = "Pre" if m.group(1) == "pre" else "Mains"
+        sh = f" S{m.group(3)}" if m.group(3) else ""
+        return f"RBI Gr B {st} {m.group(2)}{sh}"
+    m = re.match(r"rbi-assistant-(pre|mains)-(\d{4})(?:-\d{4})?(?:-(?:shift|slot)-(\d+))?", pid)
+    if m:
+        st = "Pre" if m.group(1) == "pre" else "Mains"
+        sh = f" S{m.group(3)}" if m.group(3) else ""
+        return f"RBI Asst {st} {m.group(2)}{sh}"
+    m = re.match(r"pgdba-full-(\d{4})", pid)
+    if m:
+        return f"PGDBA {m.group(1)}"
+    m = re.match(r"sebi-grade-a-phase([12])-p([12])-(\d{4})(?:-\d{4}-slot-(\d+))?", pid)
+    if m:
+        sl = f" S{m.group(4)}" if m.group(4) else ""
+        return f"SEBI Gr A P{m.group(1)}-P{m.group(2)} {m.group(3)}{sl}"
     return paper.get("title", pid)
 
 
@@ -190,11 +214,37 @@ def infer_hierarchy(paper: dict[str, Any]) -> dict[str, Any]:
             "family": "ibps", "post": "po", "stage": stage,
             "kind": kind, "exam": "ibps-po", "examType": "IBPS PO", "slot": slot,
         }
+    if pid.startswith("pgdba-"):
+        return {
+            "family": "pgdba", "post": None, "stage": "full",
+            "kind": "pyq", "exam": "pgdba", "examType": "PGDBA", "slot": slot,
+        }
     if pid.startswith("rbi-grade-a-"):
         kind = "mock" if "mock" in pid else "pyq"
         return {
             "family": "rbi", "post": "grade-a", "stage": "pre",
             "kind": kind, "exam": "rbi-grade-a", "examType": "RBI Grade A", "slot": slot,
+        }
+    if pid.startswith("rbi-grade-b-"):
+        stage = "pre" if "-pre-" in pid else "mains"
+        kind = "mock" if "mock" in pid else "pyq"
+        return {
+            "family": "rbi", "post": "grade-b", "stage": stage,
+            "kind": kind, "exam": "rbi-grade-b", "examType": "RBI Grade B", "slot": slot,
+        }
+    if pid.startswith("rbi-assistant-"):
+        stage = "pre" if "-pre-" in pid else "mains"
+        kind = "mock" if "mock" in pid else "pyq"
+        return {
+            "family": "rbi", "post": "assistant", "stage": stage,
+            "kind": kind, "exam": "rbi-assistant", "examType": "RBI Assistant", "slot": slot,
+        }
+    if pid.startswith("sebi-grade-a-"):
+        stage = "mains" if "-phase2-" in pid else "pre"
+        kind = "mock" if "mock" in pid else "pyq"
+        return {
+            "family": "sebi", "post": "grade-a", "stage": stage,
+            "kind": kind, "exam": "sebi-grade-a", "examType": "SEBI Grade A", "slot": slot,
         }
     raise ValueError(f"Unrecognized paper ID prefix for hierarchy inference: {pid}")
 

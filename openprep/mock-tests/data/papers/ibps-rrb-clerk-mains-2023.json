@@ -1,0 +1,3523 @@
+{
+  "id": "ibps-rrb-clerk-mains-2023",
+  "family": "ibps-rrb",
+  "post": "clerk",
+  "stage": "mains",
+  "kind": "pyq",
+  "exam": "ibps-rrb-clerk",
+  "examType": "IBPS RRB Clerk",
+  "year": 2023,
+  "date": null,
+  "slot": null,
+  "title": "IBPS RRB Clerk Mains 2023 (RE, EN, QA)",
+  "instructions": [
+    "120 questions across Reasoning (40, +1.25/−0.3125), English Language (40, +1/−0.25), and Quantitative Aptitude (40, +1.25/−0.3125).",
+    "Note: GA and Computer Knowledge sections were omitted in the source PDF."
+  ],
+  "sections": [
+    {
+      "id": "re",
+      "name": "Reasoning Ability",
+      "durationMinutes": 30,
+      "passages": [
+        {
+          "id": "p1",
+          "title": "Directions (Q1–Q5)",
+          "text": "Study the following information carefully and answer the questions given below:<br>Eight persons sit around a circular table such that four of them face towards the centre and the remaining<br>four face away from the centre. One person sits between A and F (either from left or right). B sits second<br>to the left of F. Immediate neighbours of A face the opposite directions as A faces. C sits second to the<br>right of A. As many persons sit between A and B as between D and E. E neither sits adjacent to A nor sits<br>adjacent to F. G doesn’t face H. H sits second to the right of E. Both H and E face opposite directions with<br>respect to each other. C faces same direction as G and opposite direction as B."
+        },
+        {
+          "id": "p2",
+          "title": "Directions (Q6–Q9)",
+          "text": "Study the following information carefully and answer the questions given below:<br>Ten boxes Q, R, S, T, U, V, W, X, Y and Z are kept one above the other in the form of the stack but not<br>necessarily in the same order.<br>Only three boxes are kept between box W and box X. Box Z is kept two boxes below box X. As many boxes<br>are kept between box X and box Z as kept between box W and box T. Two boxes are kept between box Y<br>and box W which is kept below box Y. Box Q is kept adjacent to box T and kept two boxes above box R.<br>Box Z is not kept adjacent to box R which is kept just above box U. Box V is kept above box Z and below<br>box S."
+        },
+        {
+          "id": "p3",
+          "title": "Directions (Q11–Q15)",
+          "text": "Study the following information carefully and answer the questions given<br>below:<br>Seven persons were born in seven different months i.e. March, April, May, June, July, August and<br>September. Each of them likes different writers-Anand Raj, Amrita, Kamala Das, Toru Dutt, Kiran, Amish<br>and Kavita but not necessarily in the same order.<br>Only two persons were born between B and the one who likes Toru Dutt. B was born in the month having<br>even number of days. A was born immediately after the one who likes Toru Dutt. The number of persons<br>born before A is one less than the number of persons born after the one who likes Amish. Only three<br>persons were born between E and the one who likes Kamala Das. The one who likes Kamala Das was<br>born two persons after the one who likes Amish. G was born after E but in the month having 30 days.<br>More than two persons were born between G and the one who likes Anand Raj. F was born immediately<br>before the one who likes Amrita. D was born before the one who likes Anand Raj but not immediately<br>before. At most one person was born between C and the one who likes Kavita."
+        },
+        {
+          "id": "p4",
+          "title": "Directions (Q16–Q18)",
+          "text": "Study the following information carefully and answer the questions given<br>below:<br>D is spouse of E who is daughter of H. H is husband of I and his only son is uncle of F. F’s mother does not<br>have any sister. J’s only sister is sister-in-law of C. J is son of I. C is son of B and A who is not wife of B.<br>Only one child of B is married and has children. G is only granddaughter of B."
+        },
+        {
+          "id": "p5",
+          "title": "Directions (Q19–Q20)",
+          "text": "Study the following information carefully and answer the questions given<br>below:<br>A girl starts walking from her school and walks in east direction and reaches at point A after walking 5m.<br>From point A she takes a left turn and walks 10m and reach at point D. Then she takes two consecutive<br>right turns of 7m and 4m and reaches at point G and point C respectively. From point C she takes a left<br>turn and walks 9m to reach at point B. Now, from point B she takes a right turn and walks 11m to reach at<br>point F. From point F she takes a left turn and walks 3m to reach at point K."
+        },
+        {
+          "id": "p6",
+          "title": "Directions (Q22–Q26)",
+          "text": "Study the following information carefully and answer the questions given<br>below:<br>Six persons- P, Q, R, S, T and U are living in the three-floor building (but not necessarily in the same<br>order). The ground floor is numbered as 1, the floor just above it is numbered as 2 and so on. Each floor<br>has 2 flats in it i.e., flat A and flat B. Flat A of floor 2 is immediately above flat A of floor 1 and immediately<br>below flat A of Floor 3. Flat B of Floor 2 is immediately above flat B of floor 1 and immediately below flat<br>B of Floor 3. Flat A is exactly to the west of Flat B. Each of them is from different cities.<br>The one who is from Hobart lives to the north - east of R who lives on an odd numbered floor. The one<br>who is from Brisbane lives immediately above R. One floor gap is between P and Q. Q lives to the south-<br>east of the one who is from Brisbane. S lives on one of the floors below P. U lives to the west of the one<br>who is from Perth. The one who is from Melbourne lives below S’s floor and both lives in different named<br>flats. The one who is from Canberra and T live in the same named flat. One of them is from Sydney."
+        },
+        {
+          "id": "p7",
+          "title": "Directions (Q27–Q30)",
+          "text": "In each question below, some statements are given followed by some<br>conclusions. You have to take the given statements to be true even if they seem to be at variance<br>with commonly known facts. Read all the conclusions and then decide which of the given<br>conclusions logically follows from the given statements, disregarding commonly known facts."
+        },
+        {
+          "id": "p8",
+          "title": "Directions (Q31–Q35)",
+          "text": "Study the following information carefully and answer the questions given<br>below:<br>In a certain coded language,<br>“Required for peaceful lifestyle” is coded as “pq wo ie ru”<br>“Never for any discrimination” is coded as “al wo dj fh”<br>“Any lifestyle necessity happiness” is coded as “ru yt al sk”<br>“Great peaceful necessity faithful” is coded as “yt mz xn pq”"
+        },
+        {
+          "id": "p9",
+          "title": "Directions (Q36–Q40)",
+          "text": "Study the following information carefully and answer the questions given<br>below:<br>Nine persons- M, N, O, P, Q, R, S, T and U are working in the company (but not necessarily in the same<br>order) at different designations such as General Manager, Senior Manager, Manager, Deputy Manager,<br>Junior Manager, Senior Officers, Senior Assistant, Assistant and Junior Assistant. The designations are<br>given in decreasing order, such that General Manager is the senior-most designation and Junior Assistant<br>is the junior-most designation.<br>U is four designations junior to N who is senior to Deputy Manager. The number of persons senior to N is<br>one less than the number of persons junior to P. Only three persons are designated between P and Q. M is<br>two designations junior to Q. The number of persons designated between M and R is one less than the<br>number of persons designated between R and S who is senior to U. T is senior to O who is not designated<br>as Junior Assistant."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ibps-rrb-clerk-mains-2023__re-01",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "How many persons sit between F and G when counted from the left of G?",
+          "image": null,
+          "options": [
+            "Six",
+            "Five",
+            "Two",
+            "Four",
+            "Three"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "circular-seating",
+          "subtopic": "in-out-mixed",
+          "topics": [
+            "circular-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) Four</strong><br>Final arrangement:"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__re-02",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Four of the following five are alike in a certain way and hence form a group. Who among the<br>following does not belong to that group?",
+          "image": null,
+          "options": [
+            "B",
+            "D",
+            "C",
+            "H",
+            "G"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "circular-seating",
+          "subtopic": "in-out-mixed",
+          "topics": [
+            "circular-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) B</strong><br>Final arrangement:"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__re-03",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Which among the following statement(s) is/are true?<br>I. C faces inside the table<br>II. D and A sit adjacent to each other<br>III. F faces C",
+          "image": null,
+          "options": [
+            "Only I",
+            "Both II and III",
+            "Only III",
+            "Both I and II",
+            "All I, II and III"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "circular-seating",
+          "subtopic": "in-out-mixed",
+          "topics": [
+            "circular-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) Both II and III</strong><br>Final arrangement:"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__re-04",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Who among the following sits second to the right of B?",
+          "image": null,
+          "options": [
+            "E",
+            "G",
+            "F",
+            "C",
+            "H"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "circular-seating",
+          "subtopic": "in-out-mixed",
+          "topics": [
+            "circular-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) F</strong><br>Final arrangement:"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__re-05",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "If all the persons sit alphabetically in anticlockwise direction with respect to A, then the<br>position of how many persons remains unchanged (excluding A)?",
+          "image": null,
+          "options": [
+            "None",
+            "Three",
+            "Two",
+            "More than three",
+            "One"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "circular-seating",
+          "subtopic": "in-out-mixed",
+          "topics": [
+            "circular-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) One</strong><br>Final arrangement:"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__re-06",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "How many boxes are kept between box Y and box S?",
+          "image": null,
+          "options": [
+            "One",
+            "Five",
+            "Two",
+            "Four",
+            "Three"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "box-stack",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) Five</strong><br>Final arrangement:"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__re-07",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "Four of the following five are alike in a certain way and hence form a group. Which among the<br>following does not belong to that group?",
+          "image": null,
+          "options": [
+            "T-R",
+            "W-S",
+            "Q-U",
+            "S-Z",
+            "Q-W"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "box-stack",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) Q-W</strong><br>Final arrangement:"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__re-08",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "Which among the following statement(s) is/are true?<br>I. Box Y is kept at the topmost position<br>II. Even number of boxes kept below box U<br>III. At least one box is kept below box Z",
+          "image": null,
+          "options": [
+            "Only I",
+            "Both II and III",
+            "Only III",
+            "Both I and II",
+            "All I, II and III"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "box-stack",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) Both I and II</strong><br>Final arrangement:"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__re-09",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "Which among the following box is kept four boxes above box S?",
+          "image": null,
+          "options": [
+            "Box W",
+            "Box Z",
+            "Box T",
+            "Box Q",
+            "Box Y"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "box-stack",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) Box Q</strong><br>Final arrangement:"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__re-10",
+          "passageId": null,
+          "type": "mcq",
+          "text": "If in the given word “PREPARATION” vowel is replaced with its immediate succeeding letter<br>and consonant is replaced with its immediately preceding letter. Then the repeated letters are<br>dropped and the remaining letters are arranged in alphabetical order from left to right. Which<br>among the following letter is second from the right end after arrangement?",
+          "image": null,
+          "options": [
+            "M",
+            "S",
+            "P",
+            "J",
+            "F"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "blood-relations",
+          "subtopic": "family-tree",
+          "topics": [
+            "blood-relations"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) P</strong><br>PREPARATION<br>OQFOBQBSJPM<br>FSJPM<br>FJMPS"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__re-11",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "How many persons were born between D and the one who likes Kavita?",
+          "image": null,
+          "options": [
+            "None",
+            "Four",
+            "Two",
+            "Three",
+            "Five"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "month-date-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) Two</strong><br>Final arrangement:"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__re-12",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "Which among the following combination(s) is/are correct?",
+          "image": null,
+          "options": [
+            "D- Toru Dutt",
+            "E-Anand Raj",
+            "B-Kavita",
+            "G-Kamala Das",
+            "All are correct"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "month-date-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) All are correct</strong><br>Final arrangement:"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__re-13",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "Which among the following statement is not true?",
+          "image": null,
+          "options": [
+            "Only one person was born after C",
+            "F was born in the month having odd number of days",
+            "No one was born between B and E",
+            "Even number of persons were born before B",
+            "All are true"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "month-date-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) Even number of persons were born before B</strong><br>Final arrangement:"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__re-14",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "In which among the following month does C was born?",
+          "image": null,
+          "options": [
+            "March",
+            "August",
+            "April",
+            "July",
+            "September"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "month-date-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) August</strong><br>Final arrangement:"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__re-15",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "Four of the following five are alike in a certain way and hence form a group. Who among the<br>following does not belong to that group?",
+          "image": null,
+          "options": [
+            "The one who likes Anand Raj",
+            "The one who likes Toru Dutt",
+            "The one who likes Kavita",
+            "The one who likes Amish",
+            "The one who likes Amrita"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "month-date-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) The one who likes Kavita</strong><br>Final arrangement:"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__re-16",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "How is D’s son related to C?",
+          "image": null,
+          "options": [
+            "Uncle",
+            "Husband",
+            "Nephew",
+            "Father",
+            "Father-in-law"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "blood-relations",
+          "subtopic": "family-tree",
+          "topics": [
+            "blood-relations"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) Nephew</strong><br>Final arrangement:"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__re-17",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "Who among the following is sister of J?",
+          "image": null,
+          "options": [
+            "C’s sibling",
+            "B’s daughter-in-law",
+            "G’s sibling",
+            "B’s granddaughter",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "blood-relations",
+          "subtopic": "family-tree",
+          "topics": [
+            "blood-relations"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) B’s daughter-in-law</strong><br>Final arrangement:"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__re-18",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "Four of the following five are alike in a certain way and hence form a group. Who among the<br>following does not belong to that group?",
+          "image": null,
+          "options": [
+            "A",
+            "D",
+            "H",
+            "G",
+            "F"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "blood-relations",
+          "subtopic": "family-tree",
+          "topics": [
+            "blood-relations"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) G</strong><br>Final arrangement:"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__re-19",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "In which direction is her school with respect to point K?",
+          "image": null,
+          "options": [
+            "North-east",
+            "North-west",
+            "South-west",
+            "South-east",
+            "West"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "direction-sense",
+          "subtopic": "distance-direction",
+          "topics": [
+            "direction-sense"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) North-west</strong><br>Final arrangement:"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__re-20",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "What is the shortest distance between point A and point F?",
+          "image": null,
+          "options": [
+            "281m",
+            "√280m",
+            "√281m",
+            "280m",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "direction-sense",
+          "subtopic": "distance-direction",
+          "topics": [
+            "direction-sense"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) √281m</strong><br>Final arrangement:"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__re-21",
+          "passageId": null,
+          "type": "mcq",
+          "text": "A certain number of persons sit in a linear row facing north direction. Only three persons sit<br>to the right of J. B sits adjacent to J. D sits fourth to the left of B. M sits exactly between D and Q.<br>Seven persons sit between M and Y who sits to the right of M. The person who sits immediate right<br>of D sits fifth to the right of Q. The number of persons sits to the right of Y is one less than the<br>number of persons sits to the left of Q. Y doesn’t sit adjacent to J. How many persons sit in the row?",
+          "image": null,
+          "options": [
+            "15",
+            "18",
+            "12",
+            "13",
+            "11"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "linear-seating",
+          "subtopic": "uncertain-number",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 12</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__re-22",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "On which of the following floor and flat does T live?",
+          "image": null,
+          "options": [
+            "2nd floor, flat A",
+            "3rd floor, flat B",
+            "2nd floor, flat B",
+            "1st floor, flat A",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "floor-flat",
+          "subtopic": "floor-and-flat",
+          "topics": [
+            "floor-flat"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 3rd floor, flat B</strong><br>Final arrangement:"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__re-23",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "Who among the following is from Canberra?",
+          "image": null,
+          "options": [
+            "P",
+            "T",
+            "Q",
+            "U",
+            "Can’t be determined"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "floor-flat",
+          "subtopic": "floor-and-flat",
+          "topics": [
+            "floor-flat"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) Q</strong><br>Final arrangement:"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__re-24",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "Four of the following five are alike in a certain way and form a group. Who among the following person does<br>not belong to the group?",
+          "image": null,
+          "options": [
+            "P",
+            "R",
+            "T",
+            "Q",
+            "S"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "floor-flat",
+          "subtopic": "floor-and-flat",
+          "topics": [
+            "floor-flat"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) S</strong><br>Final arrangement:"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__re-25",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "Which among the following statement(s) is/are true?<br>I. P and T live on the same floor<br>II. The one who is from Perth lives just above Q’s flat<br>III. Q lives in flat A",
+          "image": null,
+          "options": [
+            "Both I and II",
+            "Both II and III",
+            "Only II",
+            "Both I and III",
+            "Only III"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "floor-flat",
+          "subtopic": "floor-and-flat",
+          "topics": [
+            "floor-flat"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) Both I and II</strong><br>Final arrangement:"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__re-26",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "Which among the following combination(s) is/are correct?",
+          "image": null,
+          "options": [
+            "P-Sydney",
+            "R-Melbourne",
+            "U-Brisbane",
+            "T-Hobart",
+            "All are correct"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "floor-flat",
+          "subtopic": "floor-and-flat",
+          "topics": [
+            "floor-flat"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) All are correct</strong><br>Final arrangement:"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__re-27",
+          "passageId": "p7",
+          "type": "mcq",
+          "text": "Statements:<br>Only a few corn is flakes<br>Some flakes is not jump<br>All Jump is run<br>Conclusions:<br>I. All run being flakes is a possibility<br>II. Some flakes are not corn",
+          "image": null,
+          "options": [
+            "Only I follows",
+            "Both I and II follow",
+            "Only II follows",
+            "None follows",
+            "Either I or II follows"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "syllogism",
+          "subtopic": "only-a-few",
+          "topics": [
+            "syllogism"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) Only I follows</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__re-28",
+          "passageId": "p7",
+          "type": "mcq",
+          "text": "Statements:<br>Only uber is ola<br>Some uber is car<br>Only a few car is taxi<br>Conclusions:<br>I. Some car is not taxi<br>II. All uber can never be car",
+          "image": null,
+          "options": [
+            "Only I follows",
+            "Both I and II follow",
+            "Only II follows",
+            "None follows",
+            "Either I or II follows"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "syllogism",
+          "subtopic": "only-a-few",
+          "topics": [
+            "syllogism"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) Both I and II follow</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__re-29",
+          "passageId": "p7",
+          "type": "mcq",
+          "text": "Statements:<br>All light is energy<br>No energy is bulb<br>Only a few bulb is tube<br>Conclusions:<br>I. Some tube is not energy<br>II. All tube is energy",
+          "image": null,
+          "options": [
+            "Only I follows",
+            "Both I and II follow",
+            "Only II follows",
+            "None follows",
+            "Either I or II follows"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "syllogism",
+          "subtopic": "only-a-few",
+          "topics": [
+            "syllogism"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) Only I follows</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__re-30",
+          "passageId": "p7",
+          "type": "mcq",
+          "text": "Statements:<br>Only a few paper is file<br>All paper is book<br>Some file is not folder<br>Conclusions:<br>I. All paper is folder<br>II. No paper is folder",
+          "image": null,
+          "options": [
+            "Only I follows",
+            "Both I and II follow",
+            "Only II follows",
+            "None follows",
+            "Either I or II follows"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "syllogism",
+          "subtopic": "only-a-few",
+          "topics": [
+            "syllogism"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) None follows</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__re-31",
+          "passageId": "p8",
+          "type": "mcq",
+          "text": "What is the code for the word “Peaceful” in the given code language?",
+          "image": null,
+          "options": [
+            "ru",
+            "yt",
+            "al",
+            "pq",
+            "Can’t be determined"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "coding-decoding",
+          "subtopic": "chinese-substitution",
+          "topics": [
+            "coding-decoding"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) pq</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__re-32",
+          "passageId": "p8",
+          "type": "mcq",
+          "text": "What may be the phrase for the code “ie yt mz” in the given code language?",
+          "image": null,
+          "options": [
+            "Necessity faithful required",
+            "Peaceful great faithful",
+            "Required necessity great",
+            "Faithful lifestyle great",
+            "Either (a) or (c)"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "coding-decoding",
+          "subtopic": "chinese-substitution",
+          "topics": [
+            "coding-decoding"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) Either (a) or (c)</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__re-33",
+          "passageId": "p8",
+          "type": "mcq",
+          "text": "If “Problem Never” is coded as “dj pz”, and “Problem all” is coded as “pz cn” then what wil be<br>the code for “All discrimination” in the given coded language?",
+          "image": null,
+          "options": [
+            "pz wo",
+            "cn dj",
+            "fh cn",
+            "fh zp",
+            "Can’t be determined"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "coding-decoding",
+          "subtopic": "chinese-substitution",
+          "topics": [
+            "coding-decoding"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) fh cn</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__re-34",
+          "passageId": "p8",
+          "type": "mcq",
+          "text": "What is the phrase for the code “wo al” in the given coded language?",
+          "image": null,
+          "options": [
+            "Lifestyle any",
+            "Any for",
+            "Necessity discrimination",
+            "Never for",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "coding-decoding",
+          "subtopic": "chinese-substitution",
+          "topics": [
+            "coding-decoding"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) Any for</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__re-35",
+          "passageId": "p8",
+          "type": "mcq",
+          "text": "What is the code for the word “lifestyle” in the given coded language?",
+          "image": null,
+          "options": [
+            "yt",
+            "al",
+            "ru",
+            "pq",
+            "sk"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "coding-decoding",
+          "subtopic": "chinese-substitution",
+          "topics": [
+            "coding-decoding"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) ru</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__re-36",
+          "passageId": "p9",
+          "type": "mcq",
+          "text": "How many persons are designated between R and the one who is immediately senior to M?",
+          "image": null,
+          "options": [
+            "One",
+            "Two",
+            "Three",
+            "Four",
+            "More than four"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "year-age-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) Four</strong><br>Final arrangement:"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__re-37",
+          "passageId": "p9",
+          "type": "mcq",
+          "text": "Who among the following person is designated as Assistant?",
+          "image": null,
+          "options": [
+            "R",
+            "O",
+            "S",
+            "Q",
+            "M"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "year-age-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) O</strong><br>Final arrangement:"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__re-38",
+          "passageId": "p9",
+          "type": "mcq",
+          "text": "Who among the following person is three designations senior to R?",
+          "image": null,
+          "options": [
+            "P",
+            "The one who is designated as Junior manager",
+            "S",
+            "O",
+            "The one who is immediately junior to M"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "year-age-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) The one who is immediately junior to M</strong><br>Final arrangement:"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__re-39",
+          "passageId": "p9",
+          "type": "mcq",
+          "text": "Which among the following statement(s) is/are true?<br>I. Even number of persons are designated as junior to Q<br>II.O is immediately junior to R<br>III. T is designated as General Manager",
+          "image": null,
+          "options": [
+            "Only I",
+            "Both II and III",
+            "Only III",
+            "Both I and III",
+            "All I, II and III"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "year-age-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) Both I and III</strong><br>Final arrangement:"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__re-40",
+          "passageId": "p9",
+          "type": "mcq",
+          "text": "As many persons are designated between T and __ as junior to __ respectively?",
+          "image": null,
+          "options": [
+            "Q, P",
+            "S, U",
+            "U, M",
+            "N, O",
+            "P, N"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "year-age-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) U, M</strong><br>Final arrangement:"
+        }
+      ]
+    },
+    {
+      "id": "en",
+      "name": "English Language",
+      "durationMinutes": 25,
+      "passages": [
+        {
+          "id": "p1",
+          "title": "Directions (Q1–Q9)",
+          "text": "Read the passage carefully and answer the questions based on the passage.<br>In the vast expanse of the world's oceans, sharks stand as formidable guardians, playing a crucial role in<br>maintaining the delicate balance of marine ecosystems. These majestic creatures, often misunderstood<br>and misrepresented, are key contributors to the health and sustainability of our seas.<br>Sharks, as apex predators, help regulate the population of marine species by preying on weaker or sick<br>individuals. This, in turn, prevents the overpopulation of certain species and ensures biodiversity within<br>the ocean. Their presence is indicative of a thriving ecosystem, as a decline in shark populations can<br>trigger a cascade effect, disrupting the entire marine food web.<br>Beyond their ecological significance, sharks also contribute to the economy through ecotourism. Many<br>regions around the world attract tourists eager for shark diving experiences, providing a sustainable<br>source of income for local communities. This highlights the economic value of these creatures in<br>supporting both marine conservation efforts and livelihoods.<br>However, sharks face numerous threats, including overfishing and habitat degradation. Shark finning,<br>driven by the demand for shark fin soup, poses a significant risk to their populations. Conservation<br>initiatives and international collaborations are essential to address these challenges and ensure the<br>continued survival of these vital oceanic guardians.<br>In conclusion, sharks prove to be more than fearsome predators, playing indispensable roles in<br>maintaining the delicate balance of healthy marine ecosystems. Recognizing the beauty and significance<br>of the sea, it becomes imperative to acknowledge the crucial part sharks play in sustaining life beneath<br>the waves. Through _____________ conservation efforts and heightened awareness, a flourishing future for<br>both sharks and the oceans they inhabit can be ensured."
+        },
+        {
+          "id": "p2",
+          "title": "Directions (Q10–Q14)",
+          "text": "Rearrange the following sentences in the proper sequence to form a<br>meaningful paragraph; then answer the questions given below them.<br>(A) The advent of cars eliminated geographic barriers, connecting remote areas and facilitating<br>urbanization by enabling commuting to city centers.<br>(B) Moreover, automobiles revolutionized transportation, democratizing mobility and reshaping the way<br>people travel.<br>(C) They offered unprecedented accessibility, enabling individuals to traverse long distances efficiently.<br>(D) Its impact spans beyond mere transportation, influencing cultural, economic, and societal facets.<br>(E) The automobile, since its inception, has significantly transformed societies worldwide."
+        },
+        {
+          "id": "p3",
+          "title": "Directions (Q15–Q19)",
+          "text": "In the following questions, sentence/passage is split into four parts and<br>named A, B, C and D. These four parts are not given in their proper order. Read the<br>sentence/passage and find out which of the four combinations is correct. If the sentence is correct<br>in the given order as it is, then select option “No rearrangement required” as your answer choice."
+        },
+        {
+          "id": "p4",
+          "title": "Directions (Q20–Q24)",
+          "text": "Read each sentence to find out whether there is any grammatical or idiomatic<br>error in it. The error, if any, will be in one part of the sentence. The number of that part is the<br>answer. If the sentence is grammatically and contextually correct, then mark ‘No error’, as your<br>answer. (Ignore errors of punctuation, if any)."
+        },
+        {
+          "id": "p5",
+          "title": "Directions (Q25–Q29)",
+          "text": "In each of the questions given below four words are given in bold. These four<br>words may or may not be in their correct position. The sentence is then followed by options with<br>the correct combination of words that should replace each other in order to make the sentence<br>grammatically and contextually correct. Find the correct combination of the words that replace<br>each other. If the sentence is correct as it is then select option (E) as your choice."
+        },
+        {
+          "id": "p6",
+          "title": "Directions (Q30–Q34)",
+          "text": "In each of the question given below, a statement has been given with a blank.<br>Some words or phrases have been given in the options following the statement. Choose the most<br>appropriate word or phrase that could fit in the statement to make it contextually meaningful and<br>grammatically correct."
+        },
+        {
+          "id": "p7",
+          "title": "Directions (Q35–Q38)",
+          "text": "In each of the questions given below, a few words are given in two columns.<br>Choose the best possible combination of synonyms as your answer from the given options. If there<br>is/ are no possible combination of synonyms from the options given below, then mark “None of<br>these” as your answer choice."
+        },
+        {
+          "id": "p8",
+          "title": "Directions (Q39–Q40)",
+          "text": "In each of the questions given below, a few words are given in two columns.<br>Choose the best possible combination of antonyms as your answer from the given options. If there<br>is/ are no possible combination of antonyms from the options given below, then mark “None of<br>these” as your answer choice."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ibps-rrb-clerk-mains-2023__en-01",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "How do sharks contribute to maintaining biodiversity and regulating marine populations as<br>apex predators?",
+          "image": null,
+          "options": [
+            "By migrating to different ocean regions, promoting biodiversity across ecosystems.",
+            "By avoiding interactions with other marine species, maintaining a passive role in the ecosystem.",
+            "By exclusively preying on dominant species, allowing weaker ones to flourish.",
+            "By primarily feeding on plants, creating a diverse marine environment.",
+            "By consuming weaker or sick individuals, preventing overpopulation and ensuring ecosystem balance."
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "topic": "detail-fact",
+          "subtopic": null,
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) By consuming weaker or sick individuals, preventing overpopulation and ensuring ecosystem balance.</strong><br>The correct answer is: “By consuming weaker or sick individuals, preventing overpopulation<br>and ensuring ecosystem balance.”<br>Explanation: The passage states, \"Sharks, as apex predators, help regulate the population of marine<br>species by preying on weaker or sick individuals. This, in turn, prevents the overpopulation of<br>certain species and ensures biodiversity within the ocean.\" This highlights the active role sharks play<br>in maintaining biodiversity and regulating marine populations by targeting specific individuals.<br>Incorrect options:<br>(a) By migrating to different ocean regions, promoting biodiversity across ecosystems. This option<br>is incorrect as the passage does not mention shark migrations as a primary means of promoting<br>biodiversity. The emphasis is on their role as predators in regulating populations.<br>(b) By avoiding interactions with other marine species, maintaining a passive role in the<br>ecosystem. This option is incorrect because the passage emphasizes that sharks actively contribute to<br>ecosystem balance by preying on specific individuals, indicating an active rather than a passive role.<br>(c) By exclusively preying on dominant species, allowing weaker ones to flourish. This option is<br>incorrect as it contradicts the information in the passage. Sharks are described as preying on weaker or<br>sick individuals, not exclusively on dominant species.<br>(d) By primarily feeding on plants, creating a diverse marine environment. This option is incorrect<br>as sharks are carnivores, not herbivores. The passage does not mention sharks feeding on plants."
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__en-02",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Which of the following statement is true based on the information provided in the passage?",
+          "image": null,
+          "options": [
+            "Shark finning, driven by the demand for shark fin soup, is beneficial for the overall health of shark populations.",
+            "Sharks are exclusive scavengers, relying on dead marine organisms to contribute to biodiversity.",
+            "The economic contribution of sharks to ecotourism has a negative impact on local communities.",
+            "Sharks play a vital role in the economic landscape by bolstering ecotourism, drawing in visitors seeking thrilling shark diving adventures.",
+            "None of the above"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "topic": "detail-fact",
+          "subtopic": null,
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) Sharks play a vital role in the economic landscape by bolstering ecotourism, drawing in visitors seeking thrilling shark diving adventures.</strong><br>The correct answer is: “Sharks play a vital role in the economic landscape by bolstering<br>ecotourism, drawing in visitors seeking thrilling shark diving adventures.”<br>Explanation:<br>The passage explicitly mentions, \"Beyond their ecological significance, sharks also contribute to the<br>economy through ecotourism. Many regions around the world attract tourists eager for shark<br>diving experiences, providing a sustainable source of income for local communities.\" This supports<br>the statement that sharks play a role in the economy through ecotourism.<br>Incorrect options:<br>(a) Shark finning, driven by the demand for shark fin soup, is beneficial for the overall health of<br>shark populations. This option is incorrect as the passage highlights shark finning as a significant threat<br>to shark populations, stating, \"Shark finning, driven by the demand for shark fin soup, poses a significant<br>risk to their populations.\"<br>(b) Sharks are exclusive scavengers, relying on dead marine organisms to contribute to<br>biodiversity. This option is incorrect as the passage describes sharks as apex predators that regulate<br>marine populations by preying on weaker or sick individuals. It does not suggest that sharks are exclusive<br>scavengers relying on dead organisms.<br>(c) The economic contribution of sharks to ecotourism has a negative impact on local<br>communities. This option is incorrect as the passage suggests that ecotourism involving shark diving<br>experiences provides a sustainable source of income for local communities. It emphasizes the positive<br>economic contribution of sharks to ecotourism."
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__en-03",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Why are conservation initiatives and global collaborations deemed essential for the ongoing<br>survival of sharks?",
+          "image": null,
+          "options": [
+            "To increase fishing quotas and support sustainable shark harvesting.",
+            "To raise awareness about sharks in local communities.",
+            "To establish shark sanctuaries for exclusive protection.",
+            "To relocate sharks to safer environments with reduced human impact.",
+            "To tackle challenges such as \"depletion threats,\" collaborative initiatives are essential."
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "topic": "detail-fact",
+          "subtopic": null,
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) To tackle challenges such as \"depletion threats,\" collaborative initiatives are essential.</strong><br>The correct answer is: “To tackle challenges such as \"depletion threats,\" collaborative initiatives<br>are essential.”<br>This option correctly aligns with the information in the passage, emphasizing the importance of<br>collaborative efforts to address the challenges and threats faced by sharks.<br>Explanation:<br>The passage mentions the importance of conservation initiatives and global collaborations, stating,<br>\"However, sharks face numerous threats, including overfishing and habitat degradation. Shark<br>finning, driven by the demand for shark fin soup, poses a significant risk to their populations.<br>Conservation initiatives and international collaborations are essential to address these challenges<br>and ensure the continued survival of these vital oceanic guardians.\"<br>Incorrect options:<br>(a) To increase fishing quotas and support sustainable shark harvesting. This option is incorrect<br>because the passage emphasizes conservation initiatives, which typically involve measures to limit fishing<br>quotas rather than increasing them.<br>(b) To raise awareness about sharks in local communities. While raising awareness is important, the<br>passage specifically highlights the need for conservation initiatives and global collaborations to address<br>direct threats such as overfishing and habitat degradation.<br>(c) To establish shark sanctuaries for exclusive protection. While establishing sanctuaries might be<br>part of conservation efforts, the passage doesn't specifically mention exclusive protection through<br>sanctuaries. The broader context of conservation initiatives and global collaborations is highlighted.<br>(d) To relocate sharks to safer environments with reduced human impact. The passage doesn't<br>suggest relocation as a primary solution. Instead, it emphasizes addressing threats and challenges<br>through conservation initiatives and global collaborations."
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__en-04",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "How do misconceptions about sharks affect conservation efforts?",
+          "image": null,
+          "options": [
+            "By disseminating accurate information and cultivating public awareness.",
+            "By cultivating positive attitudes toward sharks and advocating for their protection.",
+            "By impeding public support and understanding, effective conservation efforts may be compromised.",
+            "By instilling a sense of urgency, there is potential for heightened conservation funding.",
+            "By exclusively shaping public opinion without impacting efforts in conservation."
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "topic": "detail-fact",
+          "subtopic": null,
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) By impeding public support and understanding, effective conservation efforts may be compromised.</strong><br>The correct answer is: “By impeding public support and understanding, effective conservation<br>efforts may be compromised.”<br>Explanation:<br>The passage implies that misconceptions about sharks can hinder conservation efforts. It suggests that<br>sharks are often misunderstood and misrepresented, and addressing these misconceptions is crucial for<br>effective conservation. While the passage does not explicitly state that misconceptions impede public<br>support, the idea of sharks being \"often misunderstood and misrepresented\" implies a potential<br>negative impact on public understanding and support.<br>Incorrect options:<br>(a) By disseminating accurate information and cultivating public awareness. While disseminating<br>accurate information and cultivating awareness are positive actions, the passage focuses on the existence<br>of misconceptions and the need to address them, suggesting that the dissemination of accurate<br>information is a response to the issue rather than the cause.<br>(b) By cultivating positive attitudes toward sharks and advocating for their protection. While<br>cultivating positive attitudes is a positive goal, the passage highlights the need to address misconceptions,<br>indicating that misconceptions may lead to negative attitudes that need correction.<br>(d) By instilling a sense of urgency, there is potential for heightened conservation funding. The<br>passage doesn't mention a direct link between misconceptions and instilling a sense of urgency leading to<br>increased conservation funding. It focuses more on the need to dispel misunderstandings.<br>(e) By exclusively shaping public opinion without impacting efforts in conservation. The passage<br>does not suggest that shaping public opinion exclusively, without addressing misconceptions, is a viable<br>or effective approach for conservation efforts. It implies that addressing misconceptions is crucial for<br>successful conservation."
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__en-05",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Choose the most suitable antonym of the word “formidable” as highlighted in the passage.",
+          "image": null,
+          "options": [
+            "daunting",
+            "appalling",
+            "unnerving",
+            "perturbing",
+            "tranquilizing"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "topic": "detail-fact",
+          "subtopic": "vocab-in-context",
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) tranquilizing</strong><br>The word \"formidable\" in the passage is used to describe sharks as strong and impressive guardians<br>of the oceans. The antonym for \"formidable\" is a word that suggests the opposite, which is calm, peaceful,<br>or not causing fear.<br>Correct option:<br>(e) tranquilizing: This is the most suitable antonym as \"tranquilizing\" conveys a sense of calmness and<br>peacefulness, which contrasts with the strength and power implied by \"formidable.\"<br>Incorrect options:<br>(a) daunting: intimidating or causing fear and apprehension<br>(b) appalling: causing shock or horror; extremely unpleasant<br>(c) unnerving: causing to lose courage or confidence; unsettling<br>(d) perturbing: causing to be anxious or unsettled; disturbing"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__en-06",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "A sentence is given in the passage, with a phrase highlighted in bold. There may or may not<br>be an error in the highlighted phrase. The erroneous phrase can be replaced with one of the given<br>alternatives. Choose \"No replacement required\" as your response if the highlighted phrase is<br>correct.<br>In conclusion, sharks proven to be more than fearsome predators, playing indispensable roles in<br>maintaining the delicate balance of healthy marine ecosystems.",
+          "image": null,
+          "options": [
+            "proves to be more than",
+            "proved to been more than",
+            "proven to been more than",
+            "prove to be more than",
+            "No replacement required"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "topic": "detail-fact",
+          "subtopic": null,
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) prove to be more than</strong><br>The highlighted phrase \"proven to be more than\" in the original sentence is grammatically incorrect.<br>The correct construction is “prove to be more than”.<br>Here's the explanation:<br>The original sentence is: \"In conclusion, sharks proven to be more than fearsome predators, playing<br>indispensable roles in maintaining the delicate balance of healthy marine ecosystems.\"<br>The corrected sentence is: \"In conclusion, sharks prove to be more than fearsome predators, playing<br>indispensable roles in maintaining the delicate balance of healthy marine ecosystems.\"<br>The phrase \"prove to be\" is the correct construction in this context. \"Proven\" is a past participle and is not<br>the appropriate form to use here. The correct expression should convey an ongoing or general<br>characteristic, and \"prove to be\" accomplishes that.<br>The other options do not make sense in this context."
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__en-07",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Find the suitable word to fill the given below blank taken from the passage.<br>Through _____________ conservation efforts and heightened awareness, a flourishing future for both sharks<br>and the oceans they inhabit can be ensured.",
+          "image": null,
+          "options": [
+            "verified",
+            "represented",
+            "dedicated",
+            "neglected",
+            "misapplied"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "topic": "detail-fact",
+          "subtopic": null,
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) dedicated</strong><br>The word that best fits in the blank to convey the intended meaning is: “dedicated”.<br>Explanation:<br>In the context of the sentence, the word \"dedicated\" suggests committed and focused efforts towards<br>conservation. It implies that the conservation efforts are intentional, devoted, and specifically directed<br>towards the well-being of sharks and the oceans.<br>Incorrect options:<br>(a) verified: This word suggests confirming or substantiating information, but it doesn't convey the idea<br>of active and intentional efforts towards conservation.<br>(b) represented: While representation is essential, the word doesn't capture the active and committed<br>nature of conservation efforts as required in the context.<br>(d) neglected: This word means to ignore or pay insufficient attention to, which is the opposite of what is<br>intended in the passage.<br>(e) misapplied: This word implies using something inappropriately or incorrectly, and it doesn't fit the<br>context of intentional and focused conservation efforts."
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__en-08",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Which of the following statements is incorrect based on the information provided in the<br>passage?",
+          "image": null,
+          "options": [
+            "Sharks face numerous threats, including overfishing and habitat degradation.",
+            "Shark finning is driven by the demand for shark fin soup, posing a significant risk to shark populations.",
+            "Conservation initiatives and international collaborations are consequential in addressing the challenges faced by sharks.",
+            "Sharks are often misunderstood and misrepresented in public perception.",
+            "The passage highlights the frivolous role of sharks in maintaining the balance of marine ecosystems."
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "topic": "detail-fact",
+          "subtopic": null,
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) The passage highlights the frivolous role of sharks in maintaining the balance of marine ecosystems.</strong><br>The incorrect statement based on the information provided in the passage is: “The passage<br>highlights the frivolous role of sharks in maintaining the balance of marine ecosystems.”<br>Explanation:<br>The passage emphasizes the significant and essential role of sharks in maintaining the balance of marine<br>ecosystems. It does not suggest that sharks have a frivolous or insignificant role. Therefore, option (e) is<br>the incorrect statement.<br>Correct statements:<br>(a) Sharks face numerous threats, including overfishing and habitat degradation. This statement is<br>correct, as the passage mentions various threats faced by sharks, including overfishing and habitat<br>degradation.<br>(b) Shark finning is driven by the demand for shark fin soup, posing a significant risk to shark<br>populations. This statement is correct; the passage indicates that shark finning is a significant threat to<br>shark populations.<br>(c) Conservation initiatives and international collaborations are consequential in addressing the<br>challenges faced by sharks. This statement is correct; the passage underscores the importance of<br>conservation initiatives and global collaborations in addressing challenges faced by sharks.<br>(d) Sharks are often misunderstood and misrepresented in public perception. This statement is<br>correct, as the passage mentions that sharks are often misunderstood and misrepresented in public<br>perception."
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__en-09",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Based on the information provided, what inference can be made about the portrayal of<br>sharks in media and popular culture?",
+          "image": null,
+          "options": [
+            "The passage indicates that sharks receive minimal attention in media, making their portrayal inconsequential.",
+            "Media and popular culture often misrepresent sharks, contributing to common misunderstandings.",
+            "The passage indicates that sharks are a significant focus in media, but the information provided does not delve into how they are portrayed.",
+            "Sharks are universally feared and consistently portrayed negatively in media, aligning with accurate depictions.",
+            "The passage suggests that sharks are portrayed as dominant and aggressive creatures in media, promoting fear and misunderstanding."
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "topic": "inference",
+          "subtopic": null,
+          "topics": [
+            "inference"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) Media and popular culture often misrepresent sharks, contributing to common misunderstandings.</strong><br>The correct inference about the portrayal of sharks in media and popular culture based on the<br>information provided is: “Media and popular culture often misrepresent sharks, contributing to<br>common misunderstandings.”<br>Explanation:<br>The passage mentions, \"These majestic creatures, often misunderstood and misrepresented, are<br>key contributors to the health and sustainability of our seas.\" This indicates that sharks are<br>frequently portrayed in a way that leads to misunderstandings, emphasizing the misrepresentation in<br>media and popular culture.<br>The other options are not supported by the information provided:<br>(a) The passage indicates that sharks receive minimal attention in media, making their portrayal<br>inconsequential: The passage does not indicate that sharks receive minimal attention in media; instead,<br>it suggests they are often misrepresented.<br>(c) The passage indicates that sharks are a significant focus in media, but the information<br>provided does not delve into how they are portrayed: The passage does not delve into how sharks are<br>portrayed in media; it focuses on the fact that they are often misunderstood and misrepresented.<br>(d) Sharks are universally feared and consistently portrayed negatively in media, aligning with<br>accurate depictions: The passage does not suggest that sharks are universally feared and consistently<br>portrayed negatively in media.<br>(e) The passage suggests that sharks are portrayed as dominant and aggressive creatures in<br>media, promoting fear and misunderstanding: While the passage mentions sharks as \"formidable<br>guardians,\" it doesn't explicitly state that they are portrayed as dominant and aggressive in media,<br>although it does imply a negative portrayal."
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__en-10",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "Which of the following should be the THIRD sentence after rearrangement?",
+          "image": null,
+          "options": [
+            "D",
+            "A",
+            "B",
+            "E",
+            "C"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "topic": "para-jumbles",
+          "subtopic": "sentence-rearrangement",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": "ibps-clerk-pre-2025-1004-shift-3__en-20",
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) B</strong><br>Going through the given sentences, it can be clearly seen that sentence (E) introduces the main<br>subject of the paragraph, which is the impact of automobiles on societies. Next in the arrangement will be<br>sentence (D) which expands on the idea introduced in the first sentence, emphasizing the wide-ranging<br>influence of automobiles. This will be then followed by sentence (B) which provides specific information<br>about how automobiles revolutionized transportation by making it more accessible and changing travel<br>patterns. Sentence (B) will be then followed by sentence (C) that elaborates on the idea introduced in the<br>previous sentence, highlighting the unprecedented accessibility provided by automobiles. Finally, the<br>paragraph will be concluded by statement (A) which explains how the advent of cars not only eliminated<br>geographic barriers but also played a role in urbanization by making commuting to city centers possible.<br>So, the correct sequence is EDBCA, as each sentence builds upon the previous one to provide a<br>comprehensive overview of the impact of automobiles on societies."
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__en-11",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "Which of the following should be the FOURTH sentence after rearrangement?",
+          "image": null,
+          "options": [
+            "A",
+            "D",
+            "B",
+            "E",
+            "C"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "topic": "para-jumbles",
+          "subtopic": "sentence-rearrangement",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": "ibps-rrb-po-mains-2023__en-26",
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) C</strong><br>Going through the given sentences, it can be clearly seen that sentence (E) introduces the main<br>subject of the paragraph, which is the impact of automobiles on societies. Next in the arrangement will be<br>sentence (D) which expands on the idea introduced in the first sentence, emphasizing the wide-ranging<br>influence of automobiles. This will be then followed by sentence (B) which provides specific information<br>about how automobiles revolutionized transportation by making it more accessible and changing travel<br>patterns. Sentence (B) will be then followed by sentence (C) that elaborates on the idea introduced in the<br>previous sentence, highlighting the unprecedented accessibility provided by automobiles. Finally, the<br>paragraph will be concluded by statement (A) which explains how the advent of cars not only eliminated<br>geographic barriers but also played a role in urbanization by making commuting to city centers possible.<br>So, the correct sequence is EDBCA, as each sentence builds upon the previous one to provide a<br>comprehensive overview of the impact of automobiles on societies."
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__en-12",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "Which of the following should be the SECOND sentence after rearrangement?",
+          "image": null,
+          "options": [
+            "C",
+            "E",
+            "D",
+            "A",
+            "B"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "topic": "para-jumbles",
+          "subtopic": "sentence-rearrangement",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": "ibps-po-pre-2023-0923-shift-1__en-20",
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) D</strong><br>Going through the given sentences, it can be clearly seen that sentence (E) introduces the main<br>subject of the paragraph, which is the impact of automobiles on societies. Next in the arrangement will be<br>sentence (D) which expands on the idea introduced in the first sentence, emphasizing the wide-ranging<br>influence of automobiles. This will be then followed by sentence (B) which provides specific information<br>about how automobiles revolutionized transportation by making it more accessible and changing travel<br>patterns. Sentence (B) will be then followed by sentence (C) that elaborates on the idea introduced in the<br>previous sentence, highlighting the unprecedented accessibility provided by automobiles. Finally, the<br>paragraph will be concluded by statement (A) which explains how the advent of cars not only eliminated<br>geographic barriers but also played a role in urbanization by making commuting to city centers possible.<br>So, the correct sequence is EDBCA, as each sentence builds upon the previous one to provide a<br>comprehensive overview of the impact of automobiles on societies."
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__en-13",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "Which of the following should be the FIFTH sentence after rearrangement?",
+          "image": null,
+          "options": [
+            "B",
+            "E",
+            "D",
+            "C",
+            "A"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "topic": "para-jumbles",
+          "subtopic": "sentence-rearrangement",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) A</strong><br>Going through the given sentences, it can be clearly seen that sentence (E) introduces the main<br>subject of the paragraph, which is the impact of automobiles on societies. Next in the arrangement will be<br>sentence (D) which expands on the idea introduced in the first sentence, emphasizing the wide-ranging<br>influence of automobiles. This will be then followed by sentence (B) which provides specific information<br>about how automobiles revolutionized transportation by making it more accessible and changing travel<br>patterns. Sentence (B) will be then followed by sentence (C) that elaborates on the idea introduced in the<br>previous sentence, highlighting the unprecedented accessibility provided by automobiles. Finally, the<br>paragraph will be concluded by statement (A) which explains how the advent of cars not only eliminated<br>geographic barriers but also played a role in urbanization by making commuting to city centers possible.<br>So, the correct sequence is EDBCA, as each sentence builds upon the previous one to provide a<br>comprehensive overview of the impact of automobiles on societies."
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__en-14",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "Which of the following should be the FIRST sentence after rearrangement?",
+          "image": null,
+          "options": [
+            "C",
+            "A",
+            "E",
+            "B",
+            "D"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "topic": "para-jumbles",
+          "subtopic": "sentence-rearrangement",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": "ibps-rrb-po-mains-2023__en-24",
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) E</strong><br>Going through the given sentences, it can be clearly seen that sentence (E) introduces the main<br>subject of the paragraph, which is the impact of automobiles on societies. Next in the arrangement will be<br>sentence (D) which expands on the idea introduced in the first sentence, emphasizing the wide-ranging<br>influence of automobiles. This will be then followed by sentence (B) which provides specific information<br>about how automobiles revolutionized transportation by making it more accessible and changing travel<br>patterns. Sentence (B) will be then followed by sentence (C) that elaborates on the idea introduced in the<br>previous sentence, highlighting the unprecedented accessibility provided by automobiles. Finally, the<br>paragraph will be concluded by statement (A) which explains how the advent of cars not only eliminated<br>geographic barriers but also played a role in urbanization by making commuting to city centers possible.<br>So, the correct sequence is EDBCA, as each sentence builds upon the previous one to provide a<br>comprehensive overview of the impact of automobiles on societies."
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__en-15",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "(A) vehicles and infrastructure, traffic<br>(B) manage traffic patterns more effectively<br>(C) with data from connected<br>(D) management systems can predict and",
+          "image": null,
+          "options": [
+            "ADCB",
+            "CADB",
+            "DBAC",
+            "BDCA",
+            "No rearrangement required"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "topic": "detail-fact",
+          "subtopic": null,
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) CADB</strong><br>The right answer choice is CADB. The sentence thus arranged is,<br>“With data from connected vehicles and infrastructure, traffic management systems can predict and<br>manage traffic patterns more effectively.”<br>No other rearrangement results in a meaningful sentence."
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__en-16",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "(A) perform a wide range of tasks, from simple<br>(B) maneuvers in urban environments<br>(C) point-to-point transportation to complex<br>(D) autonomous vehicles have the potential to",
+          "image": null,
+          "options": [
+            "CBDA",
+            "ABDC",
+            "DACB",
+            "DABC",
+            "No rearrangement required"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "topic": "detail-fact",
+          "subtopic": null,
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) DACB</strong><br>The right answer choice is DACB. The sentence thus arranged is,<br>“Autonomous vehicles have the potential to perform a wide range of tasks, from simple point-to-point<br>transportation to complex maneuvers in urban environments.”<br>No other rearrangement results in a meaningful sentence."
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__en-17",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "(A) learning, and the individualized pace at<br>(B) a singular letter or number fails to communicate the<br>(C) which students absorb information<br>(D) depth of understanding, the process of",
+          "image": null,
+          "options": [
+            "DBCA",
+            "CDAB",
+            "ACDB",
+            "BDAC",
+            "No rearrangement required"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "topic": "detail-fact",
+          "subtopic": null,
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) BDAC</strong><br>The right answer choice is BDAC. The sentence thus arranged is,<br>“A singular letter or number fails to communicate the depth of understanding, the process of learning, and<br>the individualized pace at which students absorb information.”<br>No other rearrangement results in a meaningful sentence."
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__en-18",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "(A) students are challenged to showcase their<br>(B) not confined to the theoretical realm<br>(C) understanding through real-world<br>(D) applications, ensuring that their education is",
+          "image": null,
+          "options": [
+            "CBAD",
+            "CDBA",
+            "ADBC",
+            "ACDB",
+            "No rearrangement required"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "topic": "detail-fact",
+          "subtopic": null,
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) ACDB</strong><br>The right answer choice is ACDB. The sentence thus arranged is,<br>“Students are challenged to showcase their understanding through real-world applications, ensuring that<br>their education is not confined to the theoretical realm.”<br>No other rearrangement results in a meaningful sentence."
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__en-19",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "(A) get the restorative sleep they need<br>(B) can take proactive steps to ensure they<br>(C) physical, mental, and emotional health, individuals<br>(D) by acknowledging the profound impact of sleep on",
+          "image": null,
+          "options": [
+            "CBAD",
+            "BDAC",
+            "DCBA",
+            "CDAB",
+            "No rearrangement required"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "topic": "detail-fact",
+          "subtopic": null,
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) DCBA</strong><br>The right answer choice is DCBA. The sentence thus arranged is,<br>“By acknowledging the profound impact of sleep on physical, mental, and emotional health, individuals<br>can take proactive steps to ensure they get the restorative sleep they need.”<br>No other rearrangement results in a meaningful sentence."
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__en-20",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "Ecotherapy, also known as nature therapy (A)/ or green therapy, is an emerge field (B)/ that<br>recognizes and harnesses the (C)/ healing benefits of the natural world. (D)",
+          "image": null,
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "No error"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "topic": "idioms-phrases",
+          "subtopic": "idioms",
+          "topics": [
+            "idioms-phrases"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) B</strong><br>The error in part (B) is in the word \"emerge,\" which should be \"emerging.\" The correct form is \"an<br>emerging field.\" \"Emerging\" is the present participle form that correctly matches with the auxiliary verb<br>\"is\" in the sentence.<br>Therefore, the corrected sentence would be: \"Ecotherapy, also known as nature therapy or green therapy,<br>is an emerging field that recognizes and harnesses the healing benefits of the natural world.\""
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__en-21",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "The mind and body are intricately (A)/ connected, operating as a unified (B)/ system were<br>thoughts, emotions, (C)/ and physical health intertwine. (D)",
+          "image": null,
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "No error"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "topic": "idioms-phrases",
+          "subtopic": "idioms",
+          "topics": [
+            "idioms-phrases"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) C</strong><br>The error in part (C) is in the word \"were,\" which should be replaced with \"where\". The reason for<br>this correction is that \"where\" is used to indicate a location or a situation in which something happens,<br>which is appropriate in the context of describing how thoughts, emotions, and physical health interact<br>within the unified system of the mind and body.<br>Therefore, the corrected sentence would be: \"The mind and body are intricately connected, operating as a<br>unified system where thoughts, emotions, and physical health intertwine.\""
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__en-22",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "Vaccines stand as a cornerstone of (A)/ public health, offering protection (B)/ against deadly<br>diseases and shaping (C)/ the course of global well-being. (D)",
+          "image": null,
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "No error"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "topic": "tone-attitude",
+          "subtopic": null,
+          "topics": [
+            "tone-attitude"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) No error</strong><br>The given sentence is correct, and there is no error. Therefore, the correct answer is: “No error”."
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__en-23",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "Extended screening time and constant (A)/ use of digital devices in a remote (B)/ work<br>setting can lead to eye strain, (C)/ headaches, and neck discomfort. (D)",
+          "image": null,
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "No error"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "topic": "idioms-phrases",
+          "subtopic": "idioms",
+          "topics": [
+            "idioms-phrases"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) A</strong><br>The error in the original sentence is in part (A). The word \"screening\" should be corrected to \"screen\"<br>to accurately convey the intended meaning. \"Screen time\" refers to the amount of time a person spends<br>looking at screens, such as those on digital devices.<br>The corrected sentence is: \"Extended screen time and constant use of digital devices in a remote work<br>setting can lead to eye strain, headaches, and neck discomfort.\"<br>This correction ensures that the sentence accurately addresses the impact of prolonged use of digital<br>screens on eye health and overall well-being."
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__en-24",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "The natural world provides (A)/ a serene backdrop that allows individual (B)/ to escape the<br>(C)/ pressures of daily life. (D)",
+          "image": null,
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "No error"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "topic": "idioms-phrases",
+          "subtopic": "idioms",
+          "topics": [
+            "idioms-phrases"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) B</strong><br>The error in part (B) is in the word \"individual.\" The correct form should be \"individuals\" to match<br>the plural form required in the context.<br>Therefore, the corrected sentence would be: \"The natural world provides a serene backdrop that allows<br>individuals to escape the pressures of daily life.\""
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__en-25",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "Education, once courtesy (A) within the walls of traditional classrooms, is now experiencing (B) a<br>significant (C) transformation, confined (D) of technological advancements.",
+          "image": null,
+          "options": [
+            "A-C",
+            "C-D",
+            "A-D",
+            "B-C",
+            "No interchange required"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "topic": "sentence-improvement",
+          "subtopic": "phrase-replacement",
+          "topics": [
+            "sentence-improvement"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) A-D</strong><br>Among the highlighted words, “courtesy” and “confined” are incorrectly placed. The correct<br>combination of words that should replace each other in order to make the sentence grammatically and<br>contextually correct is A-D. The word “courtesy” should be replaced with “confined” as the given<br>statement is saying that education, which was previously limited to traditional classroom settings, is<br>undergoing a notable transformation, and this transformation is attributed to technological<br>advancements.<br>So, the correct sentence after rearrangement of words would be, “Education, once confined (D) within<br>the walls of traditional classrooms, is now experiencing (B) a significant (C) transformation, courtesy<br>(A) of technological advancements.”"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__en-26",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "Aging gracefully is about maintaining a positive active (A), staying outlook (B), and getting (C) the<br>changes that come with embracing (D) older.",
+          "image": null,
+          "options": [
+            "A-B & C-D",
+            "A-B",
+            "A-C & B-D",
+            "C-D",
+            "No interchange required"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "topic": "sentence-improvement",
+          "subtopic": "phrase-replacement",
+          "topics": [
+            "sentence-improvement"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) A-B & C-D</strong><br>Among the highlighted words, all are incorrectly placed. The correct combination of words that<br>should replace each other in order to make the sentence grammatically and contextually correct is A-B &<br>C-D. The word “active” should be replaced with “outlook” and “getting” should be replaced with<br>“embracing” as the given sentence is saying that aging gracefully involves maintaining a positive mindset,<br>remaining physically active, and accepting the natural changes that come with the aging process.<br>So, the correct sentence after rearrangement of words would be, “Aging gracefully is about maintaining a<br>positive outlook (B), staying active (A), and embracing (D) the changes that come with getting (C)<br>older.”"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__en-27",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "Proteins are the building blocks (A) of immune cells, and adequate protein intake (B) is necessary<br>for a response (C) immune robust (D).",
+          "image": null,
+          "options": [
+            "C-B",
+            "A-C",
+            "B-D",
+            "C-D",
+            "No interchange required"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "topic": "sentence-improvement",
+          "subtopic": "phrase-replacement",
+          "topics": [
+            "sentence-improvement"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) C-D</strong><br>Among the highlighted words, “response” and “robust” are incorrectly placed. The correct<br>combination of words that should replace each other in order to make the sentence grammatically and<br>contextually correct is C-D. The word “response” should be replaced with “robust” as the given<br>statement is saying that proteins serve as essential components for building immune cells, and<br>maintaining sufficient protein intake is crucial for a strong and effective immune response.<br>So, the correct sentence after rearrangement of words would be, “Proteins are the building blocks (A) of<br>immune cells, and adequate protein intake (B) is necessary for a robust (D) immune response (C).”"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__en-28",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "Social isolation refers to the objective (A) state of having limited (B) or no social contacts, while<br>loneliness is the subjective (C) feeling of being isolated (D) or lacking social connections.",
+          "image": null,
+          "options": [
+            "A-C & B-D",
+            "B-C",
+            "A-B & C-D",
+            "A-D",
+            "No interchange required"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "topic": "sentence-improvement",
+          "subtopic": "phrase-replacement",
+          "topics": [
+            "sentence-improvement"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) No interchange required</strong><br>The highlighted words are at their correct position. Hence, “no interchange required” is the correct<br>answer. The given sentence distinguishes between social isolation, which is the measurable condition of<br>having few or no social contacts, and loneliness, which is the personal and subjective experience of feeling<br>isolated or lacking social connections."
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__en-29",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "Biofeedback is a control (A) that allows individuals to monitor and technique (B) physiological<br>functions like heart tension (C), blood pressure, and muscle rate (D).",
+          "image": null,
+          "options": [
+            "A-D & B-C",
+            "C-A",
+            "B-D",
+            "A-B & C-D",
+            "No interchange required"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "topic": "sentence-improvement",
+          "subtopic": "phrase-replacement",
+          "topics": [
+            "sentence-improvement"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) A-B & C-D</strong><br>Among the highlighted words, all are incorrectly placed. The correct combination of words that<br>should replace each other in order to make the sentence grammatically and contextually correct is A-B &<br>C-D. The word “control” should be replaced with “technique” and “tension” should be replaced with<br>“rate” as the given sentence is saying that biofeedback is a method enabling individuals to observe and<br>regulate physiological functions such as heart rate, blood pressure, and muscle tension.<br>So, the correct sentence after rearrangement of words would be, “Biofeedback is a technique (B) that<br>allows individuals to monitor and control (A) physiological functions like heart rate (D), blood pressure,<br>and muscle tension (C).”"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__en-30",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "His constant criticism and dismissive attitude began to _____________ his colleagues, creating a<br>tense and unfriendly work environment.",
+          "image": null,
+          "options": [
+            "mollify",
+            "reconcile",
+            "pacify",
+            "appease",
+            "alienate"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "topic": "cloze-test",
+          "subtopic": "single-blank-cloze",
+          "topics": [
+            "cloze-test"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) alienate</strong><br>The most appropriate word for the blank in this statement is: “alienate”.<br>This word means to make someone feel isolated or estranged, causing them to become unfriendly or<br>indifferent. In the given context, it implies that the person's behavior is causing a rift or distance between<br>them and their colleagues.<br>So, the completed statement would be: \"His constant criticism and dismissive attitude began to alienate<br>his colleagues, creating a tense and unfriendly work environment.\"<br>Explanation of incorrect options:<br>Mollify (option a): This means to appease someone's anger or anxiety. It doesn't fit the context because<br>the person's behavior is causing tension, not the other way around.<br>Reconcile (option b): Reconciliation involves restoring friendly relations, which is opposite to the<br>negative impact mentioned in the sentence.<br>Pacify (option c): Similar to \"mollify,\" it means to calm or soothe, which doesn't align with the negative<br>consequences in the sentence.<br>Appease (option d): This word means to satisfy someone's demands. In this context, it doesn't convey<br>the negative impact the person's behavior is having on colleagues."
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__en-31",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "The librarian was happy to assist the student with their research _____________, helping them<br>find relevant books and resources for their project.",
+          "image": null,
+          "options": [
+            "belief",
+            "surety",
+            "endure",
+            "query",
+            "tolerate"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "topic": "cloze-test",
+          "subtopic": "single-blank-cloze",
+          "topics": [
+            "cloze-test"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) query</strong><br>The most appropriate word for the blank in this statement is: “query”.<br>In this context, a \"query\" refers to a question or inquiry. The sentence suggests that the librarian was<br>happy to help the student with their research question or inquiry.<br>So, the completed statement would be: \"The librarian was happy to assist the student with their research<br>query, helping them find relevant books and resources for their project.\"<br>Explanation of incorrect options:<br>Belief (option a): This word doesn't fit the context of the sentence, as the librarian is assisting with a<br>specific research-related task, not addressing a belief.<br>Surety (option b): Surety refers to certainty or confidence. While the librarian may be confident in<br>assisting, the word doesn't directly relate to the student's research question.<br>Endure (option c): Endure means to tolerate or suffer through something difficult. It doesn't convey the<br>librarian's positive and willing assistance.<br>Tolerate (option e): Tolerate means to endure or allow something. In this context, it doesn't capture the<br>librarian's proactive assistance with the student's research question."
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__en-32",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "After a long day of hiking, my car unexpectedly _________________, leaving me stranded on the<br>side of the road.",
+          "image": null,
+          "options": [
+            "back down",
+            "call around",
+            "back up",
+            "blow up",
+            "broke down"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "topic": "cloze-test",
+          "subtopic": "single-blank-cloze",
+          "topics": [
+            "cloze-test"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) broke down</strong><br>The most appropriate phrase for the blank in this statement is: “broke down”.<br>In the context of a car, \"broke down\" means to stop working suddenly or to suffer a mechanical failure. It<br>fits well with the situation described in the sentence.<br>So, the completed statement would be: \"After a long day of hiking, my car unexpectedly broke down,<br>leaving me stranded on the side of the road.\"<br>Explanation of incorrect options:<br>Back down (option a): This phrase means to withdraw or concede in a conflict. It doesn't fit the context<br>of a car malfunction.<br>Call around (option b): This phrase means to contact various places or people for information. It doesn't<br>convey the idea of a car breaking down.<br>Back up (option c): This phrase generally means to provide support or assistance. It doesn't fit the<br>context of a car experiencing a mechanical failure.<br>Blow up (option d): This phrase usually refers to an explosion, and it doesn't accurately describe a car<br>malfunctioning in the given context."
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__en-33",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "She ______________ the lead in the project, showcasing her organizational skills and dedication to<br>its success.",
+          "image": null,
+          "options": [
+            "had took",
+            "taken",
+            "had taken",
+            "took",
+            "have take"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "topic": "cloze-test",
+          "subtopic": "single-blank-cloze",
+          "topics": [
+            "cloze-test"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) had taken</strong><br>The most appropriate option for the blank in this statement is: “had taken”.<br>This construction is used for past perfect tense, indicating an action completed before another past<br>action. In this case, it suggests that she took the lead before some other past event.<br>So, the completed statement would be: \"She had taken the lead in the project, showcasing her<br>organizational skills and dedication to its success.\"<br>Explanation of incorrect options:<br>Had took (option a): \"Had took\" is grammatically incorrect. The correct form is \"had taken.\"<br>Taken (option b): While \"taken\" is the past participle form, it doesn't create the correct past perfect<br>tense in this context.<br>Took (option d): This is the simple past tense, but it doesn't convey the sequence of events as effectively<br>as the past perfect tense does.<br>Have take (option e): This is not the correct form for past actions. It combines \"have\" (present perfect)<br>with \"take\" (present tense), which is not suitable for the past events described in the sentence."
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__en-34",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "Despite careful planning, the business deal began to _______________ due to unforeseen<br>complications in the negotiation process.",
+          "image": null,
+          "options": [
+            "get over",
+            "fall through",
+            "hang over",
+            "pass away",
+            "wipe off"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "topic": "cloze-test",
+          "subtopic": "single-blank-cloze",
+          "topics": [
+            "cloze-test"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) fall through</strong><br>The most appropriate phrase for the blank in this statement is: “fall through”.<br>This phrase is used when a plan, agreement, or deal fails to materialize or is abandoned. It fits well with<br>the context of the business deal facing complications.<br>So, the completed statement would be: \"Despite careful planning, the business deal began to fall through<br>due to unforeseen complications in the negotiation process.\"<br>Explanation of incorrect options:<br>Get over (option a): This phrase means to recover from something, typically an emotional difficulty. It<br>doesn't convey the idea of a business deal encountering complications.<br>Hang over (option c): This phrase means to remain unresolved or looming, usually in a negative sense. It<br>doesn't capture the idea of the deal collapsing.<br>Pass away (option d): This phrase is commonly used for the death of a person, and it doesn't apply to the<br>context of a business deal.<br>Wipe off (option e): This phrase means to remove or eliminate something. It doesn't convey the idea of a<br>business deal encountering unforeseen complications."
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__en-35",
+          "passageId": "p7",
+          "type": "mcq",
+          "text": "COLUMN (I)<br>(A) Committed<br>(B) Impact<br>(C) Vigilant<br>COLUMN (II)<br>(D) Ramification<br>(E) Oblivious<br>(F) Attained",
+          "image": null,
+          "options": [
+            "C-E & A-D",
+            "B-F",
+            "A-F & B-D",
+            "C-D",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "topic": "synonyms-antonyms",
+          "subtopic": "contextual-synonym",
+          "topics": [
+            "synonyms-antonyms"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) A-F & B-D</strong><br>The best possible combinations of synonyms are: “A-F & B-D”.<br>(A) Committed - (F) Attained: Both words suggest a level of dedication or achievement.<br>(B) Impact - (D) Ramification: \"Impact\" and \"ramification\" both convey a sense of consequence or result.<br>Meanings of the words:<br>Committed (A): Dedicated and devoted to a cause or activity.<br>Impact (B): The force or effect of one thing on another; a powerful influence or effect.<br>Vigilant (C): Watchful, alert, and attentive, especially to potential dangers or problems.<br>Ramification (D): A consequence or outgrowth resulting from a particular action or situation.<br>Oblivious (E): Unaware or unconscious of what is happening around; lacking attention or knowledge.<br>Attained (F): Achieved or reached, often referring to a goal or level of success."
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__en-36",
+          "passageId": "p7",
+          "type": "mcq",
+          "text": "COLUMN (I)<br>(A) Cynicism<br>(B) Abundance<br>(C) Naivety<br>COLUMN (II)<br>(D) Disrupt<br>(E) Optimism<br>(F) Adept",
+          "image": null,
+          "options": [
+            "B-D",
+            "C-D & A-E",
+            "A-F & B-D",
+            "C-E",
+            "None of these"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "topic": "synonyms-antonyms",
+          "subtopic": "contextual-synonym",
+          "topics": [
+            "synonyms-antonyms"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) C-E</strong><br>The best possible combination of synonyms is: “C-E”.<br>(C) Naivety - (E) Optimism: Both words describe different aspects of one's outlook on life, where \"naivety\"<br>suggests innocence or lack of experience, and \"optimism\" suggests a positive and hopeful outlook.<br>Meanings of the words:<br>Cynicism (A): A skeptical or negative view of people's motives and actions, often accompanied by a belief<br>that self-interest is the primary motivation.<br>Abundance (B): A plentiful or ample quantity of something; a state of having more than enough.<br>Naivety (C): Lack of experience, sophistication, or worldly knowledge, leading to innocence and a<br>tendency to trust others.<br>Disrupt (D): To cause disorder or interruption; to interfere with the normal course of something.<br>Optimism (E): A positive and hopeful outlook on life or a particular situation, expecting favorable<br>outcomes.<br>Adept (F): Highly skilled or proficient in a particular activity or field; having a natural talent or ability."
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__en-37",
+          "passageId": "p7",
+          "type": "mcq",
+          "text": "COLUMN (I)<br>(A) Servile<br>(B) Tractable<br>(C) Irresolute<br>COLUMN (II)<br>(D) Humble<br>(E) Hesitant<br>(F) Determined",
+          "image": null,
+          "options": [
+            "C-E & A-D",
+            "B-F",
+            "A-F & B-D",
+            "C-D",
+            "None of these"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "topic": "synonyms-antonyms",
+          "subtopic": "contextual-synonym",
+          "topics": [
+            "synonyms-antonyms"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) C-E & A-D</strong><br>The best possible combinations of synonyms are: “C-E & A-D”.<br>(A) Servile - (D) Humble: Both words can suggest a demeanor characterized by a lack of arrogance and a<br>willingness to serve.<br>(C) Irresolute - (E) Hesitant: Both words describe a lack of decisiveness or firmness in making decisions.<br>Meanings of the words:<br>Servile (A): Submissive or obedient to an excessive degree; overly willing to please.<br>Tractable (B): Easily controlled or guided; responsive to influence.<br>Irresolute (C): Uncertain or indecisive; lacking determination or firmness.<br>Humble (D): Showing a modest or low estimate of one's importance; not arrogant.<br>Hesitant (E): Pausing or delaying in action due to uncertainty or indecision.<br>Determined (F): Having a firmness of purpose; resolute and unwavering in achieving goals."
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__en-38",
+          "passageId": "p7",
+          "type": "mcq",
+          "text": "COLUMN (I)<br>(A) Gibe<br>(B) Enthrall<br>(C) Delectable<br>COLUMN (II)<br>(D) Pleasant<br>(E) Weary<br>(F) Fascinate",
+          "image": null,
+          "options": [
+            "A-D",
+            "C-F & A-E",
+            "B-F & C-D",
+            "B-E",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "topic": "synonyms-antonyms",
+          "subtopic": "contextual-synonym",
+          "topics": [
+            "synonyms-antonyms"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) B-F & C-D</strong><br>The best possible combinations of synonyms are: “B-F & C-D”.<br>(B) Enthrall - (F) Fascinate: Both words mean to capture the attention and interest intensely.<br>(C) Delectable - (D) Pleasant: Both words suggest something delightful or highly enjoyable.<br>Meanings of the words:<br>Gibe (A): A taunting or mocking remark; a jeer.<br>Enthrall (B): To captivate or charm someone thoroughly; to hold their attention completely.<br>Delectable (C): Delightful, delicious, or highly enjoyable, especially when referring to food or<br>experiences.<br>Pleasant (D): Agreeable, enjoyable, or giving a sense of contentment.<br>Weary (E): Tired or fatigued, often due to physical or mental exertion.<br>Fascinate (F): To attract and hold attention, drawing interest or admiration."
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__en-39",
+          "passageId": "p8",
+          "type": "mcq",
+          "text": "COLUMN (I)<br>(A) Blandishment<br>(B) Inducing<br>(C) Abscond<br>COLUMN (II)<br>(D) Denunciation<br>(E) Endure<br>(F) Fetter",
+          "image": null,
+          "options": [
+            "C-E & A-D",
+            "B-F",
+            "A-F & B-D",
+            "C-D",
+            "None of these"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "topic": "synonyms-antonyms",
+          "subtopic": "contextual-antonym",
+          "topics": [
+            "synonyms-antonyms"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) C-E & A-D</strong><br>The best possible combinations of antonyms are: “C-E & A-D”.<br>(A) Blandishment - (D) Denunciation: These words represent contrasting actions, with \"blandishment\"<br>involving persuasion or flattering speech and \"denunciation\" involving strong disapproval or<br>condemnation.<br>(C) Abscond - (E) Endure: While not direct antonyms, \"abscond\" involves leaving or escaping, and<br>\"endure\" involves tolerating or withstanding, creating a contrast in terms of movement and perseverance.<br>Meaning of the words:<br>Blandishment (A): Flattering speech or actions designed to persuade or influence someone.<br>Inducing (B): Causing or bringing about a particular effect or action.<br>Abscond (C): To leave hurriedly and secretly, typically to avoid detection or arrest.<br>Denunciation (D): Publicly declaring to be wrong or evil; strong disapproval or condemnation.<br>Endure (E): To tolerate or withstand something unpleasant or difficult.<br>Fetter (F): A restraint or chain used to limit someone's freedom; to restrict or hinder."
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__en-40",
+          "passageId": "p8",
+          "type": "mcq",
+          "text": "COLUMN (I)<br>(A) Opprobrium<br>(B) Pellucid<br>(C) Torpor<br>COLUMN (II)<br>(D) Tinted<br>(E) Puissant<br>(F) vertigo",
+          "image": null,
+          "options": [
+            "B-D",
+            "C-D & A-E",
+            "A-F & B-D",
+            "C-E",
+            "None of these"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "topic": "synonyms-antonyms",
+          "subtopic": "contextual-antonym",
+          "topics": [
+            "synonyms-antonyms"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) B-D</strong><br>The best possible combination of antonyms is: “B-D”.<br>(B) Pellucid - (D) Tinted: \"Pellucid\" means clear or transparent, while \"tinted\" implies having a color or<br>hue added. These words represent a contrast between clarity and the addition of color or opacity.<br>Opprobrium (A): Harsh criticism or censure; disgrace or infamy resulting from public condemnation.<br>Pellucid (B): Clear, transparent, or easy to understand.<br>Torpor (C): A state of physical or mental inactivity; lethargy or sluggishness.<br>Tinted (D): Colored or shaded, typically by adding a small amount of color.<br>Puissant (E): Having great power or influence; strong or mighty.<br>Vertigo (F): A sensation of dizziness or a tilting or spinning movement, often associated with a fear of<br>heights."
+        }
+      ]
+    },
+    {
+      "id": "qa",
+      "name": "Quantitative Aptitude",
+      "durationMinutes": 35,
+      "passages": [
+        {
+          "id": "p1",
+          "title": "Directions (Q1–Q5)",
+          "text": "Read the following information carefully and answer the questions given<br>below. The information is about two types of cars (Coupe and SUV) sold by three (A, B, and C)<br>different sellers.<br>The SUV cars sold by B is 20% less than the Coupe cars sold by A. The SUV cars sold by A are 35 more<br>than the Coupe cars sold by A. The ratio of Coupe cars sold by A to C is 5:3, respectively. The difference<br>between SUV cars sold by A and B are 55."
+        },
+        {
+          "id": "p2",
+          "title": "Directions (Q11–Q15)",
+          "text": "Read the following line graph carefully and answer the questions given below.<br>The line graph shows the total number of professors who teach commerce and literature in five (P, Q, R, S,<br>and T) different colleges. The line graph also shows the total number of professors who teach commerce<br>at these colleges.<br>Note: Total number of professors who teach commerce and literature = Total professor who teach<br>commerce + Total professor who teach literature.<div style=\"overflow-x:auto;margin:10px 0;\"><svg viewBox=\"0 0 540 265\" style=\"width:100%;max-width:540px;height:auto;display:block;margin:auto;font-family:system-ui,sans-serif;\"><text x=\"270.0\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">Professors Teaching Commerce &amp; Literature</text><line x1=\"48\" y1=\"213.0\" x2=\"512\" y2=\"213.0\" stroke=\"currentColor\" stroke-opacity=\"0.16\" stroke-width=\"1\"/><text x=\"42\" y=\"216.5\" text-anchor=\"end\" font-size=\"10\" fill=\"currentColor\" fill-opacity=\"0.75\">0</text><line x1=\"48\" y1=\"188.0\" x2=\"512\" y2=\"188.0\" stroke=\"currentColor\" stroke-opacity=\"0.16\" stroke-width=\"1\"/><text x=\"42\" y=\"191.5\" text-anchor=\"end\" font-size=\"10\" fill=\"currentColor\" fill-opacity=\"0.75\">20</text><line x1=\"48\" y1=\"163.0\" x2=\"512\" y2=\"163.0\" stroke=\"currentColor\" stroke-opacity=\"0.16\" stroke-width=\"1\"/><text x=\"42\" y=\"166.5\" text-anchor=\"end\" font-size=\"10\" fill=\"currentColor\" fill-opacity=\"0.75\">40</text><line x1=\"48\" y1=\"138.0\" x2=\"512\" y2=\"138.0\" stroke=\"currentColor\" stroke-opacity=\"0.16\" stroke-width=\"1\"/><text x=\"42\" y=\"141.5\" text-anchor=\"end\" font-size=\"10\" fill=\"currentColor\" fill-opacity=\"0.75\">60</text><line x1=\"48\" y1=\"113.0\" x2=\"512\" y2=\"113.0\" stroke=\"currentColor\" stroke-opacity=\"0.16\" stroke-width=\"1\"/><text x=\"42\" y=\"116.5\" text-anchor=\"end\" font-size=\"10\" fill=\"currentColor\" fill-opacity=\"0.75\">80</text><line x1=\"48\" y1=\"88.0\" x2=\"512\" y2=\"88.0\" stroke=\"currentColor\" stroke-opacity=\"0.16\" stroke-width=\"1\"/><text x=\"42\" y=\"91.5\" text-anchor=\"end\" font-size=\"10\" fill=\"currentColor\" fill-opacity=\"0.75\">100</text><line x1=\"48\" y1=\"63.0\" x2=\"512\" y2=\"63.0\" stroke=\"currentColor\" stroke-opacity=\"0.16\" stroke-width=\"1\"/><text x=\"42\" y=\"66.5\" text-anchor=\"end\" font-size=\"10\" fill=\"currentColor\" fill-opacity=\"0.75\">120</text><line x1=\"48\" y1=\"38.0\" x2=\"512\" y2=\"38.0\" stroke=\"currentColor\" stroke-opacity=\"0.16\" stroke-width=\"1\"/><text x=\"42\" y=\"41.5\" text-anchor=\"end\" font-size=\"10\" fill=\"currentColor\" fill-opacity=\"0.75\">140</text><line x1=\"48\" y1=\"213\" x2=\"512\" y2=\"213\" stroke=\"currentColor\" stroke-opacity=\"0.45\" stroke-width=\"1.2\"/><text x=\"48.0\" y=\"229\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"600\" fill=\"currentColor\">P</text><text x=\"164.0\" y=\"229\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"600\" fill=\"currentColor\">Q</text><text x=\"280.0\" y=\"229\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"600\" fill=\"currentColor\">R</text><text x=\"396.0\" y=\"229\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"600\" fill=\"currentColor\">S</text><text x=\"512.0\" y=\"229\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"600\" fill=\"currentColor\">T</text><polyline fill=\"none\" stroke=\"#0284c7\" stroke-width=\"2.4\" points=\"48.0,125.5 164.0,106.8 280.0,75.5 396.0,56.8 512.0,100.5\"/><circle cx=\"48.0\" cy=\"125.5\" r=\"3.8\" fill=\"#0284c7\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.2\"/><text x=\"48.0\" y=\"116.5\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#0284c7\">70</text><circle cx=\"164.0\" cy=\"106.8\" r=\"3.8\" fill=\"#0284c7\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.2\"/><text x=\"164.0\" y=\"97.8\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#0284c7\">85</text><circle cx=\"280.0\" cy=\"75.5\" r=\"3.8\" fill=\"#0284c7\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.2\"/><text x=\"280.0\" y=\"66.5\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#0284c7\">110</text><circle cx=\"396.0\" cy=\"56.8\" r=\"3.8\" fill=\"#0284c7\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.2\"/><text x=\"396.0\" y=\"47.8\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#0284c7\">125</text><circle cx=\"512.0\" cy=\"100.5\" r=\"3.8\" fill=\"#0284c7\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.2\"/><text x=\"512.0\" y=\"91.5\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#0284c7\">90</text><polyline fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\" points=\"48.0,150.5 164.0,169.2 280.0,125.5 396.0,131.8 512.0,163.0\"/><circle cx=\"48.0\" cy=\"150.5\" r=\"3.8\" fill=\"#dc2626\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.2\"/><text x=\"48.0\" y=\"165.5\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#dc2626\">50</text><circle cx=\"164.0\" cy=\"169.2\" r=\"3.8\" fill=\"#dc2626\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.2\"/><text x=\"164.0\" y=\"184.2\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#dc2626\">35</text><circle cx=\"280.0\" cy=\"125.5\" r=\"3.8\" fill=\"#dc2626\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.2\"/><text x=\"280.0\" y=\"140.5\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#dc2626\">70</text><circle cx=\"396.0\" cy=\"131.8\" r=\"3.8\" fill=\"#dc2626\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.2\"/><text x=\"396.0\" y=\"146.8\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#dc2626\">65</text><circle cx=\"512.0\" cy=\"163.0\" r=\"3.8\" fill=\"#dc2626\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.2\"/><text x=\"512.0\" y=\"178.0\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#dc2626\">40</text><line x1=\"150.0\" y1=\"248\" x2=\"164.0\" y2=\"248\" stroke=\"#0284c7\" stroke-width=\"2.6\"/><text x=\"168.0\" y=\"251\" font-size=\"10\" fill=\"currentColor\">Total (Commerce + Literature)</text><line x1=\"270.0\" y1=\"248\" x2=\"284.0\" y2=\"248\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><text x=\"288.0\" y=\"251\" font-size=\"10\" fill=\"currentColor\">Commerce Only</text></svg></div>"
+        },
+        {
+          "id": "p3",
+          "title": "Directions (Q21–Q25)",
+          "text": "The table shows the total tickets (business class and economy class)<br>purchased by the passengers of three (P, Q and R) different airlines. The table also shows the<br>percentage of economy class tickets purchased and males who purchased economy class tickets in<br>these airlines. Read the following table carefully and answer the questions given below.<div style=\"overflow-x:auto;margin:10px 0;\"><table class=\"data-tbl\"><thead><tr><th>Airline</th><th>Total Tickets (Business + Economy)</th><th>% Economy Tickets</th><th>Males Buying Economy</th></tr></thead><tbody><tr><td><strong>P</strong></td><td>500</td><td>60%</td><td>180</td></tr><tr><td><strong>Q</strong></td><td>360</td><td>66.67%</td><td>150</td></tr><tr><td><strong>R</strong></td><td>650</td><td>40%</td><td>140</td></tr></tbody></table></div>"
+        },
+        {
+          "id": "p4",
+          "title": "Directions (Q31–Q35)",
+          "text": "What will come in the place of question (?) mark in following number<br>series:"
+        },
+        {
+          "id": "p5",
+          "title": "Directions (Q36–Q40)",
+          "text": "What approximate value will come in place of question mark (?) in the<br>following questions? (You are not expected to calculate the exact value)"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ibps-rrb-clerk-mains-2023__qa-01",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "If the average number of Coupe cars sold by all the sellers is 80, then find the ratio of SUV<br>cars sold by A to Coupe cars sold by B.",
+          "image": null,
+          "options": [
+            "22:19",
+            "27:16",
+            "24:17",
+            "23:14",
+            "28:13"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "caselet-di",
+          "subtopic": "text-caselet",
+          "topics": [
+            "caselet-di"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 27:16</strong><br>Total number of Coupe cars sold by all the sellers = 80×3=240<br>Coupe cars sold by B = 240-100-60=80<br>Required ratio = 135 :80=27:16"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__qa-02",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "If the average number of SUV cars sold by B and C is 70, then find the total cars (Coupe and<br>SUV) sold by sellers C.",
+          "image": null,
+          "options": [
+            "120",
+            "130",
+            "110",
+            "140",
+            "150"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "caselet-di",
+          "subtopic": "text-caselet",
+          "topics": [
+            "caselet-di"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) 120</strong><br>Total number of SUV cars sold by B and C = 70×2=140<br>SUV cars sold by C = 140-80=60<br>Total cars (Coupe and SUV) sold by sellers C = 60+60=120"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__qa-03",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Find the difference between Coupe cars sold by A and SUV cars sold by B.",
+          "image": null,
+          "options": [
+            "10",
+            "16",
+            "14",
+            "24",
+            "20"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "caselet-di",
+          "subtopic": "text-caselet",
+          "topics": [
+            "caselet-di"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) 20</strong><br>Required difference = 100-80=20"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__qa-04",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "25% of the SUV cars manufactured by B are sold, and the ratio of coupe cars to SUV cars manufactured by B is<br>4:3, respectively. If the total unsold cars (coupe and SUV) of B are 290, then find the coupe cars sold by B.",
+          "image": null,
+          "options": [
+            "120",
+            "160",
+            "140",
+            "190",
+            "180"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "caselet-di",
+          "subtopic": "text-caselet",
+          "topics": [
+            "caselet-di"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) 190</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__qa-05",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "If the ratio of Coupe cars sold by B to C is 5:3 respectively and total cars (coupe and SUV) sold by<br>all three sellers are 550, then find the SUV cars sold by C is what percentage of Coupe cars sold by<br>A?",
+          "image": null,
+          "options": [
+            "105%",
+            "120%",
+            "75%",
+            "50%",
+            "110%"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "caselet-di",
+          "subtopic": "text-caselet",
+          "topics": [
+            "caselet-di"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 75%</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__qa-06",
+          "passageId": null,
+          "type": "mcq",
+          "text": "The ratio of ages of P and R four years ago was 7:4, respectively, and the present average age<br>of P and Q is 21 years. If Q’s present age is twice that of R, then find the present age of P (in years).",
+          "image": null,
+          "options": [
+            "12",
+            "18",
+            "24",
+            "16",
+            "20"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "averages",
+          "subtopic": "age-problems",
+          "topics": [
+            "averages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 18</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__qa-07",
+          "passageId": null,
+          "type": "mcq",
+          "text": "P and Q started a business with a total investment of Rs Y, and after four months, P left and R<br>joined with an investment of Rs 3000. If at the end of the year the profit-sharing ratio of P, Q, and<br>R is 2:15:6, then find the difference between the initial investment of Q and R (in Rs).",
+          "image": null,
+          "options": [
+            "3000",
+            "2000",
+            "1000",
+            "4000",
+            "5000"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "profit-loss-discount",
+          "subtopic": "cp-sp-mp",
+          "topics": [
+            "profit-loss-discount"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 2000</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__qa-08",
+          "passageId": null,
+          "type": "mcq",
+          "text": "A mixture contains 60 liters of milk. When the same quantity of milk and water added in the<br>vessel, then the quantity of water in the resultant mixture is 40% of the milk. Now 30% of the<br>mixture was taken out from the resultant mixture, and the same quantity of water was added to<br>the mixture. Find the ratio of milk to water in the final mixture.",
+          "image": null,
+          "options": [
+            "5:2",
+            "2:5",
+            "2:1",
+            "1:2",
+            "1:1"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "mixtures-alligation",
+          "subtopic": "two-vessel-mixing",
+          "topics": [
+            "mixtures-alligation"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) 1:1</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__qa-09",
+          "passageId": null,
+          "type": "mcq",
+          "text": "A invested Rs 3X in scheme P, which offers simple interest at 15% p.a. for five years and the<br>amount received from scheme P was invested in scheme Q, which offers simple interest at 10%<br>p.a. for four years. If the difference between the interest received from the schemes is Rs 150, then<br>find the amount invested in the scheme Q (in Rs).",
+          "image": null,
+          "options": [
+            "5250",
+            "3000",
+            "8250",
+            "4550",
+            "6570"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "si-ci",
+          "subtopic": "simple-interest",
+          "topics": [
+            "si-ci"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) 5250</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__qa-10",
+          "passageId": null,
+          "type": "mcq",
+          "text": "The upstream speed of a boat is 14 km/hr, and the total time taken by the boat to cover D km<br>downstream and D-6 km upstream is 15 hours. If the speed of the stream is 4 km/hr, then find the<br>time taken (in hours) to cover (0.5D+6) km of still water.",
+          "image": null,
+          "options": [
+            "2.5",
+            "4",
+            "5",
+            "3.5",
+            "1.5"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "tsd-boats-races",
+          "subtopic": "boats-streams",
+          "topics": [
+            "tsd-boats-races"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 4</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__qa-11",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "Find the ratio of the average number of professors who teach literature in colleges Q, S and R<br>to the average number of professors who teach commerce in colleges T and P.",
+          "image": null,
+          "options": [
+            "11:10",
+            "9:10",
+            "10:9",
+            "10:11",
+            "11:13"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "line-chart",
+          "topics": [
+            "bar-line-pie",
+            "ratio-proportion"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 10:9</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__qa-12",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "All the professors in colleges T who teach literature took a lecture of 1.5 hours and who teach<br>commerce took a lecture of ‘x’ hours. If the total lectures of 155 hours taken by all the professors<br>in college is T, then find the value of ‘x’.",
+          "image": null,
+          "options": [
+            "1.5",
+            "3.5",
+            "4",
+            "2.5",
+            "2"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "line-chart",
+          "topics": [
+            "bar-line-pie"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) 2</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__qa-13",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "Total professors who teach literature in college Q and T together is what percentage of total<br>professors who teach commerce and literature together in college S?",
+          "image": null,
+          "options": [
+            "25%",
+            "50%",
+            "75%",
+            "80%",
+            "90%"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "line-chart",
+          "topics": [
+            "bar-line-pie",
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) 80%</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__qa-14",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "Find the difference between the total professors who teach literature in all five colleges and<br>the total professors who teach commerce in these colleges.",
+          "image": null,
+          "options": [
+            "20",
+            "40",
+            "35",
+            "15",
+            "10"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "line-chart",
+          "topics": [
+            "bar-line-pie"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 40</strong><br>Total professors who teach commerce in all five colleges = 50+35+70+65+40=260<br>Total professors who teach literature in all five colleges<br>= (70+85+110+125+90)-260<br>=480-260=220<br>Required difference = 260-220=40"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__qa-15",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "The total professors who teach literature in college R and<br>P together is what percentage is more or less than the total<br>professors who teach commerce in college Q (approx.)?",
+          "image": null,
+          "options": [
+            "67%",
+            "71%",
+            "74%",
+            "63%",
+            "77%"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "line-chart",
+          "topics": [
+            "bar-line-pie",
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 71%</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__qa-16",
+          "passageId": null,
+          "type": "mcq",
+          "text": "The length of a train is X+150 meters, and it crosses a man who is running in the same<br>direction as of train with the speed of 10 km/hr in 25.2 seconds. If the speed of the train is 50<br>km/hr, then find the time (in seconds) taken by the train to cross a ‘X-10’-metre-long bridge.",
+          "image": null,
+          "options": [
+            "28.8",
+            "24.4",
+            "22.2",
+            "21.1",
+            "26.6"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "tsd-boats-races",
+          "subtopic": "trains",
+          "topics": [
+            "tsd-boats-races"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) 28.8</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__qa-17",
+          "passageId": null,
+          "type": "mcq",
+          "text": "A can complete 20% of the work in 4 days, and B can complete 3/7th of the work in 12 days. If<br>the efficiency of C is 60% of the efficiency of B, then find out how many days A and C together can<br>complete the whole work.",
+          "image": null,
+          "options": [
+            "11",
+            "14",
+            "13",
+            "15",
+            "12"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "time-work-pipes",
+          "subtopic": "efficiency",
+          "topics": [
+            "time-work-pipes"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 14</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__qa-18",
+          "passageId": null,
+          "type": "mcq",
+          "text": "The cost price of the article is Rs X, and it is marked 80% above its cost price. If a shopkeeper<br>allows a 20% discount on the article and earns a profit of Rs 88, then find the marked price of the<br>article (in Rs).",
+          "image": null,
+          "options": [
+            "360",
+            "288",
+            "200",
+            "256",
+            "378"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "profit-loss-discount",
+          "subtopic": "cp-sp-mp",
+          "topics": [
+            "profit-loss-discount"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) 360</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__qa-19",
+          "passageId": null,
+          "type": "mcq",
+          "text": "A box contains X red balls, 8 blue balls, and 12 purple balls. If one blue ball is picked from the<br>box, then the probability of a blue ball is 4/13. When we pick two balls from the box, then find the<br>probability that only one ball is red.",
+          "image": null,
+          "options": [
+            "21/65",
+            "24/65",
+            "23/65",
+            "27/65",
+            "29/65"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "modern-maths",
+          "topic": "probability",
+          "subtopic": "classical-probability",
+          "topics": [
+            "probability"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 24/65</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__qa-20",
+          "passageId": null,
+          "type": "mcq",
+          "text": "The perimeter of a square is 60 cm, and the diameter of a cylinder is 80% of the side of the<br>square. If the volume of the cylinder is 792 cm3, then find the height of the cylinder (in cm).",
+          "image": null,
+          "options": [
+            "11",
+            "16",
+            "9",
+            "12",
+            "7"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "geometry",
+          "topic": "mensuration-2d-3d",
+          "subtopic": "2d-area-perimeter",
+          "topics": [
+            "mensuration-2d-3d"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) 7</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__qa-21",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "Find the ratio of business class tickets purchased by passengers of airlines Q and P together<br>to females who purchased economy class tickets of airlines R.",
+          "image": null,
+          "options": [
+            "5:9",
+            "8:3",
+            "11:4",
+            "5:2",
+            "7:8"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "tables",
+          "subtopic": "percentage-tables",
+          "topics": [
+            "tables",
+            "ratio-proportion"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 8:3</strong><br>Required ratio = 120 +200 :120<br>=320 :120<br>=8:3"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__qa-22",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "Males who purchased business class tickets from airline P are 80% of females who<br>purchased economy class tickets from airline P. Females who purchased business class tickets<br>from airline P is what percentage of the total tickets (economy class and business class)<br>purchased by passengers from airline R?",
+          "image": null,
+          "options": [
+            "33.33%",
+            "12.5%",
+            "8%",
+            "24%",
+            "16%"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "tables",
+          "subtopic": "percentage-tables",
+          "topics": [
+            "tables",
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) 16%</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__qa-23",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "Find the average number of females who purchased economy class tickets from all three<br>airlines.",
+          "image": null,
+          "options": [
+            "100",
+            "120",
+            "130",
+            "110",
+            "90"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "tables",
+          "subtopic": "percentage-tables",
+          "topics": [
+            "tables",
+            "averages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) 110</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__qa-24",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "Find the difference between business class tickets purchased by the passenger from<br>airlines P and R together and males who purchased economy class tickets from airlines Q and P<br>together.",
+          "image": null,
+          "options": [
+            "280",
+            "220",
+            "260",
+            "270",
+            "250"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "tables",
+          "subtopic": "percentage-tables",
+          "topics": [
+            "tables"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 260</strong><br>Required difference = (200+390)-(180+150)<br>=590-330=260"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__qa-25",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "Total males who purchased business class and economy class tickets together from airline<br>R are 320. The females who purchased business class tickets from airline R is what percentage<br>more or less than the total tickets (business class and economy class) purchased by passengers<br>from airline Q?",
+          "image": null,
+          "options": [
+            "39.33%",
+            "18.33%",
+            "41.67%",
+            "27.67%",
+            "21.22%"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "tables",
+          "subtopic": "percentage-tables",
+          "topics": [
+            "tables",
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 41.67%</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__qa-26",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Find the product of the highest root of equation A and the smallest root of equation B.<br>A. 9x2 – 20x – 21 = 0<br>B. 3y2 – 10y + 8 = 0",
+          "image": null,
+          "options": [
+            "2",
+            "4",
+            "3",
+            "5",
+            "6"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "percentages",
+          "subtopic": "basic-percent",
+          "topics": [
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 4</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__qa-27",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Find the roots of the equation given below, and mark the answer correctly which is the root<br>of this equation among statements given below.<br>Equation: 5a2-27a + 36 = 0",
+          "image": null,
+          "options": [
+            "Both II & IV",
+            "Both I & IV",
+            "Both I & III",
+            "Both I & II",
+            "Both III & II"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "percentages",
+          "subtopic": "basic-percent",
+          "topics": [
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) Both I & III</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__qa-28",
+          "passageId": null,
+          "type": "mcq",
+          "text": "P and Q are positive integers. Find which of the following statement/s is /are required to<br>find the is an integer.<br>Statement I. P×Q is a multiple of 20.<br>Statement II. Both P and Q are multiple of five.",
+          "image": null,
+          "options": [
+            "None",
+            "Only I",
+            "Either I or II",
+            "Both I & II together",
+            "Only II"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "percentages",
+          "subtopic": "basic-percent",
+          "topics": [
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) Only I</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__qa-29",
+          "passageId": null,
+          "type": "mcq",
+          "text": "A, B, and C started a business with a total investment of Rs 15000. The time period of A is 12<br>months, and the time period of B and C is equal. Find the time period in which B and C invested<br>their investments.<br>Statement I. The ratio of the investment of A, B and C is 6:4:5 respectively and the profit share of A is Rs<br>3600 out of total annual profit.<br>Statement II. The profit share of B is Rs 1200 out of total annual profit.",
+          "image": null,
+          "options": [
+            "None",
+            "Only I",
+            "Either I or II",
+            "Both I & II together",
+            "Only II"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "profit-loss-discount",
+          "subtopic": "cp-sp-mp",
+          "topics": [
+            "profit-loss-discount"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) Both I & II together</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__qa-30",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Find the present age of C (in years).<br>Statement I. B is the second oldest person.<br>Statement II. The present age of B is three years less than the twice the age of A. The present age of C is<br>five years more than that of B.",
+          "image": null,
+          "options": [
+            "None",
+            "Only I",
+            "Either I or II",
+            "Both I & II together",
+            "Only II"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "averages",
+          "subtopic": "age-problems",
+          "topics": [
+            "averages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) None</strong><br>Statement I. B is the second oldest person.<br>We can’t find anything<br>Statement II. Let the present age of A be x years<br>The present age of B = 2x-3 years<br>And the present age of C = 2x-3+5 = 2x+2 years<br>We can’t find anything"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__qa-31",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "1200, 1400, ?, 1600, 1750, 2050",
+          "image": null,
+          "options": [
+            "700",
+            "2100",
+            "1800",
+            "2000",
+            "1500"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "sequences-series",
+          "subtopic": "number-series-missing-wrong",
+          "topics": [
+            "sequences-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) 1500</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__qa-32",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "108, 118, 98, 128, 88, ?",
+          "image": null,
+          "options": [
+            "144",
+            "136",
+            "132",
+            "138",
+            "130"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "sequences-series",
+          "subtopic": "number-series-missing-wrong",
+          "topics": [
+            "sequences-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) 138</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__qa-33",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "27, ?, 28, 93, 69, 286",
+          "image": null,
+          "options": [
+            "56",
+            "28",
+            "34",
+            "22",
+            "36"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "sequences-series",
+          "subtopic": "number-series-missing-wrong",
+          "topics": [
+            "sequences-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) 36</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__qa-34",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "8, 18, 57, 232, ?, 6996",
+          "image": null,
+          "options": [
+            "696",
+            "464",
+            "1165",
+            "1055",
+            "1240"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "sequences-series",
+          "subtopic": "number-series-missing-wrong",
+          "topics": [
+            "sequences-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 1165</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__qa-35",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "197, 180, ?, 156, 149, 144",
+          "image": null,
+          "options": [
+            "90",
+            "135",
+            "167",
+            "188",
+            "174"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "sequences-series",
+          "subtopic": "number-series-missing-wrong",
+          "topics": [
+            "sequences-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 167</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__qa-36",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "<span class=\"frac\"><span>(18.12% of 1050.11) × 1.91</span><span>2.99<sup>2</sup></span></span> = ? × 6.89",
+          "image": null,
+          "options": [
+            "6",
+            "12",
+            "4",
+            "2",
+            "8"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "number-system",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) 6</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__qa-37",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "<span class=\"frac\"><span>1</span><span>18.01</span></span> × 324.09 + 55.011% of 599.9 = ?",
+          "image": null,
+          "options": [
+            "355",
+            "348",
+            "341",
+            "377",
+            "362"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "number-system",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 348</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__qa-38",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "√1521.09 × 4 + 15.1<sup>2</sup> = ?<sup>2</sup> + (4.01 × 4.89)",
+          "image": null,
+          "options": [
+            "17",
+            "23",
+            "21",
+            "19",
+            "14"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "number-system",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) 19</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__qa-39",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "(289.90 + 1245.1) × <span class=\"frac\"><span>1</span><span>5.04</span></span> = ? ÷ 3.99",
+          "image": null,
+          "options": [
+            "1988",
+            "1662",
+            "1724",
+            "1445",
+            "1228"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "number-system",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) 1228</strong>"
+        },
+        {
+          "id": "ibps-rrb-clerk-mains-2023__qa-40",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "∛3374.88 + 450.012 − ? = 94.99% of 200",
+          "image": null,
+          "options": [
+            "290",
+            "275",
+            "225",
+            "250",
+            "210"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1.25,
+          "negativeMarks": 0.3125,
+          "subject": "quants",
+          "chapter": "number-system",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 275</strong>"
+        }
+      ]
+    }
+  ]
+}

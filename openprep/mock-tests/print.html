@@ -348,22 +348,26 @@ function renderDir() {
     const f = p.family || p.exam || "other";
     (byFam[f] = byFam[f] || []).push(p);
   });
-  const order = ["cat","xat","snap","sbi","ibps-rrb","ibps","rbi"];
+  const order = ["cat","xat","snap","pgdba","sbi","ibps-rrb","ibps","rbi","sebi"];
   const fams = Object.keys(byFam).sort((a, b) => (order.indexOf(a) === -1 ? 99 : order.indexOf(a)) - (order.indexOf(b) === -1 ? 99 : order.indexOf(b)));
   if (!fams.length) { $("dirContent").innerHTML = `<p class="dir-sub">No matching papers.</p>`; return; }
   $("dirContent").innerHTML = fams.map(f => {
-    const items = byFam[f].slice().sort((a, b) => (b.year || 0) - (a.year || 0) || a.title.localeCompare(b.title));
-    const cards = items.map(p => `<div class="dir-card">
+    const kindRank = k => k === "pyq" ? 0 : (k === "mock" ? 1 : (k === "pet" ? 2 : 3));
+    const items = byFam[f].slice().sort((a, b) => kindRank(a.kind) - kindRank(b.kind) || (b.year || 0) - (a.year || 0) || a.title.localeCompare(b.title));
+    const cards = items.map(p => {
+      const kBadge = p.kind === "pyq" ? "" : (p.kind === "pet" ? " · PET Mock" : (p.kind === "mock" ? " · Mock" : (p.kind === "drill" ? " · Drill" : " · GA Set")));
+      return `<div class="dir-card">
       <div>
         <h3>${esc(p.title)}</h3>
-        <div class="dir-meta">${p.questions} Qs · ${p.durationMinutes} min${p.kind === "ga-pack" ? " · GA Set" : ""}</div>
+        <div class="dir-meta">${p.questions} Qs · ${p.durationMinutes} min${kBadge}</div>
       </div>
       <div class="dir-links">
         <a class="pri" href="print.html?paper=${encodeURIComponent(p.id)}&mode=questions">Questions</a>
         <a href="print.html?paper=${encodeURIComponent(p.id)}&mode=key">Q + Key</a>
         ${p.hasExplanations ? `<a href="print.html?paper=${encodeURIComponent(p.id)}&mode=solutions">Solutions</a>` : ""}
       </div>
-    </div>`).join("");
+    </div>`;
+    }).join("");
     return `<div class="fam-head">${esc(FAM_LABELS[f] || f.toUpperCase())} (${items.length})</div><div class="dir-grid">${cards}</div>`;
   }).join("");
 }

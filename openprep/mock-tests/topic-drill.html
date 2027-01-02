@@ -4,11 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Cross-Paper Topic Drill — Matter That Thinks</title>
-  <meta name="description" content="Practice real topic-wise &amp; subtopic-wise PYQs across 89 mock papers (8,312 unique Qs) in a full-width TCS iON split-pane workspace with collapsible question palette, set grouping, timers, and post-drill analysis." />
+  <meta name="description" content="Practice real topic-wise &amp; subtopic-wise PYQs across 225 mock papers (22,858 unique Qs) in a full-width TCS iON split-pane workspace with collapsible question palette, set grouping, timers, and post-drill analysis." />
   <link rel="canonical" href="https://matterthathinks.github.io/openprep/mock-tests/topic-drill.html" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Cross-Paper Topic Drill — Matter That Thinks" />
-  <meta property="og:description" content="Practice topic-wise PYQs across 89 mock papers (8,312 unique Qs) with split-pane passage view, set grouping, question palette, timers, and analysis." />
+  <meta property="og:description" content="Practice topic-wise PYQs across 225 mock papers (22,858 unique Qs) with split-pane passage view, set grouping, question palette, timers, and analysis." />
   <meta property="og:url" content="https://matterthathinks.github.io/openprep/mock-tests/topic-drill.html" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -375,7 +375,7 @@
   <meta property="og:image" content="https://matterthathinks.github.io/assets/og-openprep.png" />
   <meta name="twitter:image" content="https://matterthathinks.github.io/assets/og-openprep.png" />
   <link rel="icon" type="image/svg+xml" href="/openprep/favicon.svg" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"OpenPrep Cross-Paper Topic Drill","url":"https://matterthathinks.github.io/openprep/mock-tests/topic-drill.html","applicationCategory":"EducationalApplication","operatingSystem":"Web Browser","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"description":"Multi-exam and multi-subtopic PYQ drill engine with automatic duplicate skipping across 86 indexed topics."}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"OpenPrep Cross-Paper Topic Drill","url":"https://matterthathinks.github.io/openprep/mock-tests/topic-drill.html","applicationCategory":"EducationalApplication","operatingSystem":"Web Browser","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"description":"Multi-exam and multi-subtopic PYQ drill engine with automatic duplicate skipping across 118 indexed topics."}</script>
 </head>
 <body>
 <header>
@@ -419,6 +419,7 @@
         <button type="button" class="pillar-tab" data-p="reasoning">Reasoning &amp; LR</button>
         <button type="button" class="pillar-tab" data-p="english">English &amp; VALR</button>
         <button type="button" class="pillar-tab" data-p="ga">GA, GK &amp; Computer</button>
+        <button type="button" class="pillar-tab" data-p="sebi-paper2">SEBI Paper 2</button>
       </div>
 
       <div class="exam-chips-row" id="examChips" role="group" aria-label="Filter by one or more exams"></div>
@@ -667,12 +668,13 @@ function fmtRichText(raw) {
   return s;
 }
 
-const PILLAR_ORDER = ["quants", "reasoning", "english", "ga"];
+const PILLAR_ORDER = ["quants", "reasoning", "english", "ga", "sebi-paper2"];
 const PILLAR_LABELS = {
   quants: "Quants & DI",
   reasoning: "Reasoning & LR",
   english: "English & VALR",
-  ga: "GA, GK & Computer"
+  ga: "GA, GK & Computer",
+  "sebi-paper2": "SEBI Paper 2 (General)"
 };
 const CHAPTER_LABELS = {
   "arithmetic": "Arithmetic",
@@ -681,6 +683,7 @@ const CHAPTER_LABELS = {
   "number-system": "Number System",
   "modern-maths": "Modern Maths",
   "data-interpretation": "Data Interpretation (DI)",
+  "pgdba-math": "PGDBA Higher Maths",
   "puzzles-seating": "Puzzles & Seating",
   "verbal-logic": "Verbal & Banking Reasoning",
   "analytical-lr": "Analytical LR",
@@ -692,7 +695,13 @@ const CHAPTER_LABELS = {
   "para-logic": "Para Logic",
   "vocabulary": "Vocabulary",
   "awareness": "GA, Banking & Static GK",
-  "computer-aptitude": "Computer Aptitude"
+  "computer-aptitude": "Computer Aptitude",
+  "commerce-accountancy": "Commerce & Accountancy",
+  "management": "Management",
+  "finance": "Finance",
+  "costing": "Costing",
+  "companies-act": "Companies Act, 2013",
+  "economics": "Economics"
 };
 const TOPIC_LABELS = {
   "percentages": "Percentages", "profit-loss-discount": "Profit, Loss & Discount", "si-ci": "SI & CI",
@@ -727,7 +736,22 @@ const TOPIC_LABELS = {
   "static-gk": "Static GK", "awards-sports": "Awards & Sports", "books-authors": "Books & Authors",
   "govt-schemes": "Government Schemes", "science-tech": "Science & Technology", "hardware-os": "Hardware, Memory & OS",
   "networking-internet": "Networking & Internet", "dbms-sql": "DBMS & SQL", "ms-office-shortcuts": "MS Office & Shortcuts",
-  "cyber-security-protocols": "Cyber Security & Protocols", "binary-logic": "Binary, Logic Gates & Flowcharts"
+  "cyber-security-protocols": "Cyber Security & Protocols", "binary-logic": "Binary, Logic Gates & Flowcharts",
+  "accounting-standards": "Accounting Standards & Ind AS", "financial-statements": "Financial Statements",
+  "share-capital-corporate-accounting": "Share Capital & Corporate Acctg", "ratio-analysis": "Ratio Analysis",
+  "management-functions": "Management Functions & Theories", "motivation-leadership": "Motivation & Leadership",
+  "org-behaviour-hr": "Org Behaviour & HR", "communication-ethics": "Communication & Ethics",
+  "financial-system-markets": "Financial System & Markets", "financial-instruments-derivatives": "Bonds, Derivatives & AIF",
+  "corporate-finance-valuation": "Corporate Finance & Valuation", "fiscal-monetary-finance": "Fiscal Policy & External Sector",
+  "cost-classification-sheet": "Cost Classification & Sheet", "costing-methods": "Costing Methods",
+  "standard-costing-variance": "Standard Costing & Variance", "lean-quality-costing": "Lean, JIT, TPM & Quality",
+  "incorporation-share-capital": "Public Offer & Share Capital", "directors-board-meetings": "Directors & Board Meetings",
+  "dividends-accounts-audit": "Dividends, Accounts & Audit", "nclt-winding-up": "NCLT, Appeals & Winding Up",
+  "microeconomics": "Microeconomics", "macroeconomics": "Macroeconomics",
+  "international-trade-bop": "International Trade & BoP", "indian-economy-growth": "Indian Economy & Growth",
+  "matrices-determinants": "Matrices & Determinants", "calculus": "Calculus",
+  "inverse-trigonometry": "Inverse Trigonometry", "conic-sections": "Conic Sections",
+  "vectors-3d": "Vectors & 3D Geometry", "binomial-theorem": "Binomial Theorem"
 };
 const SUB_LABELS = {
   "number-series-missing-wrong": "Missing / Wrong Number Series", "simplification-approximation": "Simplification & Approximation",
@@ -861,11 +885,12 @@ const FAMILY_LABELS = { cat: "CAT", xat: "XAT", snap: "SNAP", sbi: "SBI", "ibps-
 const POST_LABELS = { clerk: "Clerk", po: "PO", "grade-a": "Grade A", "grade-b": "Grade B", assistant: "Assistant", combined: "Combined GA" };
 const STAGE_LABELS = { pre: "Prelims", mains: "Mains", full: "Full Paper", sectional: "Sectional / Drill" };
 const EXAM_LABELS = {
-  cat: "CAT", xat: "XAT", snap: "SNAP",
+  cat: "CAT", xat: "XAT", snap: "SNAP", pgdba: "PGDBA",
   "sbi-clerk": "SBI Clerk", "sbi-po": "SBI PO",
   "ibps-clerk": "IBPS Clerk", "ibps-po": "IBPS PO",
   "ibps-rrb-clerk": "IBPS RRB Clerk", "ibps-rrb-po": "IBPS RRB PO", "ibps-rrb": "IBPS RRB (Combined GA)",
-  "rbi-grade-a": "RBI Grade A", "rbi-grade-b": "RBI Grade B", "rbi-assistant": "RBI Assistant"
+  "rbi-grade-a": "RBI Grade A", "rbi-grade-b": "RBI Grade B", "rbi-assistant": "RBI Assistant",
+  "sebi-grade-a": "SEBI Grade A"
 };
 const fmtExam = e => {
   if (!e || e === "ALL") return "All Exams";
@@ -1024,7 +1049,7 @@ function syncExamChips() {
 }
 function populateExams() {
   if (examOptionsPopulated) return;
-  const order = ["cat", "xat", "snap", "sbi-clerk", "sbi-po", "ibps-clerk", "ibps-po", "ibps-rrb-clerk", "ibps-rrb-po", "rbi-grade-a"];
+  const order = ["cat", "xat", "snap", "pgdba", "sbi-clerk", "sbi-po", "ibps-clerk", "ibps-po", "ibps-rrb-clerk", "ibps-rrb-po", "rbi-assistant", "rbi-grade-b", "rbi-grade-a", "sebi-grade-a"];
   const found = new Set();
   Object.values((topicIndex && topicIndex.papers) || {}).forEach(pm => { if (pm.e) found.add(pm.e); });
   if (!found.size) Object.values(hydratedTopics || {}).forEach(t => (t.refs || []).forEach(r => { if (r.exam) found.add(r.exam); }));
@@ -1708,7 +1733,7 @@ function finishDrill() {
   if (subEmbed && !subEmbed.getAttribute("src") && subEmbed.dataset.src) subEmbed.setAttribute("src", subEmbed.dataset.src);
   $("btnShareDrill").textContent = "Share score";
   $("btnShareDrill").onclick = () => {
-    const uCnt = (topicIndex && topicIndex.uniqueQuestions) ? topicIndex.uniqueQuestions.toLocaleString("en-IN") : "8,312";
+    const uCnt = (topicIndex && topicIndex.uniqueQuestions) ? topicIndex.uniqueQuestions.toLocaleString("en-IN") : "22,858";
     const txt = `I scored ${ok}/${drill.items.length} (${acc}% accuracy) on a Topic Drill on Matter That Thinks — free ${uCnt} Q mock & drill portal: https://matterthathinks.github.io/openprep/mock-tests/topic-drill.html`;
     const done = () => { $("btnShareDrill").textContent = "Copied!"; setTimeout(() => { $("btnShareDrill").textContent = "Share score"; }, 1800); };
     if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(done).catch(done);

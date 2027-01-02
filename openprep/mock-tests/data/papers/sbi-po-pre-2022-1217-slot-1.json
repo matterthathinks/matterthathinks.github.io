@@ -1,0 +1,3022 @@
+{
+  "id": "sbi-po-pre-2022-1217-slot-1",
+  "exam": "sbi-po",
+  "family": "sbi",
+  "post": "po",
+  "stage": "pre",
+  "kind": "pyq",
+  "examType": "SBI PO",
+  "year": 2022,
+  "date": "2022-12-17",
+  "slot": "slot-1",
+  "title": "SBI PO Prelims 2022 (17 Dec, Shift 1)",
+  "shortTitle": "SBI PO Pre 2022 · 17 Dec S1",
+  "durationMinutes": 60,
+  "totalMarks": 100,
+  "markingScheme": "+1 / −0.25",
+  "hasOfficialKey": false,
+  "sections": [
+    {
+      "id": "en",
+      "name": "English Language",
+      "durationMinutes": 20,
+      "passages": [
+        {
+          "id": "en-p1",
+          "title": "Directions (1–9): Reading Comprehension — Russia–Ukraine War & Global Food Supply",
+          "text": "<p>There is widespread international concern that Russia’s war will provoke a global food crisis similar to, or worse than, that faced in 2007 and 2008. The war comes at a time when the global food system was already struggling to feed its growing population in a sustainable way, under the pressure caused by climate change and the Covid-19 pandemic. Russia and Ukraine are key agricultural players, together exporting nearly 12% of food calories traded globally. They are major providers of basic agro-commodities, including wheat, maize and sunflower oil, and Russia is the world’s top exporter of fertilisers. The global supply chain will get impacted until Russia and Ukraine <strong>retreat</strong> and end the war.</p><p>The war’s impact on global food supply centred on three factors. First is a significant reduction in exports and production of essential commodities from both countries, caused by the war and not the economic sanctions imposed on Russia, which, intentionally, did not target the agricultural sector. Overall, the European Commission estimates that ‘up to 25 million tonnes of wheat would need to be substituted to meet worldwide food needs in the current and the next season.’ Second factor is a global spike in prices of food supplies and inputs needed for agri-food production, which were already at record levels before the war. The war has further <strong>pushed</strong> the prices up. Third factor is the international response to the above, which could either amplify the effects of the crisis (mainly by uncoordinated export bans) or mitigate them (applying lessons learnt from the 2007–2008 food crisis). A number of countries, other than Russia and Ukraine, have already imposed or announced their intention to impose some control over exports of essential agricultural commodities, including Egypt, Argentina, Indonesia, Serbia, Turkey and, in the EU, Hungary. We should <strong>keep</strong> this in our mind that the long duration of war will make the global situation irrecoverable.</p>"
+        },
+        {
+          "id": "en-p2",
+          "title": "Directions (25–30): Cloze Test — Environmental Challenges & Landscape Restoration",
+          "text": "<p>As the pandemic made its mark in 2022, the planet ________<strong>(25)</strong>________ a series of growing environmental challenges. At the UN, the struggles of farmers and the global food system, the ________<strong>(26)</strong>________ loss of biodiversity, and the ever-heating planet dominated the agenda, culminating at November’s COP26 climate conference. This challenge is especially ________<strong>(27)</strong>________ in India, where more than 700 million people depend on forests and agriculture for their sustenance. More than 85% of them are small and marginal landholders, leaving them especially ________<strong>(28)</strong>________ as the climate changes the world around them. Fortunately, pioneers across India are deploying a set of techniques, known as landscape restoration, that can ________<strong>(29)</strong>________ damaged ecosystems and ________<strong>(30)</strong>________ biodiversity.</p>"
+        }
+      ],
+      "questions": [
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__en-01",
+          "passageId": "en-p1",
+          "type": "mcq",
+          "text": "What can be said about the impact of Russia and Ukraine’s war on the global food system?",
+          "image": null,
+          "options": [
+            "Only Russia and Ukraine are experiencing a shortage of food supply.",
+            "The war is affecting not only the global food system but polluting groundwater also.",
+            "The war is further worsening an already battered global food system.",
+            "Global food supply is unaffected by the war but has some impacts of Covid-19.",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "primaryTopic": "detail-fact",
+          "topic": "detail-fact",
+          "subtopic": "specific-detail",
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Paragraph 1 states the system was already struggling under climate change and Covid-19, and the war threatens to provoke a crisis like or worse than 2007–08. Hence <strong>(c)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__en-02",
+          "passageId": "en-p1",
+          "type": "mcq",
+          "text": "What can be inferred about Russia and Ukraine’s contribution to the global food trade?",
+          "image": null,
+          "options": [
+            "A major part of basic agro-commodities supply comes from both countries.",
+            "Russia and Ukraine both export approximately 12% of food calories traded globally.",
+            "Ukraine alone meets more than half of the global demand for wheat, maize, and rice.",
+            "All of these",
+            "Only (a) and (b)"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "primaryTopic": "inference",
+          "topic": "inference",
+          "subtopic": "author-agree",
+          "topics": [
+            "inference"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Paragraph 1 explicitly confirms (a) major providers of wheat, maize, sunflower oil, and (b) together export nearly 12% of traded food calories. (c) is unsupported. Hence <strong>(e)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__en-03",
+          "passageId": "en-p1",
+          "type": "mcq",
+          "text": "According to the European Commission, what action should be taken to meet global food demand for the current and the next year?",
+          "image": null,
+          "options": [
+            "Wheat-oriented farming should be the priority from now onwards.",
+            "To persuade Russia not to halt the supply of wheat and rice.",
+            "Up to 25 million tonnes of wheat would need to be substituted.",
+            "Mitigating the various tax rates to facilitate the global supply chain.",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "primaryTopic": "detail-fact",
+          "topic": "detail-fact",
+          "subtopic": "specific-detail",
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Directly stated in paragraph 2: ‘up to 25 million tonnes of wheat would need to be substituted…’. Hence <strong>(c)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__en-04",
+          "passageId": "en-p1",
+          "type": "mcq",
+          "text": "Which of the following statements mentions the first factor that affects the global food supply?",
+          "image": null,
+          "options": [
+            "Damage of basic agro-commodities in Ukraine due to Russia’s invasion.",
+            "Financial sanctions imposed on Russia by developed as well as developing countries.",
+            "Decline in exports and production of essential goods from Ukraine and Russia due to war.",
+            "Disruption in global supply chain of agricultural inputs such as fertilizers and chemicals",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "primaryTopic": "detail-fact",
+          "topic": "detail-fact",
+          "subtopic": "specific-detail",
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "First factor = significant reduction in exports and production of essential commodities from both countries caused by the war. Hence <strong>(c)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__en-05",
+          "passageId": "en-p1",
+          "type": "mcq",
+          "text": "What is/are the possible consequence(s) of international response to the rise in price and decrease in food supply from Russia?",
+          "image": null,
+          "options": [
+            "There will be a huge difference in the prices of the same commodities in different countries.",
+            "The effects of food crises would be aggravated mainly because of uncoordinated export bans.",
+            "The number of cases of starvation and malnutrition will rise sharply throughout the world.",
+            "Experience in tackling food crises would help in mitigating the effects of current food crisis.",
+            "Both (b) and (d)"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "primaryTopic": "detail-fact",
+          "topic": "detail-fact",
+          "subtopic": "specific-detail",
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Paragraph 2 says international response could amplify the crisis (uncoordinated export bans → b) or mitigate it (lessons from 2007–08 → d). Hence <strong>(e)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__en-06",
+          "passageId": "en-p1",
+          "type": "mcq",
+          "text": "Which statement(s) is/are <strong>FALSE</strong> as per the passage?<br>(i) Many countries intend to impose control over exports of essential agricultural commodities.<br>(ii) Food prices and agricultural input prices have declined due to the Russia–Ukraine war.<br>(iii) The world has already experienced a global food crisis in 2007–2008.",
+          "image": null,
+          "options": [
+            "Only (i)",
+            "Both (ii) & (iii)",
+            "Only (ii)",
+            "Both (i) & (ii)",
+            "Only (iii)"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "primaryTopic": "detail-fact",
+          "topic": "detail-fact",
+          "subtopic": "true-false-rc",
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "(ii) is FALSE — prices spiked and were pushed <em>further up</em>, not down. (i) and (iii) are true. Hence <strong>(c)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__en-07",
+          "passageId": "en-p1",
+          "type": "mcq",
+          "text": "Which statement(s) correctly use the word <strong>keep</strong>?<br>(i) Always keep hard to fulfill your dreams.<br>(ii) Doctors recommended medicines that keep aches and pains at bay.<br>(iii) I promised him to keep his personal matter a secret.",
+          "image": null,
+          "options": [
+            "Both (ii) & (iii)",
+            "Only (i)",
+            "Only (ii)",
+            "Both (i) & (ii)",
+            "Only (iii)"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "reading-comprehension",
+          "primaryTopic": "detail-fact",
+          "topic": "detail-fact",
+          "subtopic": "vocab-in-context",
+          "topics": [
+            "detail-fact"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "(ii) ‘keep … at bay’ and (iii) ‘keep … a secret’ are idiomatic and correct. (i) is ungrammatical (‘keep trying hard’). Hence <strong>(a)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__en-08",
+          "passageId": "en-p1",
+          "type": "mcq",
+          "text": "Antonym of <strong>retreat</strong> as used in the passage:",
+          "image": null,
+          "options": [
+            "engage",
+            "bolster",
+            "arduous",
+            "withdraw",
+            "None of these"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "primaryTopic": "synonyms-antonyms",
+          "topic": "synonyms-antonyms",
+          "subtopic": "contextual-antonym",
+          "topics": [
+            "synonyms-antonyms"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Retreat</strong> = withdraw/pull back; opposite in war context = <strong>engage</strong>. Hence <strong>(a)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__en-09",
+          "passageId": "en-p1",
+          "type": "mcq",
+          "text": "Synonym of <strong>pushed</strong> as used in the passage:",
+          "image": null,
+          "options": [
+            "jerk",
+            "ambit",
+            "propel",
+            "collapse",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "primaryTopic": "synonyms-antonyms",
+          "topic": "synonyms-antonyms",
+          "subtopic": "contextual-synonym",
+          "topics": [
+            "synonyms-antonyms"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Pushed</strong> (drove upward) ≈ <strong>propel</strong>. Hence <strong>(c)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__en-10",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Replace the bold phrase if needed:<br>Water overuse is a huge issue that <strong>a lot of peoples are</strong> dealing with.",
+          "image": null,
+          "options": [
+            "a lot of people is",
+            "lot of people have",
+            "a lot of people are",
+            "a lot of people had",
+            "No improvement required"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "primaryTopic": "sentence-improvement",
+          "topic": "sentence-improvement",
+          "subtopic": "phrase-replacement",
+          "topics": [
+            "sentence-improvement"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "‘People’ is already plural (no ‘s’ unless referring to nations/ethnic groups) and takes plural verb ‘are’ → <strong>a lot of people are</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__en-11",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Replace the bold phrase if needed:<br><strong>Teams made up of</strong> a number of instructors working together are crucial in fostering creativity.",
+          "image": null,
+          "options": [
+            "Teams make up of",
+            "Team made up in",
+            "Teams made up by",
+            "Team making up of",
+            "No improvement required"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "primaryTopic": "sentence-improvement",
+          "topic": "sentence-improvement",
+          "subtopic": "phrase-replacement",
+          "topics": [
+            "sentence-improvement"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Plural ‘Teams’ matches verb ‘are’; ‘made up of’ is the exact passive idiom → <strong>No improvement required</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__en-12",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Replace the bold phrase if needed:<br>He was promoted to the rank of major <strong>in recognising of his</strong> valour during the battle.",
+          "image": null,
+          "options": [
+            "with recognising of his",
+            "in recognition of his",
+            "in recognising to its",
+            "on recognition to his",
+            "No improvement required"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "primaryTopic": "sentence-improvement",
+          "topic": "sentence-improvement",
+          "subtopic": "phrase-replacement",
+          "topics": [
+            "sentence-improvement"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Standard idiom: <strong>in recognition of his</strong> valour. Hence <strong>(b)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__en-13",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Replace the bold phrase if needed:<br>Every <strong>individual have rights which</strong> must never be taken away.",
+          "image": null,
+          "options": [
+            "individuals has rights which",
+            "individual had rights that",
+            "individual has rights which",
+            "individuals have rights that",
+            "No improvement required"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "primaryTopic": "sentence-improvement",
+          "topic": "sentence-improvement",
+          "subtopic": "phrase-replacement",
+          "topics": [
+            "sentence-improvement"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "‘Every’ takes a singular noun and singular verb → <strong>individual has rights which</strong>. Hence <strong>(c)</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__en-14",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Find the error:<br>India continues to face (A)/ several inherent challenges (B)/ to the realm of sustainable (C)/ consumption and production. (D)",
+          "image": null,
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "No error"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "primaryTopic": "error-spotting",
+          "topic": "error-spotting",
+          "subtopic": "prepositions",
+          "topics": [
+            "error-spotting"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Error in <strong>(C)</strong>: ‘<em>to</em> the realm of’ → ‘<strong>in</strong> the realm of’."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__en-15",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Find the error:<br>Poorest citizens of a (A)/ country frequently bear (B)/ the burden of the costs (C)/ associated with development. (D)",
+          "image": null,
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "No error"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "primaryTopic": "error-spotting",
+          "topic": "error-spotting",
+          "subtopic": "articles",
+          "topics": [
+            "error-spotting"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Error in <strong>(A)</strong>: superlative requires ‘<strong>The</strong> poorest citizens’."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__en-16",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Find the error:<br>Migration and environmental (A)/ changes are deeply interconnected (B)/ processes, intimately linked (C)/ to development pathways. (D)",
+          "image": null,
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "No error"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "primaryTopic": "error-spotting",
+          "topic": "error-spotting",
+          "subtopic": "subject-verb",
+          "topics": [
+            "error-spotting"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Grammatically correct throughout → <strong>No error</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__en-17",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Find the error:<br>Women remaining in vulnerable (A)/ environments facing social and (B)/ economic challenges are having an (C)/ impact on its empowerment. (D)",
+          "image": null,
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "No error"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "primaryTopic": "error-spotting",
+          "topic": "error-spotting",
+          "subtopic": "pronouns",
+          "topics": [
+            "error-spotting"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Error in <strong>(D)</strong>: plural antecedent ‘Women’ takes plural possessive ‘<strong>their</strong> empowerment’ (not ‘its’)."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__en-18",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Find the error:<br>As a result of societal and (A)/ economic obstacles, women (B)/ continue to been marginalized and (C)/ live in hazardous conditions. (D)",
+          "image": null,
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "No error"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "grammar",
+          "primaryTopic": "error-spotting",
+          "topic": "error-spotting",
+          "subtopic": "tenses",
+          "topics": [
+            "error-spotting"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Error in <strong>(C)</strong>: passive infinitive is ‘to <strong>be</strong> marginalized’ (not ‘to been’)."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__en-19",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Rearrange the four phrases:<br>India operates the widest spectrum of (A)/ social security schemes which cater (B)/ people than any other country (C)/ to the largest number of (D)",
+          "image": null,
+          "options": [
+            "DABC",
+            "ABDC",
+            "CADB",
+            "ACBD",
+            "No rearrangement required"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "primaryTopic": "para-jumbles",
+          "topic": "para-jumbles",
+          "subtopic": "sentence-rearrangement",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>ABDC:</strong> ‘…which cater (B) to the largest number of (D) people than any other country (C).’"
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__en-20",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Rearrange the four phrases:<br>on the health security front, (A)/ there is the Ayushman Bharat Scheme (B)/ over a million beneficiaries (C)/ of the central government with (D)",
+          "image": null,
+          "options": [
+            "BDAC",
+            "ACBD",
+            "ABDC",
+            "DABC",
+            "No rearrangement required"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "primaryTopic": "para-jumbles",
+          "topic": "para-jumbles",
+          "subtopic": "sentence-rearrangement",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>ABDC:</strong> ‘On the health security front, (A) there is the Ayushman Bharat Scheme (B) of the central government with (D) over a million beneficiaries (C).’"
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__en-21",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Word swap:<br>The BRICS provides an appropriate <strong>shape (A)</strong> model suitable for the 21st century where a <strong>dominated (B)</strong> group of states <strong>narrow (C)</strong> by one power will not <strong>governance (D)</strong> the agenda.",
+          "image": null,
+          "options": [
+            "B-C",
+            "A-B",
+            "A-D & B-C",
+            "A-C & B-D",
+            "No replacement required"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "primaryTopic": "para-jumbles",
+          "topic": "para-jumbles",
+          "subtopic": "word-swap",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "‘appropriate <strong>governance</strong> model … a <strong>narrow</strong> group … <strong>dominated</strong> by one power will not <strong>shape</strong> the agenda.’ Swap <strong>A-D &amp; B-C</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__en-22",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Word swap:<br>A <strong>lead (A)</strong> to exchange experiences on societal <strong>benefits (B)</strong> and growth as complementary goals would <strong>forum (C)</strong> to fresh thinking on <strong>employment (D)</strong> and the environment.",
+          "image": null,
+          "options": [
+            "B-C",
+            "A-B & C-D",
+            "A-C",
+            "A-C & B-D",
+            "No replacement required"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "primaryTopic": "para-jumbles",
+          "topic": "para-jumbles",
+          "subtopic": "word-swap",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "‘A <strong>forum</strong> to exchange experiences … would <strong>lead</strong> to fresh thinking…’. Swap <strong>A-C</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__en-23",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Word swap:<br>Harnessing the <strong>potential (A)</strong> of the digital revolution requires <strong>redefining (B)</strong> digital access that goes beyond physical <strong>connectivity (C)</strong> to share specific <strong>opportunities (D)</strong> available.",
+          "image": null,
+          "options": [
+            "B-C",
+            "A-B",
+            "A-B & C-D",
+            "A-C & B-D",
+            "No replacement required"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "primaryTopic": "para-jumbles",
+          "topic": "para-jumbles",
+          "subtopic": "word-swap",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "All four highlighted words are correctly placed → <strong>No replacement required</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__en-24",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Word swap:<br>The Senate passed a bill that <strong>investment (A)</strong> the largest <strong>represents (B)</strong> ever made in the United States to advance <strong>rebate (C)</strong> energy and provide middle-class people with a tax <strong>sustainable (D)</strong>.",
+          "image": null,
+          "options": [
+            "B-C",
+            "A-B & C-D",
+            "A-B",
+            "A-C & B-D",
+            "No replacement required"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "para-logic",
+          "primaryTopic": "para-jumbles",
+          "topic": "para-jumbles",
+          "subtopic": "word-swap",
+          "topics": [
+            "para-jumbles"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "‘…that <strong>represents</strong> the largest <strong>investment</strong> … advance <strong>sustainable</strong> energy … tax <strong>rebate</strong>.’ Swap <strong>A-B &amp; C-D</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__en-25",
+          "passageId": "en-p2",
+          "type": "mcq",
+          "text": "Blank (25):",
+          "image": null,
+          "options": [
+            "endured",
+            "evaded",
+            "relished",
+            "adored",
+            "deified"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "primaryTopic": "cloze-test",
+          "topic": "cloze-test",
+          "subtopic": "multi-blank-cloze",
+          "topics": [
+            "cloze-test"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "The planet <strong>endured</strong> (suffered through) growing environmental challenges."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__en-26",
+          "passageId": "en-p2",
+          "type": "mcq",
+          "text": "Blank (26):",
+          "image": null,
+          "options": [
+            "propitious",
+            "felicitous",
+            "congruous",
+            "precipitous",
+            "auspicious"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "primaryTopic": "cloze-test",
+          "topic": "cloze-test",
+          "subtopic": "multi-blank-cloze",
+          "topics": [
+            "cloze-test"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Precipitous</strong> = dangerously steep/rapid loss of biodiversity (the other four are positive!)."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__en-27",
+          "passageId": "en-p2",
+          "type": "mcq",
+          "text": "Blank (27):",
+          "image": null,
+          "options": [
+            "affable",
+            "genial",
+            "stark",
+            "embark",
+            "ornate"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "primaryTopic": "cloze-test",
+          "topic": "cloze-test",
+          "subtopic": "multi-blank-cloze",
+          "topics": [
+            "cloze-test"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "The challenge is especially <strong>stark</strong> (severe/bluntly apparent) in India."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__en-28",
+          "passageId": "en-p2",
+          "type": "mcq",
+          "text": "Blank (28):",
+          "image": null,
+          "options": [
+            "fortified",
+            "exposed",
+            "shielded",
+            "annexed",
+            "braced"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "primaryTopic": "cloze-test",
+          "topic": "cloze-test",
+          "subtopic": "multi-blank-cloze",
+          "topics": [
+            "cloze-test"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Small and marginal landholders are left especially <strong>exposed</strong> (vulnerable) to climate change."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__en-29",
+          "passageId": "en-p2",
+          "type": "mcq",
+          "text": "Blank (29):",
+          "image": null,
+          "options": [
+            "undermine",
+            "recuperate",
+            "perforate",
+            "vanquish",
+            "interlude"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "primaryTopic": "cloze-test",
+          "topic": "cloze-test",
+          "subtopic": "multi-blank-cloze",
+          "topics": [
+            "cloze-test"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Landscape restoration helps <strong>recuperate</strong> (recover/restore) damaged ecosystems."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__en-30",
+          "passageId": "en-p2",
+          "type": "mcq",
+          "text": "Blank (30):",
+          "image": null,
+          "options": [
+            "improve",
+            "rectify",
+            "resolve",
+            "disapprove",
+            "engage"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "english",
+          "chapter": "vocabulary",
+          "primaryTopic": "cloze-test",
+          "topic": "cloze-test",
+          "subtopic": "multi-blank-cloze",
+          "topics": [
+            "cloze-test"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Restoration can recuperate ecosystems and <strong>improve</strong> biodiversity."
+        }
+      ]
+    },
+    {
+      "id": "qa",
+      "name": "Quantitative Aptitude",
+      "durationMinutes": 20,
+      "passages": [
+        {
+          "id": "qa-p1",
+          "title": "Directions (31–35): Line Graph — Items (P + Q) & Q Dispatched (Warehouses A–D)",
+          "text": "<p>The line graph shows total quantities of items (P + Q) dispatched and quantities of item Q dispatched from four warehouses (A, B, C, D) in March.</p><div style=\"overflow-x:auto;margin:10px 0;\"><svg viewBox=\"0 0 520 255\" style=\"width:100%;max-width:520px;height:auto;display:block;margin:auto;\" role=\"img\" aria-label=\"Items Dispatched from Warehouses (March)\"><text x=\"260\" y=\"17\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">Items Dispatched from Warehouses (March)</text><line x1=\"48\" y1=\"199.0\" x2=\"498\" y2=\"199.0\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/><text x=\"41\" y=\"202.5\" text-anchor=\"end\" font-size=\"10.5\" fill=\"currentColor\">0</text><line x1=\"48\" y1=\"174.9\" x2=\"498\" y2=\"174.9\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/><text x=\"41\" y=\"178.4\" text-anchor=\"end\" font-size=\"10.5\" fill=\"currentColor\">100</text><line x1=\"48\" y1=\"150.7\" x2=\"498\" y2=\"150.7\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/><text x=\"41\" y=\"154.2\" text-anchor=\"end\" font-size=\"10.5\" fill=\"currentColor\">200</text><line x1=\"48\" y1=\"126.6\" x2=\"498\" y2=\"126.6\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/><text x=\"41\" y=\"130.1\" text-anchor=\"end\" font-size=\"10.5\" fill=\"currentColor\">300</text><line x1=\"48\" y1=\"102.4\" x2=\"498\" y2=\"102.4\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/><text x=\"41\" y=\"105.9\" text-anchor=\"end\" font-size=\"10.5\" fill=\"currentColor\">400</text><line x1=\"48\" y1=\"78.3\" x2=\"498\" y2=\"78.3\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/><text x=\"41\" y=\"81.8\" text-anchor=\"end\" font-size=\"10.5\" fill=\"currentColor\">500</text><line x1=\"48\" y1=\"54.1\" x2=\"498\" y2=\"54.1\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/><text x=\"41\" y=\"57.6\" text-anchor=\"end\" font-size=\"10.5\" fill=\"currentColor\">600</text><line x1=\"48\" y1=\"30.0\" x2=\"498\" y2=\"30.0\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/><text x=\"41\" y=\"33.5\" text-anchor=\"end\" font-size=\"10.5\" fill=\"currentColor\">700</text><text x=\"104.2\" y=\"215\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"currentColor\">A</text><text x=\"216.8\" y=\"215\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"currentColor\">B</text><text x=\"329.2\" y=\"215\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"currentColor\">C</text><text x=\"441.8\" y=\"215\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"currentColor\">D</text><polyline fill=\"none\" stroke=\"#0284c7\" stroke-width=\"2.4\" points=\"104.2,83.1 216.8,63.8 329.2,121.7 441.8,44.5\"/><circle cx=\"104.2\" cy=\"83.1\" r=\"4\" fill=\"#0284c7\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.3\"/><text x=\"104.2\" y=\"74.1\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0284c7\">480</text><circle cx=\"216.8\" cy=\"63.8\" r=\"4\" fill=\"#0284c7\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.3\"/><text x=\"216.8\" y=\"54.8\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0284c7\">560</text><circle cx=\"329.2\" cy=\"121.7\" r=\"4\" fill=\"#0284c7\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.3\"/><text x=\"329.2\" y=\"112.7\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0284c7\">320</text><circle cx=\"441.8\" cy=\"44.5\" r=\"4\" fill=\"#0284c7\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.3\"/><text x=\"441.8\" y=\"35.5\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0284c7\">640</text><polyline fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\" points=\"104.2,145.9 216.8,107.3 329.2,155.5 441.8,121.7\"/><circle cx=\"104.2\" cy=\"145.9\" r=\"4\" fill=\"#dc2626\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.3\"/><text x=\"104.2\" y=\"160.9\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">220</text><circle cx=\"216.8\" cy=\"107.3\" r=\"4\" fill=\"#dc2626\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.3\"/><text x=\"216.8\" y=\"122.3\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">380</text><circle cx=\"329.2\" cy=\"155.5\" r=\"4\" fill=\"#dc2626\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.3\"/><text x=\"329.2\" y=\"170.5\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">180</text><circle cx=\"441.8\" cy=\"121.7\" r=\"4\" fill=\"#dc2626\" stroke=\"var(--bg-card,#fff)\" stroke-width=\"1.3\"/><text x=\"441.8\" y=\"136.7\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">320</text><line x1=\"140\" y1=\"241\" x2=\"158\" y2=\"241\" stroke=\"#0284c7\" stroke-width=\"3\"/><text x=\"164\" y=\"245\" font-size=\"10.5\" fill=\"currentColor\">Total (P + Q)</text><line x1=\"300\" y1=\"241\" x2=\"318\" y2=\"241\" stroke=\"#dc2626\" stroke-width=\"3\"/><text x=\"324\" y=\"245\" font-size=\"10.5\" fill=\"currentColor\">Item Q</text></svg></div>"
+        },
+        {
+          "id": "qa-p2",
+          "title": "Directions (46–50): Table — Park Visitors (Adults & Children)",
+          "text": "<p>The table shows total people (Adult + Children), total adult males, and the ratio of adult males to adult females across four parks in a week. <em>Note:</em> Adult = Male + Female; total adult males across all 4 parks = <strong>2700</strong>.</p><div style='overflow-x:auto;margin:8px 0;'><table class='data-tbl'><thead><tr><th>Parks</th><th>Total people (Adult + Children)</th><th>Total males</th><th>Male : Female (Adult)</th></tr></thead><tbody><tr><td><strong>A</strong></td><td>2200</td><td>80P</td><td>—</td></tr><tr><td><strong>B</strong></td><td>1440</td><td>40P</td><td>—</td></tr><tr><td><strong>C</strong></td><td>1200</td><td>45P</td><td>9 : 4</td></tr><tr><td><strong>D</strong></td><td>480</td><td>15P</td><td>5 : 3</td></tr></tbody></table></div>"
+        },
+        {
+          "id": "qa-p3",
+          "title": "Directions (51–54): Caselet — Music Preferences (Society A)",
+          "text": "<p>In society A, people like three types of music — Jazz, Rock &amp; Folk. Ratio of only Jazz to only Rock = 4 : 3. All three = 15. Only Folk = 50. Total Jazz = 140. Both Jazz &amp; Folk (only) = 20. Both Rock &amp; Folk (only) = 50% more than both Jazz &amp; Folk. Both Jazz &amp; Rock (only) = average of both Jazz &amp; Folk and both Rock &amp; Folk.</p>"
+        }
+      ],
+      "questions": [
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__qa-31",
+          "passageId": "qa-p1",
+          "type": "mcq",
+          "text": "Find the ratio of total number of item P dispatched from D and A together to that of B and C together.",
+          "image": null,
+          "options": [
+            "17:21",
+            "29:16",
+            "11:24",
+            "35:18",
+            "13:21"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "bar-line-pie",
+          "topic": "bar-line-pie",
+          "subtopic": "line-chart",
+          "topics": [
+            "bar-line-pie",
+            "ratio-proportion"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "March: A(P=260, Q=220), B(P=180, Q=380), C(P=140, Q=180), D(P=320, Q=320).<br>(P<sub>D</sub>+P<sub>A</sub>) : (P<sub>B</sub>+P<sub>C</sub>) = (320+260) : (180+140) = 580 : 320 = <strong>29 : 16</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__qa-32",
+          "passageId": "qa-p1",
+          "type": "mcq",
+          "text": "Total number of item Q dispatched from A is what percent of the average number of item P dispatched from B and D?",
+          "image": null,
+          "options": [
+            "88%",
+            "55%",
+            "29%",
+            "75%",
+            "120%"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "bar-line-pie",
+          "topic": "bar-line-pie",
+          "subtopic": "line-chart",
+          "topics": [
+            "bar-line-pie",
+            "percentages",
+            "averages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Q<sub>A</sub> = 220; avg(P<sub>B</sub>, P<sub>D</sub>) = (180+320)/2 = 250.<br>220/250 × 100 = <strong>88%</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__qa-33",
+          "passageId": "qa-p1",
+          "type": "mcq",
+          "text": "Item Q dispatched from C in Feb is 20% less than item P dispatched from A in March. Ratio of item P dispatched from C in March to Feb is 5 : 4. Find total (P + Q) dispatched from C in Feb.",
+          "image": null,
+          "options": [
+            "345",
+            "360",
+            "310",
+            "335",
+            "320"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "bar-line-pie",
+          "topic": "bar-line-pie",
+          "subtopic": "line-chart",
+          "topics": [
+            "bar-line-pie",
+            "percentages",
+            "ratio-proportion"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Q<sub>C,Feb</sub> = 0.8 × 260 = 208. P<sub>C,Feb</sub> = 140 × 4/5 = 112.<br>Total = 208 + 112 = <strong>320</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__qa-34",
+          "passageId": "qa-p1",
+          "type": "mcq",
+          "text": "If item P dispatched from E is 40% more than item Q from D, find how much more/less item Q from B is than item P from E.",
+          "image": null,
+          "options": [
+            "69",
+            "62",
+            "66",
+            "68",
+            "72"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "bar-line-pie",
+          "topic": "bar-line-pie",
+          "subtopic": "line-chart",
+          "topics": [
+            "bar-line-pie",
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "P<sub>E</sub> = 1.4 × 320 = 448; Q<sub>B</sub> = 380.<br>Difference = 448 − 380 = <strong>68</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__qa-35",
+          "passageId": "qa-p1",
+          "type": "mcq",
+          "text": "Item Q dispatched from B is what percent (approx.) more/less than item P dispatched from C?",
+          "image": null,
+          "options": [
+            "177%",
+            "171%",
+            "189%",
+            "190%",
+            "165%"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "bar-line-pie",
+          "topic": "bar-line-pie",
+          "subtopic": "line-chart",
+          "topics": [
+            "bar-line-pie",
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "(380 − 140)/140 × 100 = 240/140 × 100 = 171.43% ≈ <strong>171%</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__qa-36",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Approximate value:<br>120.03 ÷ <span class='frac'><span>5</span><span>8</span></span> of 24.08 × 3.95 = ?",
+          "image": null,
+          "options": [
+            "36",
+            "28",
+            "32",
+            "42",
+            "22"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "number-system",
+          "primaryTopic": "unit-last-digit",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "(5/8) of 24 = 15. 120 ÷ 15 × 4 = 8 × 4 = <strong>32</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__qa-37",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Approximate value:<br>?% of 750.03 + (14.99)<sup>2</sup> = (8.03)<sup>2</sup> + 356.01",
+          "image": null,
+          "options": [
+            "42",
+            "16",
+            "22",
+            "26",
+            "32"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "number-system",
+          "primaryTopic": "unit-last-digit",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "?% of 750 = 64 + 356 − 225 = 195 ⇒ ? = 195 / 7.5 = <strong>26</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__qa-38",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Approximate value:<br>? + 125.03% of 239.99 − (5.99)<sup>3</sup> = (11.93)<sup>2</sup>",
+          "image": null,
+          "options": [
+            "60",
+            "40",
+            "80",
+            "20",
+            "100"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "number-system",
+          "primaryTopic": "unit-last-digit",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "? + 300 − 216 = 144 ⇒ ? = 144 − 84 = <strong>60</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__qa-39",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Approximate value:<br><span class='frac'><span>840.03</span><span>?</span></span> + (7.99)<sup>3</sup> = 90.03% of 599.99 + ∛7.99",
+          "image": null,
+          "options": [
+            "31",
+            "28",
+            "37",
+            "24",
+            "20"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "number-system",
+          "primaryTopic": "unit-last-digit",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "840/? + 512 = 540 + 2 = 542 ⇒ 840/? = 30 ⇒ ? = <strong>28</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__qa-40",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Approximate value:<br>(189.97 × 48.03) ÷ (1368.02 ÷ 440.98) + 86.99% of 500.01 = ?<sup>3</sup>",
+          "image": null,
+          "options": [
+            "10",
+            "7",
+            "18",
+            "15",
+            "24"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "number-system",
+          "primaryTopic": "unit-last-digit",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "(190 × 48 × 441)/1368 + 435 = 2940 + 435 = 3375 = <strong>15<sup>3</sup></strong> ⇒ ? = <strong>15</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__qa-41",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Solve (I) and (II) to relate x and y:<br>I. 2x<sup>2</sup> + 10x + 12 = 0<br>II. y<sup>2</sup> + 10y + 25 = 0 <em>(typo ‘10x’ in source PDF corrected to ‘10y’)</em>",
+          "image": null,
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y or no relation"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "primaryTopic": "quadratics",
+          "topic": "quadratics",
+          "subtopic": "roots-discriminant",
+          "topics": [
+            "quadratics",
+            "inequalities"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "I: x<sup>2</sup>+5x+6=0 ⇒ x = −3, −2. II: (y+5)<sup>2</sup>=0 ⇒ y = −5. Clearly <strong>x &gt; y</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__qa-42",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Solve (I) and (II) to relate x and y:<br>I. x<sup>2</sup> − 8x + 15 = 0<br>II. 2y<sup>2</sup> − 5y − 3 = 0",
+          "image": null,
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y or no relation"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "primaryTopic": "quadratics",
+          "topic": "quadratics",
+          "subtopic": "roots-discriminant",
+          "topics": [
+            "quadratics",
+            "inequalities"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "I: x = 3, 5. II: y = −0.5, 3. Comparing all pairs: <strong>x ≥ y</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__qa-43",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Solve (I) and (II) to relate x and y:<br>I. 6x<sup>2</sup> + x − 15 = 0<br>II. 4y<sup>2</sup> − 24y + 35 = 0",
+          "image": null,
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y or no relation"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "primaryTopic": "quadratics",
+          "topic": "quadratics",
+          "subtopic": "roots-discriminant",
+          "topics": [
+            "quadratics",
+            "inequalities"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "I: x = −5/3, 3/2. II: y = 5/2, 7/2. Every x &lt; every y ⇒ <strong>x &lt; y</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__qa-44",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Solve (I) and (II) to relate x and y:<br>I. 5x<sup>2</sup> + 11x + 2 = 0<br>II. 4y<sup>2</sup> + 13y + 3 = 0",
+          "image": null,
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y or no relation"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "primaryTopic": "quadratics",
+          "topic": "quadratics",
+          "subtopic": "roots-discriminant",
+          "topics": [
+            "quadratics",
+            "inequalities"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "I: x = −2, −0.2. II: y = −3, −0.25. Ranges overlap (−0.2 &gt; −0.25 and −2 &lt; −0.25) ⇒ <strong>no relation</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__qa-45",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Solve (I) and (II) to relate x and y:<br>I. x<sup>2</sup> + 21x + 108 = 0<br>II. y<sup>2</sup> + 14y + 45 = 0",
+          "image": null,
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y or no relation"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "primaryTopic": "quadratics",
+          "topic": "quadratics",
+          "subtopic": "roots-discriminant",
+          "topics": [
+            "quadratics",
+            "inequalities"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "I: x = −12, −9. II: y = −9, −5. Clearly <strong>x ≤ y</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__qa-46",
+          "passageId": "qa-p2",
+          "type": "mcq",
+          "text": "If total females visiting park A are 255 more than total children visiting park C, find total children visiting park A.",
+          "image": null,
+          "options": [
+            "520",
+            "480",
+            "720",
+            "420",
+            "620"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "tables",
+          "topic": "tables",
+          "subtopic": "ratio-comparison-tables",
+          "topics": [
+            "tables"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "180P = 2700 ⇒ P = 15. Males: A=1200, B=600, C=675, D=225. C: F=300, Ch=225. D: F=135, Ch=120.<br>F<sub>A</sub> = 225 + 255 = 480 ⇒ Children(A) = 2200 − 1200 − 480 = <strong>520</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__qa-47",
+          "passageId": "qa-p2",
+          "type": "mcq",
+          "text": "If total females visiting park B are <span class='frac'><span>400</span><span>3</span></span>% more than total children visiting park D, find total children visiting park B are what percent more than total females visiting park C.",
+          "image": null,
+          "options": [
+            "86.66%",
+            "84.66%",
+            "88.66%",
+            "82.66%",
+            "90.66%"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "tables",
+          "topic": "tables",
+          "subtopic": "ratio-comparison-tables",
+          "topics": [
+            "tables",
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "F<sub>B</sub> = 120 × (1 + 4/3) = 280 ⇒ Children(B) = 1440 − 600 − 280 = 560.<br>% more over F<sub>C</sub> (300) = (560 − 300)/300 × 100 = <strong>86.66%</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__qa-48",
+          "passageId": "qa-p2",
+          "type": "mcq",
+          "text": "Find the ratio of total females visiting park D to total children visiting parks C and D together.",
+          "image": null,
+          "options": [
+            "9 : 22",
+            "9 : 23",
+            "9 : 25",
+            "3 : 7",
+            "9 : 31"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "tables",
+          "topic": "tables",
+          "subtopic": "ratio-comparison-tables",
+          "topics": [
+            "tables"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "F<sub>D</sub> = 135; Ch<sub>C</sub> + Ch<sub>D</sub> = 225 + 120 = 345.<br>Ratio = 135 : 345 = <strong>9 : 23</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__qa-49",
+          "passageId": "qa-p2",
+          "type": "mcq",
+          "text": "Find the difference between total males visiting parks C &amp; D together and total females visiting the same parks.",
+          "image": null,
+          "options": [
+            "525",
+            "435",
+            "565",
+            "465",
+            "555"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "tables",
+          "topic": "tables",
+          "subtopic": "ratio-comparison-tables",
+          "topics": [
+            "tables"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "(675 + 225) − (300 + 135) = 900 − 435 = <strong>465</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__qa-50",
+          "passageId": "qa-p2",
+          "type": "mcq",
+          "text": "If total females visiting park A are 40% more than park C and total females visiting park B are 115 more than total males visiting park D, find average children visiting parks A and B.",
+          "image": null,
+          "options": [
+            "560",
+            "440",
+            "480",
+            "520",
+            "540"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "primaryTopic": "tables",
+          "topic": "tables",
+          "subtopic": "ratio-comparison-tables",
+          "topics": [
+            "tables",
+            "averages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "F<sub>A</sub> = 1.4×300 = 420 ⇒ Ch<sub>A</sub> = 580. F<sub>B</sub> = 225+115 = 340 ⇒ Ch<sub>B</sub> = 500.<br>Avg = (580 + 500)/2 = <strong>540</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__qa-51",
+          "passageId": "qa-p3",
+          "type": "mcq",
+          "text": "Total people who like Rock music is what percent of total people who like only Folk music?",
+          "image": null,
+          "options": [
+            "260%",
+            "210%",
+            "180%",
+            "280%",
+            "150%"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "modern-maths",
+          "primaryTopic": "set-theory-venn",
+          "topic": "set-theory-venn",
+          "subtopic": "three-set-venn",
+          "topics": [
+            "set-theory-venn",
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Venn: only J=80, only R=60, only F=50; J∩F(only)=20, R∩F(only)=30, J∩R(only)=25; all 3=15.<br>Total Rock = 60 + 25 + 30 + 15 = 130. 130/50 × 100 = <strong>260%</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__qa-52",
+          "passageId": "qa-p3",
+          "type": "mcq",
+          "text": "Find the total number of people who like at most one type of music.",
+          "image": null,
+          "options": [
+            "90",
+            "175",
+            "100",
+            "125",
+            "190"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "modern-maths",
+          "primaryTopic": "set-theory-venn",
+          "topic": "set-theory-venn",
+          "subtopic": "three-set-venn",
+          "topics": [
+            "set-theory-venn"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "At most one = only J + only R + only F = 80 + 60 + 50 = <strong>190</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__qa-53",
+          "passageId": "qa-p3",
+          "type": "mcq",
+          "text": "Total people who like only Jazz music is how much more/less than total people who like at least two types of music?",
+          "image": null,
+          "options": [
+            "20",
+            "18",
+            "12",
+            "10",
+            "5"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "modern-maths",
+          "primaryTopic": "set-theory-venn",
+          "topic": "set-theory-venn",
+          "subtopic": "three-set-venn",
+          "topics": [
+            "set-theory-venn"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "At least two = 20 + 30 + 25 + 15 = 90. |80 − 90| = <strong>10</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__qa-54",
+          "passageId": "qa-p3",
+          "type": "mcq",
+          "text": "Find the ratio of people who like both Jazz &amp; Folk (only) to those who like both Rock &amp; Jazz (only).",
+          "image": null,
+          "options": [
+            "4:7",
+            "4:5",
+            "2:5",
+            "6:5",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "modern-maths",
+          "primaryTopic": "set-theory-venn",
+          "topic": "set-theory-venn",
+          "subtopic": "three-set-venn",
+          "topics": [
+            "set-theory-venn",
+            "ratio-proportion"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "20 : 25 = <strong>4 : 5</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__qa-55",
+          "passageId": null,
+          "type": "mcq",
+          "text": "A spends 10% of monthly income on rent, 20% of remaining on food, and 50% of remaining on travelling. If travelling − rent = Rs 13,000, find A’s monthly income.",
+          "image": null,
+          "options": [
+            "Rs. 40000",
+            "Rs. 50000",
+            "Rs. 30000",
+            "Rs. 20000",
+            "Rs. 55000"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "primaryTopic": "percentages",
+          "topic": "percentages",
+          "subtopic": "successive-change",
+          "topics": [
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Rent = 10%, Travelling = 0.9 × 0.8 × 0.5 = 36%. Diff = 26% = 13,000 ⇒ Income = <strong>Rs 50,000</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__qa-56",
+          "passageId": null,
+          "type": "mcq",
+          "text": "A container has 90 L milk and 18 L water. If X L of mixture is taken out and 6 L water added, the new ratio of milk to water becomes 5 : 2. Find X.",
+          "image": null,
+          "options": [
+            "36",
+            "24",
+            "72",
+            "90",
+            "18"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "primaryTopic": "mixtures-alligation",
+          "topic": "mixtures-alligation",
+          "subtopic": "repeated-replacement",
+          "topics": [
+            "mixtures-alligation",
+            "ratio-proportion"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Ratio M:W = 5:1. Remaining milk = 90 − 5X/6; water = 18 − X/6 + 6 = 24 − X/6.<br>(90 − 5X/6)/(24 − X/6) = 5/2 ⇒ 180 − 5X/3 = 120 − 5X/6 ⇒ 5X/6 = 60 ⇒ X = <strong>72</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__qa-57",
+          "passageId": null,
+          "type": "mcq",
+          "text": "A starts a business with Rs 1,200. After some months B joins with Rs 3,600, and 2 months later C joins with Rs 2,800. If annual profit shares of A and B are equal, for how many months did C invest?",
+          "image": null,
+          "options": [
+            "5 months",
+            "4 months",
+            "8 months",
+            "2 months",
+            "1 month"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "primaryTopic": "ratio-proportion",
+          "topic": "ratio-proportion",
+          "subtopic": "partnership",
+          "topics": [
+            "ratio-proportion"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "1200 × 12 = 3600 × t<sub>B</sub> ⇒ t<sub>B</sub> = 4 months ⇒ t<sub>C</sub> = 4 − 2 = <strong>2 months</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__qa-58",
+          "passageId": null,
+          "type": "mcq",
+          "text": "A man invests equal amounts at R% p.a. (scheme X) and (R+4)% p.a. (scheme Y) for 8 years simple interest. If interest from Y exceeds X by Rs 1,152, find the principal.",
+          "image": null,
+          "options": [
+            "3000",
+            "2400",
+            "4000",
+            "3600",
+            "4200"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "primaryTopic": "si-ci",
+          "topic": "si-ci",
+          "subtopic": "simple-interest",
+          "topics": [
+            "si-ci"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Extra SI% = 4% × 8 = 32% = 1152 ⇒ Principal = 1152/0.32 = <strong>Rs 3,600</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__qa-59",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Train A crosses a pole in 16 s and a 200 m platform in 24 s. Find the time taken by A to cross train B (length 480 m, speed 108 km/h) running in the opposite direction.",
+          "image": null,
+          "options": [
+            "25 seconds",
+            "24 seconds",
+            "18 seconds",
+            "20 seconds",
+            "16 seconds"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "primaryTopic": "tsd-boats-races",
+          "topic": "tsd-boats-races",
+          "subtopic": "trains",
+          "topics": [
+            "tsd-boats-races"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Speed(A) = 200/(24−16) = 25 m/s; len(A) = 25×16 = 400 m. Speed(B) = 108×5/18 = 30 m/s.<br>Time = (400 + 480)/(25 + 30) = 880/55 = <strong>16 s</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__qa-60",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Average present age of A, B, C is 29 years. A is 2 years younger than B, and B is 8 years younger than C. Find A’s present age.",
+          "image": null,
+          "options": [
+            "27 years",
+            "21 years",
+            "22 years",
+            "25 years",
+            "24 years"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "primaryTopic": "averages",
+          "topic": "averages",
+          "subtopic": "age-problems",
+          "topics": [
+            "averages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "A + (A+2) + (A+10) = 87 ⇒ 3A = 75 ⇒ A = <strong>25 years</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__qa-61",
+          "passageId": null,
+          "type": "mcq",
+          "text": "X men can do a work in (X − 28) days, while (X + 12) men can do it in (X − 32) days. Find in how many days <span class='frac'><span>3</span><span>4</span></span>X men can do the same work. <em>(source PDF reads ‘women’)</em>",
+          "image": null,
+          "options": [
+            "77/3 days",
+            "92/3 days",
+            "91/3 days",
+            "80/3 days",
+            "None of these"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "primaryTopic": "time-work-pipes",
+          "topic": "time-work-pipes",
+          "subtopic": "man-days",
+          "topics": [
+            "time-work-pipes"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "X(X − 28) = (X + 12)(X − 32) ⇒ −28X = −20X − 384 ⇒ X = 48.<br>Days for (3/4)(48) = 36 = (48 × 20)/36 = <strong>80/3 days</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__qa-62",
+          "passageId": null,
+          "type": "mcq",
+          "text": "A boat covers 22.4 km downstream in 48 minutes, and stream speed is 40% of still-water speed. Find the ratio of time to cover 54 km upstream to time to cover 210 km downstream.",
+          "image": null,
+          "options": [
+            "5 : 3",
+            "3 : 5",
+            "3 : 4",
+            "2 : 3",
+            "1 : 3"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "primaryTopic": "tsd-boats-races",
+          "topic": "tsd-boats-races",
+          "subtopic": "boats-streams",
+          "topics": [
+            "tsd-boats-races",
+            "ratio-proportion"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Downstream = 22.4 / 0.8 = 28 km/h = 1.4b ⇒ b = 20, s = 8, upstream = 12.<br>Ratio = (54/12) : (210/28) = 4.5 : 7.5 = <strong>3 : 5</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__qa-63",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Sum of lengths of rectangles P and Q is 60 cm; their breadths are 16 cm and 12 cm respectively. If area ratio P : Q = 8 : 3, find the difference between their perimeters.",
+          "image": null,
+          "options": [
+            "48 cm",
+            "32 cm",
+            "64 cm",
+            "72 cm",
+            "56 cm"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "geometry",
+          "primaryTopic": "mensuration-2d-3d",
+          "topic": "mensuration-2d-3d",
+          "subtopic": "2d-area-perimeter",
+          "topics": [
+            "mensuration-2d-3d",
+            "ratio-proportion"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "(16L<sub>P</sub>)/(12L<sub>Q</sub>) = 8/3 ⇒ L<sub>P</sub> = 2L<sub>Q</sub> ⇒ L<sub>P</sub> = 40, L<sub>Q</sub> = 20.<br>Perimeters: 2(40+16) = 112; 2(20+12) = 64 ⇒ diff = <strong>48 cm</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__qa-64",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Out of Rs 47,000, a man invests part at 12% p.a. SI (2 years) and the rest at 15% p.a. CI (2 years). If CI exceeds SI by Rs 532.5, find the amount invested at CI.",
+          "image": null,
+          "options": [
+            "Rs. 23000",
+            "Rs. 22000",
+            "Rs. 21000",
+            "Rs. 25000",
+            "Rs. 24000"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "primaryTopic": "si-ci",
+          "topic": "si-ci",
+          "subtopic": "ci-si-difference",
+          "topics": [
+            "si-ci"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "CI% = 32.25%, SI% = 24%. 0.3225C − 0.24(47000 − C) = 532.5 ⇒ 0.5625C = 11812.5 ⇒ C = <strong>Rs 21,000</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__qa-65",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Ratio of CP of a pen to a pencil is 3 : 4. Both are marked 20% above CP and sold at 10% discount. If total profit on selling one pen and one pencil is Rs 2.8, find the CP of a pen.",
+          "image": null,
+          "options": [
+            "Rs. 25",
+            "Rs. 15",
+            "Rs. 35",
+            "Rs. 45",
+            "Rs. 55"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "primaryTopic": "profit-loss-discount",
+          "topic": "profit-loss-discount",
+          "subtopic": "markup-margin",
+          "topics": [
+            "profit-loss-discount",
+            "ratio-proportion"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Effective profit % = 1.2 × 0.9 − 1 = 8%. 8% of (3k + 4k) = 0.56k = 2.8 ⇒ k = 5 ⇒ Pen CP = 3 × 5 = <strong>Rs 15</strong>."
+        }
+      ]
+    },
+    {
+      "id": "re",
+      "name": "Reasoning Ability",
+      "durationMinutes": 20,
+      "passages": [
+        {
+          "id": "re-p1",
+          "title": "Directions (66–70): Parallel Rows (8 Persons & Countries)",
+          "text": "<p>Row 1 (North): A, B, C, D. Row 2 (South): P, Q, R, S. Countries: Japan, USA, Canada, Egypt, Cuba, Iran, Italy, China.</p><p>Iran sits 2nd left of R. One person sits between B and A. B faces neither R nor Iran. Egypt sits immediate right of A at an extreme end. S faces C, who sits 2nd right of the one facing Japan. P faces Cuba. D sits left of Canada. Q and Italy are not in the same row. China does not sit adjacent to S.</p>"
+        },
+        {
+          "id": "re-p2",
+          "title": "Directions (71–73): Blood Relations",
+          "text": "<p>A is the only son of Q, who is the brother-in-law of Y. U is the mother of B, but she is not the spouse of Q. Y is the unmarried brother of Z. X is the paternal aunt of B, whereas V is the daughter-in-law of A. No single parent has a child, and equal numbers of males and females are in the family.</p>"
+        },
+        {
+          "id": "re-p3",
+          "title": "Directions (74–78): Birth Year Puzzle (Base Year 2022)",
+          "text": "<p>Seven persons (A–G) were born in 1969, 1973, 1978, 1982, 1988, 1990 and 1995 (ages in 2022: 53, 49, 44, 40, 34, 32, 27). C is 2 years older than E. |Age(F) − Age(E)| is a perfect cube. Born after E = born before D. |Age(D) − Age(B)| is prime. A is older than G.</p>"
+        },
+        {
+          "id": "re-p4",
+          "title": "Directions (84–88): Designations & Pens",
+          "text": "<p>Five persons (A–E) hold designations GM &gt; DGM &gt; AM &gt; SO &gt; Clerk and have 19, 23, 35, 39 and 51 pens. The one with a prime number of pens is not GM and is 2 designations senior to D. C is junior to D. The one with 39 pens is just senior to E. |Pens(E) − Pens(C)| = 4. D has 12 more pens than C. B is junior to the one with 39 pens.</p>"
+        },
+        {
+          "id": "re-p5",
+          "title": "Directions (90–94): Substitution Coding",
+          "text": "<p>‘stay calm be ready’ → ‘mn jk lm rs’<br>‘ready for stay quiet’ → ‘rp jk ut mn’<br>‘calm nature for peace’ → ‘lm ve rp st’<br>‘nature quiet for calm’ → ‘ve ut rp lm’</p>"
+        },
+        {
+          "id": "re-p6",
+          "title": "Directions (96–100): Sequential Purchasing Order",
+          "text": "<p>Nine persons (K–S) purchase products one after another. Three purchase between K and M. R purchases two persons before M. Two purchase between R and O, who purchases before K. L purchases just after K. Four purchase between L and Q. Before K = after Q. P purchases before S but after M.</p>"
+        }
+      ],
+      "questions": [
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__re-66",
+          "passageId": "re-p1",
+          "type": "mcq",
+          "text": "Who among the following belongs to USA?",
+          "image": null,
+          "options": [
+            "P",
+            "A",
+            "Q",
+            "C",
+            "R"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "linear-seating",
+          "topic": "linear-seating",
+          "subtopic": "parallel-rows",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Row 2 (S, L→R): P(China), R(Japan), Q(USA), S(Iran). Row 1 (N, L→R): B(Cuba), D(Italy), A(Canada), C(Egypt).<br><strong>Q</strong> belongs to USA."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__re-67",
+          "passageId": "re-p1",
+          "type": "mcq",
+          "text": "Which statement is true?",
+          "image": null,
+          "options": [
+            "No one sits to the right of S",
+            "More than one person sits between P and R",
+            "R faces the one who belongs to Cuba",
+            "C sits adjacent to A",
+            "All are true"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "linear-seating",
+          "topic": "linear-seating",
+          "subtopic": "parallel-rows",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Row 2 (S, L→R): P(China), R(Japan), Q(USA), S(Iran). Row 1 (N, L→R): B(Cuba), D(Italy), A(Canada), C(Egypt).<br>Only <strong>C sits adjacent to A</strong> is true."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__re-68",
+          "passageId": "re-p1",
+          "type": "mcq",
+          "text": "Who sits between B and the one facing Iran?",
+          "image": null,
+          "options": [
+            "D",
+            "The one who belongs to USA",
+            "A",
+            "The one who belongs to Japan",
+            "Both D and A"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "linear-seating",
+          "topic": "linear-seating",
+          "subtopic": "parallel-rows",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Row 2 (S, L→R): P(China), R(Japan), Q(USA), S(Iran). Row 1 (N, L→R): B(Cuba), D(Italy), A(Canada), C(Egypt).<br>C faces Iran; between B and C sit <strong>both D and A</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__re-69",
+          "passageId": "re-p1",
+          "type": "mcq",
+          "text": "Odd one out:",
+          "image": null,
+          "options": [
+            "P",
+            "Q",
+            "B",
+            "S",
+            "C"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "linear-seating",
+          "topic": "linear-seating",
+          "subtopic": "parallel-rows",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Row 2 (S, L→R): P(China), R(Japan), Q(USA), S(Iran). Row 1 (N, L→R): B(Cuba), D(Italy), A(Canada), C(Egypt).<br>P, B, S, C sit at extreme ends; <strong>Q</strong> sits in the middle."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__re-70",
+          "passageId": "re-p1",
+          "type": "mcq",
+          "text": "A belongs to which country?",
+          "image": null,
+          "options": [
+            "Canada",
+            "USA",
+            "China",
+            "Egypt",
+            "None of these"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "linear-seating",
+          "topic": "linear-seating",
+          "subtopic": "parallel-rows",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Row 2 (S, L→R): P(China), R(Japan), Q(USA), S(Iran). Row 1 (N, L→R): B(Cuba), D(Italy), A(Canada), C(Egypt).<br>A belongs to <strong>Canada</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__re-71",
+          "passageId": "re-p2",
+          "type": "mcq",
+          "text": "How is X related to Y?",
+          "image": null,
+          "options": [
+            "Nephew",
+            "Niece",
+            "Son",
+            "Daughter",
+            "Cannot be determined"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "blood-relations",
+          "topic": "blood-relations",
+          "subtopic": "family-tree",
+          "topics": [
+            "blood-relations"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Q(+) = Z(−) → A(+) &amp; X(−); Y(+) unmarried brother of Z. A(+) = U(−) → B(+) = V(−). (4M, 4F.)<br>X is daughter of Y’s sister Z ⇒ <strong>Niece</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__re-72",
+          "passageId": "re-p2",
+          "type": "mcq",
+          "text": "If J is the brother of V, how is J related to B?",
+          "image": null,
+          "options": [
+            "Daughter-in-law",
+            "Son-in-law",
+            "Brother-in-law",
+            "Sister-in-law",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "blood-relations",
+          "topic": "blood-relations",
+          "subtopic": "family-tree",
+          "topics": [
+            "blood-relations"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Q(+) = Z(−) → A(+) &amp; X(−); Y(+) unmarried brother of Z. A(+) = U(−) → B(+) = V(−). (4M, 4F.)<br>V is B’s wife ⇒ J is B’s <strong>Brother-in-law</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__re-73",
+          "passageId": "re-p2",
+          "type": "mcq",
+          "text": "Who is the mother of A?",
+          "image": null,
+          "options": [
+            "Z",
+            "U",
+            "X",
+            "Y",
+            "None of these"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "blood-relations",
+          "topic": "blood-relations",
+          "subtopic": "family-tree",
+          "topics": [
+            "blood-relations"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Q(+) = Z(−) → A(+) &amp; X(−); Y(+) unmarried brother of Z. A(+) = U(−) → B(+) = V(−). (4M, 4F.)<br><strong>Z</strong> is A’s mother."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__re-74",
+          "passageId": "re-p3",
+          "type": "mcq",
+          "text": "What is the age of A?",
+          "image": null,
+          "options": [
+            "49 years",
+            "40 years",
+            "53 years",
+            "44 years",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "scheduling-box",
+          "topic": "scheduling-box",
+          "subtopic": "year-age-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "1969(53):A · 1973(49):D · 1978(44):B · 1982(40):F · 1988(34):C · 1990(32):E · 1995(27):G.<br>A = <strong>53 years</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__re-75",
+          "passageId": "re-p3",
+          "type": "mcq",
+          "text": "What is the sum of the ages of D, B and F?",
+          "image": null,
+          "options": [
+            "130 years",
+            "123 years",
+            "112 years",
+            "133 years",
+            "155 years"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "scheduling-box",
+          "topic": "scheduling-box",
+          "subtopic": "year-age-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "1969(53):A · 1973(49):D · 1978(44):B · 1982(40):F · 1988(34):C · 1990(32):E · 1995(27):G.<br>49 + 44 + 40 = <strong>133 years</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__re-76",
+          "passageId": "re-p3",
+          "type": "mcq",
+          "text": "Odd one out:",
+          "image": null,
+          "options": [
+            "D",
+            "B",
+            "F",
+            "C",
+            "E"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "scheduling-box",
+          "topic": "scheduling-box",
+          "subtopic": "year-age-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "1969(53):A · 1973(49):D · 1978(44):B · 1982(40):F · 1988(34):C · 1990(32):E · 1995(27):G.<br>B(44), F(40), C(34), E(32) have even ages; <strong>D(49)</strong> is odd."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__re-77",
+          "passageId": "re-p3",
+          "type": "mcq",
+          "text": "Which statement(s) is/are true?<br>I. A is the oldest among all<br>II. C was born in 1988<br>III. No one was born after E",
+          "image": null,
+          "options": [
+            "Only I",
+            "Only III",
+            "Both II and III",
+            "Both I and II",
+            "All I, II and III"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "scheduling-box",
+          "topic": "scheduling-box",
+          "subtopic": "year-age-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "1969(53):A · 1973(49):D · 1978(44):B · 1982(40):F · 1988(34):C · 1990(32):E · 1995(27):G.<br>I ✓, II ✓, III ✗ (G born 1995) → <strong>Both I and II</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__re-78",
+          "passageId": "re-p3",
+          "type": "mcq",
+          "text": "Difference between the ages of A and G:",
+          "image": null,
+          "options": [
+            "16 years",
+            "26 years",
+            "28 years",
+            "30 years",
+            "36 years"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "primaryTopic": "scheduling-box",
+          "topic": "scheduling-box",
+          "subtopic": "year-age-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "1969(53):A · 1973(49):D · 1978(44):B · 1982(40):F · 1988(34):C · 1990(32):E · 1995(27):G.<br>53 − 27 = <strong>26 years</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__re-79",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Find the odd one out:",
+          "image": null,
+          "options": [
+            "RUW",
+            "PSU",
+            "JLN",
+            "MPR",
+            "FIK"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "alpha-numeric-series",
+          "topic": "alpha-numeric-series",
+          "subtopic": "letter-series",
+          "topics": [
+            "alpha-numeric-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "RUW, PSU, MPR, FIK all step (+3, +2); <strong>JLN</strong> steps (+2, +2)."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__re-80",
+          "passageId": null,
+          "type": "mcq",
+          "text": "<strong>Statement:</strong> A &lt; G &lt; R &gt; J ≤ Q = Z ≤ O; P &gt; T = I ≤ J ≥ M<br><strong>Conclusions:</strong> I. O ≥ I &emsp; II. M ≥ T &emsp; III. P &gt; M",
+          "image": null,
+          "options": [
+            "Only I is true",
+            "Only II is true",
+            "Both I and II are true",
+            "Only I and either II or III are true",
+            "Either II or III is true"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "inequalities-coded",
+          "topic": "inequalities-coded",
+          "subtopic": "direct-inequality",
+          "topics": [
+            "inequalities-coded"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "I: I ≤ J ≤ Q = Z ≤ O ⇒ O ≥ I ✓. II &amp; III fail (opposing signs). Hence <strong>Only I</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__re-81",
+          "passageId": null,
+          "type": "mcq",
+          "text": "<strong>Statement:</strong> B ≥ D = C ≤ A ≥ Y; N ≥ E &gt; M = C &gt; L ≤ P<br><strong>Conclusions:</strong> I. N ≥ Y &emsp; II. B ≥ M &emsp; III. P &lt; N",
+          "image": null,
+          "options": [
+            "Only I is true",
+            "Only II is true",
+            "Both I and II are true",
+            "Only I and either II or III are true",
+            "Either II or III is true"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "inequalities-coded",
+          "topic": "inequalities-coded",
+          "subtopic": "direct-inequality",
+          "topics": [
+            "inequalities-coded"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "II: B ≥ D = C = M ⇒ B ≥ M ✓. I &amp; III fail (opposing signs). Hence <strong>Only II</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__re-82",
+          "passageId": null,
+          "type": "mcq",
+          "text": "<strong>Statement:</strong> U = B &lt; I; X &gt; M ≥ U = P &lt; E; O = P ≤ D &lt; H &gt; Z<br><strong>Conclusions:</strong> I. X &gt; O &emsp; II. E &gt; I &emsp; III. H &lt; O",
+          "image": null,
+          "options": [
+            "Only I is true",
+            "Only II is true",
+            "Both I and II are true",
+            "Only I and either II or III are true",
+            "Either II or III are true"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "inequalities-coded",
+          "topic": "inequalities-coded",
+          "subtopic": "direct-inequality",
+          "topics": [
+            "inequalities-coded"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "I: X &gt; M ≥ U = P = O ⇒ X &gt; O ✓. II &amp; III fail. Hence <strong>Only I</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__re-83",
+          "passageId": null,
+          "type": "mcq",
+          "text": "How many pairs of letters in ‘REVOLUTION’ have as many letters between them (forward &amp; backward) as in the English alphabet?",
+          "image": null,
+          "options": [
+            "None",
+            "One",
+            "Two",
+            "More than three",
+            "Three"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "alpha-numeric-series",
+          "topic": "alpha-numeric-series",
+          "subtopic": "word-pair-formation",
+          "topics": [
+            "alpha-numeric-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Pairs: R–O (1,4), L–I (5,8), U–T (6,7), O–N (9,10) = <strong>4 pairs</strong> → <strong>More than three</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__re-84",
+          "passageId": "re-p4",
+          "type": "mcq",
+          "text": "Who has the maximum number of pens?",
+          "image": null,
+          "options": [
+            "B",
+            "A",
+            "D",
+            "Either A or D",
+            "None of these"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "order-ranking",
+          "topic": "order-ranking",
+          "subtopic": "height-weight-comparison",
+          "topics": [
+            "order-ranking"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "GM: A(39) · DGM: E(19) · AM: B(51) · SO: D(35) · Clerk: C(23).<br><strong>B</strong> has 51 pens (max)."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__re-85",
+          "passageId": "re-p4",
+          "type": "mcq",
+          "text": "What is the designation of A?",
+          "image": null,
+          "options": [
+            "DGM",
+            "Clerk",
+            "GM",
+            "AM",
+            "SO"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "order-ranking",
+          "topic": "order-ranking",
+          "subtopic": "height-weight-comparison",
+          "topics": [
+            "order-ranking"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "GM: A(39) · DGM: E(19) · AM: B(51) · SO: D(35) · Clerk: C(23).<br>A is <strong>GM</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__re-86",
+          "passageId": "re-p4",
+          "type": "mcq",
+          "text": "Sum of pens of E, C and B:",
+          "image": null,
+          "options": [
+            "83",
+            "73",
+            "68",
+            "93",
+            "59"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "order-ranking",
+          "topic": "order-ranking",
+          "subtopic": "height-weight-comparison",
+          "topics": [
+            "order-ranking"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "GM: A(39) · DGM: E(19) · AM: B(51) · SO: D(35) · Clerk: C(23).<br>19 + 23 + 51 = <strong>93</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__re-87",
+          "passageId": "re-p4",
+          "type": "mcq",
+          "text": "Odd pair out:",
+          "image": null,
+          "options": [
+            "A-39",
+            "E-19",
+            "B-51",
+            "D-35",
+            "C-39"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "order-ranking",
+          "topic": "order-ranking",
+          "subtopic": "height-weight-comparison",
+          "topics": [
+            "order-ranking"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "GM: A(39) · DGM: E(19) · AM: B(51) · SO: D(35) · Clerk: C(23).<br>C has 23 pens, not 39 → <strong>C-39</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__re-88",
+          "passageId": "re-p4",
+          "type": "mcq",
+          "text": "Which statement(s) is/are true?<br>I. E has minimum number of pens<br>II. C is designated as SO<br>III. D is senior to A",
+          "image": null,
+          "options": [
+            "Only I",
+            "Only III",
+            "Both II and III",
+            "Both I and II",
+            "All I, II and III"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "order-ranking",
+          "topic": "order-ranking",
+          "subtopic": "height-weight-comparison",
+          "topics": [
+            "order-ranking"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "GM: A(39) · DGM: E(19) · AM: B(51) · SO: D(35) · Clerk: C(23).<br>Only <strong>I</strong> is true."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__re-89",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Form a meaningful 4-letter word from the 2nd, 4th, 5th and 6th letters of ‘DISCOVER’ (X if none, Z if &gt;1):",
+          "image": null,
+          "options": [
+            "I",
+            "C",
+            "V",
+            "X",
+            "Z"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "alpha-numeric-series",
+          "topic": "alpha-numeric-series",
+          "subtopic": "word-pair-formation",
+          "topics": [
+            "alpha-numeric-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Letters: I, C, O, V. No standard English 4-letter word exists → <strong>X</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__re-90",
+          "passageId": "re-p5",
+          "type": "mcq",
+          "text": "Code for ‘be’:",
+          "image": null,
+          "options": [
+            "st",
+            "rs",
+            "mn",
+            "jk",
+            "Can’t be determined"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "coding-decoding",
+          "topic": "coding-decoding",
+          "subtopic": "chinese-substitution",
+          "topics": [
+            "coding-decoding"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "be=rs, calm=lm, for=rp, nature=ve, peace=st, quiet=ut, ready/stay=jk/mn.<br>be = <strong>rs</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__re-91",
+          "passageId": "re-p5",
+          "type": "mcq",
+          "text": "Code for ‘quiet peace’:",
+          "image": null,
+          "options": [
+            "utmn",
+            "stjk",
+            "stut",
+            "vejk",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "coding-decoding",
+          "topic": "coding-decoding",
+          "subtopic": "chinese-substitution",
+          "topics": [
+            "coding-decoding"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "be=rs, calm=lm, for=rp, nature=ve, peace=st, quiet=ut, ready/stay=jk/mn.<br>quiet = ut, peace = st → <strong>stut</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__re-92",
+          "passageId": "re-p5",
+          "type": "mcq",
+          "text": "Which word is coded as ‘lm’?",
+          "image": null,
+          "options": [
+            "Calm",
+            "Ready",
+            "Stay",
+            "Either Calm or Stay",
+            "Either Ready or Calm"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "coding-decoding",
+          "topic": "coding-decoding",
+          "subtopic": "chinese-substitution",
+          "topics": [
+            "coding-decoding"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "be=rs, calm=lm, for=rp, nature=ve, peace=st, quiet=ut, ready/stay=jk/mn.<br>lm = <strong>Calm</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__re-93",
+          "passageId": "re-p5",
+          "type": "mcq",
+          "text": "Code for ‘nature’:",
+          "image": null,
+          "options": [
+            "rs",
+            "st",
+            "ve",
+            "Either rs or st",
+            "mn"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "coding-decoding",
+          "topic": "coding-decoding",
+          "subtopic": "chinese-substitution",
+          "topics": [
+            "coding-decoding"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "be=rs, calm=lm, for=rp, nature=ve, peace=st, quiet=ut, ready/stay=jk/mn.<br>nature = <strong>ve</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__re-94",
+          "passageId": "re-p5",
+          "type": "mcq",
+          "text": "If ‘ready to for’ = ‘rpyzjk’, what is ‘stay to’?",
+          "image": null,
+          "options": [
+            "jkyz",
+            "rpmn",
+            "yzrp",
+            "mnyz",
+            "None of these"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "coding-decoding",
+          "topic": "coding-decoding",
+          "subtopic": "chinese-substitution",
+          "topics": [
+            "coding-decoding"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "be=rs, calm=lm, for=rp, nature=ve, peace=st, quiet=ut, ready/stay=jk/mn.<br>for=rp, ready=jk ⇒ to=yz, stay=mn → <strong>mnyz</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__re-95",
+          "passageId": null,
+          "type": "mcq",
+          "text": "In ‘WORKSHOP’, even-position letters (from left) move −1 and odd-position letters move +1. How many letters repeat?",
+          "image": null,
+          "options": [
+            "Two",
+            "One",
+            "None",
+            "Three",
+            "Four"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "alpha-numeric-series",
+          "topic": "alpha-numeric-series",
+          "subtopic": "number-operations",
+          "topics": [
+            "alpha-numeric-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "W(+1)→X, O(−1)→N, R(+1)→S, K(−1)→J, S(+1)→T, H(−1)→G, O(+1)→P, P(−1)→O ⇒ <strong>XNSJTGPO</strong> (all 8 distinct → <strong>None</strong>)."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__re-96",
+          "passageId": "re-p6",
+          "type": "mcq",
+          "text": "Who purchases third from the top?",
+          "image": null,
+          "options": [
+            "L",
+            "O",
+            "K",
+            "R",
+            "P"
+          ],
+          "correctIndex": 0,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "order-ranking",
+          "topic": "order-ranking",
+          "subtopic": "rank-position",
+          "topics": [
+            "order-ranking"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Order (1→9): O, K, L, R, N, M, P, Q, S.<br>3rd = <strong>L</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__re-97",
+          "passageId": "re-p6",
+          "type": "mcq",
+          "text": "How many persons purchase between O and P?",
+          "image": null,
+          "options": [
+            "Four",
+            "Five",
+            "Six",
+            "Seven",
+            "Three"
+          ],
+          "correctIndex": 1,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "order-ranking",
+          "topic": "order-ranking",
+          "subtopic": "rank-position",
+          "topics": [
+            "order-ranking"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Order (1→9): O, K, L, R, N, M, P, Q, S.<br>Between O(1) and P(7): K, L, R, N, M = <strong>Five</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__re-98",
+          "passageId": "re-p6",
+          "type": "mcq",
+          "text": "Which statement(s) is/are true?<br>I. S purchases before K<br>II. No one purchases before O<br>III. More than three purchase after R",
+          "image": null,
+          "options": [
+            "Only I",
+            "Only III",
+            "Both II and III",
+            "Both I and II",
+            "All I, II and III"
+          ],
+          "correctIndex": 2,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "order-ranking",
+          "topic": "order-ranking",
+          "subtopic": "rank-position",
+          "topics": [
+            "order-ranking"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Order (1→9): O, K, L, R, N, M, P, Q, S.<br>I ✗, II ✓, III ✓ (5 after R) → <strong>Both II and III</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__re-99",
+          "passageId": "re-p6",
+          "type": "mcq",
+          "text": "Before L = after ____.",
+          "image": null,
+          "options": [
+            "Q",
+            "S",
+            "M",
+            "P",
+            "N"
+          ],
+          "correctIndex": 3,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "order-ranking",
+          "topic": "order-ranking",
+          "subtopic": "rank-position",
+          "topics": [
+            "order-ranking"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Order (1→9): O, K, L, R, N, M, P, Q, S.<br>2 before L ⇒ 2 after pos 7 = <strong>P</strong>."
+        },
+        {
+          "id": "sbi-po-pre-2022-1217-slot-1__re-100",
+          "passageId": "re-p6",
+          "type": "mcq",
+          "text": "Odd pair out:",
+          "image": null,
+          "options": [
+            "O-L",
+            "K-R",
+            "L-N",
+            "M-Q",
+            "Q-S"
+          ],
+          "correctIndex": 4,
+          "difficulty": "easy",
+          "marks": 1.0,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "primaryTopic": "order-ranking",
+          "topic": "order-ranking",
+          "subtopic": "rank-position",
+          "topics": [
+            "order-ranking"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "Order (1→9): O, K, L, R, N, M, P, Q, S.<br>O-L, K-R, L-N, M-Q all have 1 person between them; <strong>Q-S</strong> are adjacent (0 between)."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2355 @@
+{
+  "id": "ibps-rrb-po-pre-2022",
+  "family": "ibps-rrb",
+  "post": "po",
+  "stage": "pre",
+  "kind": "pyq",
+  "exam": "ibps-rrb-po",
+  "examType": "IBPS RRB PO",
+  "year": 2022,
+  "date": null,
+  "slot": null,
+  "title": "IBPS RRB PO Prelims 2022",
+  "instructions": [
+    "80 questions across Reasoning Ability (40 Qs) and Quantitative Aptitude (40 Qs).",
+    "Composite time: 45 minutes. Marking: +1 / −0.25."
+  ],
+  "sections": [
+    {
+      "id": "re",
+      "name": "Reasoning Ability",
+      "durationMinutes": 25,
+      "passages": [
+        {
+          "id": "p1",
+          "title": "Directions (Q1–Q5)",
+          "text": "Study the following information carefully and answer the questions given below:<br>Eight persons sit around a square table and four of them face inside while four of them face outside. Four<br>persons sit at the corner and rest four sit at the edges of the table. O and N face each other. P sits 2nd to the<br>right of N. L sits just left Q who sits at corner of table. Q faces outside. M and Q are immediate neighbours<br>and face opposite direction to each other. P face opposite direction as R and S face. S does not sit just left of<br>P."
+        },
+        {
+          "id": "p2",
+          "title": "Directions (Q6–Q9)",
+          "text": "Study the following information carefully and answer the questions given below:<br>R has 2 children of different gender. A is the brother-in-law of T who is unmarried. D is the cousin of M who<br>is granddaughter of R. B is the aunt of L who is the only daughter of K. Q is the mother of B. A is the spouse<br>of K. T is the aunt of L and have only one sibling. C is the son in law of R."
+        },
+        {
+          "id": "p3",
+          "title": "Directions (Q11–Q15)",
+          "text": "Study the following information carefully and answer the questions given below:<br>A certain number of persons sit in a linear row facing north. R sits 4th from one of the extreme ends. S sits<br>3rd to the left of R. One person sits between D and S. D sits 3rd to the left of T. Two persons sit between T<br>and U who sits just left of B. More than one person sits between R and B. X sits 2nd to the left of L and is an<br>immediate neighbour of B.<br>3 Adda247 | No. 1 APP for Banking & SSC Preparation<br>Website: bankersadda.com | sscadda.com | adda247.com | Email: blogger@adda247.com"
+        },
+        {
+          "id": "p4",
+          "title": "Directions (Q16–Q20)",
+          "text": "In each of the questions below are given some statements followed by some<br>conclusions. You have to take the given statements to be true even if they seem to be at variance with<br>commonly known facts. Read all the conclusions and then decide which of the given conclusions logically<br>follows from the given statements disregarding commonly known facts."
+        },
+        {
+          "id": "p5",
+          "title": "Directions (Q22–Q25)",
+          "text": "In these questions, relationship between different elements is shown in the<br>statements. The statements are followed by two conclusions. Give answer."
+        },
+        {
+          "id": "p6",
+          "title": "Directions (Q26–Q30)",
+          "text": "Study the following information carefully and answer the questions given below:<br>Eight persons were born on two dates- 15th and 22nd of four different months i.e. September, October,<br>November and December in the same year.<br>Two persons were born between S and A. S was born on an even date in the month having even number of<br>days. The number of persons born before A is one less than the number of persons born after B. Q born just<br>before B and two persons after R. C born after D and before P."
+        },
+        {
+          "id": "p7",
+          "title": "Directions (Q31–Q34)",
+          "text": "Study the following information carefully and answer the questions given below:<br>Pont A is 6m to the north of point H which is 8m to the east of point B. Point B is 5m to the north of point<br>F. Point E is 9m to the north of point D and 8m to the east of point F. Point G is 5m to the north of point J.<br>Point D is 4m to the east of point G."
+        },
+        {
+          "id": "p8",
+          "title": "Directions (Q35–Q39)",
+          "text": "Study the following information carefully and answer the questions given below:<br>Seven persons from A to G sit in a row such that all of them face north. Each of them likes different colour<br>– Black, Blue, Red, Pink, Green, Golden and White. All the information is not necessarily in the same order.<br>Two persons sit between E and the one who likes red. A is the only neighbour of the one who likes red. D<br>sits second to the left of E. The one who likes golden sits adjacent to D and sits second to the right of C.<br>More than three persons sit between C and F. B sits second to the left of the one who likes White. Three<br>persons sit between G and the one who likes blue. The one who likes black sits left to the one who likes<br>green and right to the one who likes pink."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ibps-rrb-po-pre-2022__re-01",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Who sits 4th left of L?",
+          "image": null,
+          "options": [
+            "P",
+            "S",
+            "O",
+            "M",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "circular-seating",
+          "subtopic": "square-rectangular-table",
+          "topics": [
+            "circular-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) S</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__re-02",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Who among the following persons face outside?",
+          "image": null,
+          "options": [
+            "M, O",
+            "N, L",
+            "R, L",
+            "O, P",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "circular-seating",
+          "subtopic": "square-rectangular-table",
+          "topics": [
+            "circular-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) R, L</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__re-03",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Who among the flowing are immediate neighbour of R?",
+          "image": null,
+          "options": [
+            "P",
+            "M",
+            "S",
+            "Q",
+            "O 1 Adda247 | No. 1 APP for Banking & SSC Preparation Website: bankersadda.com | sscadda.com | adda247.com | Email: blogger@adda247.com"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "circular-seating",
+          "subtopic": "square-rectangular-table",
+          "topics": [
+            "circular-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) P</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__re-04",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "Which of the following statement is true?<br>I. P and Q sit diagonally opposite to each other<br>II. S does not face outside<br>III. N and R are immediate neighbours",
+          "image": null,
+          "options": [
+            "Both I and II are true",
+            "Only III is true",
+            "Both II and III are true",
+            "Both I and III are true",
+            "None is true"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "circular-seating",
+          "subtopic": "square-rectangular-table",
+          "topics": [
+            "circular-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) Both I and III are true</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__re-05",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "What is the position of S with respect to M?",
+          "image": null,
+          "options": [
+            "2nd to the right",
+            "Immediate left",
+            "2nd to the left",
+            "3rd to the right",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "circular-seating",
+          "subtopic": "square-rectangular-table",
+          "topics": [
+            "circular-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 2nd to the left</strong><br>utions (6-9):"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__re-06",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "Who is the grandson of Q?",
+          "image": null,
+          "options": [
+            "M",
+            "T",
+            "L",
+            "D",
+            "None of these 2 Adda247 | No. 1 APP for Banking & SSC Preparation Website: bankersadda.com | sscadda.com | adda247.com | Email: blogger@adda247.com"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "blood-relations",
+          "subtopic": "family-tree",
+          "topics": [
+            "blood-relations"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) D</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__re-07",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "How many females are in the family?",
+          "image": null,
+          "options": [
+            "Four",
+            "More than five",
+            "Five",
+            "Three",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "blood-relations",
+          "subtopic": "family-tree",
+          "topics": [
+            "blood-relations"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) More than five</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__re-08",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "Who is the brother-in-law of A?",
+          "image": null,
+          "options": [
+            "D",
+            "L",
+            "M",
+            "C",
+            "None of these"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "blood-relations",
+          "subtopic": "family-tree",
+          "topics": [
+            "blood-relations"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) C</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__re-09",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "Who is the mother-in-law of K?",
+          "image": null,
+          "options": [
+            "Q",
+            "B",
+            "M",
+            "T",
+            "None of these"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "blood-relations",
+          "subtopic": "family-tree",
+          "topics": [
+            "blood-relations"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) Q</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__re-10",
+          "passageId": null,
+          "type": "mcq",
+          "text": "How many pairs of letters are there in the word ‘REFRIGERATOR’, each of which have as many letters<br>between them in the word as they have in English alphabetical series (both forward and backward<br>direction)?",
+          "image": null,
+          "options": [
+            "One",
+            "Three",
+            "None",
+            "Two",
+            "More than four"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "alpha-numeric-series",
+          "subtopic": "word-pair-formation",
+          "topics": [
+            "alpha-numeric-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) More than four</strong><br>utions (11-15):"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__re-11",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "What is the possible minimum number of persons sit in the row?",
+          "image": null,
+          "options": [
+            "17",
+            "18",
+            "14",
+            "13",
+            "12"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "linear-seating",
+          "subtopic": "uncertain-number",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) 13</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__re-12",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "How many persons sit between R and X?",
+          "image": null,
+          "options": [
+            "Six",
+            "Four",
+            "More than seven",
+            "Three",
+            "One"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "linear-seating",
+          "subtopic": "uncertain-number",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) Six</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__re-13",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "What is the position of D with respect to B?",
+          "image": null,
+          "options": [
+            "7th to the right",
+            "2nd to the right",
+            "Immediate left",
+            "3rd to the left",
+            "None of these"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "linear-seating",
+          "subtopic": "uncertain-number",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) None of these</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__re-14",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "The number of persons sit between S and T is same as the number of persons sit to the right of _____<br>(in case of minimum number of persons).",
+          "image": null,
+          "options": [
+            "X",
+            "B",
+            "U",
+            "R",
+            "L"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "linear-seating",
+          "subtopic": "uncertain-number",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) U</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__re-15",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "Who among the following sits near to D?",
+          "image": null,
+          "options": [
+            "U",
+            "B",
+            "R",
+            "X",
+            "S 4 Adda247 | No. 1 APP for Banking & SSC Preparation Website: bankersadda.com | sscadda.com | adda247.com | Email: blogger@adda247.com"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "linear-seating",
+          "subtopic": "uncertain-number",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) R</strong><br>1 Adda247 | No. 1 APP for Banking & SSC Preparation<br>Website: bankersadda.com | sscadda.com | adda247.com | Email: blogger@adda247.com<br>Solution (16-20):"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__re-16",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "Statements:<br>Some Rocks are Marble.<br>No Marble is Concrete.",
+          "image": null,
+          "options": [
+            "If only conclusion I follows.",
+            "If only conclusion II follows.",
+            "If either conclusion I or II follows.",
+            "If neither conclusion I nor II follows.",
+            "If both conclusions I and II follow."
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "syllogism",
+          "subtopic": "basic-syllogism",
+          "topics": [
+            "syllogism"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) If either conclusion I or II follows.</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__re-17",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "Statements:<br>Some City are not Town.<br>All Town are Metro.",
+          "image": null,
+          "options": [
+            "If only conclusion I follows.",
+            "If only conclusion II follows.",
+            "If either conclusion I or II follows.",
+            "If neither conclusion I nor II follows.",
+            "If both conclusions I and II follow. 5 Adda247 | No. 1 APP for Banking & SSC Preparation Website: bankersadda.com | sscadda.com | adda247.com | Email: blogger@adda247.com"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "syllogism",
+          "subtopic": "basic-syllogism",
+          "topics": [
+            "syllogism"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) If only conclusion II follows.</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__re-18",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "Statements:<br>Only a few Fish are Turtle.<br>All Turtle are Rabbit.",
+          "image": null,
+          "options": [
+            "If only conclusion I follows.",
+            "If only conclusion II follows.",
+            "If either conclusion I or II follows.",
+            "If neither conclusion I nor II follows.",
+            "If both conclusions I and II follow."
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "syllogism",
+          "subtopic": "only-a-few",
+          "topics": [
+            "syllogism"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) If only conclusion I follows.</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__re-19",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "Statements:<br>Some clouds are water.<br>Some waters are Star.",
+          "image": null,
+          "options": [
+            "If only conclusion I follows.",
+            "If only conclusion II follows.",
+            "If either conclusion I or II follows.",
+            "If neither conclusion I nor II follows.",
+            "If both conclusions I and II follow. 6 Adda247 | No. 1 APP for Banking & SSC Preparation Website: bankersadda.com | sscadda.com | adda247.com | Email: blogger@adda247.com"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "syllogism",
+          "subtopic": "basic-syllogism",
+          "topics": [
+            "syllogism"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) If only conclusion II follows.</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__re-20",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "Statements:<br>Some earbuds are phone.<br>All phone are charger.",
+          "image": null,
+          "options": [
+            "If only conclusion I follows.",
+            "If only conclusion II follows.",
+            "If either conclusion I or II follows.",
+            "If neither conclusion I nor II follows.",
+            "If both conclusions I and II follow."
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "syllogism",
+          "subtopic": "basic-syllogism",
+          "topics": [
+            "syllogism"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) If only conclusion I follows.</strong><br>2 Adda247 | No. 1 APP for Banking & SSC Preparation<br>Website: bankersadda.com | sscadda.com | adda247.com | Email: blogger@adda247.com"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__re-21",
+          "passageId": null,
+          "type": "mcq",
+          "text": "If in the given number “3852364718” 1 is added to the odd digits and 1 is subtracted from the even<br>digits then what will be the sum of the digits which are 3rd from the right end and 5th from the left end in<br>the number thus formed after rearrangement?",
+          "image": null,
+          "options": [
+            "15",
+            "13",
+            "16",
+            "12",
+            "11"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "year-age-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) 12</strong><br>Number-3852364718<br>After rearrangement- 4761453827<br>Sum= 8+4=12<br>Solution (22-25):"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__re-22",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "7 Adda247 | No. 1 APP for Banking & SSC Preparation<br>Website: bankersadda.com | sscadda.com | adda247.com | Email: blogger@adda247.com",
+          "image": null,
+          "options": [
+            "If only conclusion I is true.",
+            "If only conclusion II is true.",
+            "If either conclusion I or II is true.",
+            "If neither conclusion I nor II is true.",
+            "If both conclusions I and II are true."
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "syllogism",
+          "subtopic": "basic-syllogism",
+          "topics": [
+            "syllogism"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) If either conclusion I or II is true.</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__re-23",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "Statements: X ≥ J &lt; L ≤ B = K; M ≤ Z &lt; L = R<br>Conclusions:<br>I. J &lt; Z<br>II. R &lt; K",
+          "image": null,
+          "options": [
+            "If only conclusion I is true.",
+            "If only conclusion II is true.",
+            "If either conclusion I or II is true.",
+            "If neither conclusion I nor II is true.",
+            "If both conclusions I and II are true."
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "inequalities-coded",
+          "subtopic": "direct-inequality",
+          "topics": [
+            "inequalities-coded"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) If neither conclusion I nor II is true.</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__re-24",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "Statements: S &gt; T ≥ V &lt; O = D ≤ A &lt; P<br>Conclusions:<br>I. A ≥ V<br>II. O ≤ P",
+          "image": null,
+          "options": [
+            "If only conclusion I is true.",
+            "If only conclusion II is true.",
+            "If either conclusion I or II is true.",
+            "If neither conclusion I nor II is true.",
+            "If both conclusions I and II are true. 8 Adda247 | No. 1 APP for Banking & SSC Preparation Website: bankersadda.com | sscadda.com | adda247.com | Email: blogger@adda247.com"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "inequalities-coded",
+          "subtopic": "direct-inequality",
+          "topics": [
+            "inequalities-coded"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) If neither conclusion I nor II is true.</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__re-25",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "Statements: Q &gt; W = T ≤ K &lt; G = H<br>Conclusions:<br>I. W &lt; H<br>II. K ≥ Q",
+          "image": null,
+          "options": [
+            "If only conclusion I is true.",
+            "If only conclusion II is true.",
+            "If either conclusion I or II is true.",
+            "If neither conclusion I nor II is true.",
+            "If both conclusions I and II are true."
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "inequalities-coded",
+          "subtopic": "direct-inequality",
+          "topics": [
+            "inequalities-coded"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) If only conclusion I is true.</strong><br>ution (26-30):<br>Month Date Persons<br>September 15 D<br>22 R<br>October 15 A<br>22 Q<br>November 15 B<br>22 S<br>December 15 C<br>22 P"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__re-26",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "Who among the following was born on 15th September?",
+          "image": null,
+          "options": [
+            "A",
+            "R",
+            "D",
+            "C",
+            "None of these 9 Adda247 | No. 1 APP for Banking & SSC Preparation Website: bankersadda.com | sscadda.com | adda247.com | Email: blogger@adda247.com"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "month-date-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) D</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__re-27",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "How many persons were born between R and P?",
+          "image": null,
+          "options": [
+            "Six",
+            "Five",
+            "Four",
+            "Three",
+            "None"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "month-date-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) Five</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__re-28",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "Four among the following five pairs are alike in a certain manner and related to a group, who among<br>the following does not belong to the group?",
+          "image": null,
+          "options": [
+            "S",
+            "R",
+            "B",
+            "D",
+            "Q"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "month-date-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) Q</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__re-29",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "Which among the following statement is not true?",
+          "image": null,
+          "options": [
+            "R was born just before A",
+            "C was born in December month",
+            "A was born before P",
+            "Q and B born in the same month",
+            "All are true"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "month-date-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) Q and B born in the same month</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__re-30",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "The number of persons born before Q is same as the number of persons born after____.",
+          "image": null,
+          "options": [
+            "B",
+            "S",
+            "C",
+            "P",
+            "None of these 10 Adda247 | No. 1 APP for Banking & SSC Preparation Website: bankersadda.com | sscadda.com | adda247.com | Email: blogger@adda247.com"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "scheduling-box",
+          "subtopic": "month-date-puzzle",
+          "topics": [
+            "scheduling-box"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) B</strong><br>ution (31-34):<br>3 Adda247 | No. 1 APP for Banking & SSC Preparation<br>Website: bankersadda.com | sscadda.com | adda247.com | Email: blogger@adda247.com"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__re-31",
+          "passageId": "p7",
+          "type": "mcq",
+          "text": "In which direction is point E with respect to point A?",
+          "image": null,
+          "options": [
+            "South",
+            "North",
+            "North west",
+            "South east",
+            "East"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "direction-sense",
+          "subtopic": "distance-direction",
+          "topics": [
+            "direction-sense"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) South</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__re-32",
+          "passageId": "p7",
+          "type": "mcq",
+          "text": "What is the shortest distance between point D and point J?",
+          "image": null,
+          "options": [
+            "√33m",
+            "√41m",
+            "41m",
+            "35m",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "direction-sense",
+          "subtopic": "distance-direction",
+          "topics": [
+            "direction-sense"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) √41m</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__re-33",
+          "passageId": "p7",
+          "type": "mcq",
+          "text": "What is the total distance from point E to point J?",
+          "image": null,
+          "options": [
+            "23m",
+            "20m",
+            "18m",
+            "25m",
+            "19m"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "direction-sense",
+          "subtopic": "distance-direction",
+          "topics": [
+            "direction-sense"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 18m</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__re-34",
+          "passageId": "p7",
+          "type": "mcq",
+          "text": "Four among the following five pairs are alike in a certain manner and related to a group, which among<br>the following does not belong to the group?",
+          "image": null,
+          "options": [
+            "A-F",
+            "E-G",
+            "D-J",
+            "B-D",
+            "E-J 11 Adda247 | No. 1 APP for Banking & SSC Preparation Website: bankersadda.com | sscadda.com | adda247.com | Email: blogger@adda247.com"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "blood-relations",
+          "subtopic": "family-tree",
+          "topics": [
+            "blood-relations"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) B-D</strong><br>ution (35-39):"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__re-35",
+          "passageId": "p8",
+          "type": "mcq",
+          "text": "Who among the following likes pink?",
+          "image": null,
+          "options": [
+            "C",
+            "D",
+            "B",
+            "A",
+            "None of these"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "linear-seating",
+          "subtopic": "single-row",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) D</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__re-36",
+          "passageId": "p8",
+          "type": "mcq",
+          "text": "Which among the following combination is correct?",
+          "image": null,
+          "options": [
+            "C- Black",
+            "A- White",
+            "E- Blue",
+            "A- Green",
+            "None is correct"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "linear-seating",
+          "subtopic": "single-row",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) A- Green</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__re-37",
+          "passageId": "p8",
+          "type": "mcq",
+          "text": "How many persons sit between F and B?",
+          "image": null,
+          "options": [
+            "One",
+            "Two",
+            "None",
+            "Three",
+            "More than three 12 Adda247 | No. 1 APP for Banking & SSC Preparation Website: bankersadda.com | sscadda.com | adda247.com | Email: blogger@adda247.com"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "linear-seating",
+          "subtopic": "single-row",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) Three</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__re-38",
+          "passageId": "p8",
+          "type": "mcq",
+          "text": "F likes which among the following colours?",
+          "image": null,
+          "options": [
+            "White",
+            "Blue",
+            "Red",
+            "Either red or blue",
+            "None of these"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "linear-seating",
+          "subtopic": "single-row",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) Red</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__re-39",
+          "passageId": "p8",
+          "type": "mcq",
+          "text": "Which among the following statement(s) is/are true?",
+          "image": null,
+          "options": [
+            "C sits adjacent to D",
+            "E likes Black colour",
+            "One person sits between C and B",
+            "F sits at the extreme end",
+            "All are true"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "puzzles-seating",
+          "topic": "linear-seating",
+          "subtopic": "single-row",
+          "topics": [
+            "linear-seating"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) All are true</strong>"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__re-40",
+          "passageId": null,
+          "type": "mcq",
+          "text": "If we form a four-letter meaningful word by using the second, third, fifth and ninth letter<br>from the left end of the word ‘MICROPHONE’, then which of the following will be the fourth letter of the<br>meaningful word thus formed. If more than one word is formed mark Z as your answer. If no meaningful<br>word is formed, mark X as your answer?",
+          "image": null,
+          "options": [
+            "O",
+            "I",
+            "C",
+            "X",
+            "Z"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "reasoning",
+          "chapter": "verbal-logic",
+          "topic": "alpha-numeric-series",
+          "subtopic": "word-pair-formation",
+          "topics": [
+            "alpha-numeric-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) Z</strong><br>“ICON, COIN”"
+        }
+      ]
+    },
+    {
+      "id": "qa",
+      "name": "Quantitative Aptitude",
+      "durationMinutes": 20,
+      "passages": [
+        {
+          "id": "p1",
+          "title": "Directions (Q1–Q5)",
+          "text": "Find the wrong number in following number series."
+        },
+        {
+          "id": "p2",
+          "title": "Directions (Q6–Q10)",
+          "text": "What approximate value should come in place of question mark (?) in following<br>questions?"
+        },
+        {
+          "id": "p3",
+          "title": "Directions (Q11–Q15)",
+          "text": "In each of these questions, two equation (I) and (II) are given. You have to solve both<br>the equations and give answer"
+        },
+        {
+          "id": "p4",
+          "title": "Directions (Q16–Q20)",
+          "text": "The line graph given below shows the production and demand (in tons) of items of<br>four different (A, B, C & D) manufacturing companies in 2019. Read the data carefully and answer the<br>questions.<br>4500<br>4000<br>3500<br>3000<br>2500<br>2000<br>1500<br>1000<br>A B C D<br>Production (in ton) Demand (in ton)<br>16 Adda247 | No. 1 APP for Banking & SSC Preparation<br>Website: bankersadda.com | sscadda.com | adda247.com | Email: blogger@adda247.com"
+        },
+        {
+          "id": "p5",
+          "title": "Directions (Q21–Q23)",
+          "text": "There are three different hubs (IT, Food and Medical). Total number of employees in<br>IT hub are 800 and the ratio of male to female in IT hub is 2 : 3. In Medical hub total number of employees<br>are 1200. In Food hub total employees are 400 and the number of male and female employee working in<br>food hub are equal."
+        },
+        {
+          "id": "p6",
+          "title": "Directions (Q27–Q31)",
+          "text": "The following table shows the total number of students in five different colleges and<br>percentage of Masters students in college.<br>Note: Total students in any college = Students in Masters + Students in Bachelors<div style=\"overflow-x:auto;margin:10px 0;\"><div style=\"font-size:0.92em;font-weight:600;margin-bottom:4px;\">Note: Total = Masters + Bachelors</div><table class=\"data-tbl\"><thead><tr><th>College</th><th>Total Students</th><th>% Masters Students</th></tr></thead><tbody><tr><td><strong>A</strong></td><td>1000</td><td>20%</td></tr><tr><td><strong>B</strong></td><td>1250</td><td>30%</td></tr><tr><td><strong>C</strong></td><td>1500</td><td>15%</td></tr><tr><td><strong>D</strong></td><td>850</td><td>14%</td></tr><tr><td><strong>E</strong></td><td>1400</td><td>37.5%</td></tr></tbody></table></div>"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ibps-rrb-po-pre-2022__qa-01",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "118, 151, 217, 316, 445, 613, 811",
+          "image": null,
+          "options": [
+            "613",
+            "445",
+            "151",
+            "811",
+            "316 13 Adda247 | No. 1 APP for Banking & SSC Preparation Website: bankersadda.com | sscadda.com | adda247.com | Email: blogger@adda247.com"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "sequences-series",
+          "subtopic": "number-series-missing-wrong",
+          "topics": [
+            "sequences-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 445</strong><br>Wrong number = 445<br>Patter of series –<br>118 + (33 × 1) = 151<br>151 + (33 × 2) = 217<br>217 + (33 × 3) = 316<br>316 + (33 × 4) = 448<br>448 + (33 × 5) = 613<br>613 + (33 × 6) = 811"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__qa-02",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "18, 21, 23, 28, 35, 46, 59",
+          "image": null,
+          "options": [
+            "18",
+            "23",
+            "21",
+            "35",
+            "46"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "sequences-series",
+          "subtopic": "number-series-missing-wrong",
+          "topics": [
+            "sequences-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 21</strong><br>Wrong number = 21<br>Patter of series –<br>Addition of consecutive prime numbers<br>18 + 2 = 20<br>20 + 3 = 23<br>23 + 5 = 28<br>28 + 7 = 35<br>35 + 11 = 46<br>46 + 13 = 59"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__qa-03",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "2, 3, 8, 27, 112, 560, 3396",
+          "image": null,
+          "options": [
+            "3396",
+            "3",
+            "560",
+            "27",
+            "112"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "sequences-series",
+          "subtopic": "number-series-missing-wrong",
+          "topics": [
+            "sequences-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 560</strong><br>Wrong number = 560<br>Patter of series –<br>2 × 1 + 1 = 3<br>3 × 2 + 2 = 8<br>8 × 3 + 3= 27<br>27 × 4 + 4 = 112<br>112 × 5 + 5 = 565<br>565 × 6 + 6 = 3396<br>4 Adda247 | No. 1 APP for Banking & SSC Preparation<br>Website: bankersadda.com | sscadda.com | adda247.com | Email: blogger@adda247.com"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__qa-04",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "8, 72, 121, 157, 182, 196, 207",
+          "image": null,
+          "options": [
+            "182",
+            "72",
+            "121",
+            "196",
+            "207"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "sequences-series",
+          "subtopic": "number-series-missing-wrong",
+          "topics": [
+            "sequences-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) 196</strong><br>Wrong number = 196<br>Patter of series –<br>8 + 82= 72<br>72 + 72= 121<br>121 + 62= 157<br>157 + 52 = 182<br>182 + 42 = 198<br>198 + 32 = 207"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__qa-05",
+          "passageId": "p1",
+          "type": "mcq",
+          "text": "451, 502, 550, 604, 655, 706, 757",
+          "image": null,
+          "options": [
+            "604",
+            "451",
+            "550",
+            "655",
+            "706"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "sequences-series",
+          "subtopic": "number-series-missing-wrong",
+          "topics": [
+            "sequences-series"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 550</strong><br>Wrong number = 550<br>Patter of series –<br>451 + 51 = 502<br>502 + 51 = 553<br>553 + 51 = 604<br>604 + 51 = 655<br>655 + 51 = 706<br>706 + 51 = 757"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__qa-06",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "64.98% of 479.99 - ? +175.01 =350.01",
+          "image": null,
+          "options": [
+            "125",
+            "129",
+            "137",
+            "147",
+            "153 (15.92)2"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "number-system",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 137</strong><br>65% × 480−? +175 = 350<br>? = 137"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__qa-07",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "(4.01)? × 2 = 4<br>√16.01",
+          "image": null,
+          "options": [
+            "2",
+            "3",
+            "4",
+            "1",
+            "None of these 14 Adda247 | No. 1 APP for Banking & SSC Preparation Website: bankersadda.com | sscadda.com | adda247.com | Email: blogger@adda247.com"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "number-system",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 3</strong><br>Sol. 4? × 2 = 4<br>√16<br>4? × 2 =<br>4? = 64<br>4? = (4)3<br>? = 3"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__qa-08",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "3.99 × (? +119.94) = (7.99)3",
+          "image": null,
+          "options": [
+            "6",
+            "12",
+            "8",
+            "4",
+            "16 144.01"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "number-system",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 8</strong><br>4 × (? +120) = (8)3<br>4 × ? = 512 − 480<br>? =<br>? = 8"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__qa-09",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "+ 40.01 % of 249.99 = 108.09<br>?",
+          "image": null,
+          "options": [
+            "12",
+            "8",
+            "15",
+            "18",
+            "24"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "number-system",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) 18</strong><br>144 40<br>Sol.<br>? + 100 × 250 = 108<br>? + 100 = 108<br>? = 8<br>? = 18<br>5 Adda247 | No. 1 APP for Banking & SSC Preparation<br>Website: bankersadda.com | sscadda.com | adda247.com | Email: blogger@adda247.com"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__qa-10",
+          "passageId": "p2",
+          "type": "mcq",
+          "text": "? % of 1050.03 + 363.99 = (27.97)2",
+          "image": null,
+          "options": [
+            "60",
+            "35",
+            "50",
+            "40",
+            "30"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "number-system",
+          "topic": "unit-last-digit",
+          "subtopic": "simplification-approximation",
+          "topics": [
+            "unit-last-digit"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) 40</strong><br>?<br>Sol.<br>100 × 1050 + 364 = (28)2<br>?<br>100 × 1050 = 784 − 364<br>?<br>100 × 1050 = 420<br>420×100<br>? =<br>1050<br>? = 40"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__qa-11",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "I. x2 + 7x − 98 = 0<br>II. y2 −y − 42 = 0",
+          "image": null,
+          "options": [
+            "If",
+            "If",
+            "If",
+            "If",
+            "If"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "quadratics",
+          "subtopic": "roots-discriminant",
+          "topics": [
+            "quadratics"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) If</strong><br>I. x2 + 7x −98 = 0<br>x2 + 14x − 7x −98 = 0<br>x(x + 14) − 7(x + 14) = 0<br>(x + 14)(x − 7) = 0<br>x = −14, 7<br>II. y2 −y − 42 = 0<br>y2 − 7y + 6y − 42 = 0<br>y(y −7) + 6(y − 7) = 0<br>(y + 6)(y − 7) = 0<br>y = −6, 7<br>So, no relation can be established between x and y."
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__qa-12",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "I. 12x2 − 7x + 1 = 0<br>II. 20y2 − 9y + 1 = 0",
+          "image": null,
+          "options": [
+            "If",
+            "If",
+            "If",
+            "If",
+            "If 15 Adda247 | No. 1 APP for Banking & SSC Preparation Website: bankersadda.com | sscadda.com | adda247.com | Email: blogger@adda247.com"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "quadratics",
+          "subtopic": "roots-discriminant",
+          "topics": [
+            "quadratics"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) If</strong><br>I. 12x2 − 7x + 1 = 0<br>12x2 − 4x −3x + 1 = 0<br>4x(3x − 1) −1(3x − 1) = 0<br>(3x −1) (4x − 1) = 0<br>1 1<br>x =<br>3 ,4<br>II. 20y2 − 9y + 1 = 0<br>20y2 − 5y − 4y + 1 = 0<br>5y(4y −1) −1(4y − 1) = 0<br>(4y − 1) (5y −1) = 0<br>1 1<br>y =<br>4 ,5<br>So, x ≥ y"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__qa-13",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "I. x2 + 13x – 114 = 0 II. y3 = 216",
+          "image": null,
+          "options": [
+            "If",
+            "If",
+            "If",
+            "If",
+            "If"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "quadratics",
+          "subtopic": "roots-discriminant",
+          "topics": [
+            "quadratics"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) If</strong><br>I. x2 + 13x – 114 = 0<br>x2 + 19x – 6x - 114 =0<br>x(x + 19) – 6(x + 19) = 0<br>(x + 19) (x – 6) = 0<br>x = - 19, 6<br>II. y3 = 216<br>y3 = 63<br>y = 6<br>So, x ≤ y<br>6 Adda247 | No. 1 APP for Banking & SSC Preparation<br>Website: bankersadda.com | sscadda.com | adda247.com | Email: blogger@adda247.com"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__qa-14",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "I. x² – 6x + 8 = 0 II. y² + 2y – 8 = 0",
+          "image": null,
+          "options": [
+            "If",
+            "If",
+            "If",
+            "If",
+            "If"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "quadratics",
+          "subtopic": "roots-discriminant",
+          "topics": [
+            "quadratics"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) If</strong><br>I. x² – 6x + 8 = 0<br>x² – 4x – 2x + 8 = 0<br>x (x – 4) – 2(x – 4) = 0<br>(x – 4) (x – 2) = 0<br>x = 2, 4<br>II. y² + 2y – 8 = 0<br>y² + 4y – 2y – 8 = 0<br>y (y + 4) – 2(y + 4) = 0<br>(y + 4) (y – 2) = 0<br>y = –4, 2<br>So, x ≥ y"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__qa-15",
+          "passageId": "p3",
+          "type": "mcq",
+          "text": "I. x2 − 11x + 30 = 0 II. y2 −13y + 42 = 0",
+          "image": null,
+          "options": [
+            "If",
+            "If",
+            "If",
+            "If",
+            "If"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "algebra",
+          "topic": "quadratics",
+          "subtopic": "roots-discriminant",
+          "topics": [
+            "quadratics"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) If</strong><br>I. x2 − 5x − 6x + 30 = 0<br>x(x − 5) − 6(x − 5) = 0<br>(x −5)(x −6) = 0<br>x = 5, 6<br>II. y2 −6y − 7y + 42 = 0<br>y(y −6) −7(y − 6) = 0<br>(y −6)(y − 7) = 0<br>y = 6, 7<br>So, y ≥ x"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__qa-16",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "If 80% total demand of company A and 20% of total demand of company B did not deliver at the last<br>moment, then find the difference between the items (in tons) did not deliver at the las time?",
+          "image": null,
+          "options": [
+            "1100",
+            "900",
+            "700",
+            "800",
+            "1000"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "line-chart",
+          "topics": [
+            "bar-line-pie",
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 900</strong><br>80 20<br>Sol. Required difference = 2000 ×<br>100 − 3500 × 100<br>= 1600 − 700 = 900"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__qa-17",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "If non-demanded items of company C were handed to company D and it added these items them in<br>its demanded items, then find the new demanded items (in tons) of company D?",
+          "image": null,
+          "options": [
+            "5500",
+            "5000",
+            "6000",
+            "4500",
+            "3500"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "line-chart",
+          "topics": [
+            "bar-line-pie"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) 4500</strong><br>Required new demanded items (in tons) of company D = (3000 −2500) + 4000 = 4500"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__qa-18",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "If production of items of company C increased by 30% in 2020 than previous year, then find the<br>difference between production of items of company C in 2020 and that in 2019.",
+          "image": null,
+          "options": [
+            "750 ton",
+            "1000 ton",
+            "850 ton",
+            "900 ton",
+            "800 ton"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "line-chart",
+          "topics": [
+            "bar-line-pie",
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) 900 ton</strong><br>Sol. Production of items of company C = 3000 ×<br>100 = 3900 ton<br>So, required difference = 3900 − 3000 = 900 ton"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__qa-19",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "What is the ratio of sum of demand of items of company C and company D to production of items of<br>company B?",
+          "image": null,
+          "options": [
+            "37: 41",
+            "31: 23",
+            "13: 8",
+            "9: 4",
+            "13: 9 17 Adda247 | No. 1 APP for Banking & SSC Preparation Website: bankersadda.com | sscadda.com | adda247.com | Email: blogger@adda247.com"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "line-chart",
+          "topics": [
+            "bar-line-pie",
+            "ratio-proportion"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 13: 8</strong><br>2500+4000<br>Sol. Required ratio =<br>4000<br>6500<br>=<br>4000 = 13: 8<br>7 Adda247 | No. 1 APP for Banking & SSC Preparation<br>Website: bankersadda.com | sscadda.com | adda247.com | Email: blogger@adda247.com"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__qa-20",
+          "passageId": "p4",
+          "type": "mcq",
+          "text": "Sum of production of company A and C is what percentage more/less than demand of items of<br>company D?",
+          "image": null,
+          "options": [
+            "12.5%",
+            "37.5%",
+            "22.5%",
+            "40%",
+            "20%"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "bar-line-pie",
+          "subtopic": "line-chart",
+          "topics": [
+            "bar-line-pie",
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 37.5%</strong><br>(2500+3000)−4000<br>Sol. Required percentage = × 100<br>4000<br>1500<br>=<br>40 = 37.5%<br>Solutions (61-63):<br>Total male in IT hub = 800 ×<br>5 = 320<br>Total female in IT hub = 800 − 320 = 480<br>Total male in Food hub =<br>2 = 200<br>Total female in Food hub = 400 −200 = 200"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__qa-21",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "The ratio of male to female in Medical hub is 7 : 5, then find total number of female in Medical hub?",
+          "image": null,
+          "options": [
+            "720",
+            "500",
+            "700",
+            "400",
+            "800"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "ratio-proportion",
+          "subtopic": "ratios",
+          "topics": [
+            "ratio-proportion"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 500</strong><br>Sol. Total number of females in Medical hub = 1200 ×<br>12 = 500"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__qa-22",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "Total male in IT hub are what percent more or less than total female in Food hub?",
+          "image": null,
+          "options": [
+            "50%",
+            "30%",
+            "20%",
+            "40%",
+            "60%"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "percentages",
+          "subtopic": "basic-percent",
+          "topics": [
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) 60%</strong><br>320−200<br>Sol. Required percentage = × 100 = 60%"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__qa-23",
+          "passageId": "p5",
+          "type": "mcq",
+          "text": "If total males in Medical hub is 50% more than total female in IT hub, then find the ratio of total male<br>in IT hub to total female in Medical hub?",
+          "image": null,
+          "options": [
+            "3 : 5",
+            "3 : 2",
+            "1 : 3",
+            "2 : 3",
+            "2 : 7 18 Adda247 | No. 1 APP for Banking & SSC Preparation Website: bankersadda.com | sscadda.com | adda247.com | Email: blogger@adda247.com"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "ratio-proportion",
+          "subtopic": "ratios",
+          "topics": [
+            "ratio-proportion"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) 2 : 3</strong><br>Sol. Total males in Medical hub = 480 ×<br>100 = 720<br>Required ratio = 320 : (1200 −720) = 2 ∶ 3"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__qa-24",
+          "passageId": null,
+          "type": "mcq",
+          "text": "B alone can do a work in 15 days, while A, B & C together can do the same work in 5 days. If A alone<br>takes 8 days less than C to complete the same work, then in how many days C can complete 3/4 th of same<br>work?",
+          "image": null,
+          "options": [
+            "15 days",
+            "20 days",
+            "24 days",
+            "18 days",
+            "16 days"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "percentages",
+          "subtopic": "basic-percent",
+          "topics": [
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) 15 days</strong><br>Let C alone takes ‘d’ days to complete the work alone<br>So, A takes (d – 8) days to complete the work alone<br>ATQ –<br>1 1 1 1<br>(d−8) + 15 +d= 5<br>2 1 1<br>15 =d+(d−8)<br>d2−23d + 60 = 0<br>d = 20 & d = 3<br>here vale of d can’t be 3<br>So, Required days = 20 ×<br>4 = 15 days"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__qa-25",
+          "passageId": null,
+          "type": "mcq",
+          "text": "A man invested Rs.12500 at 10% p.a. for two years on compound interest in a scheme. If total interest<br>received from the first scheme he invested into second scheme at 20% p.a. for two years on simple interest,<br>then find the total interest received by man from second scheme?",
+          "image": null,
+          "options": [
+            "Rs.",
+            "Rs.",
+            "Rs.",
+            "Rs.",
+            "Rs."
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "si-ci",
+          "subtopic": "compound-interest",
+          "topics": [
+            "si-ci"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) Rs.</strong><br>10 ×10<br>Sol. Equivalent interest rate at 10% p.a. for two years on compound interest = 10 + 10 +<br>100 = 21%<br>Total interest received form first scheme = 12500 ×<br>100 = 2625 Rs.<br>20×2<br>Required interest = 2625 ×<br>100= Rs.1050<br>8 Adda247 | No. 1 APP for Banking & SSC Preparation<br>Website: bankersadda.com | sscadda.com | adda247.com | Email: blogger@adda247.com"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__qa-26",
+          "passageId": null,
+          "type": "mcq",
+          "text": "A invested Rs.1600 and B invested Rs.2000 in a business. A invested for ‘t’ months and B invested for<br>(t + 3) months and A received Rs.400 out of total profit of Rs.1400, then find for how many months B<br>invested?",
+          "image": null,
+          "options": [
+            "10 months",
+            "5 months",
+            "8 months",
+            "9 months",
+            "6 months 19 Adda247 | No. 1 APP for Banking & SSC Preparation Website: bankersadda.com | sscadda.com | adda247.com | Email: blogger@adda247.com"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "profit-loss-discount",
+          "subtopic": "cp-sp-mp",
+          "topics": [
+            "profit-loss-discount"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) 6 months 19 Adda247 | No. 1 APP for Banking & SSC Preparation Website: bankersadda.com | sscadda.com | adda247.com | Email: blogger@adda247.com</strong><br>ATQ –<br>1600 ×t 400<br>2000 ×(t+3) = 1400−400<br>t = 3<br>So, B invested for (3 + 3) = 6 months<br>Solutions (67-71): In college A,<br>Students in Masters = 1000 ×<br>100 = 200<br>Students in Bachelors = 1000 − 200 = 800<br>Similarly,<br>College Total students Number of Masters students Number of Bachelors students<br>A 1000 200 800<br>B 1250 375 875<br>C 1500 225 1275<br>D 850 119 731<br>E 1400 525 875"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__qa-27",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "Find the difference between total bachelor students in A and D together to total bachelor students in<br>B and E together?",
+          "image": null,
+          "options": [
+            "118",
+            "219",
+            "231",
+            "178",
+            "197"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "tables",
+          "subtopic": "percentage-tables",
+          "topics": [
+            "tables"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 219</strong><br>Required difference = (875 + 875) − (800 + 731)<br>= 1750 − 1531 = 219"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__qa-28",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "If the ratio of number of males to female bachelor students in college C is 7: 8, then find the number<br>of female bachelor students of college C is what percentage of total students of college C?<br>(a)<br>(b)<br>(c)<br>(d)<br>(e)<br>20 Adda247 | No. 1 APP for Banking & SSC Preparation<br>Website: bankersadda.com | sscadda.com | adda247.com | Email: blogger@adda247.com",
+          "image": null,
+          "options": [
+            "33<span class=\"frac\"><span>1</span><span>3</span></span>%",
+            "48<span class=\"frac\"><span>2</span><span>3</span></span>%",
+            "45<span class=\"frac\"><span>1</span><span>3</span></span>%",
+            "53<span class=\"frac\"><span>1</span><span>3</span></span>%",
+            "60%"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "tables",
+          "subtopic": "percentage-tables",
+          "topics": [
+            "tables",
+            "ratio-proportion"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 45<span class=\"frac\"><span>1</span><span>3</span></span>%</strong><br>Sol. Number of female bachelor students in college C = 1275 ×<br>15 = 680<br>680 1<br>Required percentage =<br>1500 × 100 = 453 %"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__qa-29",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "Find the average number of bachelor students in college A, B and E?",
+          "image": null,
+          "options": [
+            "850",
+            "860",
+            "840",
+            "890",
+            "865 6"
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "tables",
+          "subtopic": "percentage-tables",
+          "topics": [
+            "tables",
+            "averages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) 850</strong><br>800+875+875 2550<br>Sol. Required average = = = 850<br>3 3"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__qa-30",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "If 42<br>7% of Masters students of college D got scholarship, then find the number of Masters students of<br>college D who didn’t got scholarship?",
+          "image": null,
+          "options": [
+            "63",
+            "71",
+            "56",
+            "78",
+            "68"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "tables",
+          "subtopic": "percentage-tables",
+          "topics": [
+            "tables",
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) 68</strong><br>Sol. Number of students who didn’t got scholarship =<br>7 × 119 = 68"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__qa-31",
+          "passageId": "p6",
+          "type": "mcq",
+          "text": "Number of Masters students in college B and C together is what percentage more/less than that in<br>college A?",
+          "image": null,
+          "options": [
+            "100%",
+            "200%",
+            "150%",
+            "50%",
+            "75%"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "data-interpretation",
+          "topic": "tables",
+          "subtopic": "percentage-tables",
+          "topics": [
+            "tables",
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 200%</strong><br>(375+225)−200<br>Sol. Required percentage = × 100 = 200%"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__qa-32",
+          "passageId": null,
+          "type": "mcq",
+          "text": "A train can cross a 100 meters long platform in 12 seconds. If train crosses a bridge, which is double<br>of its length in 21 seconds, then find the speed (in m/s) of the train?",
+          "image": null,
+          "options": [
+            "12",
+            "15",
+            "18",
+            "20",
+            "24 21 Adda247 | No. 1 APP for Banking & SSC Preparation Website: bankersadda.com | sscadda.com | adda247.com | Email: blogger@adda247.com"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "tsd-boats-races",
+          "subtopic": "trains",
+          "topics": [
+            "tsd-boats-races"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) 20</strong><br>Let the length of train = x<br>and, the speed of train = s<br>ATQ,<br>x+100<br>= s ----- (i)<br>3x<br>And, s =<br>21 ---- (ii)<br>9 Adda247 | No. 1 APP for Banking & SSC Preparation<br>Website: bankersadda.com | sscadda.com | adda247.com | Email: blogger@adda247.com<br>From (i) & (ii)<br>x+100 x<br>=<br>12 7<br>7x + 700 =12x<br>5x = 700<br>x = 140<br>3×140<br>Speed of train = = 20 m ⁄s"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__qa-33",
+          "passageId": null,
+          "type": "mcq",
+          "text": "A shopkeeper marked up the price of an article by 40% above cost price and he allows 25% discount<br>on marked price. If shopkeeper earns Rs. 420 as profit, then find his profit (in Rs.) when he allows discount<br>of 20% instead of 25%?",
+          "image": null,
+          "options": [
+            "Rs",
+            "Rs",
+            "Rs",
+            "Rs",
+            "Rs"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "profit-loss-discount",
+          "subtopic": "cp-sp-mp",
+          "topics": [
+            "profit-loss-discount"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) Rs</strong><br>Let the cost price of article be Rs 100x<br>Mark up price of article = 100x ×<br>100 = Rs 140x<br>Selling price of article = 140x ×<br>100 = Rs 105x<br>ATQ,<br>∴ (105x −100x) = 420<br>x= 84<br>∴ cost price = Rs 8400<br>Mark up price = 84 × 140 = Rs 11760<br>∴ selling price after 20% discount<br>= 11760 ×<br>100 = 9408<br>∴ Profit after 20% discount = 9408 – 8400 = Rs 1008"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__qa-34",
+          "passageId": null,
+          "type": "mcq",
+          "text": "In an election only two candidates participate and candidate ‘P’ got 50% less votes than ‘Q’. If Q got<br>200 votes less, then there would have been a tie. Find the total number of total votes polled?",
+          "image": null,
+          "options": [
+            "800",
+            "2000",
+            "1600",
+            "1200",
+            "1400"
+          ],
+          "correctIndex": 3,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "percentages",
+          "subtopic": "basic-percent",
+          "topics": [
+            "percentages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (D) 1200</strong><br>Q got = 100x votes<br>So, P got = 50x votes<br>Total votes = 150x votes<br>For tie, Q’s votes = P’s votes = 75x<br>100x – 75x = 200<br>x = 8<br>Total votes polled = 8 × 150 = 1200"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__qa-35",
+          "passageId": null,
+          "type": "mcq",
+          "text": "The ratio of P’s age four years hence to Q’s age two years ago is 4 : 5 and the average of their age three<br>years ago was 23 years. Find the present age of P?",
+          "image": null,
+          "options": [
+            "25 years",
+            "29 years",
+            "23 years",
+            "33 years",
+            "20 years"
+          ],
+          "correctIndex": 4,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "averages",
+          "subtopic": "age-problems",
+          "topics": [
+            "averages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (E) 20 years</strong><br>Let present age of P and Q be ‘x’ and ‘y’ years respectively.<br>ATQ,<br>x + y = 23 × 2 + 3 × 2<br>x + y = 52 …(i)<br>and,<br>x+4 4<br>y–2 = 5<br>5x + 20 = 4y – 8<br>5x – 4y = – 28…(ii)<br>From (i) and (ii)<br>x = 20 years.<br>10 Adda247 | No. 1 APP for Banking & SSC Preparation<br>Website: bankersadda.com | sscadda.com | adda247.com | Email: blogger@adda247.com"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__qa-36",
+          "passageId": null,
+          "type": "mcq",
+          "text": "The sum of area of a circle and area of a rectangle is equal to 2136 sq. cm. If the diameter of the circle<br>is 42 cm & the breath of the rectangle is 30 cm, then find the difference between the circumference of the<br>circle and the perimeter of the rectangle?",
+          "image": null,
+          "options": [
+            "42 cm",
+            "22 cm",
+            "30 cm",
+            "11 cm",
+            "18 cm 22 Adda247 | No. 1 APP for Banking & SSC Preparation Website: bankersadda.com | sscadda.com | adda247.com | Email: blogger@adda247.com"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "geometry",
+          "topic": "mensuration-2d-3d",
+          "subtopic": "2d-area-perimeter",
+          "topics": [
+            "mensuration-2d-3d"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 22 cm</strong><br>πr² + lb = 2136 (where r- radius of circle, l- length of rectangle & b- breadth of rectangle)<br>7 × 21 × 21 + l × 30 = 2136<br>l =<br>30 = 25cm<br>So, circumference of circle = 2πr<br>= 2 ×<br>7 × 21<br>= 132 cm<br>Perimeter of rectangle = 2 ×(l + b)<br>= 2 (25 + 30)<br>= 110 cm<br>∴ Required difference = 132 – 110 = 22 cm"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__qa-37",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Average of marks scored by Deepak in English, Hindi and Math is 70 and average marks scored by<br>Deepak in English and Math are 73. If marks of Deepak in Science are 25% more than his marks in Hindi,<br>then find average marks scored by Deepak in these four subjects?",
+          "image": null,
+          "options": [
+            "76.5",
+            "72.5",
+            "71.5",
+            "75.5",
+            "78.5"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "averages",
+          "subtopic": "age-problems",
+          "topics": [
+            "averages"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 72.5</strong><br>Marks of Deepak in Hindi = (70 × 3) − (73 × 2) = 64<br>Marks of Deepak in Science = 64 ×<br>100 = 80<br>64+80+73×2<br>Required average = = 72.5"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__qa-38",
+          "passageId": null,
+          "type": "mcq",
+          "text": "A vessel contains 80 liters mixture of water and milk in the ratio 5 : 3 respectively. If 20 liters mixture<br>from the vessel is completely replaced with milk, then find ratio of milk to water in the final mixture in the<br>vessel?",
+          "image": null,
+          "options": [
+            "17:15",
+            "5:4",
+            "3:2",
+            "11:7",
+            "None of the above."
+          ],
+          "correctIndex": 0,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "mixtures-alligation",
+          "subtopic": "two-vessel-mixing",
+          "topics": [
+            "mixtures-alligation"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (A) 17:15</strong><br>ATQ,<br>3 3<br>Quantity of milk in the final mixture in the vessel = (80 ×<br>8) − (20 × 8) + 20<br>= 42.5 liters<br>5 5<br>Quantity of water in the final mixture in the vessel = (80 ×<br>8) − (20 × 8)<br>= 37.5 liters<br>42.5<br>Required ratio =<br>37.5 = 17:15"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__qa-39",
+          "passageId": null,
+          "type": "mcq",
+          "text": "The speed of car A and car B is x km/hr. & (x + 20) km/ hr. respectively. If car A moves from P to Q<br>and car B moves from Q to P, then they meet in 5 hours. Car A takes 2 hr 15min more than car B to cover<br>distance between P and Q. Find the distance between P and Q?",
+          "image": null,
+          "options": [
+            "800km",
+            "720 km",
+            "900 km",
+            "1080 km",
+            "1260 km 23 Adda247 | No. 1 APP for Banking & SSC Preparation Website: bankersadda.com | sscadda.com | adda247.com | Email: blogger@adda247.com"
+          ],
+          "correctIndex": 2,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "tsd-boats-races",
+          "subtopic": "relative-speed",
+          "topics": [
+            "tsd-boats-races"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (C) 900 km</strong><br>Let the distance between P & Q be ‘d’ km.<br>ATQ,<br>d= 5 (x +x +20)<br>⟹ d = 10x+100 --------(i)<br>and,<br>d d 9<br>x −(x+20) = 4 ------------ (ii)<br>From (i) & (ii)<br>9x² - 620x- 8000 = 0<br>−100<br>⟹ x = 80 or<br>Required distance = 10 × 80 + 100 = 900km<br>11 Adda247 | No. 1 APP for Banking & SSC Preparation<br>Website: bankersadda.com | sscadda.com | adda247.com | Email: blogger@adda247.com"
+        },
+        {
+          "id": "ibps-rrb-po-pre-2022__qa-40",
+          "passageId": null,
+          "type": "mcq",
+          "text": "Speed of a motor boat in still water is 18 kmph. If the motor boat<br>travels 90 km along the stream in 3 hours, then find the time taken by<br>the motor boat to cover the same distance against the stream?",
+          "image": null,
+          "options": [
+            "18 hours",
+            "15 hours",
+            "16 hours",
+            "17 hours",
+            "19 hours 24 Adda247 | No. 1 APP for Banking & SSC Preparation Website: bankersadda.com | sscadda.com | adda247.com | Email: blogger@adda247.com 25 Adda247 | No. 1 APP for Banking & SSC Preparation Website: bankersadda.com | sscadda.com | adda247.com | Email: blogger@adda247.com"
+          ],
+          "correctIndex": 1,
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "quants",
+          "chapter": "arithmetic",
+          "topic": "tsd-boats-races",
+          "subtopic": "boats-streams",
+          "topics": [
+            "tsd-boats-races"
+          ],
+          "duplicateOf": null,
+          "shortcut": "",
+          "explanation": "<strong>Answer: (B) 15 hours</strong><br>The speed of motor boat in still water = x =18 km/hr<br>Let the speed of current is y km/hr<br>ATQ<br>18 + y = 3<br>y = 12km/h<br>time taken by it to cover the same distance against the stream<br>90 90<br>=<br>18−12 = 6<br>= 15 hours<br>12 Adda247 | No. 1 APP for Banking & SSC Preparation<br>Website: bankersadda.com | sscadda.com | adda247.com | Email: blogger@adda247.com<br>13 Adda247 | No. 1 APP for Banking & SSC Preparation<br>Website: bankersadda.com | sscadda.com | adda247.com | Email: blogger@adda247.com"
+        }
+      ]
+    }
+  ]
+}
