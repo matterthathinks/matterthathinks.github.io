@@ -623,6 +623,14 @@
       .ms-row { display: flex; gap: 7px; margin-top: 8px; }
       .ms-msg { font-size: 0.78rem; margin-top: 10px; min-height: 16px; color: var(--mtt-sync-muted); line-height: 1.4; }
       .ms-pill { display: inline-block; font-size: 0.75rem; padding: 3px 9px; border-radius: 99px; background: var(--mtt-sync-subtle); color: var(--mtt-sync-muted); margin-bottom: 10px; }
+      .ms-cats { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+      .ms-cat {
+        padding: 4px 9px; border-radius: 99px; border: 1px solid var(--mtt-sync-line);
+        background: transparent; color: var(--mtt-sync-muted); font-size: 0.74rem;
+        cursor: pointer; font-family: inherit; transition: all .14s;
+      }
+      .ms-cat.on, .ms-cat:hover { border-color: var(--mtt-sync-acc); color: var(--mtt-sync-ink); background: var(--mtt-sync-subtle); }
+      textarea.ms-inp { min-height: 82px; resize: vertical; line-height: 1.45; }
       #mtt-sync-banner {
         position: fixed; left: 50%; bottom: 18px; transform: translateX(-50%); z-index: 230;
         background: var(--mtt-sync-ink); color: var(--mtt-sync-bg); font-size: 0.78rem; font-weight: 600;
@@ -722,9 +730,91 @@
     else { el.style.color = "var(--mtt-sync-muted)"; el.textContent = ""; }
   }
 
+  let modalView = "sync";
+  let fbCategory = "Bug / Typo";
+
+  function detectActiveQuestionId() {
+    try {
+      const qs = new URLSearchParams(window.location.search);
+      if (qs.get("q")) return qs.get("q");
+      const el = document.querySelector("[data-qid], [data-question-id]");
+      if (el) return el.getAttribute("data-qid") || el.getAttribute("data-question-id");
+    } catch (e) {}
+    return null;
+  }
+
+  async function submitFeedback() {
+    const ta = document.getElementById("mtt-fb-note");
+    const msg = document.getElementById("mtt-fb-msg");
+    const btn = document.getElementById("ms-fb-send");
+    const note = (ta ? ta.value : "").trim();
+    if (!note) {
+      if (msg) { msg.style.color = "var(--mtt-sync-err)"; msg.textContent = "Write a short note first."; }
+      return;
+    }
+    if (btn) btn.disabled = true;
+    if (msg) { msg.style.color = "var(--mtt-sync-muted)"; msg.textContent = "Saving…"; }
+    try {
+      const payload = {
+        page_url: window.location.pathname + window.location.search,
+        question_id: detectActiveQuestionId(),
+        category: fbCategory,
+        note,
+        user_id: currentUser ? currentUser.id : null,
+        user_email: currentUser ? currentUser.email : null
+      };
+      const headers = {
+        "Content-Type": "application/json",
+        "apikey": SUPABASE_ANON_KEY,
+        "Prefer": "return=minimal"
+      };
+      if (sbClient) {
+        try {
+          const { data } = await sbClient.auth.getSession();
+          if (data && data.session && data.session.access_token) {
+            headers["Authorization"] = `Bearer ${data.session.access_token}`;
+          }
+        } catch (e) {}
+      }
+      const res = await fetch(`${SUPABASE_URL}/rest/v1/feedback`, {
+        method: "POST",
+        headers,
+        body: JSON.stringify(payload)
+      });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      if (ta) ta.value = "";
+      if (msg) { msg.style.color = "var(--mtt-sync-ok)"; msg.textContent = "Saved. Thank you."; }
+    } catch (e) {
+      if (msg) { msg.style.color = "var(--mtt-sync-err)"; msg.textContent = "Could not save yet — check the Supabase feedback table."; }
+    } finally {
+      if (btn) btn.disabled = false;
+    }
+  }
+
   function renderModal() {
     const box = document.getElementById("mtt-sync-box");
     if (!box) return;
+    if (modalView === "feedback") {
+      const cats = ["Bug / Typo", "Wrong Answer", "Feature Idea", "Other"];
+      const qid = detectActiveQuestionId();
+      box.innerHTML = `<div class="ms-head"><h2>Feedback</h2><button class="ms-x" id="ms-close" aria-label="Close">✕</button></div>
+        <p class="ms-sub" style="margin-bottom:10px;">Saved quietly to your database${qid ? ` · Q: <strong>${qid}</strong>` : ""}.</p>
+        <div class="ms-cats">${cats.map(c => `<button type="button" class="ms-cat${c === fbCategory ? " on" : ""}" data-cat="${c}">${c}</button>`).join("")}</div>
+        <textarea class="ms-inp" id="mtt-fb-note" placeholder="Note a typo, wrong key, or feature idea…"></textarea>
+        <button class="ms-btn pri" id="ms-fb-send">Send</button>
+        <div class="ms-row"><button class="ms-btn sm" id="ms-fb-back">← Back to Cloud Sync</button></div>
+        <div class="ms-msg" id="mtt-fb-msg"></div>`;
+      document.getElementById("ms-close").onclick = closeModal;
+      document.getElementById("ms-fb-back").onclick = () => { modalView = "sync"; renderModal(); };
+      document.getElementById("ms-fb-send").onclick = submitFeedback;
+      box.querySelectorAll(".ms-cat").forEach(b => {
+        b.onclick = () => {
+          fbCategory = b.dataset.cat;
+          box.querySelectorAll(".ms-cat").forEach(x => x.classList.toggle("on", x === b));
+        };
+      });
+      return;
+    }
     const head = `<div class="ms-head"><h2>Cloud Sync</h2><button class="ms-x" id="ms-close" aria-label="Close">✕</button></div>`;
     if (currentUser) {
       box.innerHTML = `${head}
@@ -735,9 +825,12 @@
           <button class="ms-btn sm" id="ms-push">Push Local → Cloud</button>
           <button class="ms-btn sm" id="ms-pull">Pull Cloud → Local</button>
         </div>
-        <div class="ms-div">essays</div>
-        <a class="ms-btn sm" href="${getSubstackUrl("sync_modal")}" target="_blank" rel="noopener">Subscribe on Substack ↗</a>
-        <div class="ms-row" style="margin-top:10px;">
+        <div class="ms-div">more</div>
+        <div class="ms-row">
+          <button class="ms-btn sm" id="ms-open-fb">Send Feedback</button>
+          <a class="ms-btn sm" href="${getSubstackUrl("sync_modal")}" target="_blank" rel="noopener">Substack ↗</a>
+        </div>
+        <div class="ms-row" style="margin-top:8px;">
           <button class="ms-btn sm dng" id="ms-signout">Sign Out</button>
         </div>
         <div class="ms-msg" id="mtt-sync-msg"></div>`;
@@ -745,6 +838,7 @@
       document.getElementById("ms-sync-now").onclick = () => syncAll("merge");
       document.getElementById("ms-push").onclick = () => syncAll("push");
       document.getElementById("ms-pull").onclick = () => { if (confirm("Replace local progress with your saved cloud backup?")) syncAll("pull"); };
+      document.getElementById("ms-open-fb").onclick = () => { modalView = "feedback"; renderModal(); };
       document.getElementById("ms-signout").onclick = signOut;
     } else {
       box.innerHTML = `${head}
@@ -757,15 +851,19 @@
         <input class="ms-inp" type="email" id="mtt-sync-email" placeholder="you@example.com" autocomplete="email" />
         <button class="ms-btn pri" id="ms-magic">Send Sign-In Link</button>
         <label class="ms-chk"><input type="checkbox" id="mtt-sync-optin" /><span>Optional: save my email for new Matter That Thinks essays</span></label>
+        <div class="ms-div">feedback</div>
+        <button class="ms-btn sm" id="ms-open-fb">Send Feedback / Report Issue</button>
         <div class="ms-msg" id="mtt-sync-msg"></div>`;
       document.getElementById("ms-close").onclick = closeModal;
       document.getElementById("ms-google").onclick = signInGoogle;
       document.getElementById("ms-magic").onclick = signInMagicLink;
+      document.getElementById("ms-open-fb").onclick = () => { modalView = "feedback"; renderModal(); };
     }
     renderModalMsg();
   }
 
   function openModal() {
+    modalView = "sync";
     document.getElementById("mtt-sync-overlay").classList.add("open");
     renderModal();
     if (!sbClient && hasStoredSessionHint()) {

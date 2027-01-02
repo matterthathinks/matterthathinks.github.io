@@ -1,0 +1,144 @@
+{
+  "exam": "gate-ph",
+  "version": "2026.1",
+  "syllabusSource": "PH_2026_Syllabus.pdf (IIT Guwahati)",
+  "subjects": [
+    {
+      "slug": "mathematical-physics",
+      "name": "Mathematical Physics",
+      "syllabusSection": "Section 1",
+      "order": 1,
+      "subtopics": [
+        { "slug": "vector-calculus", "name": "Vector Calculus & Integral Theorems" },
+        { "slug": "linear-algebra", "name": "Linear Vector Spaces, Matrices & Eigenvalues" },
+        { "slug": "differential-equations", "name": "Linear ODEs & Special Functions" },
+        { "slug": "complex-analysis", "name": "Complex Analysis & Residue Theorem" },
+        { "slug": "transforms-series", "name": "Fourier, Laplace Transforms & Green's Functions" },
+        { "slug": "tensors", "name": "Elementary Tensors" }
+      ]
+    },
+    {
+      "slug": "classical-mechanics",
+      "name": "Classical Mechanics",
+      "syllabusSection": "Section 2",
+      "order": 2,
+      "subtopics": [
+        { "slug": "lagrangian-dynamics", "name": "Lagrangian Formulation & Calculus of Variations" },
+        { "slug": "symmetries-conservation", "name": "Symmetries & Conservation Laws" },
+        { "slug": "central-force", "name": "Central Force Motion, Kepler & Rutherford" },
+        { "slug": "small-oscillations", "name": "Small Oscillations & Normal Modes" },
+        { "slug": "rigid-body-dynamics", "name": "Rigid Body Dynamics & Symmetric Top" },
+        { "slug": "hamiltonian-canonical", "name": "Hamiltonian, Poisson Brackets & Canonical Transforms" },
+        { "slug": "special-relativity", "name": "Special Theory of Relativity" }
+      ]
+    },
+    {
+      "slug": "electromagnetic-theory",
+      "name": "Electromagnetic Theory",
+      "syllabusSection": "Section 3",
+      "order": 3,
+      "subtopics": [
+        { "slug": "electrostatics-bvp", "name": "Electrostatics, BVP & Method of Images" },
+        { "slug": "multipole-dielectrics", "name": "Multipole Expansion & Dielectrics" },
+        { "slug": "magnetostatics-materials", "name": "Magnetostatics & Magnetic Materials" },
+        { "slug": "maxwell-gauges", "name": "Maxwell's Equations, Potentials & Gauges" },
+        { "slug": "em-waves-media", "name": "EM Waves in Free Space, Dielectrics & Conductors" },
+        { "slug": "reflection-polarization", "name": "Reflection, Transmission & Polarization" },
+        { "slug": "poynting-radiation", "name": "Poynting Theorem & Radiation from Charges" }
+      ]
+    },
+    {
+      "slug": "quantum-mechanics",
+      "name": "Quantum Mechanics",
+      "syllabusSection": "Section 4",
+      "order": 4,
+      "subtopics": [
+        { "slug": "postulates-hilbert", "name": "Postulates, Uncertainty, Bra-Ket & Symmetries" },
+        { "slug": "1d-potentials", "name": "1D Potentials, Tunneling & Harmonic Oscillator" },
+        { "slug": "3d-hydrogen-degeneracy", "name": "2D/3D Systems, Degeneracy & Hydrogen Atom" },
+        { "slug": "angular-momentum-spin", "name": "Angular Momentum, Spin & Addition" },
+        { "slug": "approximation-methods", "name": "Perturbation Theory, Variational & WKB" },
+        { "slug": "scattering-theory", "name": "Scattering Theory & Born Approximation" }
+      ]
+    },
+    {
+      "slug": "thermodynamics-stat-mech",
+      "name": "Thermodynamics & Statistical Physics",
+      "syllabusSection": "Section 5",
+      "order": 5,
+      "subtopics": [
+        { "slug": "laws-thermodynamics", "name": "Laws of Thermodynamics & Phase Equilibria" },
+        { "slug": "ensembles-partition", "name": "Micro/Macrostates, Ensembles & Partition Function" },
+        { "slug": "classical-quantum-stats", "name": "Classical & Quantum Statistics (MB/FD/BE)" },
+        { "slug": "degenerate-fermi-gas", "name": "Degenerate Fermi Gas" },
+        { "slug": "blackbody-bec", "name": "Blackbody Radiation & Bose-Einstein Condensation" },
+        { "slug": "phase-transitions", "name": "Phase Transitions & Critical Phenomena" }
+      ]
+    },
+    {
+      "slug": "atomic-molecular-physics",
+      "name": "Atomic & Molecular Physics",
+      "syllabusSection": "Section 6",
+      "order": 6,
+      "subtopics": [
+        { "slug": "atomic-spectra-coupling", "name": "Atomic Spectra, LS/jj Coupling & Fine/Hyperfine" },
+        { "slug": "zeeman-stark-selection", "name": "Zeeman, Stark Effects & Selection Rules" },
+        { "slug": "molecular-spectra", "name": "Rotational & Vibrational Spectra of Diatomics" },
+        { "slug": "electronic-franck-condon", "name": "Electronic Transitions & Franck-Condon Principle" },
+        { "slug": "raman-nmr-esr-xray", "name": "Raman, EPR/ESR, NMR & X-ray Spectra" },
+        { "slug": "lasers", "name": "Lasers, Einstein Coefficients & Population Inversion" }
+      ]
+    },
+    {
+      "slug": "solid-state-physics",
+      "name": "Solid State Physics",
+      "syllabusSection": "Section 7",
+      "order": 7,
+      "subtopics": [
+        { "slug": "crystallography-diffraction", "name": "Crystallography & Diffraction Methods" },
+        { "slug": "bonding-lattice-vibrations", "name": "Bonding, Lattice Vibrations & Thermal Properties" },
+        { "slug": "free-electron-bands", "name": "Free Electron, Band Theory & Transport" },
+        { "slug": "optical-dielectric", "name": "Optical & Dielectric Properties of Solids" },
+        { "slug": "magnetism-solids", "name": "Magnetic Properties of Solids" },
+        { "slug": "superconductivity", "name": "Superconductivity (Meissner, London, BCS)" }
+      ]
+    },
+    {
+      "slug": "electronics",
+      "name": "Electronics",
+      "syllabusSection": "Section 8",
+      "order": 8,
+      "subtopics": [
+        { "slug": "semiconductor-physics", "name": "Semiconductors in Equilibrium & MS Junctions" },
+        { "slug": "diodes-bjt-fet", "name": "PN Diodes, BJT & FET Circuits" },
+        { "slug": "opamps-feedback-oscillators", "name": "Op-Amps, Feedback, Filters & Oscillators" },
+        { "slug": "digital-logic", "name": "Digital Logic, Flip-Flops, Counters & ADC/DAC" }
+      ]
+    },
+    {
+      "slug": "nuclear-particle-physics",
+      "name": "Nuclear & Particle Physics",
+      "syllabusSection": "Section 9",
+      "order": 9,
+      "subtopics": [
+        { "slug": "nuclear-properties-models", "name": "Nuclear Properties, SEMF & Nuclear Models" },
+        { "slug": "nuclear-force-deuteron", "name": "Nuclear Force & Two-Nucleon Problem" },
+        { "slug": "nuclear-decays-em", "name": "Alpha, Beta & Gamma/EM Decays" },
+        { "slug": "reactions-fission-fusion", "name": "Reactions, Fission, Fusion & Detectors" },
+        { "slug": "elementary-particles", "name": "Elementary Particles, Quark Model & Symmetries" }
+      ]
+    },
+    {
+      "slug": "general-aptitude",
+      "name": "General Aptitude",
+      "syllabusSection": "GA",
+      "order": 10,
+      "subtopics": [
+        { "slug": "verbal-aptitude", "name": "Verbal Aptitude" },
+        { "slug": "quantitative-aptitude", "name": "Quantitative Aptitude" },
+        { "slug": "analytical-aptitude", "name": "Analytical Aptitude" },
+        { "slug": "spatial-aptitude", "name": "Spatial Aptitude" }
+      ]
+    }
+  ]
+}
